@@ -1,0 +1,87 @@
+/* DFC Tabs Modern Styling */
+.dfc-tabs-wrapper {
+  margin: 1.5rem 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+.dfc-tabs-nav {
+  display: flex;
+  gap: 0.5rem;
+  border-bottom: 2px solid rgba(226, 232, 240, 0.8);
+  padding-bottom: 0.25rem;
+  margin-bottom: 1.25rem;
+}
+
+.dfc-tab {
+  background: transparent;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #64748b;
+  cursor: pointer;
+  border-radius: 6px 6px 0 0;
+  position: relative;
+  transition: color 0.25s ease, background-color 0.25s ease;
+}
+
+.dfc-tab:hover {
+  color: #1e293b;
+  background-color: rgba(241, 245, 249, 0.6);
+}
+
+.dfc-tab.active {
+  color: #4f46e5; /* Premium Indigo */
+}
+
+/* Vibrant slide underline for active state */
+.dfc-tab.active::after {
+  content: "";
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: linear-gradient(90deg, #4f46e5 0%, #06b6d4 100%);
+  border-radius: 2px;
+  animation: dfcSlideIn 0.3s ease forwards;
+}
+
+.dfc-tab-panes {
+  background: rgba(255, 255, 255, 0.4);
+  border: 1px solid rgba(226, 232, 240, 0.6);
+  border-radius: 8px;
+  padding: 1.25rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.02);
+  backdrop-filter: blur(8px);
+}
+
+.dfc-tab-pane {
+  display: none;
+}
+
+.dfc-tab-pane.active {
+  display: block;
+  animation: dfcFadeIn 0.3s ease-in-out;
+}
+
+/* Animations */
+@keyframes dfcSlideIn {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@keyframes dfcFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

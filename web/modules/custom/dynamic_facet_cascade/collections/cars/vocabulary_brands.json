@@ -1,0 +1,367 @@
+[
+  {
+    "name": "Acura",
+    "parent_name": "",
+    "description": "Acura Automotive Brand"
+  },
+  {
+    "name": "Audi",
+    "parent_name": "",
+    "description": "Audi Automotive Brand"
+  },
+  {
+    "name": "BMW",
+    "parent_name": "",
+    "description": "BMW Automotive Brand"
+  },
+  {
+    "name": "Buick",
+    "parent_name": "",
+    "description": "Buick Automotive Brand"
+  },
+  {
+    "name": "Cadillac",
+    "parent_name": "",
+    "description": "Cadillac Automotive Brand"
+  },
+  {
+    "name": "Chevrolet",
+    "parent_name": "",
+    "description": "Chevrolet Automotive Brand"
+  },
+  {
+    "name": "Chrysler",
+    "parent_name": "",
+    "description": "Chrysler Automotive Brand"
+  },
+  {
+    "name": "Dodge",
+    "parent_name": "",
+    "description": "Dodge Automotive Brand"
+  },
+  {
+    "name": "Ford",
+    "parent_name": "",
+    "description": "Ford Automotive Brand"
+  },
+  {
+    "name": "GMC",
+    "parent_name": "",
+    "description": "GMC Automotive Brand"
+  },
+  {
+    "name": "Honda",
+    "parent_name": "",
+    "description": "Honda Automotive Brand"
+  },
+  {
+    "name": "HUMMER",
+    "parent_name": "",
+    "description": "HUMMER Automotive Brand"
+  },
+  {
+    "name": "Hyundai",
+    "parent_name": "",
+    "description": "Hyundai Automotive Brand"
+  },
+  {
+    "name": "INFINITI",
+    "parent_name": "",
+    "description": "INFINITI Automotive Brand"
+  },
+  {
+    "name": "Isuzu",
+    "parent_name": "",
+    "description": "Isuzu Automotive Brand"
+  },
+  {
+    "name": "Jaguar",
+    "parent_name": "",
+    "description": "Jaguar Automotive Brand"
+  },
+  {
+    "name": "Jeep",
+    "parent_name": "",
+    "description": "Jeep Automotive Brand"
+  },
+  {
+    "name": "Kia",
+    "parent_name": "",
+    "description": "Kia Automotive Brand"
+  },
+  {
+    "name": "Land Rover",
+    "parent_name": "",
+    "description": "Land Rover Automotive Brand"
+  },
+  {
+    "name": "Lexus",
+    "parent_name": "",
+    "description": "Lexus Automotive Brand"
+  },
+  {
+    "name": "Lincoln",
+    "parent_name": "",
+    "description": "Lincoln Automotive Brand"
+  },
+  {
+    "name": "MAZDA",
+    "parent_name": "",
+    "description": "MAZDA Automotive Brand"
+  },
+  {
+    "name": "Mercedes-Benz",
+    "parent_name": "",
+    "description": "Mercedes-Benz Automotive Brand"
+  },
+  {
+    "name": "Mercury",
+    "parent_name": "",
+    "description": "Mercury Automotive Brand"
+  },
+  {
+    "name": "MINI",
+    "parent_name": "",
+    "description": "MINI Automotive Brand"
+  },
+  {
+    "name": "Mitsubishi",
+    "parent_name": "",
+    "description": "Mitsubishi Automotive Brand"
+  },
+  {
+    "name": "Nissan",
+    "parent_name": "",
+    "description": "Nissan Automotive Brand"
+  },
+  {
+    "name": "Oldsmobile",
+    "parent_name": "",
+    "description": "Oldsmobile Automotive Brand"
+  },
+  {
+    "name": "Pontiac",
+    "parent_name": "",
+    "description": "Pontiac Automotive Brand"
+  },
+  {
+    "name": "Porsche",
+    "parent_name": "",
+    "description": "Porsche Automotive Brand"
+  },
+  {
+    "name": "Saab",
+    "parent_name": "",
+    "description": "Saab Automotive Brand"
+  },
+  {
+    "name": "Saturn",
+    "parent_name": "",
+    "description": "Saturn Automotive Brand"
+  },
+  {
+    "name": "Scion",
+    "parent_name": "",
+    "description": "Scion Automotive Brand"
+  },
+  {
+    "name": "Subaru",
+    "parent_name": "",
+    "description": "Subaru Automotive Brand"
+  },
+  {
+    "name": "Suzuki",
+    "parent_name": "",
+    "description": "Suzuki Automotive Brand"
+  },
+  {
+    "name": "Toyota",
+    "parent_name": "",
+    "description": "Toyota Automotive Brand"
+  },
+  {
+    "name": "Volkswagen",
+    "parent_name": "",
+    "description": "Volkswagen Automotive Brand"
+  },
+  {
+    "name": "Volvo",
+    "parent_name": "",
+    "description": "Volvo Automotive Brand"
+  },
+  {
+    "name": "Alfa Romeo",
+    "parent_name": "",
+    "description": "Alfa Romeo Automotive Brand"
+  },
+  {
+    "name": "Aston Martin",
+    "parent_name": "",
+    "description": "Aston Martin Automotive Brand"
+  },
+  {
+    "name": "Bentley",
+    "parent_name": "",
+    "description": "Bentley Automotive Brand"
+  },
+  {
+    "name": "Ferrari",
+    "parent_name": "",
+    "description": "Ferrari Automotive Brand"
+  },
+  {
+    "name": "FIAT",
+    "parent_name": "",
+    "description": "FIAT Automotive Brand"
+  },
+  {
+    "name": "Genesis",
+    "parent_name": "",
+    "description": "Genesis Automotive Brand"
+  },
+  {
+    "name": "Lamborghini",
+    "parent_name": "",
+    "description": "Lamborghini Automotive Brand"
+  },
+  {
+    "name": "Lucid",
+    "parent_name": "",
+    "description": "Lucid Automotive Brand"
+  },
+  {
+    "name": "Maserati",
+    "parent_name": "",
+    "description": "Maserati Automotive Brand"
+  },
+  {
+    "name": "Polestar",
+    "parent_name": "",
+    "description": "Polestar Automotive Brand"
+  },
+  {
+    "name": "Ram",
+    "parent_name": "",
+    "description": "Ram Automotive Brand"
+  },
+  {
+    "name": "Rivian",
+    "parent_name": "",
+    "description": "Rivian Automotive Brand"
+  },
+  {
+    "name": "Rolls-Royce",
+    "parent_name": "",
+    "description": "Rolls-Royce Automotive Brand"
+  },
+  {
+    "name": "Tesla",
+    "parent_name": "",
+    "description": "Tesla Automotive Brand"
+  },
+  {
+    "name": "Freightliner",
+    "parent_name": "",
+    "description": "Freightliner Automotive Brand"
+  },
+  {
+    "name": "Lotus",
+    "parent_name": "",
+    "description": "Lotus Automotive Brand"
+  },
+  {
+    "name": "McLaren",
+    "parent_name": "",
+    "description": "McLaren Automotive Brand"
+  },
+  {
+    "name": "smart",
+    "parent_name": "",
+    "description": "smart Automotive Brand"
+  },
+  {
+    "name": "SRT",
+    "parent_name": "",
+    "description": "SRT Automotive Brand"
+  },
+  {
+    "name": "Maybach",
+    "parent_name": "",
+    "description": "Maybach Automotive Brand"
+  },
+  {
+    "name": "Eagle",
+    "parent_name": "",
+    "description": "Eagle Automotive Brand"
+  },
+  {
+    "name": "Geo",
+    "parent_name": "",
+    "description": "Geo Automotive Brand"
+  },
+  {
+    "name": "Plymouth",
+    "parent_name": "",
+    "description": "Plymouth Automotive Brand"
+  },
+  {
+    "name": "Daewoo",
+    "parent_name": "",
+    "description": "Daewoo Automotive Brand"
+  },
+  {
+    "name": "Fisker",
+    "parent_name": "",
+    "description": "Fisker Automotive Brand"
+  },
+  {
+    "name": "Daihatsu",
+    "parent_name": "",
+    "description": "Daihatsu Automotive Brand"
+  },
+  {
+    "name": "Panoz",
+    "parent_name": "",
+    "description": "Panoz Automotive Brand"
+  },
+  {
+    "name": "VinFast",
+    "parent_name": "",
+    "description": "VinFast Automotive Brand"
+  },
+  {
+    "name": "manufacturer",
+    "parent_name": "",
+    "description": ""
+  },
+  {
+    "name": "engineering",
+    "parent_name": "",
+    "description": ""
+  },
+  {
+    "name": "engine",
+    "parent_name": "",
+    "description": ""
+  },
+  {
+    "name": "car",
+    "parent_name": "",
+    "description": ""
+  },
+  {
+    "name": "Opel",
+    "parent_name": "",
+    "description": "Opel Automotive Brand"
+  },
+  {
+    "name": "Peugeot",
+    "parent_name": "",
+    "description": "Peugeot Automotive Brand"
+  },
+  {
+    "name": "Renault",
+    "parent_name": "",
+    "description": "Renault Automotive Brand"
+  }
+]

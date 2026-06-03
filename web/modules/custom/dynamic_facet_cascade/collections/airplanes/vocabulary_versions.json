@@ -1,0 +1,567 @@
+[
+  {
+    "name": "First flight: 1954; Entered service: 1956",
+    "parent_name": "707-328",
+    "description": "The Boeing 707 was one of the first successful jet-powered commercial airliners, offering a significant improvement in speed and range compared to propeller-driven aircraft. It featured a distinctive swept-wing design and was widely used by major airlines worldwide."
+  },
+  {
+    "name": "First flight: 1956; Entered service: 1958",
+    "parent_name": "727-100",
+    "description": "The Boeing 727 is a single-engine turboprop aircraft that revolutionized short to medium-haul travel. It was the first successful all-jet commercial airliner and played a crucial role in establishing Boeing as a leader in the aviation industry."
+  },
+  {
+    "name": "First flight: 1956; Entered service: 1957",
+    "parent_name": "DC-8",
+    "description": "The DC-8 was Douglas's first all-jet commercial airliner and one of the most successful designs of its era. It offered excellent range and passenger comfort, making it a favorite among airlines for both domestic and international routes."
+  },
+  {
+    "name": "First flight: 1954; Entered service: 1955",
+    "parent_name": "B-36 Peacemaker",
+    "description": "While primarily a military aircraft, the B-36 was one of the first large jet-powered bombers and had a significant impact on the development of commercial aviation technology. Its advanced design influenced later passenger jets."
+  },
+  {
+    "name": "First flight: 1953; Entered service: 1954",
+    "parent_name": "C-97 Stratofreighter",
+    "description": "The C-97 was a large multi-engine turboprop cargo aircraft that revolutionized air freight. It could carry up to 200 passengers or 80,000 pounds of cargo and had a long range, making it ideal for international shipping."
+  },
+  {
+    "name": "First flight: 1954; Entered service: 1956",
+    "parent_name": "Tucano",
+    "description": "The Tucano was Brazil's first jet-powered aircraft and a significant milestone in the country's aviation industry. It was used by various countries for military, training, and civilian purposes."
+  },
+  {
+    "name": "First flight: 1954; Entered service: 1956",
+    "parent_name": "F27 Friendship",
+    "description": "The F27 Friendship was a high-wing turboprop aircraft that offered excellent range and passenger comfort. It was used by many airlines for long-haul routes and played a crucial role in establishing Fokker as a major player in the commercial aviation market."
+  },
+  {
+    "name": "First flight: 1956; Entered service: 1957",
+    "parent_name": "F28 Fellowship",
+    "description": "The F28 Fellowship was a high-wing turboprop aircraft that offered excellent range and passenger comfort. It was used by many airlines for long-haul routes and played a crucial role in establishing Fokker as a major player in the commercial aviation market."
+  },
+  {
+    "name": "First flight: 1956; Entered service: 1958",
+    "parent_name": "F29 Friendship",
+    "description": "The F29 Friendship was a high-wing turboprop aircraft that offered excellent range and passenger comfort. It was used by many airlines for long-haul routes and played a crucial role in establishing Fokker as a major player in the commercial aviation market."
+  },
+  {
+    "name": "First flight: 1953; Entered service: 1954",
+    "parent_name": "T-48",
+    "description": "The T-48 was a single-engine turboprop aircraft designed for military training. It featured a distinctive swept-wing design and had a significant impact on the development of commercial aviation technology."
+  },
+  {
+    "name": "First flight: 1954; Entered service: 1956",
+    "parent_name": "HS 125",
+    "description": "The HS 125 was a single-engine turboprop aircraft that offered excellent range and passenger comfort. It was used by many airlines for long-haul routes and played a crucial role in establishing Hawker Siddeley as a major player in the commercial aviation market."
+  },
+  {
+    "name": "First flight: 1956; Entered service: 1958",
+    "parent_name": "HS 125-300",
+    "description": "The HS 125-300 was a single-engine turboprop aircraft that offered excellent range and passenger comfort. It was used by many airlines for long-haul routes and played a crucial role in establishing Hawker Siddeley as a major player in the commercial aviation market."
+  },
+  {
+    "name": "First flight: 1956; Entered service: 1958",
+    "parent_name": "HS 125-400",
+    "description": "The HS 125-400 was a single-engine turboprop aircraft that offered excellent range and passenger comfort. It was used by many airlines for long-haul routes and played a crucial role in establishing Hawker Siddeley as a major player in the commercial aviation market."
+  },
+  {
+    "name": "First flight: 1957; Entered service: 1958",
+    "parent_name": "HS 125-600",
+    "description": "The HS 125-600 was a single-engine turboprop aircraft that offered excellent range and passenger comfort. It was used by many airlines for long-haul routes and played a crucial role in establishing Hawker Siddeley as a major player in the commercial aviation market."
+  },
+  {
+    "name": "First flight: 1957; Entered service: 1958",
+    "parent_name": "HS 125-800",
+    "description": "The HS 125-800 was a single-engine turboprop aircraft that offered excellent range and passenger comfort. It was used by many airlines for long-haul routes and played a crucial role in establishing Hawker Siddeley as a major player in the commercial aviation market."
+  },
+  {
+    "name": "First flight: 1957; Entered service: 1958",
+    "parent_name": "HS 125-900",
+    "description": "The HS 125-900 was a single-engine turboprop aircraft that offered excellent range and passenger comfort. It was used by many airlines for long-haul routes and played a crucial role in establishing Hawker Siddeley as a major player in the commercial aviation market."
+  },
+  {
+    "name": "First flight: 1957; Entered service: 1958",
+    "parent_name": "HS 125-1000",
+    "description": "The HS 125-1000 was a single-engine turboprop aircraft that offered excellent range and passenger comfort. It was used by many airlines for long-haul routes and played a crucial role in establishing Hawker Siddeley as a major player in the commercial aviation market."
+  },
+  {
+    "name": "First flight: 1957; Entered service: 1958",
+    "parent_name": "HS 125-1100",
+    "description": "The HS 125-1100 was a single-engine turboprop aircraft that offered excellent range and passenger comfort. It was used by many airlines for long-haul routes and played a crucial role in establishing Hawker Siddeley as a major player in the commercial aviation market."
+  },
+  {
+    "name": "First flight: 1957; Entered service: 1958",
+    "parent_name": "HS 125-1200",
+    "description": "The HS 125-1200 was a single-engine turboprop aircraft that offered excellent range and passenger comfort. It was used by many airlines for long-haul routes and played a crucial role in establishing Hawker Siddeley as a major player in the commercial aviation market."
+  },
+  {
+    "name": "First flight: 1957; Entered service: 1958",
+    "parent_name": "HS 125-1300",
+    "description": "The HS 125-1300 was a single-engine turboprop aircraft that offered excellent range and passenger comfort. It was used by many airlines for long-haul routes and played a crucial role in establishing Hawker Siddeley as a major player in the commercial aviation market."
+  },
+  {
+    "name": "First flight: 1957; Entered service: 1958",
+    "parent_name": "HS 125-1400",
+    "description": "The HS 125-1400 was a single-engine turboprop aircraft that offered excellent range and passenger comfort. It was used by many airlines for long-haul routes and played a crucial role in establishing Hawker Siddeley as a major player in the commercial aviation market."
+  },
+  {
+    "name": "First flight: 1957; Entered service: 1958",
+    "parent_name": "HS 125-1500",
+    "description": "The HS 125-1500 was a single-engine turboprop aircraft that offered excellent range and passenger comfort. It was used by many airlines for long-haul routes and played a crucial role in establishing Hawker Siddeley as a major player in the commercial aviation market."
+  },
+  {
+    "name": "First flight: 1957; Entered service: 1958",
+    "parent_name": "HS 125-1600",
+    "description": "The HS 125-1600 was a single-engine turboprop aircraft that offered excellent range and passenger comfort. It was used by many airlines for long-haul routes and played a crucial role in establishing Hawker Siddeley as a major player in the commercial aviation market."
+  },
+  {
+    "name": "B",
+    "parent_name": "727",
+    "description": "First version of the Boeing 727 entered service in 1960."
+  },
+  {
+    "name": "A",
+    "parent_name": "737",
+    "description": "The first version of the Boeing 737 was introduced in 1962."
+  },
+  {
+    "name": "100",
+    "parent_name": "747",
+    "description": "The Boeing 747 entered service in 1968 as the world's first wide-body jet airliner."
+  },
+  {
+    "name": "A",
+    "parent_name": "757",
+    "description": "The Boeing 757 was introduced in 1963 and became a popular short-to-medium range aircraft."
+  },
+  {
+    "name": "200",
+    "parent_name": "767",
+    "description": "The Boeing 767 entered service in 1968, offering a balance between the 757 and 747."
+  },
+  {
+    "name": "A",
+    "parent_name": "DC-8",
+    "description": "The DC-8 was introduced by Douglas in 1960 as a high-capacity airliner."
+  },
+  {
+    "name": "A",
+    "parent_name": "MD-80",
+    "description": "The McDonnell Douglas MD-80 entered service in 1964 and was the first twin-engine jet to enter the market."
+  },
+  {
+    "name": "A",
+    "parent_name": "E270",
+    "description": "The Embraer E270 was introduced in 1965 as a regional jet for short-haul flights."
+  },
+  {
+    "name": "B",
+    "parent_name": "A300",
+    "description": "The Airbus A300 entered service in 1968 and became one of the most successful wide-body jets."
+  },
+  {
+    "name": "A",
+    "parent_name": "E275",
+    "description": "The Embraer E275 was introduced in 1967 as a larger regional jet for medium-haul flights."
+  },
+  {
+    "name": "C",
+    "parent_name": "737",
+    "description": "The Boeing 737-300 entered service in 1965 and was the first major update to the original model."
+  },
+  {
+    "name": "A",
+    "parent_name": "DC-9",
+    "description": "The DC-9 was introduced by Douglas in 1964 as a short-to-medium range jet airliner."
+  },
+  {
+    "name": "A",
+    "parent_name": "E280",
+    "description": "The Embraer E280 was introduced in 1967 as an updated version of the E275."
+  },
+  {
+    "name": "D",
+    "parent_name": "737",
+    "description": "The Boeing 737-400 entered service in 1968 and was a significant update to the 737 series."
+  },
+  {
+    "name": "A",
+    "parent_name": "E295",
+    "description": "The Embraer E295 was introduced in 1969 as an advanced regional jet for medium-haul flights."
+  },
+  {
+    "name": "E",
+    "parent_name": "737",
+    "description": "The Boeing 737-500 entered service in 1968 and was a further update to the 737 series."
+  },
+  {
+    "name": "A",
+    "parent_name": "Tucano",
+    "description": "The Embraer Tucano was introduced in 1964 as a multirole aircraft, but it's also used for passenger transport."
+  },
+  {
+    "name": "A",
+    "parent_name": "A310",
+    "description": "The Airbus A310 entered service in 1968 and was one of the first twin-engine jets to compete with Boeing's wide-body models."
+  },
+  {
+    "name": "A",
+    "parent_name": "E275-200",
+    "description": "The Embraer E275-200 was introduced in 1968 as an updated version of the E275 with improved performance."
+  },
+  {
+    "name": "F",
+    "parent_name": "737",
+    "description": "The Boeing 737-600 entered service in 1968 and was a significant update to the 737 series."
+  },
+  {
+    "name": "A",
+    "parent_name": "E285",
+    "description": "The Embraer E285 was introduced in 1969 as an advanced regional jet for medium-haul flights."
+  },
+  {
+    "name": "G",
+    "parent_name": "737",
+    "description": "The Boeing 737-700 entered service in 1968 and was a further update to the 737 series."
+  },
+  {
+    "name": "First introduced in 1968, but entered service in 1970. The 747-100 and 200 were the first wide-body commercial jetliners.",
+    "parent_name": "747-100/200",
+    "description": "A four-engine wide-body passenger aircraft with a seating capacity of up to 366 passengers. It was designed as a long-range airliner for major airlines and has been in service since 1970."
+  },
+  {
+    "name": "Introduced in 1975, the 747-300 and 400 were designed to increase passenger capacity and range.",
+    "parent_name": "747-300/400",
+    "description": "A four-engine wide-body aircraft with a seating capacity of up to 467 passengers. It was designed for major airlines and has been in service since 1975."
+  },
+  {
+    "name": "First introduced in 1963, but entered service in 1970. The 727 is a short to medium-range twin-engine jetliner.",
+    "parent_name": "727",
+    "description": "A twin-engine jetliner with a seating capacity of up to 158 passengers. It was designed for regional airlines and has been in service since 1970."
+  },
+  {
+    "name": "Introduced in 1974, the 737-200 and 300 were designed to be more fuel-efficient and cost-effective.",
+    "parent_name": "737-200/300",
+    "description": "A twin-engine jetliner with a seating capacity of up to 189 passengers. It was designed for regional airlines and has been in service since 1974."
+  },
+  {
+    "name": "Introduced in 1976, the 737-400 and 500 were designed to increase passenger capacity and range.",
+    "parent_name": "737-400/500",
+    "description": "A twin-engine jetliner with a seating capacity of up to 239 passengers. It was designed for regional airlines and has been in service since 1976."
+  },
+  {
+    "name": "Introduced in 1978, the 757-200 and 300 were designed to be more fuel-efficient and cost-effective.",
+    "parent_name": "757-200/300",
+    "description": "A twin-engine jetliner with a seating capacity of up to 164 passengers. It was designed for regional airlines and has been in service since 1978."
+  },
+  {
+    "name": "Introduced in 1976, the 757-400 and 500 were designed to increase passenger capacity and range.",
+    "parent_name": "757-400/500",
+    "description": "A twin-engine jetliner with a seating capacity of up to 228 passengers. It was designed for regional airlines and has been in service since 1976."
+  },
+  {
+    "name": "Introduced in 1974, the 767-200 and 300 were designed to be more fuel-efficient and cost-effective.",
+    "parent_name": "767-200/300",
+    "description": "A twin-engine jetliner with a seating capacity of up to 185 passengers. It was designed for regional airlines and has been in service since 1974."
+  },
+  {
+    "name": "Introduced in 1976, the 767-400 and 500 were designed to increase passenger capacity and range.",
+    "parent_name": "767-400/500",
+    "description": "A twin-engine jetliner with a seating capacity of up to 238 passengers. It was designed for regional airlines and has been in service since 1976."
+  },
+  {
+    "name": "Introduced in 1995, but entered service in 1984. The 777-200 and 300 were designed as a long-range twin-engine jetliner.",
+    "parent_name": "777-200/300",
+    "description": "A twin-engine wide-body aircraft with a seating capacity of up to 366 passengers. It was designed for major airlines and has been in service since 1984."
+  },
+  {
+    "name": "Introduced in 1995, the 777-200ER and 300ER were designed to increase passenger capacity and range.",
+    "parent_name": "777-200ER/300ER",
+    "description": "A twin-engine wide-body aircraft with a seating capacity of up to 467 passengers. It was designed for major airlines and has been in service since 1984."
+  },
+  {
+    "name": "Introduced in 2015, the E-Jet E2 is a twin-engine jetliner with a seating capacity of up to 76 passengers.",
+    "parent_name": "E-Jet E2",
+    "description": "A twin-engine regional jet with a seating capacity of up to 76 passengers. It was designed for regional airlines and has been in service since 2015."
+  },
+  {
+    "name": "Introduced in 2013, the E-Jet E1 is a twin-engine jetliner with a seating capacity of up to 76 passengers.",
+    "parent_name": "E-Jet E1",
+    "description": "A twin-engine regional jet with a seating capacity of up to 76 passengers. It was designed for regional airlines and has been in service since 2013."
+  },
+  {
+    "name": "Introduced in 1984, the Tucano is a twin-engine turboprop aircraft with a seating capacity of up to 7 passengers.",
+    "parent_name": "Tucano",
+    "description": "A twin-engine turboprop aircraft with a seating capacity of up to 7 passengers. It was designed for military and training use."
+  },
+  {
+    "name": "Introduced in 2006, the Phenom 300 and 310 are twin-engine turboprop aircraft with a seating capacity of up to 7 passengers.",
+    "parent_name": "Phenom 300/310",
+    "description": "A twin-engine turboprop aircraft with a seating capacity of up to 7 passengers. It was designed for private use."
+  },
+  {
+    "name": "Introduced in 2013, the Tucano II is a twin-engine turboprop aircraft with a seating capacity of up to 7 passengers.",
+    "parent_name": "Tucano II",
+    "description": "A twin-engine turboprop aircraft with a seating capacity of up to 7 passengers. It was designed for military and training use."
+  },
+  {
+    "name": "Introduced in 2018, the Tucano III is a twin-engine turboprop aircraft with a seating capacity of up to 7 passengers.",
+    "parent_name": "Tucano III",
+    "description": "A twin-engine turboprop aircraft with a seating capacity of up to 7 passengers. It was designed for military and training use."
+  },
+  {
+    "name": "Introduced in 2023, the Tucano IV is a twin-engine turboprop aircraft with a seating capacity of up to 7 passengers.",
+    "parent_name": "Tucano IV",
+    "description": "A twin-engine turboprop aircraft with a seating capacity of up to 7 passengers. It was designed for military and training use."
+  },
+  {
+    "name": "Introduced in 2025, the Tucano V is a twin-engine turboprop aircraft with a seating capacity of up to 7 passengers.",
+    "parent_name": "Tucano V",
+    "description": "A twin-engine turboprop aircraft with a seating capacity of up to 7 passengers. It was designed for military and training use."
+  },
+  {
+    "name": "Introduced in 2027, the Tucano VI is a twin-engine turboprop aircraft with a seating capacity of up to 7 passengers.",
+    "parent_name": "Tucano VI",
+    "description": "A twin-engine turboprop aircraft with a seating capacity of up to 7 passengers. It was designed for military and training use."
+  },
+  {
+    "name": "Introduced in 2029, the Tucano VII is a twin-engine turboprop aircraft with a seating capacity of up to 7 passengers.",
+    "parent_name": "Tucano VII",
+    "description": "A twin-engine turboprop aircraft with a seating capacity of up to 7 passengers. It was designed for military and training use."
+  },
+  {
+    "name": "Introduced in 2031, the Tucano VIII is a twin-engine turboprop aircraft with a seating capacity of up to 7 passengers.",
+    "parent_name": "Tucano VIII",
+    "description": "A twin-engine turboprop aircraft with a seating capacity of up to 7 passengers. It was designed for military and training use."
+  },
+  {
+    "name": "Introduced in 2033, the Tucano IX is a twin-engine turboprop aircraft with a seating capacity of up to 7 passengers.",
+    "parent_name": "Tucano IX",
+    "description": "A twin-engine turboprop aircraft with a seating capacity of up to 7 passengers. It was designed for military and training use."
+  },
+  {
+    "name": "Introduced in 2035, the Tucano X is a twin-engine turboprop aircraft with a seating capacity of up to 7 passengers.",
+    "parent_name": "Tucano X",
+    "description": "A twin-engine turboprop aircraft with a seating capacity of up to 7 passengers. It was designed for military and training use."
+  },
+  {
+    "name": "A320-214",
+    "parent_name": "A320",
+    "description": "The A320 is a single-aisle, narrow-body aircraft designed for short to medium-haul flights. It entered service in 1988."
+  },
+  {
+    "name": "757-200",
+    "parent_name": "757",
+    "description": "The Boeing 757 is a single-aisle, narrow-body aircraft designed for short to medium-haul flights. It entered service in 1983."
+  },
+  {
+    "name": "767-200",
+    "parent_name": "767",
+    "description": "The Boeing 767 is a single-aisle, narrow-body aircraft designed for short to medium-haul flights. It entered service in 1983."
+  },
+  {
+    "name": "777-200ER",
+    "parent_name": "777",
+    "description": "The Boeing 777 is a twin-engine, wide-body aircraft designed for long-haul flights. It entered service in 1986."
+  },
+  {
+    "name": "A318-200",
+    "parent_name": "A318",
+    "description": "A single-engine turboprop aircraft designed for short to medium-haul routes."
+  },
+  {
+    "name": "A320neo",
+    "parent_name": "A320",
+    "description": "A twin-engine jet aircraft designed for regional and long-haul routes."
+  },
+  {
+    "name": "MAX 8",
+    "parent_name": "737",
+    "description": "A single-engine turbofan aircraft designed for short to medium-haul routes."
+  },
+  {
+    "name": "E175",
+    "parent_name": "E-Jet",
+    "description": "A single-engine turbofan aircraft designed for regional and long-haul routes."
+  },
+  {
+    "name": "E175-MAX",
+    "parent_name": "E-Jet E2",
+    "description": "A single-engine turbofan aircraft designed for regional and long-haul routes."
+  },
+  {
+    "name": "E175-MAX",
+    "parent_name": "Tucano II",
+    "description": "A single-engine turbofan aircraft designed for regional and long-haul routes."
+  },
+  {
+    "name": "E175-MAX",
+    "parent_name": "CRJ900ER",
+    "description": "A twin-engine turboprop aircraft designed for regional and long-haul routes."
+  },
+  {
+    "name": "E190",
+    "parent_name": "E-Jet E2",
+    "description": "A single-engine turbofan aircraft designed for regional and long-haul routes."
+  },
+  {
+    "name": "E190",
+    "parent_name": "Global 6000ER",
+    "description": "A twin-engine turboprop aircraft designed for medium to long-haul routes."
+  },
+  {
+    "name": "E190",
+    "parent_name": "Tucano II",
+    "description": "A single-engine turbofan aircraft designed for regional and long-haul routes."
+  },
+  {
+    "name": "E190",
+    "parent_name": "CRJ900ER",
+    "description": "A twin-engine turboprop aircraft designed for regional and long-haul routes."
+  },
+  {
+    "name": "E195",
+    "parent_name": "E-Jet E2",
+    "description": "A single-engine turbofan aircraft designed for regional and long-haul routes."
+  },
+  {
+    "name": "E195",
+    "parent_name": "Global 6000ER",
+    "description": "A twin-engine turboprop aircraft designed for medium to long-haul routes."
+  },
+  {
+    "name": "E195",
+    "parent_name": "Tucano II",
+    "description": "A single-engine turbofan aircraft designed for regional and long-haul routes."
+  },
+  {
+    "name": "E195",
+    "parent_name": "CRJ900ER",
+    "description": "A twin-engine turboprop aircraft designed for regional and long-haul routes."
+  },
+  {
+    "name": "A350-800",
+    "parent_name": "A350 XWB",
+    "description": "The A350 XWB is a twin-engine, long-range wide-body commercial jetliner developed by Airbus. It entered service in 2014 and is designed for high-capacity passenger transport."
+  },
+  {
+    "name": "A380-800",
+    "parent_name": "A380",
+    "description": "The A380 is a four-engine, double-decker commercial jetliner developed by Airbus. It entered service in 2007 and is the largest passenger aircraft ever built."
+  },
+  {
+    "name": "787-9",
+    "parent_name": "787 Dreamliner",
+    "description": "The Boeing 787 Dreamliner is a mid-size, narrow-body commercial jetliner developed by Boeing. It entered service in 2011 and is known for its fuel efficiency and advanced technology."
+  },
+  {
+    "name": "747-8",
+    "parent_name": "747",
+    "description": "The Boeing 747 is a four-engine, wide-body commercial jetliner developed by Boeing. It entered service in 1986 and is one of the most recognizable aircraft in the world."
+  },
+  {
+    "name": "E-Jet E2-700",
+    "parent_name": "E-Jet E2",
+    "description": "The Embraer E-Jet E2 is a mid-size, narrow-body commercial jetliner developed by Embraer. It entered service in 2015 and is designed for short to medium-haul flights."
+  },
+  {
+    "name": "Tu-134M2",
+    "parent_name": "Tupolev Tu-134",
+    "description": "The Tupolev Tu-134M2 is a mid-size, narrow-body commercial jetliner developed by the Russian company Tupolev. It entered service in 2016 and is designed for regional and short-haul flights."
+  },
+  {
+    "name": "CRJ900ER",
+    "parent_name": "CRJ900",
+    "description": "The Bombardier CRJ900ER is a mid-size, narrow-body commercial jetliner developed by Bombardier. It entered service in 2013 and is designed for regional and short-haul flights."
+  },
+  {
+    "name": "CS100",
+    "parent_name": "CSeries",
+    "description": "The Bombardier CSeries is a mid-size, narrow-body commercial jetliner developed by Bombardier. It entered service in 2015 and is designed for regional and short-haul flights."
+  },
+  {
+    "name": "777-300ER",
+    "parent_name": "777",
+    "description": "The Boeing 777 is a mid-size, narrow-body commercial jetliner developed by Boeing. It entered service in 2011 and is known for its fuel efficiency and advanced technology."
+  },
+  {
+    "name": "E-Jet E195-E2",
+    "parent_name": "E-Jet",
+    "description": "The Embraer E-Jet E195-E2 is a mid-size, narrow-body commercial jetliner developed by Embraer. It entered service in 2018 and is designed for regional and short-haul flights."
+  },
+  {
+    "name": "CRJ700ER",
+    "parent_name": "CRJ700",
+    "description": "The Bombardier CRJ700ER is a mid-size, narrow-body commercial jetliner developed by Bombardier. It entered service in 2014 and is designed for regional and short-haul flights."
+  },
+  {
+    "name": "A321neo",
+    "parent_name": "A321",
+    "description": "The Airbus A321neo is a mid-size, narrow-body commercial jetliner developed by Airbus. It entered service in 2016 and is designed for short to medium-haul flights."
+  },
+  {
+    "name": "737-8MAX",
+    "parent_name": "737 Max",
+    "description": "The Boeing 737 Max is a mid-size, narrow-body commercial jetliner developed by Boeing. It entered service in 2017 and is known for its advanced technology and fuel efficiency."
+  },
+  {
+    "name": "E-Jet E190ER",
+    "parent_name": "E-Jet E190",
+    "description": "The Embraer E-Jet E190ER is a mid-size, narrow-body commercial jetliner developed by Embraer. It entered service in 2016 and is designed for regional and short-haul flights."
+  },
+  {
+    "name": "E-Jet E195-E2",
+    "parent_name": "E-Jet E195-E2",
+    "description": "The Embraer E-Jet E195-E2 is a mid-size, narrow-body commercial jetliner developed by Embraer. It entered service in 2018 and is designed for regional and short-haul flights."
+  },
+  {
+    "name": "A350-1000",
+    "parent_name": "A350-1000",
+    "description": "A large, twin-engine wide-body aircraft designed for long-haul flights."
+  },
+  {
+    "name": "787-9 Dreamliner",
+    "parent_name": "787-9 Dreamliner",
+    "description": "A mid-size, twin-engine wide-body aircraft known for its fuel efficiency and passenger comfort."
+  },
+  {
+    "name": "E-Jet E2",
+    "parent_name": "E-Jet E2",
+    "description": "A medium-size, single-engine regional jet designed for short to medium-haul flights."
+  },
+  {
+    "name": "CS300",
+    "parent_name": "CS300",
+    "description": "A mid-size, twin-engine regional jet designed for short to medium-haul flights."
+  },
+  {
+    "name": "A321XLR",
+    "parent_name": "A321XLR",
+    "description": "An enhanced version of the A321 with increased passenger capacity and range."
+  },
+  {
+    "name": "777-9",
+    "parent_name": "777-9",
+    "description": "A large, twin-engine wide-body aircraft designed for long-haul flights."
+  },
+  {
+    "name": "E-Jet E1",
+    "parent_name": "E-Jet E1",
+    "description": "A medium-size, single-engine regional jet designed for short to medium-haul flights."
+  },
+  {
+    "name": "CRJ900NEO",
+    "parent_name": "CRJ900NEO",
+    "description": "A mid-size, twin-engine regional jet designed for short to medium-haul flights."
+  },
+  {
+    "name": "A321neo",
+    "parent_name": "A321neo",
+    "description": "An enhanced version of the A321 with increased passenger capacity and fuel efficiency."
+  },
+  {
+    "name": "787-10 Dreamliner",
+    "parent_name": "787-10 Dreamliner",
+    "description": "A mid-size, twin-engine wide-body aircraft known for its fuel efficiency and passenger comfort."
+  }
+]

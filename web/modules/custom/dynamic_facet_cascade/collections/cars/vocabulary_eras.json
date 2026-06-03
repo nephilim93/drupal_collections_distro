@@ -1,0 +1,62 @@
+[
+  {
+    "name": "1950-1954",
+    "description": "Vehicles produced between 1950 and 1954"
+  },
+  {
+    "name": "1955-1959",
+    "description": "Vehicles produced between 1955 and 1959"
+  },
+  {
+    "name": "1960-1964",
+    "description": "Vehicles produced between 1960 and 1964"
+  },
+  {
+    "name": "1965-1969",
+    "description": "Vehicles produced between 1965 and 1969"
+  },
+  {
+    "name": "1970-1974",
+    "description": "Vehicles produced between 1970 and 1974"
+  },
+  {
+    "name": "1975-1979",
+    "description": "Vehicles produced between 1975 and 1979"
+  },
+  {
+    "name": "1980-1984",
+    "description": "Vehicles produced between 1980 and 1984"
+  },
+  {
+    "name": "1985-1989",
+    "description": "Vehicles produced between 1985 and 1989"
+  },
+  {
+    "name": "1990-1994",
+    "description": "Vehicles produced between 1990 and 1994"
+  },
+  {
+    "name": "1995-1999",
+    "description": "Vehicles produced between 1995 and 1999"
+  },
+  {
+    "name": "2000-2004",
+    "description": "Vehicles produced between 2000 and 2004"
+  },
+  {
+    "name": "2005-2009",
+    "description": "Vehicles produced between 2005 and 2009"
+  },
+  {
+    "name": "2010-2014",
+    "description": "Vehicles produced between 2010 and 2014"
+  },
+  {
+    "name": "2015-2019",
+    "description": "Vehicles produced between 2015 and 2019"
+  },
+  {
+    "name": "2020-2026",
+    "description": "Vehicles produced between 2020 and 2026"
+  }
+]

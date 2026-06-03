@@ -1,0 +1,6 @@
+services:
+  dynamic_facet_cascade.commands:
+    class: Drupal\dynamic_facet_cascade\Drush\Commands\DynamicFacetCascadeCommands
+    arguments: ['@entity_type.manager']
+    tags:
+      - { name: drush.command }

@@ -1,0 +1,5 @@
+dynamic_facet_cascade.settings:
+  title: 'Dynamic Facet Cascading Settings'
+  description: 'Configure settings for the AJAX dynamic facet cascading search.'
+  parent: system.admin_config_search
+  route_name: dynamic_facet_cascade.settings

@@ -1,0 +1,34 @@
+[
+  {
+    "name": "1950-1959",
+    "description": "Post-War Reconstruction Era (1950-1959)"
+  },
+  {
+    "name": "1960-1969",
+    "description": "Motor Vessel & Bulk Carrier Boom (1960-1969)"
+  },
+  {
+    "name": "1970-1979",
+    "description": "Early Containerization Era (1970-1979)"
+  },
+  {
+    "name": "1980-1989",
+    "description": "Mega-Ship & Early Cruise Liner Era (1980-1989)"
+  },
+  {
+    "name": "1990-1999",
+    "description": "Modern Cruise & High-Speed Ferry Era (1990-1999)"
+  },
+  {
+    "name": "2000-2009",
+    "description": "Post-Panamax & Mega Cruise Era (2000-2009)"
+  },
+  {
+    "name": "2010-2019",
+    "description": "LNG & Green Propulsion Pioneer Era (2010-2019)"
+  },
+  {
+    "name": "2020-2026",
+    "description": "Autonomous & Zero-Emission Vessel Era (2020-2026)"
+  }
+]

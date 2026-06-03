@@ -1,0 +1,52 @@
+[
+  {
+    "name": "Boeing",
+    "parent_name": "",
+    "description": "Boeing Commercial Aircraft Manufacturer"
+  },
+  {
+    "name": "Douglas",
+    "parent_name": "",
+    "description": "Douglas Commercial Aircraft Manufacturer"
+  },
+  {
+    "name": "Convair",
+    "parent_name": "",
+    "description": "Convair Commercial Aircraft Manufacturer"
+  },
+  {
+    "name": "Embraer",
+    "parent_name": "",
+    "description": "Embraer Commercial Aircraft Manufacturer"
+  },
+  {
+    "name": "Fokker",
+    "parent_name": "",
+    "description": "Fokker Commercial Aircraft Manufacturer"
+  },
+  {
+    "name": "General Electric",
+    "parent_name": "",
+    "description": "General Electric Commercial Aircraft Manufacturer"
+  },
+  {
+    "name": "Hawker Siddeley",
+    "parent_name": "",
+    "description": "Hawker Siddeley Commercial Aircraft Manufacturer"
+  },
+  {
+    "name": "McDonnell Douglas",
+    "parent_name": "",
+    "description": "McDonnell Douglas Commercial Aircraft Manufacturer"
+  },
+  {
+    "name": "Airbus",
+    "parent_name": "",
+    "description": "Airbus Commercial Aircraft Manufacturer"
+  },
+  {
+    "name": "Bombardier",
+    "parent_name": "",
+    "description": "Bombardier Commercial Aircraft Manufacturer"
+  }
+]

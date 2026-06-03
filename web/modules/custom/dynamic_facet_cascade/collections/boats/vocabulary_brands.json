@@ -1,0 +1,77 @@
+[
+  {
+    "name": "American President Lines",
+    "parent_name": "",
+    "description": "American President Lines Commercial Maritime Builder / Operator"
+  },
+  {
+    "name": "Cunard Line",
+    "parent_name": "",
+    "description": "Cunard Line Commercial Maritime Builder / Operator"
+  },
+  {
+    "name": "CMA CGM",
+    "parent_name": "",
+    "description": "CMA CGM Commercial Maritime Builder / Operator"
+  },
+  {
+    "name": "COSCO Shipping",
+    "parent_name": "",
+    "description": "COSCO Shipping Commercial Maritime Builder / Operator"
+  },
+  {
+    "name": "Maersk Line",
+    "parent_name": "",
+    "description": "Maersk Line Commercial Maritime Builder / Operator"
+  },
+  {
+    "name": "Hapag-Lloyd",
+    "parent_name": "",
+    "description": "Hapag-Lloyd Commercial Maritime Builder / Operator"
+  },
+  {
+    "name": "CSCL",
+    "parent_name": "",
+    "description": "CSCL Commercial Maritime Builder / Operator"
+  },
+  {
+    "name": "MSC Cruising",
+    "parent_name": "",
+    "description": "MSC Cruising Commercial Maritime Builder / Operator"
+  },
+  {
+    "name": "Royal Caribbean International",
+    "parent_name": "",
+    "description": "Royal Caribbean International Commercial Maritime Builder / Operator"
+  },
+  {
+    "name": "P&O Cruises",
+    "parent_name": "",
+    "description": "P&O Cruises Commercial Maritime Builder / Operator"
+  },
+  {
+    "name": "Costa Cruises",
+    "parent_name": "",
+    "description": "Costa Cruises Commercial Maritime Builder / Operator"
+  },
+  {
+    "name": "Carnival Corporation & plc",
+    "parent_name": "",
+    "description": "Carnival Corporation & plc Commercial Maritime Builder / Operator"
+  },
+  {
+    "name": "Seaspan Corporation",
+    "parent_name": "",
+    "description": "Seaspan Corporation Commercial Maritime Builder / Operator"
+  },
+  {
+    "name": "MSC",
+    "parent_name": "",
+    "description": "MSC Commercial Maritime Builder / Operator"
+  },
+  {
+    "name": "Yang Ming Marine Transport Corporation",
+    "parent_name": "",
+    "description": "Yang Ming Marine Transport Corporation Commercial Maritime Builder / Operator"
+  }
+]

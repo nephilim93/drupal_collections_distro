@@ -1,0 +1,7 @@
+dynamic_facet_cascade.settings:
+  path: '/admin/config/search/dynamic-facet-cascade'
+  defaults:
+    _form: '\Drupal\dynamic_facet_cascade\Form\DynamicFacetCascadeSettingsForm'
+    _title: 'Dynamic Facet Cascading Settings'
+  requirements:
+    _permission: 'administer site configuration'

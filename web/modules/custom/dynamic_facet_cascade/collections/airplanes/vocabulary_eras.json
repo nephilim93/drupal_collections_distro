@@ -1,0 +1,34 @@
+[
+  {
+    "name": "1950-1959",
+    "description": "Jet Age Pioneer Era (1950-1959)"
+  },
+  {
+    "name": "1960-1969",
+    "description": "Golden Jet Era (1960-1969)"
+  },
+  {
+    "name": "1970-1979",
+    "description": "Widebody Revolution (1970-1979)"
+  },
+  {
+    "name": "1980-1989",
+    "description": "Glass Cockpit & Twin-Engine Era (1980-1989)"
+  },
+  {
+    "name": "1990-1999",
+    "description": "Global Consolidation & Regional Jets (1990-1999)"
+  },
+  {
+    "name": "2000-2009",
+    "description": "E-Enabled Flight Decks & Next-Gen (2000-2009)"
+  },
+  {
+    "name": "2010-2019",
+    "description": "Composite & Ultra-Efficient Era (2010-2019)"
+  },
+  {
+    "name": "2020-2026",
+    "description": "Modern Decarbonization & Post-Pandemic Era (2020-2026)"
+  }
+]

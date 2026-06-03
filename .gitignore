@@ -1,0 +1,44 @@
+# Composer dependencies
+/vendor/
+/drush/Commands/contrib/
+
+# Drupal core — managed by composer, not committed
+web/core/
+
+# Composer-managed libraries
+web/libraries/
+
+# Composer-managed contrib profiles
+web/profiles/contrib/
+
+# Composer-managed contrib modules — not committed
+web/modules/contrib/
+
+# Composer-managed contrib themes — not committed
+web/themes/contrib/
+
+# Drupal sensitive and user-generated files
+web/sites/*/settings*.php
+web/sites/*/services*.yml
+web/sites/*/files
+web/sites/*/private
+web/sites/simpletest
+
+# Python build and cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore sql and archive files
+*.sql
+*.zip
+*.tar
+*.gz
+*.tar.gz
+
+# OS/IDE files
+.DS_Store
+.idea/
+*.swp
+*.swo

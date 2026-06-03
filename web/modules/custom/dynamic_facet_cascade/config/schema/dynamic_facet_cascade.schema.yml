@@ -1,0 +1,55 @@
+dynamic_facet_cascade.settings:
+  type: config_object
+  label: 'Dynamic Facet Cascade Settings'
+  mapping:
+    search_view_path:
+      type: string
+      label: 'Search View Path'
+    hierarchy_type:
+      type: string
+      label: 'Hierarchy Type'
+    facet_value_type:
+      type: string
+      label: 'Facet Value Type'
+    level_1_vocabulary:
+      type: string
+      label: 'Level 1 Vocabulary'
+    level_1_label:
+      type: string
+      label: 'Level 1 Label'
+    level_1_facet_key:
+      type: string
+      label: 'Level 1 Facet Key'
+    level_2_vocabulary:
+      type: string
+      label: 'Level 2 Vocabulary'
+    level_2_label:
+      type: string
+      label: 'Level 2 Label'
+    level_2_facet_key:
+      type: string
+      label: 'Level 2 Facet Key'
+    level_2_reference_field:
+      type: string
+      label: 'Level 2 Reference Field Name'
+    level_3_vocabulary:
+      type: string
+      label: 'Level 3 Vocabulary'
+    level_3_label:
+      type: string
+      label: 'Level 3 Label'
+    level_3_facet_key:
+      type: string
+      label: 'Level 3 Facet Key'
+    level_3_reference_field:
+      type: string
+      label: 'Level 3 Reference Field Name'
+    level_4_vocabulary:
+      type: string
+      label: 'Level 4 Vocabulary (Year/Independent)'
+    level_4_label:
+      type: string
+      label: 'Level 4 Label'
+    level_4_facet_key:
+      type: string
+      label: 'Level 4 Facet Key'
