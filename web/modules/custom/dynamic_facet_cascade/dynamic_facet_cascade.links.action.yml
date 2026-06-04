@@ -1,0 +1,5 @@
+dynamic_facet_cascade.preset_add:
+  route_name: 'entity.dynamic_facet_cascade_preset.add_form'
+  title: 'Add Preset'
+  appears_on:
+    - 'entity.dynamic_facet_cascade_preset.collection'
