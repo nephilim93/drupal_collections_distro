@@ -17,6 +17,9 @@ dynamic_facet_cascade.preset.*:
     facet_value_type:
       type: string
       label: 'Facet Value Type'
+    cascade_existing_only:
+      type: boolean
+      label: 'Cascade on existing content only'
     level_1_vocabulary:
       type: string
       label: 'Level 1 Vocabulary'

@@ -157,7 +157,7 @@ class DynamicFacetCascadeForm extends FormBase {
         $pane_element['dropdowns_wrapper']["tab_{$tab_idx}_dominant"] = [
           '#type' => 'select',
           '#title' => $tab['label'],
-          '#options' => ['' => $this->t('- Select -')] + $this->getOptionsForLevel($preset, 'dominant', NULL, $tab['vocabulary']),
+          '#options' => ['' => $this->t('- Select -')] + $this->getOptionsForLevel($preset, 'dominant', $form_state, $tab_idx, NULL, $tab['vocabulary']),
           '#default_value' => $dominant_val ?: '',
           '#ajax' => [
             'callback' => '::updateDropdownsCallback',
@@ -169,7 +169,7 @@ class DynamicFacetCascadeForm extends FormBase {
 
       // 2. Level 1
       if (!empty($tab['dropdowns']['level_1']['enabled'])) {
-        $level_1_options = $this->getOptionsForLevel($preset, 1);
+        $level_1_options = $this->getOptionsForLevel($preset, 1, $form_state, $tab_idx);
         $level_1_enabled = empty($tab['dropdowns']['dominant']['enabled']) || empty($tab['vocabulary']) || !empty($dominant_val);
         $pane_element['dropdowns_wrapper']["tab_{$tab_idx}_level_1"] = [
           '#type' => 'select',
@@ -191,7 +191,7 @@ class DynamicFacetCascadeForm extends FormBase {
         $level_2_enabled = FALSE;
         $level_1_enabled = empty($tab['dropdowns']['dominant']['enabled']) || empty($tab['vocabulary']) || !empty($dominant_val);
         if ($level_1_enabled && !empty($level_1_val)) {
-          $level_2_options = $this->getOptionsForLevel($preset, 2, $level_1_val);
+          $level_2_options = $this->getOptionsForLevel($preset, 2, $form_state, $tab_idx, $level_1_val);
           $level_2_enabled = TRUE;
         }
         $pane_element['dropdowns_wrapper']["tab_{$tab_idx}_level_2"] = [
@@ -216,7 +216,7 @@ class DynamicFacetCascadeForm extends FormBase {
         $level_1_enabled = empty($tab['dropdowns']['dominant']['enabled']) || empty($tab['vocabulary']) || !empty($dominant_val);
         $level_2_enabled = $level_1_enabled && !empty($level_1_val);
         if ($level_2_enabled && !empty($level_2_val)) {
-          $level_3_options = $this->getOptionsForLevel($preset, 3, $level_2_val);
+          $level_3_options = $this->getOptionsForLevel($preset, 3, $form_state, $tab_idx, $level_2_val);
           $level_3_enabled = TRUE;
         }
         $pane_element['dropdowns_wrapper']["tab_{$tab_idx}_level_3"] = [
@@ -272,7 +272,7 @@ class DynamicFacetCascadeForm extends FormBase {
   /**
    * Helper to load options for a level.
    */
-  protected function getOptionsForLevel($preset, $level, $parent_id = NULL, $vocab_id = NULL) {
+  protected function getOptionsForLevel($preset, $level, FormStateInterface $form_state, $tab_idx, $parent_id = NULL, $vocab_id = NULL) {
     if ($level === 'dominant') {
       $vid = $vocab_id;
     } else {
@@ -283,55 +283,167 @@ class DynamicFacetCascadeForm extends FormBase {
       return [];
     }
 
+    // 1. Get baseline options.
+    $baseline_options = [];
     $hierarchy_type = $preset->get('hierarchy_type') ?: 'hierarchical';
 
     if ($hierarchy_type === 'hierarchical' && $level !== 'dominant') {
       $hierarchical_vid = $preset->get('level_1_vocabulary');
-      if (empty($hierarchical_vid)) {
-        return [];
+      if (!empty($hierarchical_vid)) {
+        $terms = \Drupal::entityTypeManager()->getStorage('taxonomy_term')->loadTree($hierarchical_vid, $parent_id ?: 0, 1);
+        foreach ($terms as $term) {
+          $baseline_options[$term->tid] = $term->name;
+        }
       }
-
-      $terms = \Drupal::entityTypeManager()->getStorage('taxonomy_term')->loadTree($hierarchical_vid, $parent_id ?: 0, 1);
-      $options = [];
-      foreach ($terms as $term) {
-        $options[$term->tid] = $term->name;
-      }
-      return $options;
     }
     else {
       if ($level === 1 || $level === 'dominant' || empty($parent_id)) {
         $terms = \Drupal::entityTypeManager()->getStorage('taxonomy_term')->loadTree($vid, 0, 1);
-        $options = [];
         foreach ($terms as $term) {
-          $options[$term->tid] = $term->name;
+          $baseline_options[$term->tid] = $term->name;
         }
-        return $options;
       }
-
-      $reference_field = $preset->get('level_' . $level . '_reference_field');
-      if (empty($reference_field)) {
-        return [];
+      else {
+        $reference_field = $preset->get('level_' . $level . '_reference_field');
+        if (!empty($reference_field)) {
+          $term_storage = \Drupal::entityTypeManager()->getStorage('taxonomy_term');
+          $query = $term_storage->getQuery();
+          $query->accessCheck(FALSE);
+          $query->condition('vid', $vid);
+          $query->condition($reference_field, $parent_id);
+          $tids = $query->execute();
+          if (!empty($tids)) {
+            $terms = $term_storage->loadMultiple($tids);
+            foreach ($terms as $term) {
+              $baseline_options[$term->id()] = $term->label();
+            }
+            asort($baseline_options);
+          }
+        }
       }
-
-      $term_storage = \Drupal::entityTypeManager()->getStorage('taxonomy_term');
-      $query = $term_storage->getQuery();
-      $query->accessCheck(FALSE);
-      $query->condition('vid', $vid);
-      $query->condition($reference_field, $parent_id);
-      $tids = $query->execute();
-
-      if (empty($tids)) {
-        return [];
-      }
-
-      $terms = $term_storage->loadMultiple($tids);
-      $options = [];
-      foreach ($terms as $term) {
-        $options[$term->id()] = $term->label();
-      }
-      asort($options);
-      return $options;
     }
+
+    // 2. Filter options by Search API if cascade_existing_only is enabled.
+    if ($preset->get('cascade_existing_only') && !empty($baseline_options)) {
+      $tabs = $preset->get('tabs') ?: [];
+      $tab = $tabs[$tab_idx] ?? NULL;
+      if ($tab) {
+        $target_info = $this->getSearchApiInfoForLevel($preset, $tab, $level);
+        if ($target_info) {
+          /** @var \Drupal\search_api\IndexInterface $index */
+          $index = $target_info['index'];
+          $target_field = $target_info['field'];
+
+          try {
+            $query = $index->query();
+            $query->range(0, 0);
+
+            if ($index->getField('status')) {
+              $query->addCondition('status', 1);
+            }
+
+            // Apply active conditions for all parent levels.
+            $levels_to_check = [];
+            if ($level === 1) {
+              $levels_to_check = ['dominant'];
+            }
+            elseif ($level === 2) {
+              $levels_to_check = ['dominant', 1];
+            }
+            elseif ($level === 3) {
+              $levels_to_check = ['dominant', 1, 2];
+            }
+
+            foreach ($levels_to_check as $prev_level) {
+              $is_enabled = !empty($tab['dropdowns'][$prev_level]['enabled']);
+              if ($prev_level === 'dominant') {
+                $is_enabled = $is_enabled && !empty($tab['vocabulary']);
+              }
+
+              if ($is_enabled) {
+                $prev_form_key = "tab_{$tab_idx}_{$prev_level}";
+                $prev_val = $form_state->getValue($prev_form_key);
+                if (!empty($prev_val)) {
+                  $prev_info = $this->getSearchApiInfoForLevel($preset, $tab, $prev_level);
+                  if ($prev_info) {
+                    $query->addCondition($prev_info['field'], $prev_val);
+                  }
+                }
+              }
+            }
+
+            // Request facets for target field.
+            $query->setOption('search_api_facets', [
+              $target_field => [
+                'field' => $target_field,
+                'limit' => -1,
+                'operator' => 'and',
+                'min_count' => 1,
+                'missing' => FALSE,
+              ],
+            ]);
+
+            $results = $query->execute();
+            $facets = $results->getExtraData('search_api_facets', []);
+            $facet_values = $facets[$target_field] ?? [];
+
+            $allowed_tids = [];
+            foreach ($facet_values as $fv) {
+              $val = trim($fv['filter'], '"');
+              if ($val !== '') {
+                $allowed_tids[] = $val;
+              }
+            }
+
+            $filtered_options = [];
+            foreach ($baseline_options as $tid => $name) {
+              if (in_array((string) $tid, $allowed_tids)) {
+                $filtered_options[$tid] = $name;
+              }
+            }
+            return $filtered_options;
+          }
+          catch (\Exception $e) {
+            \Drupal::logger('dynamic_facet_cascade')->error('Error querying Search API facets: @msg', [
+              '@msg' => $e->getMessage(),
+            ]);
+          }
+        }
+      }
+    }
+
+    return $baseline_options;
+  }
+
+  /**
+   * Resolves Search API Index and Field Identifier for a given level.
+   */
+  protected function getSearchApiInfoForLevel($preset, $tab, $level) {
+    $facet_select = '';
+    if ($level === 'dominant') {
+      $facet_select = $tab['facet_select'] ?? '';
+    } else {
+      $facet_select = $preset->get('level_' . $level . '_facet_select');
+    }
+
+    if (!empty($facet_select) && $facet_select !== '_custom') {
+      if (\Drupal::entityTypeManager()->hasDefinition('facets_facet')) {
+        $facet = \Drupal::entityTypeManager()->getStorage('facets_facet')->load($facet_select);
+        if ($facet) {
+          $facet_source = $facet->getFacetSource();
+          if ($facet_source && method_exists($facet_source, 'getIndex')) {
+            $index = $facet_source->getIndex();
+            if ($index) {
+              return [
+                'index' => $index,
+                'field' => $facet->getFieldIdentifier(),
+              ];
+            }
+          }
+        }
+      }
+    }
+    return NULL;
   }
 
   /**

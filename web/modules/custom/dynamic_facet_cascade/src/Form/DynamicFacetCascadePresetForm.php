@@ -91,6 +91,13 @@ class DynamicFacetCascadePresetForm extends EntityForm {
       '#required' => TRUE,
     ];
 
+    $form['general']['cascade_existing_only'] = [
+      '#type' => 'checkbox',
+      '#title' => $this->t('Cascade on existing content only'),
+      '#description' => $this->t('If checked, dropdown options will be filtered to only show terms that exist in the current search index of published nodes.'),
+      '#default_value' => $preset->get('cascade_existing_only') ?: FALSE,
+    ];
+
     // Helper to generate facet select/key elements.
     $add_facet_fields = function (&$group, $level_name, $level_id) use ($preset, $facet_options) {
       $saved_select = $preset->get($level_id . '_facet_select');

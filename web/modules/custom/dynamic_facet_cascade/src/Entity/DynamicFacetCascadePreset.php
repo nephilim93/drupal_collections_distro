@@ -51,7 +51,8 @@ use Drupal\Core\Config\Entity\ConfigEntityBase;
  *     "level_3_facet_select",
  *     "level_3_facet_key",
  *     "level_3_reference_field",
- *     "tabs"
+ *     "tabs",
+ *     "cascade_existing_only"
  *   }
  * )
  */
@@ -91,6 +92,13 @@ class DynamicFacetCascadePreset extends ConfigEntityBase {
    * @var string
    */
   public $facet_value_type;
+
+  /**
+   * Cascade on existing content only setting.
+   *
+   * @var bool
+   */
+  public $cascade_existing_only;
 
   /**
    * Level 1 settings.
