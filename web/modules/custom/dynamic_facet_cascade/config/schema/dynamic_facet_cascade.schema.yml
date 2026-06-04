@@ -17,6 +17,9 @@ dynamic_facet_cascade.settings:
     level_1_label:
       type: string
       label: 'Level 1 Label'
+    level_1_facet_select:
+      type: string
+      label: 'Level 1 Facet Select'
     level_1_facet_key:
       type: string
       label: 'Level 1 Facet Key'
@@ -26,6 +29,9 @@ dynamic_facet_cascade.settings:
     level_2_label:
       type: string
       label: 'Level 2 Label'
+    level_2_facet_select:
+      type: string
+      label: 'Level 2 Facet Select'
     level_2_facet_key:
       type: string
       label: 'Level 2 Facet Key'
@@ -38,18 +44,63 @@ dynamic_facet_cascade.settings:
     level_3_label:
       type: string
       label: 'Level 3 Label'
+    level_3_facet_select:
+      type: string
+      label: 'Level 3 Facet Select'
     level_3_facet_key:
       type: string
       label: 'Level 3 Facet Key'
     level_3_reference_field:
       type: string
       label: 'Level 3 Reference Field Name'
-    level_4_vocabulary:
-      type: string
-      label: 'Level 4 Vocabulary (Year/Independent)'
-    level_4_label:
-      type: string
-      label: 'Level 4 Label'
-    level_4_facet_key:
-      type: string
-      label: 'Level 4 Facet Key'
+    tabs:
+      type: sequence
+      label: 'Configured Search Tabs'
+      sequence:
+        type: mapping
+        label: 'Tab Config'
+        mapping:
+          label:
+            type: string
+            label: 'Tab Label'
+          vocabulary:
+            type: string
+            label: 'Dominant Vocabulary'
+          facet_select:
+            type: string
+            label: 'Dominant Facet Select'
+          facet_key:
+            type: string
+            label: 'Custom Dominant Facet Key'
+          dropdowns:
+            type: mapping
+            label: 'Dropdown Settings'
+            mapping:
+              level_1:
+                type: mapping
+                mapping:
+                  enabled:
+                    type: boolean
+                  weight:
+                    type: integer
+              level_2:
+                type: mapping
+                mapping:
+                  enabled:
+                    type: boolean
+                  weight:
+                    type: integer
+              level_3:
+                type: mapping
+                mapping:
+                  enabled:
+                    type: boolean
+                  weight:
+                    type: integer
+              dominant:
+                type: mapping
+                mapping:
+                  enabled:
+                    type: boolean
+                  weight:
+                    type: integer
