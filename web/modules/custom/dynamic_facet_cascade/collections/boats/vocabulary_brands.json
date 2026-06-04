@@ -73,5 +73,145 @@
     "name": "Yang Ming Marine Transport Corporation",
     "parent_name": "",
     "description": "Yang Ming Marine Transport Corporation Commercial Maritime Builder / Operator"
+  },
+  {
+    "name": "Sea Ray",
+    "parent_name": "",
+    "description": "Sea Ray Commercial Maritime Builder / Operator"
+  },
+  {
+    "name": "Boston Whaler",
+    "parent_name": "",
+    "description": "Boston Whaler Commercial Maritime Builder / Operator"
+  },
+  {
+    "name": "Beneteau",
+    "parent_name": "",
+    "description": "Beneteau Commercial Maritime Builder / Operator"
+  },
+  {
+    "name": "Lanai",
+    "parent_name": "",
+    "description": "Lanai Commercial Maritime Builder / Operator"
+  },
+  {
+    "name": "Shenley",
+    "parent_name": "",
+    "description": "Shenley Commercial Maritime Builder / Operator"
+  },
+  {
+    "name": "Fairline",
+    "parent_name": "",
+    "description": "Fairline Commercial Maritime Builder / Operator"
+  },
+  {
+    "name": "Mercury Marine",
+    "parent_name": "",
+    "description": "Mercury Marine Commercial Maritime Builder / Operator"
+  },
+  {
+    "name": "Chris-Craft",
+    "parent_name": "",
+    "description": "Chris-Craft Commercial Maritime Builder / Operator"
+  },
+  {
+    "name": "Regal",
+    "parent_name": "",
+    "description": "Regal Commercial Maritime Builder / Operator"
+  },
+  {
+    "name": "Formula",
+    "parent_name": "",
+    "description": "Formula Commercial Maritime Builder / Operator"
+  },
+  {
+    "name": "Fountaine Pajot",
+    "parent_name": "",
+    "description": "Fountaine Pajot Commercial Maritime Builder / Operator"
+  },
+  {
+    "name": "Regal Marine",
+    "parent_name": "",
+    "description": "Regal Marine Commercial Maritime Builder / Operator"
+  },
+  {
+    "name": "Regal Yacht",
+    "parent_name": "",
+    "description": "Regal Yacht Commercial Maritime Builder / Operator"
+  },
+  {
+    "name": "Grady-White",
+    "parent_name": "",
+    "description": "Grady-White Commercial Maritime Builder / Operator"
+  },
+  {
+    "name": "Fountain",
+    "parent_name": "",
+    "description": "Fountain Commercial Maritime Builder / Operator"
+  },
+  {
+    "name": "Monterey",
+    "parent_name": "",
+    "description": "Monterey Commercial Maritime Builder / Operator"
+  },
+  {
+    "name": "Azimut",
+    "parent_name": "",
+    "description": "Azimut Commercial Maritime Builder / Operator"
+  },
+  {
+    "name": "Princess Yachts",
+    "parent_name": "",
+    "description": "Princess Yachts Commercial Maritime Builder / Operator"
+  },
+  {
+    "name": "Sunseeker",
+    "parent_name": "",
+    "description": "Sunseeker Commercial Maritime Builder / Operator"
+  },
+  {
+    "name": "Glen-Lough",
+    "parent_name": "",
+    "description": "Glen-Lough Commercial Maritime Builder / Operator"
+  },
+  {
+    "name": "Triton",
+    "parent_name": "",
+    "description": "Triton Commercial Maritime Builder / Operator"
+  },
+  {
+    "name": "Feadship",
+    "parent_name": "",
+    "description": "Feadship Commercial Maritime Builder / Operator"
+  },
+  {
+    "name": "Pershing",
+    "parent_name": "",
+    "description": "Pershing Commercial Maritime Builder / Operator"
+  },
+  {
+    "name": "Azzam",
+    "parent_name": "",
+    "description": "Azzam Commercial Maritime Builder / Operator"
+  },
+  {
+    "name": "Sanlorenzo",
+    "parent_name": "",
+    "description": "Sanlorenzo Commercial Maritime Builder / Operator"
+  },
+  {
+    "name": "Center State",
+    "parent_name": "",
+    "description": "Center State Commercial Maritime Builder / Operator"
+  },
+  {
+    "name": "Sea Week",
+    "parent_name": "",
+    "description": "Sea Week Commercial Maritime Builder / Operator"
+  },
+  {
+    "name": "Glen-Lurigan",
+    "parent_name": "",
+    "description": "Glen-Lurigan Commercial Maritime Builder / Operator"
   }
 ]

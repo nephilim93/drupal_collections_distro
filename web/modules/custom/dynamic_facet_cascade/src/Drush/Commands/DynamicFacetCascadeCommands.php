@@ -728,27 +728,57 @@ class DynamicFacetCascadeCommands extends DrushCommands {
   /**
    * Imports car models from JSON file.
    *
+   * @param array $options
+   *   An associative array of options whose keys are the option names.
+   *
+   * @option collection
+   *   The collection type ('cars', 'airplanes', 'boats').
+   *
    * @command dynamic-facet-cascade:import-models
    * @aliases dfc-import-models,dfcim
-   * @usage drush dfc-import-models
+   * @usage drush dfc-import-models --collection=airplanes
    */
-  public function importModels() {
-    $this->output()->writeln('Starting import of car models from JSON...');
+  public function importModels(array $options = ['collection' => 'cars']) {
+    $collection = $options['collection'] ?? 'cars';
+    $valid_collections = ['cars', 'airplanes', 'boats'];
+    if (!in_array($collection, $valid_collections)) {
+      $this->logger()->error(sprintf('Invalid collection "%s". Allowed collections: %s', $collection, implode(', ', $valid_collections)));
+      return;
+    }
+
+    // Singular prefix mapping
+    $prefix_map = [
+      'cars' => 'car',
+      'airplanes' => 'airplane',
+      'boats' => 'boat',
+    ];
+    $prefix = $prefix_map[$collection];
+    $label_prefix = ucfirst($prefix);
+
+    $brands_vid = $prefix . '_brands';
+    $models_vid = $prefix . '_models';
+    $eras_vid = $prefix . '_eras';
+
+    $brands_label = $label_prefix . ' Brands';
+    $models_label = $label_prefix . ' Models';
+    $eras_label = $label_prefix . ' Eras';
+
+    $this->output()->writeln(sprintf('Starting import of %s models from JSON...', $collection));
 
     // 1. Ensure vocabularies exist.
-    $this->createVocabulary('car_brands', 'Car Brands');
-    $this->createVocabulary('car_models', 'Car Models');
-    $this->createVocabulary('car_eras', 'Car Eras');
+    $this->createVocabulary($brands_vid, $brands_label);
+    $this->createVocabulary($models_vid, $models_label);
+    $this->createVocabulary($eras_vid, $eras_label);
 
-    // 2. Ensure field_brand reference field is created on car_models.
-    $this->createEntityReferenceField('field_brand', 'taxonomy_term', 'car_models', 'Brand Reference', 'car_brands');
+    // 2. Ensure field_brand reference field is created on models.
+    $this->createEntityReferenceField('field_brand', 'taxonomy_term', $models_vid, 'Brand Reference', $brands_vid);
 
     // 3. Resolve module path.
     $module_handler = \Drupal::service('module_handler');
     $module_path = $module_handler->getModule('dynamic_facet_cascade')->getPath();
 
     // 4. Import Eras
-    $eras_filepath = \Drupal::root() . '/' . $module_path . '/collections/cars/vocabulary_eras.json';
+    $eras_filepath = \Drupal::root() . '/' . $module_path . '/collections/' . $collection . '/vocabulary_eras.json';
     if (file_exists($eras_filepath)) {
       $eras_data = json_decode(file_get_contents($eras_filepath), TRUE);
       if (is_array($eras_data)) {
@@ -756,16 +786,16 @@ class DynamicFacetCascadeCommands extends DrushCommands {
         $eras_created = 0;
         foreach ($eras_data as $era) {
           $era_name = trim($era['name']);
-          $era_desc = isset($era['description']) ? trim($era['description']) : "Vehicles produced between " . $era_name;
+          $era_desc = isset($era['description']) ? trim($era['description']) : "$label_prefix produced between " . $era_name;
 
           $existing = $era_storage->loadByProperties([
             'name' => $era_name,
-            'vid' => 'car_eras',
+            'vid' => $eras_vid,
           ]);
           if (empty($existing)) {
             $term = Term::create([
               'name' => $era_name,
-              'vid' => 'car_eras',
+              'vid' => $eras_vid,
               'langcode' => 'en',
               'status' => 1,
               'description' => [
@@ -778,13 +808,13 @@ class DynamicFacetCascadeCommands extends DrushCommands {
           }
         }
         if ($eras_created > 0) {
-          $this->logger()->success(sprintf('Imported %d new eras into "car_eras" vocabulary.', $eras_created));
+          $this->logger()->success(sprintf('Imported %d new eras into "%s" vocabulary.', $eras_created, $eras_vid));
         }
       }
     }
 
     // 5. Import Brands
-    $brands_filepath = \Drupal::root() . '/' . $module_path . '/collections/cars/vocabulary_brands.json';
+    $brands_filepath = \Drupal::root() . '/' . $module_path . '/collections/' . $collection . '/vocabulary_brands.json';
     if (file_exists($brands_filepath)) {
       $brands_data = json_decode(file_get_contents($brands_filepath), TRUE);
       if (is_array($brands_data)) {
@@ -792,7 +822,7 @@ class DynamicFacetCascadeCommands extends DrushCommands {
         $brands_created = 0;
         foreach ($brands_data as $brand) {
           $brand_name = trim($brand['name']);
-          $brand_desc = isset($brand['description']) ? trim($brand['description']) : "$brand_name Automotive Brand";
+          $brand_desc = isset($brand['description']) ? trim($brand['description']) : "$brand_name $label_prefix Brand";
 
           if (empty($brand_name)) {
             continue;
@@ -800,12 +830,12 @@ class DynamicFacetCascadeCommands extends DrushCommands {
 
           $existing = $brand_storage->loadByProperties([
             'name' => $brand_name,
-            'vid' => 'car_brands',
+            'vid' => $brands_vid,
           ]);
           if (empty($existing)) {
             $term = Term::create([
               'name' => $brand_name,
-              'vid' => 'car_brands',
+              'vid' => $brands_vid,
               'langcode' => 'en',
               'status' => 1,
               'description' => [
@@ -818,13 +848,13 @@ class DynamicFacetCascadeCommands extends DrushCommands {
           }
         }
         if ($brands_created > 0) {
-          $this->logger()->success(sprintf('Imported %d new brands into "car_brands" vocabulary.', $brands_created));
+          $this->logger()->success(sprintf('Imported %d new brands into "%s" vocabulary.', $brands_created, $brands_vid));
         }
       }
     }
 
     // 6. Import Models
-    $models_filepath = \Drupal::root() . '/' . $module_path . '/collections/cars/vocabulary_models.json';
+    $models_filepath = \Drupal::root() . '/' . $module_path . '/collections/' . $collection . '/vocabulary_models.json';
     if (!file_exists($models_filepath)) {
       $this->logger()->error(sprintf('Missing vocabulary models JSON file at: %s', $models_filepath));
       return;
@@ -842,7 +872,7 @@ class DynamicFacetCascadeCommands extends DrushCommands {
     // Clean up the models vocabulary first to avoid leftover split models.
     $tids = $term_storage->getQuery()
       ->accessCheck(FALSE)
-      ->condition('vid', 'car_models')
+      ->condition('vid', $models_vid)
       ->execute();
     if (!empty($tids)) {
       $terms = $term_storage->loadMultiple($tids);
@@ -868,7 +898,7 @@ class DynamicFacetCascadeCommands extends DrushCommands {
       if (!empty($parent_name)) {
         $parent_terms = $brand_storage->loadByProperties([
           'name' => $parent_name,
-          'vid' => 'car_brands',
+          'vid' => $brands_vid,
         ]);
 
         if (!empty($parent_terms)) {
@@ -879,11 +909,11 @@ class DynamicFacetCascadeCommands extends DrushCommands {
           // Create parent brand term dynamically if it doesn't exist.
           $new_brand = Term::create([
             'name' => $parent_name,
-            'vid' => 'car_brands',
+            'vid' => $brands_vid,
             'langcode' => 'en',
             'status' => 1,
             'description' => [
-              'value' => "$parent_name Automotive Brand",
+              'value' => "$parent_name $label_prefix Brand",
               'format' => 'plain_text',
             ],
           ]);
@@ -897,7 +927,7 @@ class DynamicFacetCascadeCommands extends DrushCommands {
       // Check if model term already exists linked to this brand.
       $query = $term_storage->getQuery()
         ->accessCheck(FALSE)
-        ->condition('vid', 'car_models')
+        ->condition('vid', $models_vid)
         ->condition('name', $name);
       if ($brand_id) {
         $query->condition('field_brand', $brand_id);
@@ -905,10 +935,10 @@ class DynamicFacetCascadeCommands extends DrushCommands {
       $existing_tids = $query->execute();
 
       if (empty($existing_tids)) {
-        // Create the Car Model term.
+        // Create the Model term.
         $model_term = Term::create([
           'name' => $name,
-          'vid' => 'car_models',
+          'vid' => $models_vid,
           'field_brand' => $brand_id,
           'langcode' => 'en',
           'status' => 1,
@@ -937,27 +967,57 @@ class DynamicFacetCascadeCommands extends DrushCommands {
   /**
    * Imports car versions from JSON and links them to models.
    *
+   * @param array $options
+   *   An associative array of options whose keys are the option names.
+   *
+   * @option collection
+   *   The collection type ('cars', 'airplanes', 'boats').
+   *
    * @command dynamic-facet-cascade:import-versions
    * @aliases dfc-import-versions,dfciv
-   * @usage drush dfc-import-versions
+   * @usage drush dfc-import-versions --collection=airplanes
    */
-  public function importVersions() {
-    $this->output()->writeln('Starting import of car versions from JSON...');
+  public function importVersions(array $options = ['collection' => 'cars']) {
+    $collection = $options['collection'] ?? 'cars';
+    $valid_collections = ['cars', 'airplanes', 'boats'];
+    if (!in_array($collection, $valid_collections)) {
+      $this->logger()->error(sprintf('Invalid collection "%s". Allowed collections: %s', $collection, implode(', ', $valid_collections)));
+      return;
+    }
+
+    // Singular prefix mapping
+    $prefix_map = [
+      'cars' => 'car',
+      'airplanes' => 'airplane',
+      'boats' => 'boat',
+    ];
+    $prefix = $prefix_map[$collection];
+    $label_prefix = ucfirst($prefix);
+
+    $brands_vid = $prefix . '_brands';
+    $models_vid = $prefix . '_models';
+    $versions_vid = $prefix . '_versions';
+
+    $brands_label = $label_prefix . ' Brands';
+    $models_label = $label_prefix . ' Models';
+    $versions_label = $label_prefix . ' Versions';
+
+    $this->output()->writeln(sprintf('Starting import of %s versions from JSON...', $collection));
 
     // 1. Ensure vocabularies exist.
-    $this->createVocabulary('car_brands', 'Car Brands');
-    $this->createVocabulary('car_models', 'Car Models');
-    $this->createVocabulary('car_versions', 'Car Versions');
+    $this->createVocabulary($brands_vid, $brands_label);
+    $this->createVocabulary($models_vid, $models_label);
+    $this->createVocabulary($versions_vid, $versions_label);
 
     // 2. Ensure fields exist.
-    $this->createEntityReferenceField('field_brand', 'taxonomy_term', 'car_models', 'Brand Reference', 'car_brands');
-    $this->createEntityReferenceField('field_model', 'taxonomy_term', 'car_versions', 'Model Reference', 'car_models');
+    $this->createEntityReferenceField('field_brand', 'taxonomy_term', $models_vid, 'Brand Reference', $brands_vid);
+    $this->createEntityReferenceField('field_model', 'taxonomy_term', $versions_vid, 'Model Reference', $models_vid);
 
     // 3. Clean up the versions vocabulary first.
     $term_storage = $this->entityTypeManager->getStorage('taxonomy_term');
     $tids = $term_storage->getQuery()
       ->accessCheck(FALSE)
-      ->condition('vid', 'car_versions')
+      ->condition('vid', $versions_vid)
       ->execute();
     if (!empty($tids)) {
       $terms = $term_storage->loadMultiple($tids);
@@ -968,7 +1028,7 @@ class DynamicFacetCascadeCommands extends DrushCommands {
     // 4. Resolve path.
     $module_handler = \Drupal::service('module_handler');
     $module_path = $module_handler->getModule('dynamic_facet_cascade')->getPath();
-    $versions_filepath = \Drupal::root() . '/' . $module_path . '/collections/cars/vocabulary_versions.json';
+    $versions_filepath = \Drupal::root() . '/' . $module_path . '/collections/' . $collection . '/vocabulary_versions.json';
 
     if (!file_exists($versions_filepath)) {
       $this->logger()->error(sprintf('Missing versions JSON file at: %s', $versions_filepath));
@@ -982,7 +1042,7 @@ class DynamicFacetCascadeCommands extends DrushCommands {
     }
 
     // Load brands for lookup: [lowercase name => term_id]
-    $brand_terms = $term_storage->loadByProperties(['vid' => 'car_brands']);
+    $brand_terms = $term_storage->loadByProperties(['vid' => $brands_vid]);
     $brands_map = [];
     foreach ($brand_terms as $bt) {
       $brands_map[strtolower(trim($bt->label()))] = $bt->id();
@@ -1010,12 +1070,12 @@ class DynamicFacetCascadeCommands extends DrushCommands {
         }
       }
 
-      // Lookup the model in car_models
+      // Lookup the model in models vocabulary
       $model_term_id = NULL;
       if ($brand_id) {
         $model_tids = $term_storage->getQuery()
           ->accessCheck(FALSE)
-          ->condition('vid', 'car_models')
+          ->condition('vid', $models_vid)
           ->condition('name', $parent_model_name)
           ->condition('field_brand', $brand_id)
           ->execute();
@@ -1027,7 +1087,7 @@ class DynamicFacetCascadeCommands extends DrushCommands {
         // Fallback: search globally by name
         $model_tids = $term_storage->getQuery()
           ->accessCheck(FALSE)
-          ->condition('vid', 'car_models')
+          ->condition('vid', $models_vid)
           ->condition('name', $parent_model_name)
           ->execute();
         if (!empty($model_tids)) {
@@ -1039,7 +1099,7 @@ class DynamicFacetCascadeCommands extends DrushCommands {
       if (!$model_term_id) {
         $model_term = Term::create([
           'name' => $parent_model_name,
-          'vid' => 'car_models',
+          'vid' => $models_vid,
           'field_brand' => $brand_id,
           'langcode' => 'en',
           'status' => 1,
@@ -1052,7 +1112,7 @@ class DynamicFacetCascadeCommands extends DrushCommands {
       // Create version term
       $term = Term::create([
         'name' => $version_name,
-        'vid' => 'car_versions',
+        'vid' => $versions_vid,
         'field_model' => $model_term_id,
         'langcode' => 'en',
         'status' => 1,

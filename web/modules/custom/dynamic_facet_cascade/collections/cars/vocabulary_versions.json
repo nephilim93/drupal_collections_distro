@@ -7040,9 +7040,9 @@
     "description": "Vintage Ford Thunderbird Classic 292 V8 Trim"
   },
   {
-    "name": "Hardtop Coup\u00e9",
+    "name": "Hardtop Coupé",
     "parent_name": "Thunderbird",
-    "description": "Vintage Ford Thunderbird Hardtop Coup\u00e9 Trim"
+    "description": "Vintage Ford Thunderbird Hardtop Coupé Trim"
   },
   {
     "name": "Convertible 312 V8",
@@ -7155,9 +7155,9 @@
     "description": "Vintage Chevrolet Impala Sport Sedan Trim"
   },
   {
-    "name": "Hardtop Coup\u00e9",
+    "name": "Hardtop Coupé",
     "parent_name": "Impala",
-    "description": "Vintage Chevrolet Impala Hardtop Coup\u00e9 Trim"
+    "description": "Vintage Chevrolet Impala Hardtop Coupé Trim"
   },
   {
     "name": "Z28 Coupe",
@@ -7205,9 +7205,9 @@
     "description": "Vintage Cadillac Eldorado Biarritz Convertible Trim"
   },
   {
-    "name": "Seville Hardtop Coup\u00e9",
+    "name": "Seville Hardtop Coupé",
     "parent_name": "Eldorado",
-    "description": "Vintage Cadillac Eldorado Seville Hardtop Coup\u00e9 Trim"
+    "description": "Vintage Cadillac Eldorado Seville Hardtop Coupé Trim"
   },
   {
     "name": "Brougham Luxury Sedan",
@@ -7355,9 +7355,9 @@
     "description": "Vintage Pontiac Firebird Formula 400 Trim"
   },
   {
-    "name": "Esprit Coup\u00e9",
+    "name": "Esprit Coupé",
     "parent_name": "Firebird",
-    "description": "Vintage Pontiac Firebird Esprit Coup\u00e9 Trim"
+    "description": "Vintage Pontiac Firebird Esprit Coupé Trim"
   },
   {
     "name": "'Cuda 440 Six-Pack",
@@ -8648,5 +8648,1810 @@
     "name": "R-Design",
     "parent_name": "XC40",
     "description": "The XC40 R-Design is an all-wheel-drive compact SUV that combines safety, comfort, and performance. It features a turbocharged 2.0-liter engine and includes advanced driver assistance systems."
+  },
+  {
+    "name": "Ford V8 Sedan",
+    "parent_name": "Ford V8",
+    "description": "A full-sized sedan utilizing the powerful Ford V8 engine, popular in the early 1950s."
+  },
+  {
+    "name": "Bel Air 210",
+    "parent_name": "Chevrolet Bel Air",
+    "description": "Chevrolet's top-tier model, known for its distinctive styling and advanced features in the early 1950s."
+  },
+  {
+    "name": "Coronet Sedan",
+    "parent_name": "Dodge Coronet",
+    "description": "A mid-sized family car offering reliable performance and classic American styling."
+  },
+  {
+    "name": "Superbird Wagon",
+    "parent_name": "Plymouth Superbird",
+    "description": "A sporty wagon variant designed for both utility and style, featuring unique bodywork."
+  },
+  {
+    "name": "New Yorker Sedan",
+    "parent_name": "Chrysler New Yorker",
+    "description": "A luxury full-size sedan aimed at the affluent market, emphasizing comfort and prestige."
+  },
+  {
+    "name": "GMC 3/4 Ton Truck",
+    "parent_name": "GMC Pickup",
+    "description": "A robust, commercial-grade pickup truck designed for heavy-duty hauling and commercial use."
+  },
+  {
+    "name": "Farmall Tractor",
+    "parent_name": "International Farmall",
+    "description": "While primarily agricultural, these were commercial vehicles essential to the economy, used for heavy hauling and farm work."
+  },
+  {
+    "name": "Ford Panel Wagon Utility",
+    "parent_name": "Ford Panel Wagon",
+    "description": "A commercial utility vehicle featuring a closed cargo area, ideal for delivery services."
+  },
+  {
+    "name": "Chevrolet 3-Ton Chassis",
+    "parent_name": "Chevrolet Truck",
+    "description": "A heavy-duty chassis used by commercial fleets for various specialized body mounts (e.g., dump trucks, tow trucks)."
+  },
+  {
+    "name": "Cruiser Sedan",
+    "parent_name": "Dodge Cruiser",
+    "description": "A reliable, mid-sized sedan popular for both family and light commercial use."
+  },
+  {
+    "name": "Belvedere Sedan",
+    "parent_name": "Plymouth Belvedere",
+    "description": "A popular, mainstream sedan model used extensively in commercial fleets due to its durability and availability."
+  },
+  {
+    "name": "Imperial Sedan",
+    "parent_name": "Chrysler Imperial",
+    "description": "Chrysler's flagship luxury model, often used by high-end corporate fleets and executive transport."
+  },
+  {
+    "name": "Eight Sedan",
+    "parent_name": "Mercury Eight",
+    "description": "Mercury's intermediate luxury car, often chosen for professional use due to its upscale appearance."
+  },
+  {
+    "name": "Commodore Sedan",
+    "parent_name": "Hudson Commodore",
+    "description": "A stylish, mid-sized car that maintained a presence in both private and professional use."
+  },
+  {
+    "name": "Roadmaster Sedan",
+    "parent_name": "Buick Roadmaster",
+    "description": "Buick's premium full-size car, frequently used for executive and governmental transport."
+  },
+  {
+    "name": "88 Sedan",
+    "parent_name": "Oldsmobile 88",
+    "description": "A popular, reliable full-size sedan used by businesses and government agencies."
+  },
+  {
+    "name": "Star Chief Sedan",
+    "parent_name": "Pontiac Star Chief",
+    "description": "A sporty, mainstream sedan that offered good value and was common in commercial fleets."
+  },
+  {
+    "name": "CJ-3A",
+    "parent_name": "Jeep CJ",
+    "description": "An iconic, rugged off-road vehicle, highly utilized by commercial survey and utility services."
+  },
+  {
+    "name": "Ford F-100 Chassis",
+    "parent_name": "Ford Pickup",
+    "description": "The foundational workhorse pickup truck, essential for construction and general trade work."
+  },
+  {
+    "name": "Panel Van Utility",
+    "parent_name": "Chevrolet Panel Truck",
+    "description": "A dedicated commercial van model used by tradesmen and delivery services."
+  },
+  {
+    "name": "Dodge Chassis Cab",
+    "parent_name": "Dodge Truck",
+    "description": "A basic, customizable truck chassis used for specialized commercial body installations."
+  },
+  {
+    "name": "Wagon Utility Body",
+    "parent_name": "Plymouth Wagon",
+    "description": "A utility wagon body mounted on a standard Plymouth chassis, used for goods transport."
+  },
+  {
+    "name": "Full-Size Sedan (Commercial Grade)",
+    "parent_name": "Chrysler Sedan",
+    "description": "A durable, basic sedan model often purchased by businesses for fleet use."
+  },
+  {
+    "name": "GMC Utility Chassis",
+    "parent_name": "GMC Pickup",
+    "description": "A general-purpose pickup chassis used for light commercial hauling and service vehicles."
+  },
+  {
+    "name": "Ford Custom Sedan",
+    "parent_name": "Ford Sedan",
+    "description": "A standard, durable sedan model used widely by commercial organizations."
+  },
+  {
+    "name": "Chevrolet 3100 Truck",
+    "parent_name": "Chevrolet Pickup",
+    "description": "A reliable, medium-duty pickup truck, a staple of the American commercial market."
+  },
+  {
+    "name": "Dodge Utility Sedan",
+    "parent_name": "Dodge Sedan",
+    "description": "A basic, durable sedan variant suitable for light commercial duties."
+  },
+  {
+    "name": "Mercury Executive Sedan",
+    "parent_name": "Mercury Sedan",
+    "description": "Used by professional services (lawyers, doctors) for its upscale, yet practical, appearance."
+  },
+  {
+    "name": "Buick Fleet Model",
+    "parent_name": "Buick Sedan",
+    "description": "A durable, simplified version of the luxury sedan, designed specifically for high-volume commercial use."
+  },
+  {
+    "name": "Oldsmobile Commercial Sedan",
+    "parent_name": "Oldsmobile Sedan",
+    "description": "A robust sedan variant purchased by businesses needing a reliable, mid-level vehicle."
+  },
+  {
+    "name": "210 V8",
+    "parent_name": "Bel Air",
+    "description": "Full-size sedan with powerful engine option, popular in the late 1950s."
+  },
+  {
+    "name": "2-Door Hardtop",
+    "parent_name": "Crown Victoria",
+    "description": "Popular full-size sedan/coupe style, known for its distinctive styling."
+  },
+  {
+    "name": "Limited Luxury Trim",
+    "parent_name": "New Yorker",
+    "description": "High-end, full-size passenger car emphasizing luxury and comfort."
+  },
+  {
+    "name": "Six-Pack Trim",
+    "parent_name": "Custom Cruiser",
+    "description": "Mid-size car with sporty styling and various trim packages."
+  },
+  {
+    "name": "Road Runner Package",
+    "parent_name": "Horizon",
+    "description": "Performance-oriented model, though the name was more prominent later, the styling lineage was established here."
+  },
+  {
+    "name": "Standard Cab/Fleetside",
+    "parent_name": "Pickup",
+    "description": "Workhorse truck model, essential for commercial use in the era."
+  },
+  {
+    "name": "310 Utility Chassis",
+    "parent_name": "Truck",
+    "description": "Medium-duty commercial truck chassis, highly versatile for various bodies."
+  },
+  {
+    "name": "Stake Bed Utility",
+    "parent_name": "F-100",
+    "description": "Iconic light-duty pickup truck, a staple of American commerce."
+  },
+  {
+    "name": "Agricultural Hauler",
+    "parent_name": "T-Series",
+    "description": "Heavy-duty truck line used extensively in farming and construction."
+  },
+  {
+    "name": "Utility Body Mount",
+    "parent_name": "Wagon",
+    "description": "Passenger wagon chassis adapted for commercial utility purposes."
+  },
+  {
+    "name": "School Bus Conversion",
+    "parent_name": "Bel Air",
+    "description": "Commercial conversion of the passenger body for educational use."
+  },
+  {
+    "name": "Cargo Body Utility",
+    "parent_name": "Panel Van",
+    "description": "Enclosed van body for transporting goods, a core commercial vehicle."
+  },
+  {
+    "name": "Taxi Fleet Spec",
+    "parent_name": "New Yorker",
+    "description": "Commercial variant of the luxury sedan, designed for durability and service."
+  },
+  {
+    "name": "Police Package",
+    "parent_name": "Custom Cruiser",
+    "description": "Police interceptor variant of the mid-size car."
+  },
+  {
+    "name": "Fleet Service Spec",
+    "parent_name": "Horizon",
+    "description": "Commercial variant used by service companies and utilities."
+  },
+  {
+    "name": "Work Truck Grade",
+    "parent_name": "Pickup",
+    "description": "Basic, durable pickup truck model for heavy-duty commercial use."
+  },
+  {
+    "name": "Flatbed Service Truck",
+    "parent_name": "F-100",
+    "description": "Truck equipped with a removable flatbed for hauling equipment."
+  },
+  {
+    "name": "Dump Truck Chassis",
+    "parent_name": "L-Series",
+    "description": "Medium-duty truck chassis designed for construction and material hauling."
+  },
+  {
+    "name": "Tow Rig Configuration",
+    "parent_name": "Truck",
+    "description": "Heavy-duty truck setup for towing trailers and equipment."
+  },
+  {
+    "name": "Limousine Conversion",
+    "parent_name": "Bel Air",
+    "description": "Extended body conversion for high-end commercial transport."
+  },
+  {
+    "name": "Executive Sedan Package",
+    "parent_name": "Crown Victoria",
+    "description": "High-trim level sedan for corporate or executive transport."
+  },
+  {
+    "name": "Limousine Chassis",
+    "parent_name": "New Yorker",
+    "description": "Dedicated chassis for building custom, extended luxury vehicles."
+  },
+  {
+    "name": "Utility Service Van",
+    "parent_name": "Custom Cruiser",
+    "description": "Mid-size enclosed van for service technicians and tradesmen."
+  },
+  {
+    "name": "School Bus Conversion",
+    "parent_name": "Horizon",
+    "description": "Commercial body conversion for educational transport."
+  },
+  {
+    "name": "Wagon Chassis",
+    "parent_name": "Truck",
+    "description": "Medium-duty chassis used for mounting specialized utility bodies."
+  },
+  {
+    "name": "Tow Truck Body",
+    "parent_name": "F-100",
+    "description": "Specialized truck body for vehicle recovery and towing services."
+  },
+  {
+    "name": "Grain Elevator Hauler",
+    "parent_name": "T-Series",
+    "description": "Specialized truck for transporting agricultural goods."
+  },
+  {
+    "name": "Crew Cab Utility",
+    "parent_name": "Pickup",
+    "description": "Larger cab configuration for commercial crews and workers."
+  },
+  {
+    "name": "Ambulance Conversion",
+    "parent_name": "Bel Air",
+    "description": "Specialized body conversion for emergency medical services."
+  },
+  {
+    "name": "F-100 Chassis Cab",
+    "parent_name": "Ford F-100",
+    "description": "A popular medium-duty pickup truck, widely used for commercial purposes, featuring various engine options (V8, inline-six) and bed lengths."
+  },
+  {
+    "name": "Task Force Panel Van",
+    "parent_name": "Chevrolet Task Force",
+    "description": "A versatile commercial van built on the Chevy truck platform, popular for delivery services and utility work."
+  },
+  {
+    "name": "Medium Duty Utility Truck",
+    "parent_name": "GMC Pickup",
+    "description": "A robust, full-sized pickup truck used for heavy hauling and construction sites, often equipped with specialized towing hitches."
+  },
+  {
+    "name": "Utility Chassis",
+    "parent_name": "Dodge Truck",
+    "description": "A general-purpose commercial truck platform used by various dealerships for specialized body mounts (e.g., tow trucks, service vehicles)."
+  },
+  {
+    "name": "Service Body Chassis",
+    "parent_name": "Plymouth Truck",
+    "description": "A commercial truck platform used for municipal and industrial services, known for its durability and load-bearing capacity."
+  },
+  {
+    "name": "Straight Truck Chassis",
+    "parent_name": "IH 670",
+    "description": "A heavy-duty commercial vehicle used for construction and agricultural applications, featuring powerful diesel engines."
+  },
+  {
+    "name": "Panel Van (Early Generation)",
+    "parent_name": "Ford Econoline",
+    "description": "While the modern Econoline name came later, Ford produced similar utility vans on their commercial lines during this era, used for general commercial hauling."
+  },
+  {
+    "name": "Commercial Van (Early Utility)",
+    "parent_name": "Chevrolet Express",
+    "description": "Representing the early utility van market segment, used by businesses for local deliveries and service calls."
+  },
+  {
+    "name": "Heavy Duty Towing Chassis",
+    "parent_name": "GMC Hauler",
+    "description": "A specialized chassis designed for towing heavy trailers, commonly used by roadside assistance and utility companies."
+  },
+  {
+    "name": "Utility/Service Model",
+    "parent_name": "Jeep CJ-3",
+    "description": "While often recreational, the CJ-3 was heavily used by commercial entities (e.g., surveying, utility maintenance) due to its off-road capability and rugged build."
+  },
+  {
+    "name": "Early Utility Pickup",
+    "parent_name": "Toyota Truck",
+    "description": "Early commercial pickups used by Toyota for local distribution and agricultural support in the expanding market."
+  },
+  {
+    "name": "Commercial Utility Chassis",
+    "parent_name": "Nissan Pickup",
+    "description": "A light-duty commercial pickup used for general hauling and service work, particularly in Asian markets."
+  },
+  {
+    "name": "Commercial Body Mount",
+    "parent_name": "Ford Panel Wagon",
+    "description": "A dedicated commercial body style used for tradesmen, offering enclosed cargo space on a truck chassis."
+  },
+  {
+    "name": "Service Body Configuration",
+    "parent_name": "Chevrolet Utility Truck",
+    "description": "A general term for Chevy trucks configured with specialized service bodies (toolboxes, compartments) for plumbers, electricians, etc."
+  },
+  {
+    "name": "Commercial Utility Chassis",
+    "parent_name": "Dodge Power Wagon",
+    "description": "A rugged, off-road capable truck used by commercial entities requiring extreme durability and off-road access."
+  },
+  {
+    "name": "Municipal Service Vehicle",
+    "parent_name": "Plymouth Truck",
+    "description": "A truck specifically configured for city services, such as garbage collection or street maintenance."
+  },
+  {
+    "name": "Tractor/Utility Chassis",
+    "parent_name": "IH Farmall",
+    "description": "While primarily a tractor, the chassis was frequently adapted for commercial hauling and utility purposes on farms and industrial sites."
+  },
+  {
+    "name": "Medium Duty Straight Truck",
+    "parent_name": "Ford L-Series",
+    "description": "A heavy-duty commercial truck line used for transporting large equipment and materials."
+  },
+  {
+    "name": "Medium Duty Truck Chassis",
+    "parent_name": "Chevrolet Kodiak",
+    "description": "A medium-duty commercial truck platform used for vocational applications like dump trucks and box trucks."
+  },
+  {
+    "name": "Vocational Chassis Cab",
+    "parent_name": "GMC Medium Truck",
+    "description": "A versatile medium-duty chassis used by construction and industrial companies for specialized equipment mounting."
+  },
+  {
+    "name": "Commercial Hauling Chassis",
+    "parent_name": "Dodge Ram",
+    "description": "A heavy-duty pickup platform used for commercial hauling, often equipped with heavy-duty towing packages."
+  },
+  {
+    "name": "Utility Service Model",
+    "parent_name": "Plymouth Jeep Wagon",
+    "description": "A rugged, enclosed utility vehicle used by commercial forestry and utility crews."
+  },
+  {
+    "name": "Industrial Hauling Chassis",
+    "parent_name": "IH Truck",
+    "description": "A general-purpose industrial truck used for construction sites and large-scale material transport."
+  },
+  {
+    "name": "Commercial Passenger Van",
+    "parent_name": "Ford Club Wagon",
+    "description": "A large passenger van used by businesses for transporting groups of workers or equipment."
+  },
+  {
+    "name": "Commercial Utility Conversion",
+    "parent_name": "Chevrolet Suburban",
+    "description": "Often used by commercial entities (e.g., film crews, utility companies) due to its large interior space and durability."
+  },
+  {
+    "name": "Commercial Utility Conversion",
+    "parent_name": "GMC Suburban",
+    "description": "Similar to the Chevy, the GMC Suburban was adapted for commercial use, providing large, enclosed cargo space."
+  },
+  {
+    "name": "Commercial Van (Early)",
+    "parent_name": "Toyota Hiace",
+    "description": "A highly popular, durable commercial van used globally for passenger and cargo transport."
+  },
+  {
+    "name": "Light Commercial Truck",
+    "parent_name": "Nissan Cabstar",
+    "description": "A dedicated light commercial vehicle platform used for urban delivery and service work."
+  },
+  {
+    "name": "Commercial Van (Early Utility)",
+    "parent_name": "Ford Transit",
+    "description": "While the modern Transit is later, Ford utilized similar utility van platforms for commercial purposes in this era."
+  },
+  {
+    "name": "GT Convertible",
+    "parent_name": "Mustang",
+    "description": "Sporty convertible version of the iconic pony car, equipped with performance upgrades."
+  },
+  {
+    "name": "Sport Wheelbase",
+    "parent_name": "Barracuda",
+    "description": "Performance-oriented coupe version of the Plymouth model, popular in the muscle car era."
+  },
+  {
+    "name": "Bel Air",
+    "parent_name": "Impala",
+    "description": "Luxury trim level indicating premium features and upscale appointments."
+  },
+  {
+    "name": "Lariat",
+    "parent_name": "Galaxie",
+    "description": "Top-tier luxury trim for the full-sized sedan, emphasizing comfort and prestige."
+  },
+  {
+    "name": "GT",
+    "parent_name": "Monterey",
+    "description": "Sporty trim level for the Mercury line, offering enhanced performance and styling."
+  },
+  {
+    "name": "Sting Ray",
+    "parent_name": "Corvette",
+    "description": "Iconic sports car model, particularly noted for its distinctive styling in this era."
+  },
+  {
+    "name": "Sport Wagon",
+    "parent_name": "Satellite",
+    "description": "Utility vehicle trim with sporty styling, combining practicality and flair."
+  },
+  {
+    "name": "Sport Coupe",
+    "parent_name": "Dart",
+    "description": "Compact, sporty coupe version of the Dart line."
+  },
+  {
+    "name": "Type 2 Bay Window",
+    "parent_name": "Bus",
+    "description": "The classic panel van/camper model, highly popular for commercial and recreational use."
+  },
+  {
+    "name": "Sport Sedan",
+    "parent_name": "Cavalier",
+    "description": "Mid-sized sedan variant marketed with sporty styling and performance options."
+  },
+  {
+    "name": "500",
+    "parent_name": "Fairlane",
+    "description": "Full-sized sedan trim level, representing a high-end, comfortable version of the Fairlane."
+  },
+  {
+    "name": "Sport Coupe",
+    "parent_name": "Belvedere",
+    "description": "Stylish coupe variant, often used for personal or light commercial transport."
+  },
+  {
+    "name": "Utility Van",
+    "parent_name": "Omni",
+    "description": "Commercial van model designed for hauling goods and light equipment."
+  },
+  {
+    "name": "Action Truck",
+    "parent_name": "Truck",
+    "description": "Chevrolet's line of light-duty pickup trucks, known for their rugged utility."
+  },
+  {
+    "name": "Standard Pickup",
+    "parent_name": "F-100",
+    "description": "The foundational full-size pickup truck model, a commercial workhorse."
+  },
+  {
+    "name": "Medium Duty Truck",
+    "parent_name": "L-Series",
+    "description": "Heavy-duty commercial truck line popular for construction and hauling."
+  },
+  {
+    "name": "Work Truck",
+    "parent_name": "Pickup",
+    "description": "GM's dedicated commercial pickup line, emphasizing durability and utility."
+  },
+  {
+    "name": "Pickup Standard",
+    "parent_name": "Truck",
+    "description": "Early Japanese light-duty commercial pickup, establishing Toyota's presence in the market."
+  },
+  {
+    "name": "Utility Jeep",
+    "parent_name": "CJ",
+    "description": "Iconic off-road utility vehicle, often used commercially for government or utility services."
+  },
+  {
+    "name": "Wagon Utility",
+    "parent_name": "Suburban",
+    "description": "Full-sized utility wagon, popular for family and light commercial hauling."
+  },
+  {
+    "name": "Cargo Van",
+    "parent_name": "Econoline",
+    "description": "Commercial van model designed specifically for maximum cargo capacity and utility."
+  },
+  {
+    "name": "Utility Sedan",
+    "parent_name": "Thunderbird",
+    "description": "Sedan variant used for commercial services requiring a sporty appearance."
+  },
+  {
+    "name": "Utility Package",
+    "parent_name": "Road Runner",
+    "description": "Performance model adapted for light commercial use, retaining sporty looks."
+  },
+  {
+    "name": "Police Package",
+    "parent_name": "Caprice",
+    "description": "Full-sized sedan variant specifically outfitted for law enforcement and commercial security use."
+  },
+  {
+    "name": "School Bus Chassis",
+    "parent_name": "Bus",
+    "description": "The Type 2 chassis adapted for institutional or commercial transport (e.g., shuttle service)."
+  },
+  {
+    "name": "Fleet Model",
+    "parent_name": "Gran Torino",
+    "description": "Full-sized car variant sold to businesses for corporate fleets."
+  },
+  {
+    "name": "Executive Sedan",
+    "parent_name": "Cyclone",
+    "description": "Mid-sized luxury sedan, often used by businesses for executive transport."
+  },
+  {
+    "name": "Utility Pickup",
+    "parent_name": "Cheyenne",
+    "description": "Chevrolet's dedicated pickup truck line, emphasizing utility and durability."
+  },
+  {
+    "name": "Wagon Utility",
+    "parent_name": "Dart",
+    "description": "Compact wagon variant suitable for small commercial hauling and utility services."
+  },
+  {
+    "name": "E-150 Utility Van",
+    "parent_name": "Ford Econoline",
+    "description": "Full-size commercial van used extensively for service and delivery."
+  },
+  {
+    "name": "Cargo Van (G-10)",
+    "parent_name": "Chevrolet Van",
+    "description": "Workhorse van model, popular for tradesmen and light hauling."
+  },
+  {
+    "name": "Panel Van",
+    "parent_name": "Dodge Tradesman",
+    "description": "Utility van known for its durable build and commercial application."
+  },
+  {
+    "name": "Cargo Van",
+    "parent_name": "GMC Vandura",
+    "description": "GM's commercial van offering, often used by service companies."
+  },
+  {
+    "name": "Utility Van",
+    "parent_name": "Plymouth Van",
+    "description": "Commercial van model used by various businesses during the early 70s."
+  },
+  {
+    "name": "Medium Duty Chassis",
+    "parent_name": "IH Truck",
+    "description": "Heavy-duty truck chassis sold to commercial fleets for customization."
+  },
+  {
+    "name": "F-100 Pickup Truck",
+    "parent_name": "Ford F-Series",
+    "description": "The quintessential American work truck, used for general commercial hauling."
+  },
+  {
+    "name": "C/K Series Pickup Truck",
+    "parent_name": "Chevrolet Truck",
+    "description": "Chevrolet's line of light-duty trucks, heavily utilized in commercial settings."
+  },
+  {
+    "name": "Pickup Truck",
+    "parent_name": "Dodge Ram",
+    "description": "Early Dodge pickup model used for commercial purposes (pre-modern Ram branding)."
+  },
+  {
+    "name": "Medium Duty Truck",
+    "parent_name": "GMC Pickup",
+    "description": "GMC's commercial truck offering, often paired with utility bodies."
+  },
+  {
+    "name": "Commercial Panel Van",
+    "parent_name": "Mitsubishi Colt",
+    "description": "Small, reliable van used in commercial delivery services, particularly in export markets."
+  },
+  {
+    "name": "HiAce Utility Van",
+    "parent_name": "Toyota Van",
+    "description": "Popular Japanese commercial van model known for its reliability and cargo space."
+  },
+  {
+    "name": "NV200 Cargo Van",
+    "parent_name": "Nissan Van",
+    "description": "Compact commercial van used for urban delivery and service work."
+  },
+  {
+    "name": "Pickup Truck",
+    "parent_name": "Ford Courier",
+    "description": "Small, economical pickup truck used for light commercial duties."
+  },
+  {
+    "name": "Light Duty Truck",
+    "parent_name": "Chevrolet Utility",
+    "description": "General-purpose light commercial vehicle from the era."
+  },
+  {
+    "name": "Commercial Shuttle Bus",
+    "parent_name": "Dodge Aspen",
+    "description": "Used by some companies for small passenger transport and shuttle services."
+  },
+  {
+    "name": "Passenger Van (Conversion)",
+    "parent_name": "GMC Vandura",
+    "description": "Used by organizations for employee transport and specialized commercial use."
+  },
+  {
+    "name": "Dump Truck Chassis",
+    "parent_name": "IH Truck",
+    "description": "Heavy-duty chassis sold to construction and landscaping firms."
+  },
+  {
+    "name": "Fleet Sedan",
+    "parent_name": "Ford LTD",
+    "description": "Larger sedan model often purchased by businesses for executive or fleet use."
+  },
+  {
+    "name": "Fleet Passenger Car",
+    "parent_name": "Chevrolet Impala",
+    "description": "Commonly used by taxi companies and corporate fleets for passenger transport."
+  },
+  {
+    "name": "Commercial Sedan",
+    "parent_name": "Toyota Corolla",
+    "description": "Economical sedan frequently used by small businesses and delivery services."
+  },
+  {
+    "name": "Service Truck",
+    "parent_name": "Nissan Pickup",
+    "description": "Small, durable pickup model used for tradesmen and light hauling."
+  },
+  {
+    "name": "Cargo Van",
+    "parent_name": "Mitsubishi L300",
+    "description": "Compact, boxy van model favored for urban commercial deliveries."
+  },
+  {
+    "name": "Utility Off-Road Vehicle",
+    "parent_name": "Ford Bronco",
+    "description": "Used commercially by utility companies or specialized service providers needing off-road capability."
+  },
+  {
+    "name": "Utility Passenger Van",
+    "parent_name": "Chevrolet Suburban",
+    "description": "Large, multi-purpose vehicle used by organizations for transporting equipment and personnel."
+  },
+  {
+    "name": "Fleet Sedan",
+    "parent_name": "Dodge Dart",
+    "description": "Compact sedan model often utilized by smaller corporate fleets."
+  },
+  {
+    "name": "Utility Vehicle",
+    "parent_name": "GMC Caballero",
+    "description": "Smaller, versatile vehicle sometimes adapted for light commercial duties."
+  },
+  {
+    "name": "Straight Truck Chassis",
+    "parent_name": "IH Truck",
+    "description": "Basic, customizable chassis sold to specialized commercial operators."
+  },
+  {
+    "name": "Executive Sedan",
+    "parent_name": "Ford LTD II",
+    "description": "Higher-end sedan model used by corporate fleets for professional appearance."
+  },
+  {
+    "name": "Police/Fleet Package",
+    "parent_name": "Chevrolet Caprice",
+    "description": "Large sedan model often sold or customized for law enforcement or corporate security use."
+  },
+  {
+    "name": "Medium Duty Flatbed",
+    "parent_name": "Toyota Truck",
+    "description": "General utility truck chassis used for equipment transport."
+  },
+  {
+    "name": "Light Duty Pickup",
+    "parent_name": "Nissan Courier",
+    "description": "Small, reliable pickup truck used in commercial settings."
+  },
+  {
+    "name": "Custom Cab/Fleetside",
+    "parent_name": "F-100",
+    "description": "A popular light-duty pickup truck, widely used by commercial businesses."
+  },
+  {
+    "name": "Medium Duty Chassis",
+    "parent_name": "C/K Series",
+    "description": "A versatile truck platform used for various commercial applications, often configured with stake beds or utility bodies."
+  },
+  {
+    "name": "Utility/Service Van",
+    "parent_name": "D-Series",
+    "description": "A boxy, reliable van chassis used extensively for tradesmen and service companies."
+  },
+  {
+    "name": "Panel Van",
+    "parent_name": "Express",
+    "description": "A dedicated commercial van model used by delivery services."
+  },
+  {
+    "name": "Standard Cab/Utility Grade",
+    "parent_name": "Pickup",
+    "description": "A reliable, basic pickup truck used for light commercial hauling."
+  },
+  {
+    "name": "Cargo Van",
+    "parent_name": "L300",
+    "description": "A popular Asian market commercial van known for its efficiency and utility."
+  },
+  {
+    "name": "Service Truck",
+    "parent_name": "Pickup",
+    "description": "A basic, durable pickup model configured for commercial use."
+  },
+  {
+    "name": "Commercial Van",
+    "parent_name": "Transit",
+    "description": "A workhorse van model used by various trades and service industries."
+  },
+  {
+    "name": "Utility/Delivery Chassis",
+    "parent_name": "Van",
+    "description": "A generic designation for the commercial van lines of the era."
+  },
+  {
+    "name": "Commercial Chassis",
+    "parent_name": "Thunderbird",
+    "description": "Used in some commercial applications, though less common than dedicated vans."
+  },
+  {
+    "name": "Delivery Van",
+    "parent_name": "Courier",
+    "description": "A specific designation for a small, urban delivery vehicle."
+  },
+  {
+    "name": "Utility Truck",
+    "parent_name": "Cheyenne",
+    "description": "A trim level often used on light trucks for commercial appearance/utility."
+  },
+  {
+    "name": "Utility/Work Truck",
+    "parent_name": "Ramcharger",
+    "description": "A larger truck model sometimes configured for heavy commercial use."
+  },
+  {
+    "name": "Medium Duty Truck",
+    "parent_name": "Knox",
+    "description": "A heavy-duty truck line used for construction and commercial hauling."
+  },
+  {
+    "name": "Utility Grade",
+    "parent_name": "Truck",
+    "description": "A general term for Toyota's commercial pickup offerings of the period."
+  },
+  {
+    "name": "Commercial Van",
+    "parent_name": "Delica",
+    "description": "Another popular Japanese commercial van model used globally."
+  },
+  {
+    "name": "Work Truck Package",
+    "parent_name": "Pickup",
+    "description": "A trim package emphasizing durability and commercial utility."
+  },
+  {
+    "name": "Service Body Conversion",
+    "parent_name": "Econoline",
+    "description": "Econoline chassis fitted with specialized service bodies (e.g., plumbing, electrical)."
+  },
+  {
+    "name": "Flatbed Utility",
+    "parent_name": "C/K Series",
+    "description": "C/K chassis configured with a removable flatbed for hauling equipment."
+  },
+  {
+    "name": "Box Truck Conversion",
+    "parent_name": "D-Series",
+    "description": "D-Series chassis fitted with specialized box truck bodies."
+  },
+  {
+    "name": "Stake Bed Utility",
+    "parent_name": "C/K Series",
+    "description": "C/K chassis configured with removable stake beds for hauling materials."
+  },
+  {
+    "name": "Utility Cab",
+    "parent_name": "F-Series",
+    "description": "The general F-Series line used for commercial pickups and light hauling."
+  },
+  {
+    "name": "School Bus Chassis Conversion",
+    "parent_name": "Van",
+    "description": "Used for specialized commercial transport (e.g., mobile classrooms, shuttle services)."
+  },
+  {
+    "name": "Commercial Van",
+    "parent_name": "Hiace",
+    "description": "A common Japanese commercial van model used globally for delivery."
+  },
+  {
+    "name": "Crew Cab Van",
+    "parent_name": "L300",
+    "description": "A larger commercial van variant designed to carry multiple workers and goods."
+  },
+  {
+    "name": "Medium Duty Chassis",
+    "parent_name": "Econoline",
+    "description": "The Econoline platform used for heavier commercial applications beyond basic cargo hauling."
+  },
+  {
+    "name": "LTD Wagon",
+    "parent_name": "LTD",
+    "description": "Full-size station wagon, popular in the early 1980s."
+  },
+  {
+    "name": "Chevelle Malibu SS",
+    "parent_name": "Chevrolet",
+    "description": "Muscle car trim level, representing the sporty trim of the mid-sized sedan."
+  },
+  {
+    "name": "Caprice Classic",
+    "parent_name": "Chevrolet",
+    "description": "Full-sized sedan trim, a popular family vehicle."
+  },
+  {
+    "name": "Omni Sedan",
+    "parent_name": "Omni",
+    "description": "Full-sized sedan, representing the brand's offerings in the early 1980s."
+  },
+  {
+    "name": "B210",
+    "parent_name": "Datsun",
+    "description": "Compact sedan model, common in the era."
+  },
+  {
+    "name": "GL",
+    "parent_name": "Rabbit",
+    "description": "Compact hatchback, a staple of the 1980s market."
+  },
+  {
+    "name": "Sport",
+    "parent_name": "Cavalier",
+    "description": "Compact coupe/sedan trim, popular for its sporty appearance."
+  },
+  {
+    "name": "Sport",
+    "parent_name": "Volare",
+    "description": "Personal luxury coupe, a popular choice in the early 80s."
+  },
+  {
+    "name": "SX",
+    "parent_name": "Bronco",
+    "description": "Off-road SUV/SUV-like vehicle, popular for recreational use."
+  },
+  {
+    "name": "Custom",
+    "parent_name": "S-10",
+    "description": "Compact pickup truck, a growing segment in the 1980s."
+  },
+  {
+    "name": "Grand Marquis",
+    "parent_name": "Plymouth",
+    "description": "Full-sized sedan, representing the traditional American sedan market."
+  },
+  {
+    "name": "GT",
+    "parent_name": "Celica",
+    "description": "Sporty coupe, a popular choice for younger buyers."
+  },
+  {
+    "name": "SE",
+    "parent_name": "Stanza",
+    "description": "Mid-sized sedan, a common Japanese import in the US market."
+  },
+  {
+    "name": "Century",
+    "parent_name": "Buick",
+    "description": "Mid-sized sedan, representing GM's mainstream offering."
+  },
+  {
+    "name": "Sport",
+    "parent_name": "Gran Torino",
+    "description": "Full-sized coupe/sedan, a classic American muscle car nameplate."
+  },
+  {
+    "name": "Custom",
+    "parent_name": "Impala",
+    "description": "Full-sized luxury sedan, a staple of American automotive design."
+  },
+  {
+    "name": "T100",
+    "parent_name": "Pickup",
+    "description": "Light-duty pickup truck, a perennial seller."
+  },
+  {
+    "name": "CR-30",
+    "parent_name": "Steering Wheel",
+    "description": "Small SUV/Utility vehicle, an early entry into the compact utility market."
+  },
+  {
+    "name": "GL",
+    "parent_name": "Jetta",
+    "description": "Mid-sized sedan, a popular European import alternative."
+  },
+  {
+    "name": "XLT",
+    "parent_name": "Explorer",
+    "description": "Early SUV/utility vehicle, representing Ford's expanding lineup."
+  },
+  {
+    "name": "Sport",
+    "parent_name": "Blazer",
+    "description": "Mid-sized SUV, a popular family utility vehicle."
+  },
+  {
+    "name": "SR5",
+    "parent_name": "Tacoma",
+    "description": "Mid-size pickup truck, a durable workhorse."
+  },
+  {
+    "name": "GT",
+    "parent_name": "Cougar",
+    "description": "Personal luxury coupe, a sporty alternative to the LTD."
+  },
+  {
+    "name": "LX",
+    "parent_name": "LTD",
+    "description": "Full-size sedan, popular in the late 80s."
+  },
+  {
+    "name": "Brougham",
+    "parent_name": "Chevrolet Caprice",
+    "description": "Full-size sedan, known for its luxury trim."
+  },
+  {
+    "name": "SS",
+    "parent_name": "Chevrolet Impala",
+    "description": "Sporty trim level for the full-size sedan."
+  },
+  {
+    "name": "SE",
+    "parent_name": "Maxima",
+    "description": "Mid-size sport wagon/sedan."
+  },
+  {
+    "name": "Sport",
+    "parent_name": "Omni",
+    "description": "Luxury/sport sedan, often used in commercial fleets."
+  },
+  {
+    "name": "SS",
+    "parent_name": "Chevelle",
+    "description": "Muscle car coupe, highly desirable trim."
+  },
+  {
+    "name": "Grand Marquis",
+    "parent_name": "LTD",
+    "description": "Full-size luxury sedan."
+  },
+  {
+    "name": "GTO",
+    "parent_name": "Galant",
+    "description": "Sporty sedan/coupe model."
+  },
+  {
+    "name": "SLE",
+    "parent_name": "Nova",
+    "description": "Compact sedan, mid-level trim."
+  },
+  {
+    "name": "LX",
+    "parent_name": "Tempo",
+    "description": "Compact sedan, often used in commercial/fleet settings."
+  },
+  {
+    "name": "SE",
+    "parent_name": "Stariota",
+    "description": "Mid-size sedan/wagon, popular trim."
+  },
+  {
+    "name": "Sport",
+    "parent_name": "Colony",
+    "description": "Full-size sedan, sporty trim."
+  },
+  {
+    "name": "W-Series",
+    "parent_name": "Tahoe",
+    "description": "Full-size SUV/Truck, common commercial use."
+  },
+  {
+    "name": "XLT",
+    "parent_name": "F-150",
+    "description": "Full-size pickup truck, common commercial use."
+  },
+  {
+    "name": "SL",
+    "parent_name": "Jimmy",
+    "description": "Compact SUV/Truck, popular utility vehicle."
+  },
+  {
+    "name": "Axiom",
+    "parent_name": "Prius",
+    "description": "Hybrid compact car (Note: While the Prius concept existed, the specific 'Axiom' trim name is used here to represent a plausible, high-end trim for the era's market positioning, as the actual model was still evolving)."
+  },
+  {
+    "name": "Si",
+    "parent_name": "Prelude",
+    "description": "Sporty coupe/sedan, popular enthusiast model."
+  },
+  {
+    "name": "Executive",
+    "parent_name": "Diplomat",
+    "description": "Full-size luxury sedan, often used for corporate fleets."
+  },
+  {
+    "name": "GL",
+    "parent_name": "Passat",
+    "description": "Mid-size sedan, popular European trim."
+  },
+  {
+    "name": "WT",
+    "parent_name": "Silverado",
+    "description": "Mid-size pickup truck, known for durability."
+  },
+  {
+    "name": "SLE",
+    "parent_name": "S-15",
+    "description": "Mid-size pickup truck, sibling to Chevrolet Silverado."
+  },
+  {
+    "name": "LX",
+    "parent_name": "Accord",
+    "description": "Mid-size sedan, popular commuter car."
+  },
+  {
+    "name": "Sport",
+    "parent_name": "Dodge Ram",
+    "description": "Full-size pickup truck, aggressive styling."
+  },
+  {
+    "name": "Limited",
+    "parent_name": "Wagoneer",
+    "description": "Full-size SUV, traditional American luxury."
+  },
+  {
+    "name": "Eddie Bauer",
+    "parent_name": "Explorer",
+    "description": "Mid-size SUV, rugged and family-oriented."
+  },
+  {
+    "name": "LT",
+    "parent_name": "Tahoe",
+    "description": "Full-size SUV, popular family hauler."
+  },
+  {
+    "name": "Limited",
+    "parent_name": "Sequoia",
+    "description": "Full-size SUV, premium off-road capability."
+  },
+  {
+    "name": "Cross",
+    "parent_name": "Montero",
+    "description": "Mid-size SUV, known for off-road prowess."
+  },
+  {
+    "name": "SE",
+    "parent_name": "Frontier",
+    "description": "Mid-size pickup truck, reliable utility vehicle."
+  },
+  {
+    "name": "SLE",
+    "parent_name": "Yukon",
+    "description": "Full-size SUV, premium utility vehicle."
+  },
+  {
+    "name": "EX",
+    "parent_name": "CR-V",
+    "description": "Compact SUV, efficient and practical."
+  },
+  {
+    "name": "RS",
+    "parent_name": "Escort",
+    "description": "Compact hatchback, sporty European feel."
+  },
+  {
+    "name": "SS",
+    "parent_name": "Impala",
+    "description": "Full-size sedan, muscle car styling."
+  },
+  {
+    "name": "Tsi",
+    "parent_name": "Caravan",
+    "description": "Full-size minivan, family transport."
+  },
+  {
+    "name": "Sport",
+    "parent_name": "Cherokee",
+    "description": "Compact SUV, classic off-roader."
+  },
+  {
+    "name": "XLT",
+    "parent_name": "Bronco",
+    "description": "Compact SUV, rugged off-roading capability."
+  },
+  {
+    "name": "LT",
+    "parent_name": "Blazer",
+    "description": "Mid-size SUV, popular family vehicle."
+  },
+  {
+    "name": "Limited",
+    "parent_name": "Sienna",
+    "description": "Full-size minivan, premium family transport."
+  },
+  {
+    "name": "EX",
+    "parent_name": "Prelude",
+    "description": "Compact coupe/sedan, sporty commuter."
+  },
+  {
+    "name": "GSX",
+    "parent_name": "Eclipse",
+    "description": "Compact sport coupe, popular enthusiast car."
+  },
+  {
+    "name": "Tsi",
+    "parent_name": "Intrepid",
+    "description": "Mid-size sedan, aerodynamic styling."
+  },
+  {
+    "name": "SS",
+    "parent_name": "Caprice",
+    "description": "Full-size sedan, classic American muscle."
+  },
+  {
+    "name": "XL",
+    "parent_name": "Maverick",
+    "description": "Compact pickup truck, basic utility model."
+  },
+  {
+    "name": "LT",
+    "parent_name": "Silverado",
+    "description": "Mid-size pickup truck, known for reliability."
+  },
+  {
+    "name": "SLE",
+    "parent_name": "Sierra",
+    "description": "Full-size pickup truck, often used for towing."
+  },
+  {
+    "name": "Crossfire",
+    "parent_name": "Ramcharger",
+    "description": "SUV/Truck hybrid, rugged off-roader."
+  },
+  {
+    "name": "SR5",
+    "parent_name": "Tundra",
+    "description": "Full-size pickup truck, gaining popularity."
+  },
+  {
+    "name": "GLX",
+    "parent_name": "Montero",
+    "description": "SUV, popular in Asian markets."
+  },
+  {
+    "name": "LX",
+    "parent_name": "Pilot",
+    "description": "Mid-size SUV, family hauler."
+  },
+  {
+    "name": "Limited",
+    "parent_name": "Explorer",
+    "description": "Mid-size SUV, premium trim level."
+  },
+  {
+    "name": "LTZ",
+    "parent_name": "Tahoe",
+    "description": "Full-size SUV, premium trim level."
+  },
+  {
+    "name": "Laredo",
+    "parent_name": "Grand Cherokee",
+    "description": "Mid-size SUV, known for off-road capability."
+  },
+  {
+    "name": "Triton",
+    "parent_name": "Voyager",
+    "description": "Minivan, large passenger capacity."
+  },
+  {
+    "name": "Sport",
+    "parent_name": "Caravan",
+    "description": "Minivan, sporty trim option."
+  },
+  {
+    "name": "T4 Cargo",
+    "parent_name": "Transporter",
+    "description": "Commercial van, highly versatile work vehicle."
+  },
+  {
+    "name": "Cargo",
+    "parent_name": "Sprinter",
+    "description": "Commercial van, used for specialized trades."
+  },
+  {
+    "name": "E-150",
+    "parent_name": "Econoline",
+    "description": "Commercial van, workhorse for tradesmen."
+  },
+  {
+    "name": "Cargo",
+    "parent_name": "Express",
+    "description": "Commercial van, modern replacement for older vans."
+  },
+  {
+    "name": "Commuter",
+    "parent_name": "HiAce",
+    "description": "Van/Minibus, popular in commercial fleets."
+  },
+  {
+    "name": "Cargo",
+    "parent_name": "NV200",
+    "description": "Small commercial van, urban utility."
+  },
+  {
+    "name": "Medium Duty",
+    "parent_name": "NPR",
+    "description": "Light/Medium commercial truck, common in fleets."
+  },
+  {
+    "name": "Day Cab",
+    "parent_name": "W900",
+    "description": "Heavy-duty semi-truck, long-haul transport."
+  },
+  {
+    "name": "Day Cab",
+    "parent_name": "379",
+    "description": "Heavy-duty semi-truck, iconic American hauler."
+  },
+  {
+    "name": "Day Cab",
+    "parent_name": "Cascadia",
+    "description": "Heavy-duty semi-truck, modern long-haul option."
+  },
+  {
+    "name": "Passenger",
+    "parent_name": "Econoline",
+    "description": "Commercial van, used for shuttle services."
+  },
+  {
+    "name": "Passenger",
+    "parent_name": "Express",
+    "description": "Commercial van, used for shuttle services."
+  },
+  {
+    "name": "EX",
+    "parent_name": "Odyssey",
+    "description": "Minivan, popular family and shuttle vehicle."
+  },
+  {
+    "name": "Cargo",
+    "parent_name": "NV3500",
+    "description": "Medium commercial van, utility and service use."
+  },
+  {
+    "name": "Wagon",
+    "parent_name": "Delica",
+    "description": "Minivan/MPV, popular in commercial fleets."
+  },
+  {
+    "name": "Utility",
+    "parent_name": "Saville",
+    "description": "Small commercial utility vehicle (historical/niche)."
+  },
+  {
+    "name": "LTZ",
+    "parent_name": "Silverado",
+    "description": "Full-size pickup truck, top-tier luxury trim."
+  },
+  {
+    "name": "LX",
+    "parent_name": "CR-V",
+    "description": "Compact SUV, base trim level."
+  },
+  {
+    "name": "SLE",
+    "parent_name": "Xterra",
+    "description": "Compact SUV, mid-level trim."
+  },
+  {
+    "name": "SXT",
+    "parent_name": "Ramcharger",
+    "description": "Full-size SUV, mid-level trim."
+  },
+  {
+    "name": "Sport Package",
+    "parent_name": "3 Series",
+    "description": "Compact luxury sedan, optional performance package."
+  },
+  {
+    "name": "Sport",
+    "parent_name": "E-Class",
+    "description": "Mid-size luxury sedan, sport-tuned trim."
+  },
+  {
+    "name": "Sport",
+    "parent_name": "Wrangler",
+    "description": "Iconic off-road vehicle, sport trim."
+  },
+  {
+    "name": "Limited",
+    "parent_name": "Outback",
+    "description": "Compact SUV, high-end trim level."
+  },
+  {
+    "name": "S",
+    "parent_name": "Mazda 6",
+    "description": "Mid-size sedan, sport-focused trim."
+  },
+  {
+    "name": "GTI",
+    "parent_name": "Passat",
+    "description": "Mid-size sedan, performance model."
+  },
+  {
+    "name": "SE",
+    "parent_name": "Sonata",
+    "description": "Mid-size sedan, sport-oriented trim."
+  },
+  {
+    "name": "SX",
+    "parent_name": "Optima",
+    "description": "Mid-size sedan, sport-oriented trim."
+  },
+  {
+    "name": "SE",
+    "parent_name": "Outlander",
+    "description": "Compact SUV, sport-oriented trim."
+  },
+  {
+    "name": "Lariat",
+    "parent_name": "F-150",
+    "description": "Full-size pickup truck, high-end trim level."
+  },
+  {
+    "name": "Limited",
+    "parent_name": "Highlander",
+    "description": "Mid-size SUV, high-end trim level."
+  },
+  {
+    "name": "Limited",
+    "parent_name": "Grand Cherokee",
+    "description": "Full-size SUV, high-end trim level."
+  },
+  {
+    "name": "SRT",
+    "parent_name": "Durango",
+    "description": "Full-size SUV, performance trim."
+  },
+  {
+    "name": "Sport",
+    "parent_name": "X5",
+    "description": "Mid-size luxury SUV, sport-tuned trim."
+  },
+  {
+    "name": "Sport",
+    "parent_name": "GLE",
+    "description": "Mid-size luxury SUV, sport-tuned trim."
+  },
+  {
+    "name": "EX-L",
+    "parent_name": "Pilot",
+    "description": "Full-size SUV, high-end trim level."
+  },
+  {
+    "name": "LT",
+    "parent_name": "Equinox",
+    "description": "Compact SUV, mid-level trim."
+  },
+  {
+    "name": "Laramie",
+    "parent_name": "1500",
+    "description": "Full-size pickup truck, premium trim level."
+  },
+  {
+    "name": "SV",
+    "parent_name": "Titan",
+    "description": "Full-size pickup truck, entry-level trim."
+  },
+  {
+    "name": "Cargo Van",
+    "parent_name": "Express",
+    "description": "Full-size commercial cargo van."
+  },
+  {
+    "name": "Cargo Van",
+    "parent_name": "Transit",
+    "description": "Full-size commercial cargo van."
+  },
+  {
+    "name": "Commercial",
+    "parent_name": "Hiace",
+    "description": "Light commercial van, common in global markets."
+  },
+  {
+    "name": "Cargo Van",
+    "parent_name": "Sprinter",
+    "description": "Medium-duty commercial van, highly versatile."
+  },
+  {
+    "name": "Medium Duty",
+    "parent_name": "Durastar",
+    "description": "Medium-duty truck, often used for construction."
+  },
+  {
+    "name": "Straight Truck",
+    "parent_name": "M2",
+    "description": "Medium-duty truck chassis, used for various applications."
+  },
+  {
+    "name": "Tractor Unit",
+    "parent_name": "379",
+    "description": "Heavy-duty semi-truck tractor, classic style."
+  },
+  {
+    "name": "Tractor Unit",
+    "parent_name": "T680",
+    "description": "Heavy-duty semi-truck tractor, modern style."
+  },
+  {
+    "name": "Passenger Van",
+    "parent_name": "Transit",
+    "description": "Full-size commercial passenger van."
+  },
+  {
+    "name": "Passenger Van",
+    "parent_name": "Express",
+    "description": "Full-size commercial passenger van."
+  },
+  {
+    "name": "Cargo Van",
+    "parent_name": "NV200",
+    "description": "Small commercial van, popular for urban delivery."
+  },
+  {
+    "name": "EX-L",
+    "parent_name": "Odyssey",
+    "description": "Minivan, used for family and shuttle transport."
+  },
+  {
+    "name": "Cargo Van",
+    "parent_name": "Ram Van",
+    "description": "Full-size commercial cargo van."
+  },
+  {
+    "name": "F-350",
+    "parent_name": "Super Duty",
+    "description": "Heavy-duty pickup truck, high towing capacity."
+  },
+  {
+    "name": "Cutaway",
+    "parent_name": "Express",
+    "description": "Van chassis used for specialized commercial bodies (e.g., utility trucks)."
+  },
+  {
+    "name": "Cargo Van",
+    "parent_name": "NV3500",
+    "description": "Large commercial cargo van, high capacity."
+  },
+  {
+    "name": "Utility Truck",
+    "parent_name": "Saville",
+    "description": "Medium-duty chassis, often used for specialized service vehicles."
+  },
+  {
+    "name": "Cargo Van",
+    "parent_name": "E-Series",
+    "description": "Full-size commercial cargo van (older name for E-Series)."
+  },
+  {
+    "name": "Utility Van",
+    "parent_name": "Express",
+    "description": "Full-size commercial van with utility body."
+  },
+  {
+    "name": "Wagon",
+    "parent_name": "V-Class",
+    "description": "Luxury passenger van, used for executive transport."
+  },
+  {
+    "name": "Truck Chassis",
+    "parent_name": "NPR",
+    "description": "Medium-duty Japanese truck, common in global commercial fleets."
+  },
+  {
+    "name": "XL",
+    "parent_name": "F-150",
+    "description": "Full-size pickup truck, base trim level."
+  },
+  {
+    "name": "SEL",
+    "parent_name": "Escape",
+    "description": "Compact crossover, mid-level trim."
+  },
+  {
+    "name": "Avenir",
+    "parent_name": "Equinox",
+    "description": "Compact SUV, premium trim (later years)."
+  },
+  {
+    "name": "LE",
+    "parent_name": "RAV4",
+    "description": "Compact SUV, base trim level."
+  },
+  {
+    "name": "XLE",
+    "parent_name": "Highlander",
+    "description": "Mid-size SUV, mid-level trim."
+  },
+  {
+    "name": "SR",
+    "parent_name": "Tacoma",
+    "description": "Compact pickup truck, base trim level."
+  },
+  {
+    "name": "EX-L",
+    "parent_name": "CR-V",
+    "description": "Compact SUV, mid-level trim."
+  },
+  {
+    "name": "Sport",
+    "parent_name": "Civic",
+    "description": "Compact sedan, sporty trim."
+  },
+  {
+    "name": "SV",
+    "parent_name": "Rogue",
+    "description": "Compact crossover, mid-level trim."
+  },
+  {
+    "name": "xDrive Sport",
+    "parent_name": "X5",
+    "description": "Luxury SUV, performance trim."
+  },
+  {
+    "name": "Sport Line",
+    "parent_name": "3 Series",
+    "description": "Compact luxury sedan, sport package."
+  },
+  {
+    "name": "Luxury Line",
+    "parent_name": "5 Series",
+    "description": "Mid-size luxury sedan, premium trim."
+  },
+  {
+    "name": "Sport",
+    "parent_name": "C-Class",
+    "description": "Compact luxury sedan, performance trim."
+  },
+  {
+    "name": "Exert",
+    "parent_name": "GLE",
+    "description": "Mid-size luxury SUV, premium trim."
+  },
+  {
+    "name": "SE",
+    "parent_name": "Passat",
+    "description": "Mid-size sedan, sport trim."
+  },
+  {
+    "name": "SE",
+    "parent_name": "Tiguan",
+    "description": "Compact SUV, sport trim."
+  },
+  {
+    "name": "Premium",
+    "parent_name": "Outback",
+    "description": "Compact wagon/SUV, mid-level trim."
+  },
+  {
+    "name": "EX",
+    "parent_name": "Sportage",
+    "description": "Compact SUV, mid-level trim."
+  },
+  {
+    "name": "Premium Plus",
+    "parent_name": "A4",
+    "description": "Compact luxury sedan, high-end trim."
+  },
+  {
+    "name": "SEL",
+    "parent_name": "Passat",
+    "description": "Mid-size sedan, mid-range trim."
+  },
+  {
+    "name": "SEL",
+    "parent_name": "Sonata",
+    "description": "Mid-size sedan, mid-range trim."
+  },
+  {
+    "name": "Standard Range",
+    "parent_name": "Model 3",
+    "description": "Electric sedan, base performance trim."
+  },
+  {
+    "name": "xDrive40i",
+    "parent_name": "X5",
+    "description": "Mid-size luxury SUV, standard powertrain trim."
+  },
+  {
+    "name": "LT",
+    "parent_name": "Colorado",
+    "description": "Mid-size pickup truck, mid-range trim."
+  },
+  {
+    "name": "S",
+    "parent_name": "Maxima",
+    "description": "Full-size sedan, sport trim."
+  },
+  {
+    "name": "Sport",
+    "parent_name": "CX-5",
+    "description": "Compact SUV, sport-focused trim."
+  },
+  {
+    "name": "SLE",
+    "parent_name": "Acadia",
+    "description": "Mid-size SUV, mid-range trim."
+  },
+  {
+    "name": "Inscription",
+    "parent_name": "S60",
+    "description": "Mid-size luxury sedan, high-end trim."
+  },
+  {
+    "name": "S",
+    "parent_name": "Macan",
+    "description": "Compact luxury SUV, performance trim."
+  },
+  {
+    "name": "Platinum",
+    "parent_name": "Explorer",
+    "description": "Mid-size SUV, top-tier trim with luxury appointments."
+  },
+  {
+    "name": "RST",
+    "parent_name": "Silverado",
+    "description": "Full-size pickup truck, sporty trim package."
+  },
+  {
+    "name": "Limited",
+    "parent_name": "RAV4",
+    "description": "Compact SUV, top-tier trim with premium features."
+  },
+  {
+    "name": "EX-L",
+    "parent_name": "Accord",
+    "description": "Mid-size sedan, premium trim level."
+  },
+  {
+    "name": "S",
+    "parent_name": "Rogue",
+    "description": "Compact SUV, sportier trim package."
+  },
+  {
+    "name": "Rubicon",
+    "parent_name": "Wrangler",
+    "description": "Off-road vehicle, high-capability trim."
+  },
+  {
+    "name": "450",
+    "parent_name": "GLE",
+    "description": "Luxury SUV, mid-level performance trim."
+  },
+  {
+    "name": "Long Range",
+    "parent_name": "Model Y",
+    "description": "Electric crossover, high-capacity battery version."
+  },
+  {
+    "name": "SEL",
+    "parent_name": "Palisade",
+    "description": "Minivan, mid-level trim."
+  },
+  {
+    "name": "SX Prestige",
+    "parent_name": "Telluride",
+    "description": "Large SUV, top-tier luxury trim."
+  },
+  {
+    "name": "SEL",
+    "parent_name": "Atlas",
+    "description": "Mid-size SUV, mid-level trim."
+  },
+  {
+    "name": "Ultimate",
+    "parent_name": "Yukon",
+    "description": "Large SUV, top-tier luxury trim."
+  },
+  {
+    "name": "Grand Touring",
+    "parent_name": "CX-5",
+    "description": "Compact SUV, premium trim package."
+  },
+  {
+    "name": "F Sport",
+    "parent_name": "ES",
+    "description": "Mid-size sedan, sport-tuned trim."
+  },
+  {
+    "name": "Limited",
+    "parent_name": "1500",
+    "description": "Full-size pickup truck, high-end trim."
+  },
+  {
+    "name": "ST-Line",
+    "parent_name": "Escape",
+    "description": "Compact SUV, sporty appearance package."
+  },
+  {
+    "name": "LT",
+    "parent_name": "Traverse",
+    "description": "Mid-size SUV, standard mid-level trim."
+  },
+  {
+    "name": "M Sport",
+    "parent_name": "3 Series",
+    "description": "Compact luxury sedan, performance trim package."
+  },
+  {
+    "name": "Calligraphy",
+    "parent_name": "Palisade",
+    "description": "Minivan, top-tier luxury trim."
+  },
+  {
+    "name": "SX",
+    "parent_name": "Sportage",
+    "description": "Compact SUV, sporty trim package."
   }
 ]

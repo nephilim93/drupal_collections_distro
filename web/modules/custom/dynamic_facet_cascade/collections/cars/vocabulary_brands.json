@@ -363,5 +363,35 @@
     "name": "Renault",
     "parent_name": "",
     "description": "Renault Automotive Brand"
+  },
+  {
+    "name": "International Harvester",
+    "parent_name": "",
+    "description": "International Harvester Automotive Brand"
+  },
+  {
+    "name": "Hudson",
+    "parent_name": "",
+    "description": "Hudson Automotive Brand"
+  },
+  {
+    "name": "General Motors",
+    "parent_name": "",
+    "description": "General Motors Automotive Brand"
+  },
+  {
+    "name": "Kenworth",
+    "parent_name": "",
+    "description": "Kenworth Automotive Brand"
+  },
+  {
+    "name": "Peterbilt",
+    "parent_name": "",
+    "description": "Peterbilt Automotive Brand"
+  },
+  {
+    "name": "International",
+    "parent_name": "",
+    "description": "International Automotive Brand"
   }
 ]

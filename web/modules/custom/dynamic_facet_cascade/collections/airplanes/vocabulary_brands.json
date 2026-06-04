@@ -48,5 +48,60 @@
     "name": "Bombardier",
     "parent_name": "",
     "description": "Bombardier Commercial Aircraft Manufacturer"
+  },
+  {
+    "name": "Vickers-Armstrongs",
+    "parent_name": "",
+    "description": "Vickers-Armstrongs Commercial Aircraft Manufacturer"
+  },
+  {
+    "name": "Lockheed",
+    "parent_name": "",
+    "description": "Lockheed Commercial Aircraft Manufacturer"
+  },
+  {
+    "name": "Sud Aviation",
+    "parent_name": "",
+    "description": "Sud Aviation Commercial Aircraft Manufacturer"
+  },
+  {
+    "name": "Bristol",
+    "parent_name": "",
+    "description": "Bristol Commercial Aircraft Manufacturer"
+  },
+  {
+    "name": "Vickers",
+    "parent_name": "",
+    "description": "Vickers Commercial Aircraft Manufacturer"
+  },
+  {
+    "name": "Vickers Viscount",
+    "parent_name": "",
+    "description": "Vickers Viscount Commercial Aircraft Manufacturer"
+  },
+  {
+    "name": "BAC (British Aircraft Corporation)",
+    "parent_name": "",
+    "description": "BAC (British Aircraft Corporation) Commercial Aircraft Manufacturer"
+  },
+  {
+    "name": "Trans-Canada Air Lines (TCA) / Canadair",
+    "parent_name": "",
+    "description": "Trans-Canada Air Lines (TCA) / Canadair Commercial Aircraft Manufacturer"
+  },
+  {
+    "name": "BAC",
+    "parent_name": "",
+    "description": "BAC Commercial Aircraft Manufacturer"
+  },
+  {
+    "name": "Turboprop",
+    "parent_name": "",
+    "description": "Turboprop Commercial Aircraft Manufacturer"
+  },
+  {
+    "name": "ATR",
+    "parent_name": "",
+    "description": "ATR Commercial Aircraft Manufacturer"
   }
 ]

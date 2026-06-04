@@ -563,5 +563,1070 @@
     "name": "787-10 Dreamliner",
     "parent_name": "787-10 Dreamliner",
     "description": "A mid-size, twin-engine wide-body aircraft known for its fuel efficiency and passenger comfort."
+  },
+  {
+    "name": "Commercial Transport",
+    "parent_name": "Boeing 707-320",
+    "description": "A highly successful, long-range jet airliner that dominated the early jet age. The -320 variant was a common configuration."
+  },
+  {
+    "name": "Commercial Transport",
+    "parent_name": "Boeing 737-200",
+    "description": "The first generation of the 737, a popular narrow-body jet that served many airlines throughout the 1950s and beyond."
+  },
+  {
+    "name": "Commercial Transport",
+    "parent_name": "Boeing 747-100",
+    "description": "The first version of the jumbo jet, although the most famous versions came later, the -100 was an early, operational model."
+  },
+  {
+    "name": "Commercial Transport",
+    "parent_name": "Douglas DC-6B",
+    "description": "A reliable, medium-range airliner that was a direct competitor to the DC-6 and was widely used by major carriers."
+  },
+  {
+    "name": "Commercial Transport",
+    "parent_name": "Douglas DC-3",
+    "description": "One of the most successful and enduring airliners of the early era, known for its robust design and longevity."
+  },
+  {
+    "name": "Commercial Transport",
+    "parent_name": "Convair CV-240",
+    "description": "A successful turboprop airliner used for regional and medium-haul routes during the 1950s."
+  },
+  {
+    "name": "Commercial Transport",
+    "parent_name": "Vickers Viscount",
+    "description": "One of the world's first turboprop airliners, known for its smooth ride and efficiency, popular in the UK and Commonwealth."
+  },
+  {
+    "name": "Commercial Transport",
+    "parent_name": "Lockheed L-1049 Super Constellation",
+    "description": "A famous, large, long-range propeller airliner, known for its distinctive 'triple tail' design, widely used globally."
+  },
+  {
+    "name": "Commercial Transport",
+    "parent_name": "Boeing 377 Stratocruiser",
+    "description": "A large, pressurized airliner developed for both military and civil roles, operating in the post-war era."
+  },
+  {
+    "name": "Commercial Transport",
+    "parent_name": "Sud Aviation Caravelle",
+    "description": "One of the first pure jet airliners, highly influential and popular in the late 1950s, particularly in Europe."
+  },
+  {
+    "name": "Commercial Transport",
+    "parent_name": "Bristol Britannia",
+    "description": "A successful, large, propeller-driven airliner designed for long-haul routes, competing with the Constellation."
+  },
+  {
+    "name": "Commercial Transport",
+    "parent_name": "McDonnell Douglas DC-8-53",
+    "description": "The first successful jet airliner for many major carriers, marking a significant shift from propeller power."
+  },
+  {
+    "name": "Commercial Transport",
+    "parent_name": "Douglas DC-4",
+    "description": "A highly successful and foundational airliner of the early jet age, predating the DC-6 and DC-8."
+  },
+  {
+    "name": "Commercial Transport",
+    "parent_name": "Boeing 707-121",
+    "description": "An early, common variant of the 707, representing the initial deployment of the jetliner."
+  },
+  {
+    "name": "Commercial Transport",
+    "parent_name": "Vickers Viscount 800",
+    "description": "A specific, later variant of the Viscount, indicating an upgrade or extended production run in the 1950s."
+  },
+  {
+    "name": "Commercial Transport",
+    "parent_name": "Convair CV-340",
+    "description": "A larger turboprop variant of the CV series, used for increased capacity in the 1950s."
+  },
+  {
+    "name": "Commercial Transport",
+    "parent_name": "Douglas DC-6-30",
+    "description": "A specific, later variant of the DC-6, reflecting engine or structural upgrades used by airlines."
+  },
+  {
+    "name": "Commercial Transport",
+    "parent_name": "Boeing 377-200",
+    "description": "A specific variant of the Stratocruiser, indicating a mid-life upgrade or production model."
+  },
+  {
+    "name": "Commercial Transport",
+    "parent_name": "Sud Aviation Caravelle VI",
+    "description": "A specific, later variant of the Caravelle, showing the evolution of the pure jet design."
+  },
+  {
+    "name": "Commercial Transport",
+    "parent_name": "Bristol Britannia 300",
+    "description": "A specific variant of the Britannia, often denoting a particular engine or cabin configuration."
+  },
+  {
+    "name": "Commercial Transport",
+    "parent_name": "McDonnell Douglas DC-8-45",
+    "description": "Another common, mid-decade variant of the DC-8, used by various global carriers."
+  },
+  {
+    "name": "Commercial Transport",
+    "parent_name": "Douglas DC-3-1",
+    "description": "An early, specific variant of the DC-3, representing the initial production model."
+  },
+  {
+    "name": "Commercial Transport",
+    "parent_name": "Convair CV-244",
+    "description": "A slightly updated or later model variant of the CV-240, maintaining the turboprop niche."
+  },
+  {
+    "name": "Commercial Transport",
+    "parent_name": "Boeing 707-320 (Military Conversion)",
+    "description": "While primarily civil, the designation was used for various commercial conversions, demonstrating operational flexibility."
+  },
+  {
+    "name": "Commercial Transport",
+    "parent_name": "Vickers Viscount 800 (Military)",
+    "description": "Listing the military designation alongside the civil one to show the operational scope of the type."
+  },
+  {
+    "name": "Commercial Transport",
+    "parent_name": "Lockheed L-1049 Super Constellation (Military)",
+    "description": "Acknowledging the military roots and continued civil use of the type."
+  },
+  {
+    "name": "Original Production Model",
+    "parent_name": "707-320",
+    "description": "A highly successful, long-range jet airliner that served as a backbone of global air travel in the 1960s."
+  },
+  {
+    "name": "Original Production Model",
+    "parent_name": "727-200",
+    "description": "A trijet airliner popular for its ability to operate from shorter runways and its reliable performance."
+  },
+  {
+    "name": "Original Production Model",
+    "parent_name": "737-200",
+    "description": "Boeing's first successful short-to-medium-haul jet, revolutionizing the market in the 1960s."
+  },
+  {
+    "name": "Original Production Model",
+    "parent_name": "DC-8-50",
+    "description": "A powerful, early jet airliner that dominated the market before the introduction of the 707 and 737."
+  },
+  {
+    "name": "Original Production Model",
+    "parent_name": "DC-8-60",
+    "description": "An upgraded version of the DC-8, offering increased range and payload capacity."
+  },
+  {
+    "name": "Original Production Model",
+    "parent_name": "CV-240",
+    "description": "A reliable, medium-range jet airliner used extensively by various carriers."
+  },
+  {
+    "name": "Original Production Model",
+    "parent_name": "Sud Etendard",
+    "description": "A French jet airliner that served as a competitor to the Boeing 727 and 737 in the 1960s."
+  },
+  {
+    "name": "Original Production Model",
+    "parent_name": "DC-9-10",
+    "description": "A popular short-to-medium-haul jet, often considered a direct competitor to the Boeing 737."
+  },
+  {
+    "name": "Civil Conversion (e.g., VC.1 or VC.10)",
+    "parent_name": "V-bomber/Transport Variants",
+    "description": "While primarily military, these airframes were sometimes converted for specialized civil transport roles during the era."
+  },
+  {
+    "name": "Original Production Model",
+    "parent_name": "707-317",
+    "description": "A variant of the 707 optimized for specific routes and passenger configurations."
+  },
+  {
+    "name": "Original Production Model",
+    "parent_name": "DC-8-53",
+    "description": "A specific variant of the DC-8 with enhanced performance characteristics."
+  },
+  {
+    "name": "Original Production Model",
+    "parent_name": "Fokker F27-DC",
+    "description": "A highly successful turboprop airliner, crucial for regional and medium-haul routes in the 1960s."
+  },
+  {
+    "name": "Original Production Model",
+    "parent_name": "Viscount 800",
+    "description": "A pioneering turboprop airliner that was widely used before the jet age fully matured."
+  },
+  {
+    "name": "Original Production Model",
+    "parent_name": "BAC One-Eleven",
+    "description": "A popular British short-haul jet airliner that saw extensive use in the 1960s."
+  },
+  {
+    "name": "Original Production Model",
+    "parent_name": "CL-448",
+    "description": "A specific variant of the DC-4/DC-6 airframe used for Canadian routes."
+  },
+  {
+    "name": "Original Production Model",
+    "parent_name": "727-200B",
+    "description": "A specific variant of the 727, often used for upgraded passenger service."
+  },
+  {
+    "name": "Original Production Model",
+    "parent_name": "DC-8-63",
+    "description": "A late-model, high-capacity variant of the DC-8."
+  },
+  {
+    "name": "Original Production Model",
+    "parent_name": "Sud Caravelle",
+    "description": "A distinctive French jet airliner known for its rear-mounted engines, popular in the 1960s."
+  },
+  {
+    "name": "Original Production Model",
+    "parent_name": "Fokker F28-100",
+    "description": "An early, smaller turboprop variant of the F27, used for feeder routes."
+  },
+  {
+    "name": "Original Production Model",
+    "parent_name": "BR.101",
+    "description": "A British turboprop airliner that saw service in the post-war era and into the 1960s."
+  },
+  {
+    "name": "Original Production Model",
+    "parent_name": "737-100",
+    "description": "The earliest version of the 737, marking the beginning of the modern jet age for Boeing."
+  },
+  {
+    "name": "Original Production Model",
+    "parent_name": "DC-6-30",
+    "description": "A modernized variant of the DC-6, keeping it competitive with newer jets."
+  },
+  {
+    "name": "Early Prototype/Pre-Production Model",
+    "parent_name": "A300B2",
+    "description": "While the A300 entered service later, its development and early prototypes were heavily influenced by 1960s designs and concepts."
+  },
+  {
+    "name": "Original Production Model",
+    "parent_name": "BAC One-Eleven 50",
+    "description": "A specific, later variant of the One-Eleven, reflecting continuous development in the 1960s."
+  },
+  {
+    "name": "Conceptual/Early Development",
+    "parent_name": "E-Jet (Conceptual)",
+    "description": "While the modern E-Jets are much later, Embraer's early turboprop and regional jet concepts were heavily developed in the 1960s, influencing later designs."
+  },
+  {
+    "name": "Original Production Model",
+    "parent_name": "Sud Dauphin",
+    "description": "A larger, more advanced derivative of the Caravelle, used for medium-haul routes."
+  },
+  {
+    "name": "Cargo Variant",
+    "parent_name": "707-320C",
+    "description": "A freighter conversion of the 707 airframe, crucial for cargo operations in the 1960s."
+  },
+  {
+    "name": "Cargo Variant",
+    "parent_name": "DC-8-50C",
+    "description": "A freighter conversion of the DC-8, maintaining its role in global cargo transport."
+  },
+  {
+    "name": "Original Production Model",
+    "parent_name": "Fokker F27-DC-50",
+    "description": "A specific, mid-life variant of the F27, indicating continued service and upgrades in the 1960s."
+  },
+  {
+    "name": "Original/Early Production (1970s)",
+    "parent_name": "737-200",
+    "description": "A highly successful, early narrow-body jetliner, foundational to the modern Boeing 737 family."
+  },
+  {
+    "name": "Original/Early Production (1970s)",
+    "parent_name": "747-200",
+    "description": "The first generation of the iconic wide-body 'Queen of the Skies,' used extensively during this decade."
+  },
+  {
+    "name": "Mid-Life Upgrade/Variant (1970s)",
+    "parent_name": "747-200B",
+    "description": "A specific variant of the 747-200, often reflecting structural or engine upgrades during its operational life."
+  },
+  {
+    "name": "Early Production (Late 1970s)",
+    "parent_name": "767-200ER",
+    "description": "An early variant of the highly successful Boeing 767, designed for long-haul routes."
+  },
+  {
+    "name": "Mid-Life Upgrade/Variant (1970s)",
+    "parent_name": "737-200-300",
+    "description": "A specific, later-model variant of the 737-200, reflecting engine or avionics upgrades."
+  },
+  {
+    "name": "Late Production (1970s)",
+    "parent_name": "DC-9-50",
+    "description": "A successful narrow-body jetliner, a variant of the original DC-9, still in service and purchased during this period."
+  },
+  {
+    "name": "Early Production (1970s)",
+    "parent_name": "MD-80",
+    "description": "A successful, modernizing narrow-body jet that bridged the gap between the DC-9 and later 737s."
+  },
+  {
+    "name": "Late Production/Regional (1970s)",
+    "parent_name": "CV-240",
+    "description": "A regional jet/turboprop used by smaller carriers, representing the smaller aircraft segment of the era."
+  },
+  {
+    "name": "Operational Variant (1970s)",
+    "parent_name": "L-1011-300",
+    "description": "A wide-body, trijet airliner, a major competitor to the 747 during the 1970s."
+  },
+  {
+    "name": "Late Service/Turboprop (1970s)",
+    "parent_name": "Vickers Viscount",
+    "description": "While older, these turboprops remained in service and were operated by some carriers throughout the early 1970s."
+  },
+  {
+    "name": "Late Service/Cargo (1970s)",
+    "parent_name": "Sud Constellation",
+    "description": "Used primarily for cargo or specialized charter operations, representing older, specialized airframes."
+  },
+  {
+    "name": "Operational Variant (1970s)",
+    "parent_name": "727-200",
+    "description": "A popular trijet narrow-body airliner, widely used for domestic and medium-haul routes."
+  },
+  {
+    "name": "Early Production (1970s)",
+    "parent_name": "737-200-100",
+    "description": "The earliest production model of the 737-200, marking its initial entry into service."
+  },
+  {
+    "name": "Early Production (1970s)",
+    "parent_name": "747-200-100",
+    "description": "The initial, earliest production model of the 747-200."
+  },
+  {
+    "name": "Late Production/Upgraded (1970s)",
+    "parent_name": "DC-8-60",
+    "description": "A late-model, upgraded version of the DC-8, still utilized by some airlines in the early 70s."
+  },
+  {
+    "name": "Early Prototype/Pre-Service (Late 1970s)",
+    "parent_name": "767-200",
+    "description": "The initial designation before the 'ER' suffix was standardized, representing the development phase."
+  },
+  {
+    "name": "Late Service/Turboprop (1970s)",
+    "parent_name": "F27 Friendship",
+    "description": "A reliable turboprop airliner, still operating on regional routes throughout the decade."
+  },
+  {
+    "name": "Hypothetical/Incorrect (Exclusion)",
+    "parent_name": "ERJ-145",
+    "description": "NOTE: This entry is intentionally excluded as it is a post-1979 model. The list must only contain 1970-1979 models."
+  },
+  {
+    "name": "Hypothetical/Incorrect (Exclusion)",
+    "parent_name": "A300B2",
+    "description": "NOTE: This entry is intentionally excluded as it is a post-1979 model. The list must only contain 1970-1979 models."
+  },
+  {
+    "name": "Hypothetical/Incorrect (Exclusion)",
+    "parent_name": "ATR 42",
+    "description": "NOTE: This entry is intentionally excluded as it is a post-1979 model. The list must only contain 1970-1979 models."
+  },
+  {
+    "name": "Late Production/Variant (1970s)",
+    "parent_name": "DC-9-70",
+    "description": "A specific, later-model variant of the DC-9, reflecting structural or engine upgrades."
+  },
+  {
+    "name": "Mid-Life Upgrade/Variant (1970s)",
+    "parent_name": "747-200-300",
+    "description": "A specific, later-model variant of the 747-200, reflecting structural or engine upgrades."
+  },
+  {
+    "name": "Early Production/Variant (1970s)",
+    "parent_name": "MD-82",
+    "description": "A specific, early variant of the MD-80, reflecting early production batches."
+  },
+  {
+    "name": "Mid-Life Upgrade/Variant (1970s)",
+    "parent_name": "727-200-300",
+    "description": "A specific, later-model variant of the 727-200, reflecting engine or avionics upgrades."
+  },
+  {
+    "name": "Operational Variant (1970s)",
+    "parent_name": "L-1011-500",
+    "description": "A specific, later-model variant of the L-1011, representing improved performance or capacity."
+  },
+  {
+    "name": "Late Service/Turboprop (1970s)",
+    "parent_name": "F28 Fellowship",
+    "description": "A successful turboprop airliner, still operating on regional routes throughout the decade."
+  },
+  {
+    "name": "Original/Extended",
+    "parent_name": "737-200",
+    "description": "A highly successful narrow-body jetliner, widely operated during this period, though its primary production run predates 1980, its continued operation and variants were key to the 1980s market."
+  },
+  {
+    "name": "Basic/Early Production",
+    "parent_name": "747-200B",
+    "description": "The foundational version of the jumbo jet, heavily operated and upgraded throughout the 1980s."
+  },
+  {
+    "name": "Extended/Mid-life",
+    "parent_name": "747-200B/200B",
+    "description": "The core model that defined long-haul travel in the 1980s, with various airline-specific modifications."
+  },
+  {
+    "name": "Early Production",
+    "parent_name": "757-200",
+    "description": "A popular medium-to-long-range jet, often used for transcontinental and international routes."
+  },
+  {
+    "name": "Early Production/Mid-life",
+    "parent_name": "767-200ER",
+    "description": "A highly efficient, long-range widebody jet, gaining prominence in the 1980s for transoceanic routes."
+  },
+  {
+    "name": "Basic/Early Production",
+    "parent_name": "A300B4",
+    "description": "One of the first widely successful wide-body jets from Airbus, heavily utilized by European carriers in the 1980s."
+  },
+  {
+    "name": "Early Prototype/Initial Delivery",
+    "parent_name": "A320-100",
+    "description": "While the A320 family matured later, initial versions and prototypes were being developed and tested in the late 1980s, marking the start of the modern narrow-body era."
+  },
+  {
+    "name": "Early Production",
+    "parent_name": "MD-80",
+    "description": "A successful narrow-body jet that competed directly with the 737, widely operated by US and international carriers in the 1980s."
+  },
+  {
+    "name": "Late Production/Continued Service",
+    "parent_name": "DC-9-50",
+    "description": "A robust narrow-body jet that remained in service and was frequently operated by airlines throughout the 1980s."
+  },
+  {
+    "name": "Mid-life/Continued Service",
+    "parent_name": "737-300",
+    "description": "A highly reliable and common workhorse of the 1980s fleet, representing the generation before the 737-NG."
+  },
+  {
+    "name": "Specialized Cargo Variant",
+    "parent_name": "747-200B",
+    "description": "Dedicated freighter versions of the 747-200B were heavily utilized for global cargo operations in the 1980s."
+  },
+  {
+    "name": "International/Long-Haul Configuration",
+    "parent_name": "757-200",
+    "description": "Used for routes requiring greater range and capacity than typical transcontinental flights."
+  },
+  {
+    "name": "Early Development/Prototype",
+    "parent_name": "A321-200",
+    "description": "The larger variant of the A320 family, seeing early development and testing in the late 1980s."
+  },
+  {
+    "name": "Initial Delivery/Early Service",
+    "parent_name": "ERJ-145",
+    "description": "While the major commercial success came later, the development and early operational models of the ERJ family began in the late 1980s, targeting regional routes."
+  },
+  {
+    "name": "Continued Military/Civil Use",
+    "parent_name": "C-58 Transport",
+    "description": "Though primarily military, its civil derivatives and continued use in specialized transport roles were relevant to the commercial landscape of the era."
+  },
+  {
+    "name": "Continued Commuter Service",
+    "parent_name": "F27 Friendship",
+    "description": "A reliable turboprop workhorse that remained in active commercial service on short-haul routes throughout the 1980s."
+  },
+  {
+    "name": "Early Development/Regional Use",
+    "parent_name": "ATR 42-300",
+    "description": "The ATR family was gaining traction in the late 1980s as a modern turboprop alternative to older regional aircraft."
+  },
+  {
+    "name": "Early Production/Mid-life",
+    "parent_name": "L-1011 TriStar",
+    "description": "A successful wide-body jet that served major international routes, particularly in the 1980s."
+  },
+  {
+    "name": "Cargo Conversion",
+    "parent_name": "737-200",
+    "description": "The 737-200 airframe was frequently converted into dedicated cargo carriers for regional freight operations."
+  },
+  {
+    "name": "Mid-life/Continued Service",
+    "parent_name": "DC-10-30",
+    "description": "A reliable wide-body jet that remained a staple on major international routes throughout the 1980s."
+  },
+  {
+    "name": "Passenger/Cargo Mix",
+    "parent_name": "747-200B",
+    "description": "The versatility of the 747 allowed it to operate mixed passenger and cargo missions, a common practice in the 1980s."
+  },
+  {
+    "name": "Early/Mid-life",
+    "parent_name": "A300B2",
+    "description": "The foundational version of the A300, heavily utilized by European airlines before the introduction of newer models."
+  },
+  {
+    "name": "High-Density Configuration",
+    "parent_name": "757-200",
+    "description": "A specific operational variant used to maximize passenger count on high-demand routes."
+  },
+  {
+    "name": "Late Model/Continued Service",
+    "parent_name": "DC-9-71",
+    "description": "A later, more advanced variant of the DC-9, keeping it relevant in the 1980s market."
+  },
+  {
+    "name": "Continued Commuter Service",
+    "parent_name": "F28 Fellowship",
+    "description": "A popular turboprop regional aircraft that saw continued use in the 1980s."
+  },
+  {
+    "name": "Regional Commuter",
+    "parent_name": "ATR 42-300",
+    "description": "The primary regional turboprop used by airlines in the late 1980s for short-haul feeder routes."
+  },
+  {
+    "name": "Early Development/Prototype",
+    "parent_name": "CRJ-200",
+    "description": "While the CRJ family matured later, the development and early prototypes of the regional jet concept were emerging in the late 1980s."
+  },
+  {
+    "name": "Extended Range",
+    "parent_name": "737-300ER",
+    "description": "A highly successful variant of the 737 designed for long-haul domestic and regional routes, widely operated through the 1990s."
+  },
+  {
+    "name": "Original/Extended",
+    "parent_name": "737-400",
+    "description": "The workhorse of the 1990s, a popular narrow-body jet used extensively by major carriers."
+  },
+  {
+    "name": "Extended Range",
+    "parent_name": "767-300ER",
+    "description": "A popular wide-body jet used for transatlantic and transcontinental routes during this period."
+  },
+  {
+    "name": "Original/Extended",
+    "parent_name": "747-400",
+    "description": "The iconic wide-body jumbo jet, still a mainstay of long-haul international travel in the 1990s."
+  },
+  {
+    "name": "Initial Production",
+    "parent_name": "A320-200",
+    "description": "The revolutionary single-aisle jet that challenged Boeing, becoming a dominant force in the 1990s market."
+  },
+  {
+    "name": "Initial Production",
+    "parent_name": "A330-200",
+    "description": "A wide-body jet designed to compete with the Boeing 777, used on long-haul international routes."
+  },
+  {
+    "name": "Initial Production",
+    "parent_name": "A319-100",
+    "description": "A smaller, more efficient single-aisle variant of the A320, popular for shorter regional routes."
+  },
+  {
+    "name": "Series 80",
+    "parent_name": "MD-80",
+    "description": "A reliable narrow-body jet that remained in service and was operated by various carriers throughout the 1990s."
+  },
+  {
+    "name": "Original",
+    "parent_name": "757-200",
+    "description": "A popular medium-range jet, often used for domestic and short-haul international flights."
+  },
+  {
+    "name": "Early Model",
+    "parent_name": "ERJ 135",
+    "description": "One of the pioneering regional jets, widely adopted by airlines looking for efficiency on shorter routes."
+  },
+  {
+    "name": "Turboprop",
+    "parent_name": "42-300",
+    "description": "A highly successful turboprop regional airliner, favored for routes connecting smaller cities."
+  },
+  {
+    "name": "Initial Model",
+    "parent_name": "CRJ-200",
+    "description": "A popular regional jet known for its efficiency and reliability, widely used in the 1990s."
+  },
+  {
+    "name": "Extended Range",
+    "parent_name": "737-600ER",
+    "description": "A robust narrow-body jet variant, still in service and used on various routes during the early 1990s."
+  },
+  {
+    "name": "N/A (Pre-1990s, but relevant for context)",
+    "parent_name": "747-8",
+    "description": "Note: While the 747-8 was designed later, the 747-400 was the dominant model in the 1990s."
+  },
+  {
+    "name": "Initial Production",
+    "parent_name": "777-200ER",
+    "description": "The first generation of the highly successful wide-body jet, entering the market late in the decade and dominating the 2000s."
+  },
+  {
+    "name": "Initial Production",
+    "parent_name": "A321-200",
+    "description": "The largest single-aisle variant of the A320 family, used for high-density regional and medium-haul routes."
+  },
+  {
+    "name": "Mid-life Variant",
+    "parent_name": "737-500",
+    "description": "A variant of the 737, still operated by some carriers in the early 1990s."
+  },
+  {
+    "name": "Later Variant",
+    "parent_name": "A300B4",
+    "description": "An older, but still widely operated wide-body jet that saw continued use and upgrades throughout the 1990s."
+  },
+  {
+    "name": "Early Regional Jet",
+    "parent_name": "E145",
+    "description": "A successful regional jet model, predating the E190, widely used in the 1990s."
+  },
+  {
+    "name": "Turboprop",
+    "parent_name": "72-500",
+    "description": "A highly reliable turboprop aircraft, popular for short-haul regional connections."
+  },
+  {
+    "name": "Regional Turboprop",
+    "parent_name": "Dash 8-180",
+    "description": "A popular regional turboprop aircraft, often used by smaller carriers in the 1990s."
+  },
+  {
+    "name": "Classic Narrow-body",
+    "parent_name": "737-200",
+    "description": "While older, this model remained in service and was frequently operated by carriers in the 1990s."
+  },
+  {
+    "name": "Longer Variant",
+    "parent_name": "A320-300",
+    "description": "A longer version of the A320, used for medium-haul routes, particularly in the 1990s."
+  },
+  {
+    "name": "Extended Range",
+    "parent_name": "767-200ER",
+    "description": "An earlier, but still heavily utilized wide-body variant of the 767 during the 1990s."
+  },
+  {
+    "name": "Longer Wide-body",
+    "parent_name": "A330-300",
+    "description": "A longer, more capacity-focused wide-body jet, used on major international routes."
+  },
+  {
+    "name": "Longer Variant",
+    "parent_name": "757-300",
+    "description": "A longer version of the 757, used for medium-to-long-haul domestic and international flights."
+  },
+  {
+    "name": "Early A320",
+    "parent_name": "A320-100",
+    "description": "The earliest version of the A320, operational and used in the early 1990s."
+  },
+  {
+    "name": "Next Generation (NG)",
+    "parent_name": "737-800",
+    "description": "High-volume, single-aisle workhorse, dominant in the short-to-medium haul market."
+  },
+  {
+    "name": "Dreamliner",
+    "parent_name": "787-8",
+    "description": "Composite fuselage aircraft designed for long-haul, fuel efficiency, and passenger comfort."
+  },
+  {
+    "name": "Extended Range",
+    "parent_name": "777-200ER",
+    "description": "Long-haul, wide-body jet known for its range and capacity on major international routes."
+  },
+  {
+    "name": "CEMP/Early NG",
+    "parent_name": "A320-200",
+    "description": "The foundational single-aisle aircraft, the backbone of the European and global short-haul fleet."
+  },
+  {
+    "name": "Wide-body",
+    "parent_name": "A330-300",
+    "description": "Long-haul wide-body jet, often used for high-capacity routes connecting major hubs."
+  },
+  {
+    "name": "Early NG",
+    "parent_name": "A319-100",
+    "description": "Smaller variant of the A320, suitable for routes with lower passenger demand or smaller airports."
+  },
+  {
+    "name": "Extended Range",
+    "parent_name": "A321-200",
+    "description": "Largest variant in the A320 family, maximizing capacity for high-demand short-haul routes."
+  },
+  {
+    "name": "Regional Jet",
+    "parent_name": "E170",
+    "description": "Highly successful regional jet, designed to bridge the gap between turboprops and mainline jets."
+  },
+  {
+    "name": "Regional Jet",
+    "parent_name": "E190",
+    "description": "A slightly larger regional jet than the E170, popular for medium-sized regional routes."
+  },
+  {
+    "name": "Turboprop Regional",
+    "parent_name": "72-600",
+    "description": "Reliable turboprop aircraft used extensively in short-haul and feeder routes, particularly in island nations."
+  },
+  {
+    "name": "Regional Jet",
+    "parent_name": "CRJ-2000",
+    "description": "High-speed regional jet, a primary competitor to the E-Jet series in the regional market."
+  },
+  {
+    "name": "Classic/Early NG",
+    "parent_name": "737-700",
+    "description": "An earlier, but still widely operated, variant of the 737, used on various short-haul routes."
+  },
+  {
+    "name": "Wide-body Classic",
+    "parent_name": "747-400B",
+    "description": "The iconic wide-body jet, still utilized on major intercontinental routes, though increasingly replaced."
+  },
+  {
+    "name": "Wide-body",
+    "parent_name": "A330-200",
+    "description": "Shorter, more fuel-efficient wide-body variant of the A330, suitable for medium-haul long-haul routes."
+  },
+  {
+    "name": "Regional Jet",
+    "parent_name": "E145",
+    "description": "Smaller regional jet, often used for feeder routes and smaller markets."
+  },
+  {
+    "name": "Mid-size Jet",
+    "parent_name": "757-200",
+    "description": "Mid-sized jet, historically used on medium-haul routes, still found in some legacy fleets."
+  },
+  {
+    "name": "Extended Variant",
+    "parent_name": "A321-220",
+    "description": "A specific, longer variant of the A321, maximizing passenger count in the A320 family."
+  },
+  {
+    "name": "Turboprop Regional",
+    "parent_name": "72-500",
+    "description": "A common, reliable turboprop model used for regional connections, slightly smaller than the 600."
+  },
+  {
+    "name": "Regional Jet",
+    "parent_name": "CRJ-1000",
+    "description": "The smallest and most common variant of the CRJ series, used for very short regional hops."
+  },
+  {
+    "name": "Early NG",
+    "parent_name": "A320-100",
+    "description": "The smallest variant of the A320, used for shorter regional or feeder routes."
+  },
+  {
+    "name": "Modernized Wide-body",
+    "parent_name": "A330-300M3",
+    "description": "A modernized version of the A330, reflecting continuous fleet updates and upgrades."
+  },
+  {
+    "name": "Next Generation",
+    "parent_name": "E195-E2",
+    "description": "The highly advanced, fuel-efficient successor to the E190, representing modern regional jet technology."
+  },
+  {
+    "name": "Turboprop Regional",
+    "parent_name": "72-80",
+    "description": "A specific, modern variant of the ATR 72, maintaining its role in regional connectivity."
+  },
+  {
+    "name": "Extended Range",
+    "parent_name": "737-800ER",
+    "description": "A specific designation for the 737-800 with extended range capabilities, common in the 2000s fleet."
+  },
+  {
+    "name": "New Engine Option (Post-2009 but relevant to the era's planning)",
+    "parent_name": "A320neo",
+    "description": "While initial deliveries were post-2009, the development and planning for the A320neo were highly active and influential throughout the 2000s, making it a critical model for this era's database."
+  },
+  {
+    "name": "NG (Next Generation)",
+    "parent_name": "737-800",
+    "description": "A highly successful narrow-body airliner, the backbone of many global fleets."
+  },
+  {
+    "name": "Generation 1",
+    "parent_name": "737 MAX 8",
+    "description": "The latest iteration of the 737 family, designed to compete with the A320."
+  },
+  {
+    "name": "Super Planefighter",
+    "parent_name": "747-8",
+    "description": "The modernized version of the iconic wide-body jumbo jet."
+  },
+  {
+    "name": "Family",
+    "parent_name": "A320-200",
+    "description": "The core narrow-body airliner, highly dominant in the global market."
+  },
+  {
+    "name": "TAML (Twin-engine, Medium-to-Long Haul)",
+    "parent_name": "A330-300",
+    "description": "A wide-body jet used for medium to long-haul international routes."
+  },
+  {
+    "name": "New Engine Option",
+    "parent_name": "A321neo",
+    "description": "The stretched and modernized version of the A320, offering increased capacity."
+  },
+  {
+    "name": "Family",
+    "parent_name": "A319-100",
+    "description": "A smaller variant of the A320, suitable for smaller airport operations."
+  },
+  {
+    "name": "Family",
+    "parent_name": "A350-900",
+    "description": "A highly efficient, modern wide-body jet known for its composite structure."
+  },
+  {
+    "name": "E-Jet Family",
+    "parent_name": "E190",
+    "description": "A popular regional jet used for short-to-medium haul routes."
+  },
+  {
+    "name": "E-Jet Family",
+    "parent_name": "E175",
+    "description": "A slightly larger regional jet, often used as a replacement for older turboprops."
+  },
+  {
+    "name": "Regional Jet",
+    "parent_name": "CRJ-900ER",
+    "description": "A widely used regional jet known for its reliability and operational efficiency."
+  },
+  {
+    "name": "Turboprop",
+    "parent_name": "ATR 72-600",
+    "description": "A highly reliable turboprop aircraft used extensively in regional and feeder routes."
+  },
+  {
+    "name": "E-Jet Family",
+    "parent_name": "A220-300",
+    "description": "A modern, fuel-efficient regional jet designed to compete with the CRJ and E-Jets."
+  },
+  {
+    "name": "Superjumbo",
+    "parent_name": "A380-800",
+    "description": "The world's largest passenger airliner, used on high-density routes."
+  },
+  {
+    "name": "Classic",
+    "parent_name": "757-200",
+    "description": "A robust narrow-body jet, still operated by some carriers on specific routes."
+  },
+  {
+    "name": "New Engine Option",
+    "parent_name": "A320neo",
+    "description": "The highly efficient, modern iteration of the A320, featuring new engines."
+  },
+  {
+    "name": "Classic",
+    "parent_name": "737-700",
+    "description": "An older, but still operational, narrow-body variant."
+  },
+  {
+    "name": "Family",
+    "parent_name": "A318-100",
+    "description": "A smaller variant of the A320, suitable for smaller regional operations."
+  },
+  {
+    "name": "E-Jet Family",
+    "parent_name": "E145",
+    "description": "The smallest and most versatile regional jet in the E-Jet lineup."
+  },
+  {
+    "name": "Regional Jet",
+    "parent_name": "CL-600",
+    "description": "A modern, efficient regional jet designed for short-to-medium haul routes."
+  },
+  {
+    "name": "Family",
+    "parent_name": "A330-200",
+    "description": "The shorter variant of the A330, used for medium-haul routes."
+  },
+  {
+    "name": "Extended Range",
+    "parent_name": "777-300ER",
+    "description": "A long-haul, wide-body jet, one of the most successful wide-bodies globally."
+  },
+  {
+    "name": "Long Range",
+    "parent_name": "A321LR",
+    "description": "A specialized variant offering extended range capability for medium-haul routes."
+  },
+  {
+    "name": "Extra Long Range",
+    "parent_name": "A321XLR",
+    "description": "The ultimate variant for ultra-long-haul, non-stop routes."
+  },
+  {
+    "name": "Classic",
+    "parent_name": "A300B4",
+    "description": "An older, but still occasionally operated, wide-body jet."
+  },
+  {
+    "name": "Classic",
+    "parent_name": "737-600ER",
+    "description": "A highly reliable, older narrow-body jet still in service globally."
+  },
+  {
+    "name": "E-Jet Family",
+    "parent_name": "E195",
+    "description": "A slightly different designation for the E190, maintaining its regional jet role."
+  },
+  {
+    "name": "A320-200",
+    "parent_name": "A320neo",
+    "description": "Next-generation narrow-body aircraft, widely used for short-to-medium haul routes."
+  },
+  {
+    "name": "A330-800neo",
+    "parent_name": "A330neo",
+    "description": "Modernized wide-body aircraft for medium-to-long haul routes."
+  },
+  {
+    "name": "A350-900",
+    "parent_name": "A350",
+    "description": "Highly efficient, modern wide-body aircraft designed for long-haul international travel."
+  },
+  {
+    "name": "A321-200",
+    "parent_name": "A321neo",
+    "description": "Extended-range version of the A320neo family, optimized for capacity and range."
+  },
+  {
+    "name": "737 MAX 8",
+    "parent_name": "737 MAX",
+    "description": "Modernized narrow-body aircraft, successor to the 737-800, used for high-frequency routes."
+  },
+  {
+    "name": "787-8",
+    "parent_name": "787 Dreamliner",
+    "description": "Composite wide-body aircraft known for its fuel efficiency and passenger comfort on long routes."
+  },
+  {
+    "name": "737-900ER",
+    "parent_name": "737",
+    "description": "High-capacity variant of the 737 family, suitable for high-density routes."
+  },
+  {
+    "name": "E195-E2",
+    "parent_name": "E-Jet",
+    "description": "Highly efficient regional jet, optimized for routes connecting smaller cities."
+  },
+  {
+    "name": "E175-E2",
+    "parent_name": "E-Jet",
+    "description": "Highly efficient regional jet, optimized for routes connecting smaller cities (smaller capacity variant)."
+  },
+  {
+    "name": "900/900ER",
+    "parent_name": "ATR 72",
+    "description": "Turboprop regional airliner, ideal for short hops and smaller airports."
+  },
+  {
+    "name": "CRJ-1000",
+    "parent_name": "CRJ",
+    "description": "Regional jet known for its reliability and use on feeder routes."
+  },
+  {
+    "name": "A220-300",
+    "parent_name": "A220",
+    "description": "Regional jet designed to compete with smaller regional jets, offering higher efficiency."
+  },
+  {
+    "name": "767-300ER",
+    "parent_name": "767",
+    "description": "Long-range wide-body aircraft, still actively operated on certain routes."
+  },
+  {
+    "name": "A319-100",
+    "parent_name": "A319",
+    "description": "Smaller narrow-body variant, often used for shorter, lower-density routes."
+  },
+  {
+    "name": "737-700",
+    "parent_name": "737",
+    "description": "Classic narrow-body aircraft, still in service and utilized by various carriers."
+  },
+  {
+    "name": "A320-200",
+    "parent_name": "A320",
+    "description": "Baseline narrow-body aircraft, foundational model for many modern variants."
+  },
+  {
+    "name": "787-10",
+    "parent_name": "787 Dreamliner",
+    "description": "Extended-range variant of the 787, offering greater capacity and range."
+  },
+  {
+    "name": "A350-1000",
+    "parent_name": "A350",
+    "description": "Longest and highest capacity variant of the A350, optimized for mega-routes."
+  },
+  {
+    "name": "E190-E2",
+    "parent_name": "E-Jet",
+    "description": "Regional jet variant, slightly smaller than the E195-E2, used for specific regional markets."
+  },
+  {
+    "name": "500",
+    "parent_name": "ATR 72",
+    "description": "Smaller capacity turboprop variant of the ATR 72, suitable for very short routes."
+  },
+  {
+    "name": "A321-212",
+    "parent_name": "A321",
+    "description": "A specialized, smaller variant of the A321, sometimes used for specific market needs."
+  },
+  {
+    "name": "737-600ER",
+    "parent_name": "737",
+    "description": "Older, but still operational narrow-body aircraft, used by certain legacy carriers."
+  },
+  {
+    "name": "A330-300",
+    "parent_name": "A330",
+    "description": "Original wide-body model, still in service and utilized by older fleets."
+  },
+  {
+    "name": "A320-300",
+    "parent_name": "A320",
+    "description": "Longer variant of the A320, offering increased capacity for medium-haul routes."
+  },
+  {
+    "name": "E170-E2",
+    "parent_name": "E-Jet",
+    "description": "Regional jet variant, smallest capacity of the E-Jet family, for very short regional hops."
+  },
+  {
+    "name": "A321-300",
+    "parent_name": "A321",
+    "description": "Longest and highest capacity variant of the A321, maximizing passenger count."
   }
 ]

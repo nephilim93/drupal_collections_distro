@@ -11,8 +11,15 @@ except ImportError:
     print("Note: If you are running inside DDEV, please run this script on your host machine instead.")
     sys.exit(1)
 
+import argparse
+
 def main():
     print("=== COMMERCIAL BOAT TAXONOMY GENERATOR VIA LOCAL OLLAMA ===")
+    
+    # Parse CLI Arguments
+    parser = argparse.ArgumentParser(description="Commercial Boat Taxonomy Generator via local Ollama")
+    parser.add_argument("--model", type=str, default="gemma4:latest", help="Ollama model name to use")
+    args = parser.parse_args()
     
     # 1. Paths Setup
     script_dir = os.path.dirname(os.path.abspath(__file__))
@@ -27,7 +34,7 @@ def main():
 
     # 2. Ollama Configuration
     ollama_url = "http://localhost:11434/api/generate"
-    model_name = "qwen2.5-coder:7b" # Primary model
+    model_name = args.model
     
     # Verify Ollama is running and check if the model exists
     try:
@@ -35,15 +42,22 @@ def main():
         if tags_response.status_code == 200:
             models_list = [m['name'] for m in tags_response.json().get('models', [])]
             if model_name not in models_list:
-                print(f"Warning: {model_name} not found in local Ollama models.")
-                # Fallback to gemma4:latest
-                if "gemma4:latest" in models_list:
+                print(f"Warning: Model '{model_name}' not found in local Ollama models.")
+                # Check for partial match
+                matched = [m for m in models_list if model_name in m]
+                if matched:
+                    model_name = matched[0]
+                    print(f"Using closest match: {model_name}")
+                elif "gemma4:latest" in models_list:
                     model_name = "gemma4:latest"
+                    print("Falling back to gemma4:latest")
                 elif models_list:
                     model_name = models_list[0]
+                    print(f"Falling back to first available model: {model_name}")
                 else:
                     raise Exception("No local models found in Ollama.")
-            print(f"Using Ollama model: {model_name}")
+            else:
+                print(f"Using Ollama model: {model_name}")
         else:
             raise Exception("Ollama service returned non-200 code.")
     except Exception as e:
@@ -136,9 +150,10 @@ def main():
     for start_yr, end_yr, title in eras:
         print(f"\n--- Querying Ollama for era {start_yr}-{end_yr} ({title}) ---")
         
-        prompt = f"""Act as a professional commercial maritime database generator.
-Generate a comprehensive list of at least 25 popular commercial ships or boat classes (such as container ships, cruise ships, ocean liners, bulk carriers, roll-on/roll-off passenger ferries, large tugs, and research vessels) introduced or entering service between {start_yr} and {end_yr}.
-Exclude military combat vessels, and focus on merchant, commercial passenger, and civil vessels.
+        prompt = f"""Act as a professional commercial maritime and yachting database generator.
+Generate a comprehensive, highly authentic list of at least 30 real-world commercial boats, yachts, and motor vessels that people can buy, sell, or trade, produced between {start_yr} and {end_yr} (e.g., Sea Ray Sundancer 320, Boston Whaler Outrage 330, Beneteau Oceanis 41).
+Ensure the names match genuine, real-world models and their actual variations/trims.
+Do NOT generate synthetic, hypothetical, or duplicated entries, and do NOT use sequential fake numbers (like Cruiser I, Cruiser II, etc.) to fake versions.
 """
         
         payload = {

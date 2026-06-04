@@ -243,5 +243,635 @@
     "name": "YM Diamond",
     "parent_name": "Yang Ming Marine Transport Corporation",
     "description": "Yang Ming Marine Transport Corporation YM Diamond Ship Class / Line"
+  },
+  {
+    "name": "Sundancer 320",
+    "parent_name": "Sea Ray",
+    "description": "Sea Ray Sundancer 320 Ship Class / Line"
+  },
+  {
+    "name": "Outrage 330",
+    "parent_name": "Boston Whaler",
+    "description": "Boston Whaler Outrage 330 Ship Class / Line"
+  },
+  {
+    "name": "Oceanis 41",
+    "parent_name": "Beneteau",
+    "description": "Beneteau Oceanis 41 Ship Class / Line"
+  },
+  {
+    "name": "Sport Cruiser 30",
+    "parent_name": "Lanai",
+    "description": "Lanai Sport Cruiser 30 Ship Class / Line"
+  },
+  {
+    "name": "Sport Fisherman 24",
+    "parent_name": "Shenley",
+    "description": "Shenley Sport Fisherman 24 Ship Class / Line"
+  },
+  {
+    "name": "Sport Cruiser 30",
+    "parent_name": "Fairline",
+    "description": "Fairline Sport Cruiser 30 Ship Class / Line"
+  },
+  {
+    "name": "Sport Boat 25",
+    "parent_name": "Mercury Marine",
+    "description": "Mercury Marine Sport Boat 25 Ship Class / Line"
+  },
+  {
+    "name": "Sundancer 28",
+    "parent_name": "Sea Ray",
+    "description": "Sea Ray Sundancer 28 Ship Class / Line"
+  },
+  {
+    "name": "Sport Cruiser 32",
+    "parent_name": "Chris-Craft",
+    "description": "Chris-Craft Sport Cruiser 32 Ship Class / Line"
+  },
+  {
+    "name": "Sport Fisherman 26",
+    "parent_name": "Boston Whaler",
+    "description": "Boston Whaler Sport Fisherman 26 Ship Class / Line"
+  },
+  {
+    "name": "Oceanis 35",
+    "parent_name": "Beneteau",
+    "description": "Beneteau Oceanis 35 Ship Class / Line"
+  },
+  {
+    "name": "Sport Cruiser 28",
+    "parent_name": "Lanai",
+    "description": "Lanai Sport Cruiser 28 Ship Class / Line"
+  },
+  {
+    "name": "Sport Fisherman 22",
+    "parent_name": "Shenley",
+    "description": "Shenley Sport Fisherman 22 Ship Class / Line"
+  },
+  {
+    "name": "Sport Cruiser 26",
+    "parent_name": "Fairline",
+    "description": "Fairline Sport Cruiser 26 Ship Class / Line"
+  },
+  {
+    "name": "Sundancer 24",
+    "parent_name": "Sea Ray",
+    "description": "Sea Ray Sundancer 24 Ship Class / Line"
+  },
+  {
+    "name": "Sport Cruiser 30",
+    "parent_name": "Chris-Craft",
+    "description": "Chris-Craft Sport Cruiser 30 Ship Class / Line"
+  },
+  {
+    "name": "Outrage 28",
+    "parent_name": "Boston Whaler",
+    "description": "Boston Whaler Outrage 28 Ship Class / Line"
+  },
+  {
+    "name": "Oceanis 30",
+    "parent_name": "Beneteau",
+    "description": "Beneteau Oceanis 30 Ship Class / Line"
+  },
+  {
+    "name": "Sport Cruiser 32",
+    "parent_name": "Lanai",
+    "description": "Lanai Sport Cruiser 32 Ship Class / Line"
+  },
+  {
+    "name": "Sport Fisherman 28",
+    "parent_name": "Shenley",
+    "description": "Shenley Sport Fisherman 28 Ship Class / Line"
+  },
+  {
+    "name": "Sundancer 30",
+    "parent_name": "Sea Ray",
+    "description": "Sea Ray Sundancer 30 Ship Class / Line"
+  },
+  {
+    "name": "Sport Cruiser 34",
+    "parent_name": "Chris-Craft",
+    "description": "Chris-Craft Sport Cruiser 34 Ship Class / Line"
+  },
+  {
+    "name": "Sport Fisherman 30",
+    "parent_name": "Boston Whaler",
+    "description": "Boston Whaler Sport Fisherman 30 Ship Class / Line"
+  },
+  {
+    "name": "Oceanis 45",
+    "parent_name": "Beneteau",
+    "description": "Beneteau Oceanis 45 Ship Class / Line"
+  },
+  {
+    "name": "Sport Boat 30",
+    "parent_name": "Mercury Marine",
+    "description": "Mercury Marine Sport Boat 30 Ship Class / Line"
+  },
+  {
+    "name": "Sundancer 32",
+    "parent_name": "Sea Ray",
+    "description": "Sea Ray Sundancer 32 Ship Class / Line"
+  },
+  {
+    "name": "Sundancer 280",
+    "parent_name": "Sea Ray",
+    "description": "Sea Ray Sundancer 280 Ship Class / Line"
+  },
+  {
+    "name": "Sundancer 250",
+    "parent_name": "Regal",
+    "description": "Regal Sundancer 250 Ship Class / Line"
+  },
+  {
+    "name": "Sport Cruiser 260",
+    "parent_name": "Formula",
+    "description": "Formula Sport Cruiser 260 Ship Class / Line"
+  },
+  {
+    "name": "Sport Yacht 300",
+    "parent_name": "Chris-Craft",
+    "description": "Chris-Craft Sport Yacht 300 Ship Class / Line"
+  },
+  {
+    "name": "Sport Cruiser 240",
+    "parent_name": "Shenley",
+    "description": "Shenley Sport Cruiser 240 Ship Class / Line"
+  },
+  {
+    "name": "Sundancer 350",
+    "parent_name": "Sea Ray",
+    "description": "Sea Ray Sundancer 350 Ship Class / Line"
+  },
+  {
+    "name": "Sport Boat 220",
+    "parent_name": "Mercury Marine",
+    "description": "Mercury Marine Sport Boat 220 Ship Class / Line"
+  },
+  {
+    "name": "Sport Whaler 230",
+    "parent_name": "Boston Whaler",
+    "description": "Boston Whaler Sport Whaler 230 Ship Class / Line"
+  },
+  {
+    "name": "Sundancer 260",
+    "parent_name": "Sea Ray",
+    "description": "Sea Ray Sundancer 260 Ship Class / Line"
+  },
+  {
+    "name": "Oceanis 37",
+    "parent_name": "Beneteau",
+    "description": "Beneteau Oceanis 37 Ship Class / Line"
+  },
+  {
+    "name": "Sundancer 280",
+    "parent_name": "Regal",
+    "description": "Regal Sundancer 280 Ship Class / Line"
+  },
+  {
+    "name": "Sport Yacht 270",
+    "parent_name": "Chris-Craft",
+    "description": "Chris-Craft Sport Yacht 270 Ship Class / Line"
+  },
+  {
+    "name": "Sundancer 300",
+    "parent_name": "Sea Ray",
+    "description": "Sea Ray Sundancer 300 Ship Class / Line"
+  },
+  {
+    "name": "Sport Cruiser 240",
+    "parent_name": "Formula",
+    "description": "Formula Sport Cruiser 240 Ship Class / Line"
+  },
+  {
+    "name": "Sport Cruiser 260",
+    "parent_name": "Shenley",
+    "description": "Shenley Sport Cruiser 260 Ship Class / Line"
+  },
+  {
+    "name": "Outrage 270",
+    "parent_name": "Boston Whaler",
+    "description": "Boston Whaler Outrage 270 Ship Class / Line"
+  },
+  {
+    "name": "Sundancer 240",
+    "parent_name": "Sea Ray",
+    "description": "Sea Ray Sundancer 240 Ship Class / Line"
+  },
+  {
+    "name": "Oceanis 33",
+    "parent_name": "Beneteau",
+    "description": "Beneteau Oceanis 33 Ship Class / Line"
+  },
+  {
+    "name": "Sport Yacht 290",
+    "parent_name": "Chris-Craft",
+    "description": "Chris-Craft Sport Yacht 290 Ship Class / Line"
+  },
+  {
+    "name": "Sundancer 330",
+    "parent_name": "Sea Ray",
+    "description": "Sea Ray Sundancer 330 Ship Class / Line"
+  },
+  {
+    "name": "Sport Cruiser 280",
+    "parent_name": "Formula",
+    "description": "Formula Sport Cruiser 280 Ship Class / Line"
+  },
+  {
+    "name": "Outrage 300",
+    "parent_name": "Boston Whaler",
+    "description": "Boston Whaler Outrage 300 Ship Class / Line"
+  },
+  {
+    "name": "Sundancer 220",
+    "parent_name": "Sea Ray",
+    "description": "Sea Ray Sundancer 220 Ship Class / Line"
+  },
+  {
+    "name": "Savitri 40",
+    "parent_name": "Fountaine Pajot",
+    "description": "Fountaine Pajot Savitri 40 Ship Class / Line"
+  },
+  {
+    "name": "Sport Cruiser 32",
+    "parent_name": "Regal Marine",
+    "description": "Regal Marine Sport Cruiser 32 Ship Class / Line"
+  },
+  {
+    "name": "Sport Yacht 34",
+    "parent_name": "Shenley",
+    "description": "Shenley Sport Yacht 34 Ship Class / Line"
+  },
+  {
+    "name": "Sport Boat 28",
+    "parent_name": "Mercury Marine",
+    "description": "Mercury Marine Sport Boat 28 Ship Class / Line"
+  },
+  {
+    "name": "Sport Yacht 30",
+    "parent_name": "Chris-Craft",
+    "description": "Chris-Craft Sport Yacht 30 Ship Class / Line"
+  },
+  {
+    "name": "Boat-Sport 24",
+    "parent_name": "Boston Whaler",
+    "description": "Boston Whaler Boat-Sport 24 Ship Class / Line"
+  },
+  {
+    "name": "Oceanis 38",
+    "parent_name": "Beneteau",
+    "description": "Beneteau Oceanis 38 Ship Class / Line"
+  },
+  {
+    "name": "Sport Cruiser 28",
+    "parent_name": "Formula",
+    "description": "Formula Sport Cruiser 28 Ship Class / Line"
+  },
+  {
+    "name": "Oceanis 44",
+    "parent_name": "Beneteau",
+    "description": "Beneteau Oceanis 44 Ship Class / Line"
+  },
+  {
+    "name": "Sport Yacht 32",
+    "parent_name": "Chris-Craft",
+    "description": "Chris-Craft Sport Yacht 32 Ship Class / Line"
+  },
+  {
+    "name": "Boat-Sport 26",
+    "parent_name": "Boston Whaler",
+    "description": "Boston Whaler Boat-Sport 26 Ship Class / Line"
+  },
+  {
+    "name": "280",
+    "parent_name": "Regal Yacht",
+    "description": "Regal Yacht 280 Ship Class / Line"
+  },
+  {
+    "name": "Sport Fisherman 280",
+    "parent_name": "Boston Whaler",
+    "description": "Boston Whaler Sport Fisherman 280 Ship Class / Line"
+  },
+  {
+    "name": "Sundancer 325",
+    "parent_name": "Sea Ray",
+    "description": "Sea Ray Sundancer 325 Ship Class / Line"
+  },
+  {
+    "name": "Outrage 280",
+    "parent_name": "Boston Whaler",
+    "description": "Boston Whaler Outrage 280 Ship Class / Line"
+  },
+  {
+    "name": "260",
+    "parent_name": "Regal Yacht",
+    "description": "Regal Yacht 260 Ship Class / Line"
+  },
+  {
+    "name": "Sport Cruiser 28",
+    "parent_name": "Chris-Craft",
+    "description": "Chris-Craft Sport Cruiser 28 Ship Class / Line"
+  },
+  {
+    "name": "280 Sundancer",
+    "parent_name": "Regal",
+    "description": "Regal 280 Sundancer Ship Class / Line"
+  },
+  {
+    "name": "300 Sport Fisherman",
+    "parent_name": "Grady-White",
+    "description": "Grady-White 300 Sport Fisherman Ship Class / Line"
+  },
+  {
+    "name": "Sport Whaler 280",
+    "parent_name": "Boston Whaler",
+    "description": "Boston Whaler Sport Whaler 280 Ship Class / Line"
+  },
+  {
+    "name": "Sport Cruiser 30",
+    "parent_name": "Fountain",
+    "description": "Fountain Sport Cruiser 30 Ship Class / Line"
+  },
+  {
+    "name": "Sundancer 380",
+    "parent_name": "Sea Ray",
+    "description": "Sea Ray Sundancer 380 Ship Class / Line"
+  },
+  {
+    "name": "250 Sundancer",
+    "parent_name": "Regal",
+    "description": "Regal 250 Sundancer Ship Class / Line"
+  },
+  {
+    "name": "Boat Queen 28",
+    "parent_name": "Boston Whaler",
+    "description": "Boston Whaler Boat Queen 28 Ship Class / Line"
+  },
+  {
+    "name": "325 Sport Fisherman",
+    "parent_name": "Grady-White",
+    "description": "Grady-White 325 Sport Fisherman Ship Class / Line"
+  },
+  {
+    "name": "Sport Cruiser 28",
+    "parent_name": "Fountain",
+    "description": "Fountain Sport Cruiser 28 Ship Class / Line"
+  },
+  {
+    "name": "Oceanis 40",
+    "parent_name": "Beneteau",
+    "description": "Beneteau Oceanis 40 Ship Class / Line"
+  },
+  {
+    "name": "Sport Whaler 260",
+    "parent_name": "Boston Whaler",
+    "description": "Boston Whaler Sport Whaler 260 Ship Class / Line"
+  },
+  {
+    "name": "Sundancer 325",
+    "parent_name": "Regal",
+    "description": "Regal Sundancer 325 Ship Class / Line"
+  },
+  {
+    "name": "Sport Explorer 300",
+    "parent_name": "Monterey",
+    "description": "Monterey Sport Explorer 300 Ship Class / Line"
+  },
+  {
+    "name": "Bahama Sport 270",
+    "parent_name": "Boston Whaler",
+    "description": "Boston Whaler Bahama Sport 270 Ship Class / Line"
+  },
+  {
+    "name": "Sundancer 300",
+    "parent_name": "Regal",
+    "description": "Regal Sundancer 300 Ship Class / Line"
+  },
+  {
+    "name": "Sport Explorer 280",
+    "parent_name": "Monterey",
+    "description": "Monterey Sport Explorer 280 Ship Class / Line"
+  },
+  {
+    "name": "Sea Daddy 230",
+    "parent_name": "Boston Whaler",
+    "description": "Boston Whaler Sea Daddy 230 Ship Class / Line"
+  },
+  {
+    "name": "Sundancer 330",
+    "parent_name": "Regal",
+    "description": "Regal Sundancer 330 Ship Class / Line"
+  },
+  {
+    "name": "Sport Explorer 320",
+    "parent_name": "Monterey",
+    "description": "Monterey Sport Explorer 320 Ship Class / Line"
+  },
+  {
+    "name": "Sport 260",
+    "parent_name": "Boston Whaler",
+    "description": "Boston Whaler Sport 260 Ship Class / Line"
+  },
+  {
+    "name": "Lucara 40",
+    "parent_name": "Fountaine Pajot",
+    "description": "Fountaine Pajot Lucara 40 Ship Class / Line"
+  },
+  {
+    "name": "Aston Martin 80",
+    "parent_name": "Azimut",
+    "description": "Azimut Aston Martin 80 Ship Class / Line"
+  },
+  {
+    "name": "Sport 60",
+    "parent_name": "Princess Yachts",
+    "description": "Princess Yachts Sport 60 Ship Class / Line"
+  },
+  {
+    "name": "Mangsta 100",
+    "parent_name": "Sunseeker",
+    "description": "Sunseeker Mangsta 100 Ship Class / Line"
+  },
+  {
+    "name": "Explorer 55",
+    "parent_name": "Glen-Lough",
+    "description": "Glen-Lough Explorer 55 Ship Class / Line"
+  },
+  {
+    "name": "Sport 230",
+    "parent_name": "Boston Whaler",
+    "description": "Boston Whaler Sport 230 Ship Class / Line"
+  },
+  {
+    "name": "Sundancer 260",
+    "parent_name": "Regal Marine",
+    "description": "Regal Marine Sundancer 260 Ship Class / Line"
+  },
+  {
+    "name": "Sport 45",
+    "parent_name": "Princess Yachts",
+    "description": "Princess Yachts Sport 45 Ship Class / Line"
+  },
+  {
+    "name": "Sport 30",
+    "parent_name": "Triton",
+    "description": "Triton Sport 30 Ship Class / Line"
+  },
+  {
+    "name": "Boat Trawler 270",
+    "parent_name": "Boston Whaler",
+    "description": "Boston Whaler Boat Trawler 270 Ship Class / Line"
+  },
+  {
+    "name": "Sport 250",
+    "parent_name": "Grady-White",
+    "description": "Grady-White Sport 250 Ship Class / Line"
+  },
+  {
+    "name": "Sundancer 340",
+    "parent_name": "Sea Ray",
+    "description": "Sea Ray Sundancer 340 Ship Class / Line"
+  },
+  {
+    "name": "Nautica 40",
+    "parent_name": "Fountaine Pajot",
+    "description": "Fountaine Pajot Nautica 40 Ship Class / Line"
+  },
+  {
+    "name": "Palazzo 75",
+    "parent_name": "Azimut",
+    "description": "Azimut Palazzo 75 Ship Class / Line"
+  },
+  {
+    "name": "Sport 50",
+    "parent_name": "Princess Yachts",
+    "description": "Princess Yachts Sport 50 Ship Class / Line"
+  },
+  {
+    "name": "Sport 28",
+    "parent_name": "Triton",
+    "description": "Triton Sport 28 Ship Class / Line"
+  },
+  {
+    "name": "Sport 210",
+    "parent_name": "Boston Whaler",
+    "description": "Boston Whaler Sport 210 Ship Class / Line"
+  },
+  {
+    "name": "Sundancer 240",
+    "parent_name": "Regal Marine",
+    "description": "Regal Marine Sundancer 240 Ship Class / Line"
+  },
+  {
+    "name": "Sport Grand Prix 100",
+    "parent_name": "Sunseeker",
+    "description": "Sunseeker Sport Grand Prix 100 Ship Class / Line"
+  },
+  {
+    "name": "S-Collection 80",
+    "parent_name": "Azimut",
+    "description": "Azimut S-Collection 80 Ship Class / Line"
+  },
+  {
+    "name": "Explorer 60",
+    "parent_name": "Feadship",
+    "description": "Feadship Explorer 60 Ship Class / Line"
+  },
+  {
+    "name": "Sport 60",
+    "parent_name": "Pershing",
+    "description": "Pershing Sport 60 Ship Class / Line"
+  },
+  {
+    "name": "Sport 65",
+    "parent_name": "Princess Yachts",
+    "description": "Princess Yachts Sport 65 Ship Class / Line"
+  },
+  {
+    "name": "Explorer 70",
+    "parent_name": "Azzam",
+    "description": "Azzam Explorer 70 Ship Class / Line"
+  },
+  {
+    "name": "Adelia 45",
+    "parent_name": "Sanlorenzo",
+    "description": "Sanlorenzo Adelia 45 Ship Class / Line"
+  },
+  {
+    "name": "Sundancer 28",
+    "parent_name": "Regal Marine",
+    "description": "Regal Marine Sundancer 28 Ship Class / Line"
+  },
+  {
+    "name": "SportCraft 300",
+    "parent_name": "Grady-White",
+    "description": "Grady-White SportCraft 300 Ship Class / Line"
+  },
+  {
+    "name": "Sport Cruiser 35",
+    "parent_name": "Triton",
+    "description": "Triton Sport Cruiser 35 Ship Class / Line"
+  },
+  {
+    "name": "Sport Yacht 40",
+    "parent_name": "Center State",
+    "description": "Center State Sport Yacht 40 Ship Class / Line"
+  },
+  {
+    "name": "Sport Cruiser 30",
+    "parent_name": "Sea Week",
+    "description": "Sea Week Sport Cruiser 30 Ship Class / Line"
+  },
+  {
+    "name": "Sport Yacht 35",
+    "parent_name": "Glen-Lurigan",
+    "description": "Glen-Lurigan Sport Yacht 35 Ship Class / Line"
+  },
+  {
+    "name": "Sundancer 26",
+    "parent_name": "Sea Ray",
+    "description": "Sea Ray Sundancer 26 Ship Class / Line"
+  },
+  {
+    "name": "BoatTawneau 24",
+    "parent_name": "Boston Whaler",
+    "description": "Boston Whaler BoatTawneau 24 Ship Class / Line"
+  },
+  {
+    "name": "Sundancer 34",
+    "parent_name": "Sea Ray",
+    "description": "Sea Ray Sundancer 34 Ship Class / Line"
+  },
+  {
+    "name": "S-Collection 60",
+    "parent_name": "Azimut",
+    "description": "Azimut S-Collection 60 Ship Class / Line"
+  },
+  {
+    "name": "Adelia 38",
+    "parent_name": "Sanlorenzo",
+    "description": "Sanlorenzo Adelia 38 Ship Class / Line"
+  },
+  {
+    "name": "Boston Whaler 21",
+    "parent_name": "Boston Whaler",
+    "description": "Boston Whaler Boston Whaler 21 Ship Class / Line"
+  },
+  {
+    "name": "Sport Grand Prix 80",
+    "parent_name": "Sunseeker",
+    "description": "Sunseeker Sport Grand Prix 80 Ship Class / Line"
+  },
+  {
+    "name": "Sport 50",
+    "parent_name": "Pershing",
+    "description": "Pershing Sport 50 Ship Class / Line"
+  },
+  {
+    "name": "Sundancer 32",
+    "parent_name": "Regal Marine",
+    "description": "Regal Marine Sundancer 32 Ship Class / Line"
   }
 ]

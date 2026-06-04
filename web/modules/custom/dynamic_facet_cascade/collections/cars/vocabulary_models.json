@@ -7027,7 +7027,7 @@
   {
     "name": "Jaguar F-Type",
     "parent_name": "Jaguar",
-    "description": "Convertible roadster and coup\u00e9"
+    "description": "Convertible roadster and coupé"
   },
   {
     "name": "Alfa Romeo Giulia",
@@ -7273,5 +7273,750 @@
     "name": "Duster",
     "parent_name": "Renault",
     "description": "Renault Duster Lineup"
+  },
+  {
+    "name": "Ford V8",
+    "parent_name": "Ford",
+    "description": "Ford Ford V8 Lineup"
+  },
+  {
+    "name": "Plymouth Superbird",
+    "parent_name": "Plymouth",
+    "description": "Plymouth Plymouth Superbird Lineup"
+  },
+  {
+    "name": "Chrysler New Yorker",
+    "parent_name": "Chrysler",
+    "description": "Chrysler Chrysler New Yorker Lineup"
+  },
+  {
+    "name": "GMC Pickup",
+    "parent_name": "GMC",
+    "description": "GMC GMC Pickup Lineup"
+  },
+  {
+    "name": "International Farmall",
+    "parent_name": "International Harvester",
+    "description": "International Harvester International Farmall Lineup"
+  },
+  {
+    "name": "Ford Panel Wagon",
+    "parent_name": "Ford",
+    "description": "Ford Ford Panel Wagon Lineup"
+  },
+  {
+    "name": "Chevrolet Truck",
+    "parent_name": "Chevrolet",
+    "description": "Chevrolet Chevrolet Truck Lineup"
+  },
+  {
+    "name": "Dodge Cruiser",
+    "parent_name": "Dodge",
+    "description": "Dodge Dodge Cruiser Lineup"
+  },
+  {
+    "name": "Plymouth Belvedere",
+    "parent_name": "Plymouth",
+    "description": "Plymouth Plymouth Belvedere Lineup"
+  },
+  {
+    "name": "Chrysler Imperial",
+    "parent_name": "Chrysler",
+    "description": "Chrysler Chrysler Imperial Lineup"
+  },
+  {
+    "name": "Mercury Eight",
+    "parent_name": "Mercury",
+    "description": "Mercury Mercury Eight Lineup"
+  },
+  {
+    "name": "Hudson Commodore",
+    "parent_name": "Hudson",
+    "description": "Hudson Hudson Commodore Lineup"
+  },
+  {
+    "name": "Buick Roadmaster",
+    "parent_name": "Buick",
+    "description": "Buick Buick Roadmaster Lineup"
+  },
+  {
+    "name": "Oldsmobile 88",
+    "parent_name": "Oldsmobile",
+    "description": "Oldsmobile Oldsmobile 88 Lineup"
+  },
+  {
+    "name": "Pontiac Star Chief",
+    "parent_name": "Pontiac",
+    "description": "Pontiac Pontiac Star Chief Lineup"
+  },
+  {
+    "name": "Jeep CJ",
+    "parent_name": "Jeep",
+    "description": "Jeep Jeep CJ Lineup"
+  },
+  {
+    "name": "Ford Pickup",
+    "parent_name": "Ford",
+    "description": "Ford Ford Pickup Lineup"
+  },
+  {
+    "name": "Chevrolet Panel Truck",
+    "parent_name": "Chevrolet",
+    "description": "Chevrolet Chevrolet Panel Truck Lineup"
+  },
+  {
+    "name": "Dodge Truck",
+    "parent_name": "Dodge",
+    "description": "Dodge Dodge Truck Lineup"
+  },
+  {
+    "name": "Plymouth Wagon",
+    "parent_name": "Plymouth",
+    "description": "Plymouth Plymouth Wagon Lineup"
+  },
+  {
+    "name": "Chrysler Sedan",
+    "parent_name": "Chrysler",
+    "description": "Chrysler Chrysler Sedan Lineup"
+  },
+  {
+    "name": "Ford Sedan",
+    "parent_name": "Ford",
+    "description": "Ford Ford Sedan Lineup"
+  },
+  {
+    "name": "Chevrolet Pickup",
+    "parent_name": "Chevrolet",
+    "description": "Chevrolet Chevrolet Pickup Lineup"
+  },
+  {
+    "name": "Dodge Sedan",
+    "parent_name": "Dodge",
+    "description": "Dodge Dodge Sedan Lineup"
+  },
+  {
+    "name": "Mercury Sedan",
+    "parent_name": "Mercury",
+    "description": "Mercury Mercury Sedan Lineup"
+  },
+  {
+    "name": "Buick Sedan",
+    "parent_name": "Buick",
+    "description": "Buick Buick Sedan Lineup"
+  },
+  {
+    "name": "Oldsmobile Sedan",
+    "parent_name": "Oldsmobile",
+    "description": "Oldsmobile Oldsmobile Sedan Lineup"
+  },
+  {
+    "name": "Custom Cruiser",
+    "parent_name": "Dodge",
+    "description": "Dodge Custom Cruiser Lineup"
+  },
+  {
+    "name": "Horizon",
+    "parent_name": "Plymouth",
+    "description": "Plymouth Horizon Lineup"
+  },
+  {
+    "name": "Pickup",
+    "parent_name": "GMC",
+    "description": "GMC Pickup Lineup"
+  },
+  {
+    "name": "Truck",
+    "parent_name": "Chevrolet",
+    "description": "Chevrolet Truck Lineup"
+  },
+  {
+    "name": "T-Series",
+    "parent_name": "International Harvester",
+    "description": "International Harvester T-Series Lineup"
+  },
+  {
+    "name": "Wagon",
+    "parent_name": "GMC",
+    "description": "GMC Wagon Lineup"
+  },
+  {
+    "name": "Panel Van",
+    "parent_name": "Ford",
+    "description": "Ford Panel Van Lineup"
+  },
+  {
+    "name": "Pickup",
+    "parent_name": "Chevrolet",
+    "description": "Chevrolet Pickup Lineup"
+  },
+  {
+    "name": "L-Series",
+    "parent_name": "International Harvester",
+    "description": "International Harvester L-Series Lineup"
+  },
+  {
+    "name": "Truck",
+    "parent_name": "GMC",
+    "description": "GMC Truck Lineup"
+  },
+  {
+    "name": "Ford F-100",
+    "parent_name": "Ford",
+    "description": "Ford Ford F-100 Lineup"
+  },
+  {
+    "name": "Chevrolet Task Force",
+    "parent_name": "Chevrolet",
+    "description": "Chevrolet Chevrolet Task Force Lineup"
+  },
+  {
+    "name": "Plymouth Truck",
+    "parent_name": "Plymouth",
+    "description": "Plymouth Plymouth Truck Lineup"
+  },
+  {
+    "name": "IH 670",
+    "parent_name": "International Harvester",
+    "description": "International Harvester IH 670 Lineup"
+  },
+  {
+    "name": "Ford Econoline",
+    "parent_name": "Ford",
+    "description": "Ford Ford Econoline Lineup"
+  },
+  {
+    "name": "Chevrolet Express",
+    "parent_name": "Chevrolet",
+    "description": "Chevrolet Chevrolet Express Lineup"
+  },
+  {
+    "name": "GMC Hauler",
+    "parent_name": "GMC",
+    "description": "GMC GMC Hauler Lineup"
+  },
+  {
+    "name": "Jeep CJ-3",
+    "parent_name": "Jeep",
+    "description": "Jeep Jeep CJ-3 Lineup"
+  },
+  {
+    "name": "Toyota Truck",
+    "parent_name": "Toyota",
+    "description": "Toyota Toyota Truck Lineup"
+  },
+  {
+    "name": "Nissan Pickup",
+    "parent_name": "Nissan",
+    "description": "Nissan Nissan Pickup Lineup"
+  },
+  {
+    "name": "Chevrolet Utility Truck",
+    "parent_name": "Chevrolet",
+    "description": "Chevrolet Chevrolet Utility Truck Lineup"
+  },
+  {
+    "name": "Dodge Power Wagon",
+    "parent_name": "Dodge",
+    "description": "Dodge Dodge Power Wagon Lineup"
+  },
+  {
+    "name": "IH Farmall",
+    "parent_name": "International Harvester",
+    "description": "International Harvester IH Farmall Lineup"
+  },
+  {
+    "name": "Ford L-Series",
+    "parent_name": "Ford",
+    "description": "Ford Ford L-Series Lineup"
+  },
+  {
+    "name": "Chevrolet Kodiak",
+    "parent_name": "Chevrolet",
+    "description": "Chevrolet Chevrolet Kodiak Lineup"
+  },
+  {
+    "name": "GMC Medium Truck",
+    "parent_name": "GMC",
+    "description": "GMC GMC Medium Truck Lineup"
+  },
+  {
+    "name": "Dodge Ram",
+    "parent_name": "Dodge",
+    "description": "Dodge Dodge Ram Lineup"
+  },
+  {
+    "name": "Plymouth Jeep Wagon",
+    "parent_name": "Plymouth",
+    "description": "Plymouth Plymouth Jeep Wagon Lineup"
+  },
+  {
+    "name": "IH Truck",
+    "parent_name": "International Harvester",
+    "description": "International Harvester IH Truck Lineup"
+  },
+  {
+    "name": "Ford Club Wagon",
+    "parent_name": "Ford",
+    "description": "Ford Ford Club Wagon Lineup"
+  },
+  {
+    "name": "Chevrolet Suburban",
+    "parent_name": "Chevrolet",
+    "description": "Chevrolet Chevrolet Suburban Lineup"
+  },
+  {
+    "name": "GMC Suburban",
+    "parent_name": "GMC",
+    "description": "GMC GMC Suburban Lineup"
+  },
+  {
+    "name": "Toyota Hiace",
+    "parent_name": "Toyota",
+    "description": "Toyota Toyota Hiace Lineup"
+  },
+  {
+    "name": "Nissan Cabstar",
+    "parent_name": "Nissan",
+    "description": "Nissan Nissan Cabstar Lineup"
+  },
+  {
+    "name": "Ford Transit",
+    "parent_name": "Ford",
+    "description": "Ford Ford Transit Lineup"
+  },
+  {
+    "name": "Galaxie",
+    "parent_name": "Ford",
+    "description": "Ford Galaxie Lineup"
+  },
+  {
+    "name": "Satellite",
+    "parent_name": "Plymouth",
+    "description": "Plymouth Satellite Lineup"
+  },
+  {
+    "name": "Bus",
+    "parent_name": "Volkswagen",
+    "description": "Volkswagen Bus Lineup"
+  },
+  {
+    "name": "Belvedere",
+    "parent_name": "Plymouth",
+    "description": "Plymouth Belvedere Lineup"
+  },
+  {
+    "name": "Omni",
+    "parent_name": "Dodge",
+    "description": "Dodge Omni Lineup"
+  },
+  {
+    "name": "Truck",
+    "parent_name": "Toyota",
+    "description": "Toyota Truck Lineup"
+  },
+  {
+    "name": "CJ",
+    "parent_name": "Jeep",
+    "description": "Jeep CJ Lineup"
+  },
+  {
+    "name": "Econoline",
+    "parent_name": "Ford",
+    "description": "Ford Econoline Lineup"
+  },
+  {
+    "name": "Thunderbird",
+    "parent_name": "Plymouth",
+    "description": "Plymouth Thunderbird Lineup"
+  },
+  {
+    "name": "Road Runner",
+    "parent_name": "Dodge",
+    "description": "Dodge Road Runner Lineup"
+  },
+  {
+    "name": "Gran Torino",
+    "parent_name": "Ford",
+    "description": "Ford Gran Torino Lineup"
+  },
+  {
+    "name": "Cyclone",
+    "parent_name": "Mercury",
+    "description": "Mercury Cyclone Lineup"
+  },
+  {
+    "name": "Cheyenne",
+    "parent_name": "Chevrolet",
+    "description": "Chevrolet Cheyenne Lineup"
+  },
+  {
+    "name": "Chevrolet Van",
+    "parent_name": "Chevrolet",
+    "description": "Chevrolet Chevrolet Van Lineup"
+  },
+  {
+    "name": "Dodge Tradesman",
+    "parent_name": "Dodge",
+    "description": "Dodge Dodge Tradesman Lineup"
+  },
+  {
+    "name": "GMC Vandura",
+    "parent_name": "GMC",
+    "description": "GMC GMC Vandura Lineup"
+  },
+  {
+    "name": "Plymouth Van",
+    "parent_name": "Plymouth",
+    "description": "Plymouth Plymouth Van Lineup"
+  },
+  {
+    "name": "Ford F-Series",
+    "parent_name": "Ford",
+    "description": "Ford Ford F-Series Lineup"
+  },
+  {
+    "name": "Mitsubishi Colt",
+    "parent_name": "Mitsubishi",
+    "description": "Mitsubishi Mitsubishi Colt Lineup"
+  },
+  {
+    "name": "Toyota Van",
+    "parent_name": "Toyota",
+    "description": "Toyota Toyota Van Lineup"
+  },
+  {
+    "name": "Nissan Van",
+    "parent_name": "Nissan",
+    "description": "Nissan Nissan Van Lineup"
+  },
+  {
+    "name": "Ford Courier",
+    "parent_name": "Ford",
+    "description": "Ford Ford Courier Lineup"
+  },
+  {
+    "name": "Chevrolet Utility",
+    "parent_name": "Chevrolet",
+    "description": "Chevrolet Chevrolet Utility Lineup"
+  },
+  {
+    "name": "Dodge Aspen",
+    "parent_name": "Dodge",
+    "description": "Dodge Dodge Aspen Lineup"
+  },
+  {
+    "name": "Ford LTD",
+    "parent_name": "Ford",
+    "description": "Ford Ford LTD Lineup"
+  },
+  {
+    "name": "Toyota Corolla",
+    "parent_name": "Toyota",
+    "description": "Toyota Toyota Corolla Lineup"
+  },
+  {
+    "name": "Mitsubishi L300",
+    "parent_name": "Mitsubishi",
+    "description": "Mitsubishi Mitsubishi L300 Lineup"
+  },
+  {
+    "name": "Ford Bronco",
+    "parent_name": "Ford",
+    "description": "Ford Ford Bronco Lineup"
+  },
+  {
+    "name": "GMC Caballero",
+    "parent_name": "GMC",
+    "description": "GMC GMC Caballero Lineup"
+  },
+  {
+    "name": "Ford LTD II",
+    "parent_name": "Ford",
+    "description": "Ford Ford LTD II Lineup"
+  },
+  {
+    "name": "Chevrolet Caprice",
+    "parent_name": "Chevrolet",
+    "description": "Chevrolet Chevrolet Caprice Lineup"
+  },
+  {
+    "name": "Nissan Courier",
+    "parent_name": "Nissan",
+    "description": "Nissan Nissan Courier Lineup"
+  },
+  {
+    "name": "C/K Series",
+    "parent_name": "Chevrolet",
+    "description": "Chevrolet C/K Series Lineup"
+  },
+  {
+    "name": "D-Series",
+    "parent_name": "Dodge",
+    "description": "Dodge D-Series Lineup"
+  },
+  {
+    "name": "C/K Series",
+    "parent_name": "GMC",
+    "description": "GMC C/K Series Lineup"
+  },
+  {
+    "name": "Express",
+    "parent_name": "Chevrolet",
+    "description": "Chevrolet Express Lineup"
+  },
+  {
+    "name": "Pickup",
+    "parent_name": "Toyota",
+    "description": "Toyota Pickup Lineup"
+  },
+  {
+    "name": "L300",
+    "parent_name": "Mitsubishi",
+    "description": "Mitsubishi L300 Lineup"
+  },
+  {
+    "name": "Pickup",
+    "parent_name": "Nissan",
+    "description": "Nissan Pickup Lineup"
+  },
+  {
+    "name": "Transit",
+    "parent_name": "Ford",
+    "description": "Ford Transit Lineup"
+  },
+  {
+    "name": "Van",
+    "parent_name": "Chevrolet",
+    "description": "Chevrolet Van Lineup"
+  },
+  {
+    "name": "Courier",
+    "parent_name": "Ford",
+    "description": "Ford Courier Lineup"
+  },
+  {
+    "name": "Knox",
+    "parent_name": "International Harvester",
+    "description": "International Harvester Knox Lineup"
+  },
+  {
+    "name": "Delica",
+    "parent_name": "Mitsubishi",
+    "description": "Mitsubishi Delica Lineup"
+  },
+  {
+    "name": "F-Series",
+    "parent_name": "Ford",
+    "description": "Ford F-Series Lineup"
+  },
+  {
+    "name": "Hiace",
+    "parent_name": "Toyota",
+    "description": "Toyota Hiace Lineup"
+  },
+  {
+    "name": "LTD",
+    "parent_name": "Ford",
+    "description": "Ford LTD Lineup"
+  },
+  {
+    "name": "Chevrolet",
+    "parent_name": "General Motors",
+    "description": "General Motors Chevrolet Lineup"
+  },
+  {
+    "name": "Datsun",
+    "parent_name": "Nissan",
+    "description": "Nissan Datsun Lineup"
+  },
+  {
+    "name": "LTD",
+    "parent_name": "Mercury",
+    "description": "Mercury LTD Lineup"
+  },
+  {
+    "name": "Volare",
+    "parent_name": "Plymouth",
+    "description": "Plymouth Volare Lineup"
+  },
+  {
+    "name": "S-10",
+    "parent_name": "Chevrolet",
+    "description": "Chevrolet S-10 Lineup"
+  },
+  {
+    "name": "Plymouth",
+    "parent_name": "Dodge",
+    "description": "Dodge Plymouth Lineup"
+  },
+  {
+    "name": "Buick",
+    "parent_name": "General Motors",
+    "description": "General Motors Buick Lineup"
+  },
+  {
+    "name": "Steering Wheel",
+    "parent_name": "Honda",
+    "description": "Honda Steering Wheel Lineup"
+  },
+  {
+    "name": "Tacoma",
+    "parent_name": "Toyota",
+    "description": "Toyota Tacoma Lineup"
+  },
+  {
+    "name": "Chevrolet Caprice",
+    "parent_name": "General Motors",
+    "description": "General Motors Chevrolet Caprice Lineup"
+  },
+  {
+    "name": "Chevrolet Impala",
+    "parent_name": "General Motors",
+    "description": "General Motors Chevrolet Impala Lineup"
+  },
+  {
+    "name": "Stariota",
+    "parent_name": "Nissan",
+    "description": "Nissan Stariota Lineup"
+  },
+  {
+    "name": "Colony",
+    "parent_name": "Plymouth",
+    "description": "Plymouth Colony Lineup"
+  },
+  {
+    "name": "F-150",
+    "parent_name": "Ford",
+    "description": "Ford F-150 Lineup"
+  },
+  {
+    "name": "Diplomat",
+    "parent_name": "Dodge",
+    "description": "Dodge Diplomat Lineup"
+  },
+  {
+    "name": "Silverado",
+    "parent_name": "Chevrolet",
+    "description": "Chevrolet Silverado Lineup"
+  },
+  {
+    "name": "S-15",
+    "parent_name": "GMC",
+    "description": "GMC S-15 Lineup"
+  },
+  {
+    "name": "Frontier",
+    "parent_name": "Nissan",
+    "description": "Nissan Frontier Lineup"
+  },
+  {
+    "name": "Caravan",
+    "parent_name": "Dodge",
+    "description": "Dodge Caravan Lineup"
+  },
+  {
+    "name": "Sierra",
+    "parent_name": "GMC",
+    "description": "GMC Sierra Lineup"
+  },
+  {
+    "name": "Tundra",
+    "parent_name": "Toyota",
+    "description": "Toyota Tundra Lineup"
+  },
+  {
+    "name": "Transporter",
+    "parent_name": "Volkswagen",
+    "description": "Volkswagen Transporter Lineup"
+  },
+  {
+    "name": "Sprinter",
+    "parent_name": "Mercedes-Benz",
+    "description": "Mercedes-Benz Sprinter Lineup"
+  },
+  {
+    "name": "NPR",
+    "parent_name": "Isuzu",
+    "description": "Isuzu NPR Lineup"
+  },
+  {
+    "name": "W900",
+    "parent_name": "Kenworth",
+    "description": "Kenworth W900 Lineup"
+  },
+  {
+    "name": "379",
+    "parent_name": "Peterbilt",
+    "description": "Peterbilt 379 Lineup"
+  },
+  {
+    "name": "Cascadia",
+    "parent_name": "Freightliner",
+    "description": "Freightliner Cascadia Lineup"
+  },
+  {
+    "name": "NV3500",
+    "parent_name": "Nissan",
+    "description": "Nissan NV3500 Lineup"
+  },
+  {
+    "name": "Saville",
+    "parent_name": "GMC",
+    "description": "GMC Saville Lineup"
+  },
+  {
+    "name": "Mazda 6",
+    "parent_name": "Mazda",
+    "description": "Mazda Mazda 6 Lineup"
+  },
+  {
+    "name": "1500",
+    "parent_name": "Ram",
+    "description": "Ram 1500 Lineup"
+  },
+  {
+    "name": "Titan",
+    "parent_name": "Nissan",
+    "description": "Nissan Titan Lineup"
+  },
+  {
+    "name": "Durastar",
+    "parent_name": "International",
+    "description": "International Durastar Lineup"
+  },
+  {
+    "name": "M2",
+    "parent_name": "Freightliner",
+    "description": "Freightliner M2 Lineup"
+  },
+  {
+    "name": "T680",
+    "parent_name": "Kenworth",
+    "description": "Kenworth T680 Lineup"
+  },
+  {
+    "name": "Ram Van",
+    "parent_name": "Dodge",
+    "description": "Dodge Ram Van Lineup"
+  },
+  {
+    "name": "Super Duty",
+    "parent_name": "Ford",
+    "description": "Ford Super Duty Lineup"
+  },
+  {
+    "name": "E-Series",
+    "parent_name": "Ford",
+    "description": "Ford E-Series Lineup"
+  },
+  {
+    "name": "V-Class",
+    "parent_name": "Mercedes-Benz",
+    "description": "Mercedes-Benz V-Class Lineup"
+  },
+  {
+    "name": "Colorado",
+    "parent_name": "Chevrolet",
+    "description": "Chevrolet Colorado Lineup"
   }
 ]
