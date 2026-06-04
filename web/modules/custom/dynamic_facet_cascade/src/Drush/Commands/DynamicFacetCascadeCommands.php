@@ -314,6 +314,22 @@ class DynamicFacetCascadeCommands extends DrushCommands {
     $this->createImageField('field_images', 'node', 'car', 'Images', -1);
     $this->createAddressField('field_address', 'node', 'car', 'Location');
 
+    // Attach sales fields.
+    $this->createIntegerField('field_mileage', 'node', 'car', 'Mileage');
+    $this->createIntegerField('field_price', 'node', 'car', 'Price');
+    $this->createListStringField('field_transmission', 'node', 'car', 'Transmission', [
+      'automatic' => 'Automatic',
+      'manual' => 'Manual',
+      'cvt' => 'CVT',
+    ]);
+    $this->createListStringField('field_paperwork', 'node', 'car', 'Paperwork / Title Status', [
+      'clean' => 'Clean Title',
+      'salvage' => 'Salvage Title',
+      'rebuilt' => 'Rebuilt Title',
+      'missing' => 'Missing Title',
+    ]);
+    $this->createStringField('field_vin', 'node', 'car', 'VIN', 17);
+
     // Clean up existing car nodes to start fresh.
     $storage = $this->entityTypeManager->getStorage('node');
     $nids = $storage->getQuery()
@@ -328,88 +344,61 @@ class DynamicFacetCascadeCommands extends DrushCommands {
 
     $this->output()->writeln('Creating sample car content with cover images and address data...');
 
-    $cars = [
-      [
-        'title' => 'Toyota Corolla LE 2024',
-        'hierarchy_term' => 'LE',
-        'brand' => 'Toyota',
-        'model' => 'Corolla',
-        'version' => 'LE',
-        'year' => '2024',
-        'r' => 220, 'g' => 20, 'b' => 60, // crimson
-        'address' => [
-          'country_code' => 'US',
-          'administrative_area' => 'CA',
-          'locality' => 'Los Angeles',
-          'postal_code' => '90001',
-          'address_line1' => '100 Fig Street',
+    // Resolve JSON path for Ollama-generated sales cars.
+    $module_handler = \Drupal::service('module_handler');
+    $module_path = $module_handler->getModule('dynamic_facet_cascade')->getPath();
+    $json_path = \Drupal::root() . '/' . $module_path . '/collections/cars/sales_cars.json';
+
+    $cars = [];
+    if (file_exists($json_path)) {
+      $cars = json_decode(file_get_contents($json_path), TRUE);
+    }
+
+    if (empty($cars)) {
+      $this->output()->writeln('sales_cars.json not found or empty. Using default fallback cars.');
+      $cars = [
+        [
+          'title' => 'Toyota Corolla LE 2024',
+          'brand' => 'Toyota',
+          'model' => 'Corolla',
+          'version' => 'LE',
+          'year' => '2024',
+          'mileage' => 15000,
+          'price' => 22000,
+          'transmission' => 'cvt',
+          'paperwork' => 'clean',
+          'vin' => '1HGFC123456789012',
+          'color_r' => 220, 'color_g' => 20, 'color_b' => 60, // crimson
+          'address' => [
+            'country_code' => 'US',
+            'administrative_area' => 'CA',
+            'locality' => 'Los Angeles',
+            'postal_code' => '90001',
+            'address_line1' => '100 Fig Street',
+          ],
         ],
-      ],
-      [
-        'title' => 'Toyota Camry XLE 2025',
-        'hierarchy_term' => 'XLE',
-        'brand' => 'Toyota',
-        'model' => 'Camry',
-        'version' => 'XLE',
-        'year' => '2025',
-        'r' => 70, 'g' => 130, 'b' => 180, // steel blue
-        'address' => [
-          'country_code' => 'US',
-          'administrative_area' => 'NY',
-          'locality' => 'New York',
-          'postal_code' => '10001',
-          'address_line1' => '200 Broadway Ave',
+        [
+          'title' => 'Ford Mustang GT 2026',
+          'brand' => 'Ford',
+          'model' => 'Mustang',
+          'version' => 'GT',
+          'year' => '2026',
+          'mileage' => 500,
+          'price' => 45000,
+          'transmission' => 'manual',
+          'paperwork' => 'clean',
+          'vin' => '1FTE1234567890123',
+          'color_r' => 50, 'color_g' => 205, 'color_b' => 50, // lime green
+          'address' => [
+            'country_code' => 'US',
+            'administrative_area' => 'MI',
+            'locality' => 'Detroit',
+            'postal_code' => '48201',
+            'address_line1' => '300 Woodward Ave',
+          ],
         ],
-      ],
-      [
-        'title' => 'Ford Mustang GT 2026',
-        'hierarchy_term' => 'GT',
-        'brand' => 'Ford',
-        'model' => 'Mustang',
-        'version' => 'GT',
-        'year' => '2026',
-        'r' => 50, 'g' => 205, 'b' => 50, // lime green
-        'address' => [
-          'country_code' => 'US',
-          'administrative_area' => 'MI',
-          'locality' => 'Detroit',
-          'postal_code' => '48201',
-          'address_line1' => '300 Woodward Ave',
-        ],
-      ],
-      [
-        'title' => 'Ford F-150 Lariat 2023',
-        'hierarchy_term' => 'Lariat',
-        'brand' => 'Ford',
-        'model' => 'F-150',
-        'version' => 'Lariat',
-        'year' => '2023',
-        'r' => 255, 'g' => 140, 'b' => 0, // dark orange
-        'address' => [
-          'country_code' => 'US',
-          'administrative_area' => 'TX',
-          'locality' => 'Houston',
-          'postal_code' => '77001',
-          'address_line1' => '400 Texas Way',
-        ],
-      ],
-      [
-        'title' => 'Honda Civic Sport 2024',
-        'hierarchy_term' => 'Sport',
-        'brand' => 'Honda',
-        'model' => 'Civic',
-        'version' => 'Sport',
-        'year' => '2024',
-        'r' => 148, 'g' => 0, 'b' => 211, // dark violet
-        'address' => [
-          'country_code' => 'US',
-          'administrative_area' => 'CA',
-          'locality' => 'San Francisco',
-          'postal_code' => '94101',
-          'address_line1' => '500 Golden Gate Ave',
-        ],
-      ],
-    ];
+      ];
+    }
 
     foreach ($cars as $car) {
       $node_data = [
@@ -418,29 +407,47 @@ class DynamicFacetCascadeCommands extends DrushCommands {
         'status' => 1,
       ];
 
-      // Lookup taxonomy term IDs.
-      if ($hierarchy_tid = $this->getTermIdByName($car['hierarchy_term'], 'car_hierarchy')) {
-        $node_data['field_car_hierarchy'] = $hierarchy_tid;
-      }
-      if ($brand_tid = $this->getTermIdByName($car['brand'], 'car_brands')) {
-        $node_data['field_brand'] = $brand_tid;
-      }
-      if ($model_tid = $this->getTermIdByName($car['model'], 'car_models')) {
-        $node_data['field_model'] = $model_tid;
-      }
-      if ($version_tid = $this->getTermIdByName($car['version'], 'car_versions')) {
-        $node_data['field_version'] = $version_tid;
-      }
-      if ($year_tid = $this->getTermIdByName($car['year'], 'car_years')) {
-        $node_data['field_year'] = $year_tid;
-      }
+      // Get or create reference terms.
+      $brand_tid = $this->getOrCreateTerm($car['brand'], 'car_brands');
+      $node_data['field_brand'] = $brand_tid;
+
+      $model_tid = $this->getOrCreateTerm($car['model'], 'car_models', ['field_brand' => $brand_tid]);
+      $node_data['field_model'] = $model_tid;
+
+      $version_tid = $this->getOrCreateTerm($car['version'], 'car_versions', ['field_model' => $model_tid]);
+      $node_data['field_version'] = $version_tid;
+
+      $year_tid = $this->getOrCreateTerm($car['year'], 'car_years');
+      $node_data['field_year'] = $year_tid;
+
       $era_name = $this->getEraForYear((int) $car['year']);
-      if ($era_name && $era_tid = $this->getTermIdByName($era_name, 'car_eras')) {
+      if ($era_name) {
+        $era_tid = $this->getOrCreateTerm($era_name, 'car_eras');
         $node_data['field_era'] = $era_tid;
       }
 
+      // Fill sales fields.
+      if (isset($car['mileage'])) {
+        $node_data['field_mileage'] = $car['mileage'];
+      }
+      if (isset($car['price'])) {
+        $node_data['field_price'] = $car['price'];
+      }
+      if (isset($car['transmission'])) {
+        $node_data['field_transmission'] = $car['transmission'];
+      }
+      if (isset($car['paperwork'])) {
+        $node_data['field_paperwork'] = $car['paperwork'];
+      }
+      if (isset($car['vin'])) {
+        $node_data['field_vin'] = $car['vin'];
+      }
+
       // Generate dummy cover image (color matching the car) and detail image (gray).
-      $cover_file = $this->createDummyImage(sprintf('cover_%s.jpg', strtolower(str_replace(' ', '_', $car['title']))), $car['r'], $car['g'], $car['b']);
+      $color_r = $car['color_r'] ?? 128;
+      $color_g = $car['color_g'] ?? 128;
+      $color_b = $car['color_b'] ?? 128;
+      $cover_file = $this->createDummyImage(sprintf('cover_%s.jpg', strtolower(str_replace(' ', '_', $car['title']))), $color_r, $color_g, $color_b);
       $detail_file = $this->createDummyImage(sprintf('detail_%s.jpg', strtolower(str_replace(' ', '_', $car['title']))), 128, 128, 128);
 
       $node_data['field_images'] = [
@@ -456,11 +463,11 @@ class DynamicFacetCascadeCommands extends DrushCommands {
 
       // Map address field data.
       $node_data['field_address'] = [
-        'country_code' => $car['address']['country_code'],
-        'administrative_area' => $car['address']['administrative_area'],
-        'locality' => $car['address']['locality'],
-        'postal_code' => $car['address']['postal_code'],
-        'address_line1' => $car['address']['address_line1'],
+        'country_code' => $car['address']['country_code'] ?? 'US',
+        'administrative_area' => $car['address']['administrative_area'] ?? 'CA',
+        'locality' => $car['address']['locality'] ?? 'Los Angeles',
+        'postal_code' => $car['address']['postal_code'] ?? '90001',
+        'address_line1' => $car['address']['address_line1'] ?? '100 Main Street',
       ];
 
       $node = Node::create($node_data);
@@ -515,6 +522,89 @@ class DynamicFacetCascadeCommands extends DrushCommands {
         'entity_type' => $entity_type,
         'type' => 'address',
         'cardinality' => 1,
+      ])->save();
+      $this->output()->writeln(sprintf('Created field storage: %s', $field_name));
+    }
+
+    if (!FieldConfig::loadByName($entity_type, $bundle, $field_name)) {
+      FieldConfig::create([
+        'field_name' => $field_name,
+        'entity_type' => $entity_type,
+        'bundle' => $bundle,
+        'label' => $label,
+      ])->save();
+      $this->output()->writeln(sprintf('Attached field %s to bundle %s', $field_name, $bundle));
+    }
+  }
+
+  /**
+   * Helper to create an integer field programmatically.
+   */
+  protected function createIntegerField($field_name, $entity_type, $bundle, $label) {
+    if (!FieldStorageConfig::loadByName($entity_type, $field_name)) {
+      FieldStorageConfig::create([
+        'field_name' => $field_name,
+        'entity_type' => $entity_type,
+        'type' => 'integer',
+        'cardinality' => 1,
+      ])->save();
+      $this->output()->writeln(sprintf('Created field storage: %s', $field_name));
+    }
+
+    if (!FieldConfig::loadByName($entity_type, $bundle, $field_name)) {
+      FieldConfig::create([
+        'field_name' => $field_name,
+        'entity_type' => $entity_type,
+        'bundle' => $bundle,
+        'label' => $label,
+      ])->save();
+      $this->output()->writeln(sprintf('Attached field %s to bundle %s', $field_name, $bundle));
+    }
+  }
+
+  /**
+   * Helper to create a string field programmatically.
+   */
+  protected function createStringField($field_name, $entity_type, $bundle, $label, $max_length = 255) {
+    if (!FieldStorageConfig::loadByName($entity_type, $field_name)) {
+      FieldStorageConfig::create([
+        'field_name' => $field_name,
+        'entity_type' => $entity_type,
+        'type' => 'string',
+        'cardinality' => 1,
+        'settings' => [
+          'max_length' => $max_length,
+          'is_ascii' => FALSE,
+          'case_sensitive' => FALSE,
+        ],
+      ])->save();
+      $this->output()->writeln(sprintf('Created field storage: %s', $field_name));
+    }
+
+    if (!FieldConfig::loadByName($entity_type, $bundle, $field_name)) {
+      FieldConfig::create([
+        'field_name' => $field_name,
+        'entity_type' => $entity_type,
+        'bundle' => $bundle,
+        'label' => $label,
+      ])->save();
+      $this->output()->writeln(sprintf('Attached field %s to bundle %s', $field_name, $bundle));
+    }
+  }
+
+  /**
+   * Helper to create a list string field programmatically.
+   */
+  protected function createListStringField($field_name, $entity_type, $bundle, $label, array $allowed_values) {
+    if (!FieldStorageConfig::loadByName($entity_type, $field_name)) {
+      FieldStorageConfig::create([
+        'field_name' => $field_name,
+        'entity_type' => $entity_type,
+        'type' => 'list_string',
+        'cardinality' => 1,
+        'settings' => [
+          'allowed_values' => $allowed_values,
+        ],
       ])->save();
       $this->output()->writeln(sprintf('Created field storage: %s', $field_name));
     }
@@ -711,6 +801,36 @@ class DynamicFacetCascadeCommands extends DrushCommands {
           'label' => 'Location - Address Line 1',
           'datasource_id' => 'entity:node',
           'property_path' => 'field_address:address_line1',
+          'type' => 'string',
+        ],
+        'field_mileage' => [
+          'label' => 'field_mileage',
+          'datasource_id' => 'entity:node',
+          'property_path' => 'field_mileage',
+          'type' => 'integer',
+        ],
+        'field_price' => [
+          'label' => 'field_price',
+          'datasource_id' => 'entity:node',
+          'property_path' => 'field_price',
+          'type' => 'integer',
+        ],
+        'field_transmission' => [
+          'label' => 'field_transmission',
+          'datasource_id' => 'entity:node',
+          'property_path' => 'field_transmission',
+          'type' => 'string',
+        ],
+        'field_paperwork' => [
+          'label' => 'field_paperwork',
+          'datasource_id' => 'entity:node',
+          'property_path' => 'field_paperwork',
+          'type' => 'string',
+        ],
+        'field_vin' => [
+          'label' => 'field_vin',
+          'datasource_id' => 'entity:node',
+          'property_path' => 'field_vin',
           'type' => 'string',
         ],
       ],
@@ -1386,6 +1506,38 @@ class DynamicFacetCascadeCommands extends DrushCommands {
       $index->indexItems();
       $this->logger()->success('Search API index "car_index" updated and re-indexed.');
     }
+  }
+
+  /**
+   * Helper to get or create a taxonomy term.
+   */
+  protected function getOrCreateTerm($name, $vid, array $extra_fields = []) {
+    $term_storage = $this->entityTypeManager->getStorage('taxonomy_term');
+    $query = $term_storage->getQuery()
+      ->accessCheck(FALSE)
+      ->condition('vid', $vid)
+      ->condition('name', $name);
+    
+    // If referencing model/brand, add those conditions to uniquely locate it
+    foreach ($extra_fields as $field_name => $val) {
+      $query->condition($field_name, $val);
+    }
+
+    $tids = $query->execute();
+    if (!empty($tids)) {
+      return reset($tids);
+    }
+
+    $values = [
+      'vid' => $vid,
+      'name' => $name,
+    ];
+    foreach ($extra_fields as $field_name => $val) {
+      $values[$field_name] = $val;
+    }
+    $term = Term::create($values);
+    $term->save();
+    return $term->id();
   }
 
   /**
