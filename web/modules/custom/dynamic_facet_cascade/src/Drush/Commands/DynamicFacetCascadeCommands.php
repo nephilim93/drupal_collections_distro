@@ -304,6 +304,14 @@ class DynamicFacetCascadeCommands extends DrushCommands {
       $this->output()->writeln('Created "Car" content type.');
     }
 
+    // Ensure vocabularies exist.
+    $this->createVocabulary('car_brands', 'Car Brands');
+    $this->createVocabulary('car_models', 'Car Models');
+    $this->createVocabulary('car_versions', 'Car Versions');
+    $this->createVocabulary('car_years', 'Car Years');
+    $this->createVocabulary('car_eras', 'Car Eras');
+    $this->createVocabulary('car_types', 'Car Types');
+
     // Attach taxonomy reference fields.
     $this->createEntityReferenceField('field_car_hierarchy', 'node', 'car', 'Car Hierarchy', 'car_hierarchy');
     $this->createEntityReferenceField('field_brand', 'node', 'car', 'Brand', 'car_brands');
@@ -311,6 +319,7 @@ class DynamicFacetCascadeCommands extends DrushCommands {
     $this->createEntityReferenceField('field_version', 'node', 'car', 'Version', 'car_versions');
     $this->createEntityReferenceField('field_year', 'node', 'car', 'Year', 'car_years');
     $this->createEntityReferenceField('field_era', 'node', 'car', 'Era', 'car_eras');
+    $this->createEntityReferenceField('field_car_type', 'node', 'car', 'Car Type', 'car_types');
 
     // Attach image and address fields.
     $this->createImageField('field_images', 'node', 'car', 'Images', -1);
@@ -346,15 +355,16 @@ class DynamicFacetCascadeCommands extends DrushCommands {
       ->setComponent('field_version', ['type' => 'options_select', 'weight' => 3])
       ->setComponent('field_year', ['type' => 'options_select', 'weight' => 4])
       ->setComponent('field_era', ['type' => 'options_select', 'weight' => 5])
-      ->setComponent('field_price', ['type' => 'number', 'weight' => 6])
-      ->setComponent('field_mileage', ['type' => 'number', 'weight' => 7])
-      ->setComponent('field_transmission', ['type' => 'options_buttons', 'weight' => 8])
-      ->setComponent('field_paperwork', ['type' => 'options_select', 'weight' => 9])
-      ->setComponent('field_vin', ['type' => 'string_textfield', 'weight' => 10])
-      ->setComponent('field_address', ['type' => 'address_default', 'weight' => 11])
+      ->setComponent('field_car_type', ['type' => 'options_select', 'weight' => 6])
+      ->setComponent('field_price', ['type' => 'number', 'weight' => 7])
+      ->setComponent('field_mileage', ['type' => 'number', 'weight' => 8])
+      ->setComponent('field_transmission', ['type' => 'options_buttons', 'weight' => 9])
+      ->setComponent('field_paperwork', ['type' => 'options_select', 'weight' => 10])
+      ->setComponent('field_vin', ['type' => 'string_textfield', 'weight' => 11])
+      ->setComponent('field_address', ['type' => 'address_default', 'weight' => 12])
       ->setComponent('field_images', [
         'type' => 'image_image',
-        'weight' => 12,
+        'weight' => 13,
         'settings' => [
           'progress_indicator' => 'throbber',
           'preview_image_style' => 'thumbnail',
@@ -460,6 +470,13 @@ class DynamicFacetCascadeCommands extends DrushCommands {
         $era_tid = $this->getOrCreateTerm($era_name, 'car_eras');
         $node_data['field_era'] = $era_tid;
       }
+
+      $car_type_name = ucfirst(strtolower($car['car_type'] ?? 'sedan'));
+      if ($car_type_name === 'Suv') {
+        $car_type_name = 'SUV';
+      }
+      $car_type_tid = $this->getOrCreateTerm($car_type_name, 'car_types');
+      $node_data['field_car_type'] = $car_type_tid;
 
       // Fill sales fields.
       if (isset($car['mileage'])) {
@@ -853,6 +870,12 @@ class DynamicFacetCascadeCommands extends DrushCommands {
           'label' => 'field_era',
           'datasource_id' => 'entity:node',
           'property_path' => 'field_era',
+          'type' => 'integer',
+        ],
+        'field_car_type' => [
+          'label' => 'field_car_type',
+          'datasource_id' => 'entity:node',
+          'property_path' => 'field_car_type',
           'type' => 'integer',
         ],
         // Address components
