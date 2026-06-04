@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Sedan",
+    "description": "Standard four-door passenger car with a separate trunk."
+  },
+  {
+    "name": "SUV",
+    "description": "Sport Utility Vehicle, offering off-road capabilities and spacious interiors."
+  },
+  {
+    "name": "Sports",
+    "description": "High-performance vehicle designed for speed and agile handling."
+  },
+  {
+    "name": "Pickup",
+    "description": "Light-duty truck with an open cargo bed."
+  },
+  {
+    "name": "Hatchback",
+    "description": "Compact car with a rear door that opens upward."
+  },
+  {
+    "name": "Electric",
+    "description": "Fully electric vehicle powered by rechargeable battery packs."
+  }
+]

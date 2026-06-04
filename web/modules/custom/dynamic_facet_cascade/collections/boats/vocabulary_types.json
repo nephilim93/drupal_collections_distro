@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Bowriders & Cruisers",
+    "description": "Boats with seating in the bow, or cabin cruisers designed for overnight stays."
+  },
+  {
+    "name": "Pontoon & Deck Boats",
+    "description": "Flat-bottomed, wide-deck boats designed for leisure and family outings."
+  },
+  {
+    "name": "Center Consoles & Fishing",
+    "description": "Fishing-focused boats with console controls in the center of the deck."
+  },
+  {
+    "name": "Wake & Ski Boats",
+    "description": "Boats optimized for towing water skiers and wakeboarders."
+  },
+  {
+    "name": "Sailboats",
+    "description": "Boats propelled partly or entirely by sails."
+  },
+  {
+    "name": "Yachts & Yachts Sport",
+    "description": "Large, luxurious recreational watercraft built for ocean cruising."
+  }
+]

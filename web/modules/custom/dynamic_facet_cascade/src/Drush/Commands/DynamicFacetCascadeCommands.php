@@ -978,10 +978,12 @@ class DynamicFacetCascadeCommands extends DrushCommands {
     $brands_vid = $prefix . '_brands';
     $models_vid = $prefix . '_models';
     $eras_vid = $prefix . '_eras';
+    $types_vid = $prefix . '_types';
 
     $brands_label = $label_prefix . ' Brands';
     $models_label = $label_prefix . ' Models';
     $eras_label = $label_prefix . ' Eras';
+    $types_label = $label_prefix . ' Types';
 
     $this->output()->writeln(sprintf('Starting import of %s models from JSON...', $collection));
 
@@ -989,6 +991,7 @@ class DynamicFacetCascadeCommands extends DrushCommands {
     $this->createVocabulary($brands_vid, $brands_label);
     $this->createVocabulary($models_vid, $models_label);
     $this->createVocabulary($eras_vid, $eras_label);
+    $this->createVocabulary($types_vid, $types_label);
 
     // 2. Ensure field_brand reference field is created on models.
     $this->createEntityReferenceField('field_brand', 'taxonomy_term', $models_vid, 'Brand Reference', $brands_vid);
@@ -997,7 +1000,43 @@ class DynamicFacetCascadeCommands extends DrushCommands {
     $module_handler = \Drupal::service('module_handler');
     $module_path = $module_handler->getModule('dynamic_facet_cascade')->getPath();
 
-    // 4. Import Eras
+    // 4. Import Types
+    $types_filepath = \Drupal::root() . '/' . $module_path . '/collections/' . $collection . '/vocabulary_types.json';
+    if (file_exists($types_filepath)) {
+      $types_data = json_decode(file_get_contents($types_filepath), TRUE);
+      if (is_array($types_data)) {
+        $type_storage = $this->entityTypeManager->getStorage('taxonomy_term');
+        $types_created = 0;
+        foreach ($types_data as $type_item) {
+          $type_name = trim($type_item['name']);
+          $type_desc = isset($type_item['description']) ? trim($type_item['description']) : "$type_name $label_prefix Type";
+
+          $existing = $type_storage->loadByProperties([
+            'name' => $type_name,
+            'vid' => $types_vid,
+          ]);
+          if (empty($existing)) {
+            $term = Term::create([
+              'name' => $type_name,
+              'vid' => $types_vid,
+              'langcode' => 'en',
+              'status' => 1,
+              'description' => [
+                'value' => $type_desc,
+                'format' => 'plain_text',
+              ],
+            ]);
+            $term->save();
+            $types_created++;
+          }
+        }
+        if ($types_created > 0) {
+          $this->logger()->success(sprintf('Imported %d new types into "%s" vocabulary.', $types_created, $types_vid));
+        }
+      }
+    }
+
+    // 5. Import Eras
     $eras_filepath = \Drupal::root() . '/' . $module_path . '/collections/' . $collection . '/vocabulary_eras.json';
     if (file_exists($eras_filepath)) {
       $eras_data = json_decode(file_get_contents($eras_filepath), TRUE);
