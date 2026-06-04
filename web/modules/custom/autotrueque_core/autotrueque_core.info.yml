@@ -1,0 +1,7 @@
+name: 'Autotrueque Core'
+type: module
+description: 'Core site-specific functionality for the Autotrueque vehicle auctions portal.'
+package: 'Custom'
+core_version_requirement: '^9 || ^10'
+dependencies:
+  - dynamic_facet_cascade:dynamic_facet_cascade

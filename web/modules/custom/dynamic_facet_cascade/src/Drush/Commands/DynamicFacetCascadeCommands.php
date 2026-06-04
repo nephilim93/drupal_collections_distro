@@ -15,6 +15,8 @@ use Drupal\search_api\Entity\Index;
 use Drupal\search_api\Item\Field;
 use Drupal\file\Entity\File;
 use Drupal\Core\File\FileSystemInterface;
+use Drupal\Core\Entity\Entity\EntityFormDisplay;
+
 
 /**
  * Drush commands for Dynamic Facet Cascading Pre Filter.
@@ -313,7 +315,6 @@ class DynamicFacetCascadeCommands extends DrushCommands {
     // Attach image and address fields.
     $this->createImageField('field_images', 'node', 'car', 'Images', -1);
     $this->createAddressField('field_address', 'node', 'car', 'Location');
-
     // Attach sales fields.
     $this->createIntegerField('field_mileage', 'node', 'car', 'Mileage');
     $this->createIntegerField('field_price', 'node', 'car', 'Price');
@@ -329,6 +330,37 @@ class DynamicFacetCascadeCommands extends DrushCommands {
       'missing' => 'Missing Title',
     ]);
     $this->createStringField('field_vin', 'node', 'car', 'VIN', 17);
+
+    // Configure form display to make sure all fields are editable/uploadable.
+    $form_display = EntityFormDisplay::load('node.car.default');
+    if (!$form_display) {
+      $form_display = EntityFormDisplay::create([
+        'targetEntityType' => 'node',
+        'bundle' => 'car',
+        'mode' => 'default',
+        'status' => TRUE,
+      ]);
+    }
+    $form_display->setComponent('field_brand', ['type' => 'options_select', 'weight' => 1])
+      ->setComponent('field_model', ['type' => 'options_select', 'weight' => 2])
+      ->setComponent('field_version', ['type' => 'options_select', 'weight' => 3])
+      ->setComponent('field_year', ['type' => 'options_select', 'weight' => 4])
+      ->setComponent('field_era', ['type' => 'options_select', 'weight' => 5])
+      ->setComponent('field_price', ['type' => 'number', 'weight' => 6])
+      ->setComponent('field_mileage', ['type' => 'number', 'weight' => 7])
+      ->setComponent('field_transmission', ['type' => 'options_buttons', 'weight' => 8])
+      ->setComponent('field_paperwork', ['type' => 'options_select', 'weight' => 9])
+      ->setComponent('field_vin', ['type' => 'string_textfield', 'weight' => 10])
+      ->setComponent('field_address', ['type' => 'address_default', 'weight' => 11])
+      ->setComponent('field_images', [
+        'type' => 'image_image',
+        'weight' => 12,
+        'settings' => [
+          'progress_indicator' => 'throbber',
+          'preview_image_style' => 'thumbnail',
+        ],
+      ])
+      ->save();
 
     // Clean up existing car nodes to start fresh.
     $storage = $this->entityTypeManager->getStorage('node');
@@ -347,7 +379,10 @@ class DynamicFacetCascadeCommands extends DrushCommands {
     // Resolve JSON path for Ollama-generated sales cars.
     $module_handler = \Drupal::service('module_handler');
     $module_path = $module_handler->getModule('dynamic_facet_cascade')->getPath();
-    $json_path = \Drupal::root() . '/' . $module_path . '/collections/cars/sales_cars.json';
+    $json_path = \Drupal::root() . '/' . $module_path . '/collections/cars/sales_cars_500.json';
+    if (!file_exists($json_path)) {
+      $json_path = \Drupal::root() . '/' . $module_path . '/collections/cars/sales_cars.json';
+    }
 
     $cars = [];
     if (file_exists($json_path)) {
@@ -355,7 +390,7 @@ class DynamicFacetCascadeCommands extends DrushCommands {
     }
 
     if (empty($cars)) {
-      $this->output()->writeln('sales_cars.json not found or empty. Using default fallback cars.');
+      $this->output()->writeln('sales_cars_500.json not found or empty. Using default fallback cars.');
       $cars = [
         [
           'title' => 'Toyota Corolla LE 2024',
@@ -368,7 +403,7 @@ class DynamicFacetCascadeCommands extends DrushCommands {
           'transmission' => 'cvt',
           'paperwork' => 'clean',
           'vin' => '1HGFC123456789012',
-          'color_r' => 220, 'color_g' => 20, 'color_b' => 60, // crimson
+          'car_type' => 'sedan',
           'address' => [
             'country_code' => 'US',
             'administrative_area' => 'CA',
@@ -388,7 +423,7 @@ class DynamicFacetCascadeCommands extends DrushCommands {
           'transmission' => 'manual',
           'paperwork' => 'clean',
           'vin' => '1FTE1234567890123',
-          'color_r' => 50, 'color_g' => 205, 'color_b' => 50, // lime green
+          'car_type' => 'sports',
           'address' => [
             'country_code' => 'US',
             'administrative_area' => 'MI',
@@ -443,21 +478,16 @@ class DynamicFacetCascadeCommands extends DrushCommands {
         $node_data['field_vin'] = $car['vin'];
       }
 
-      // Generate dummy cover image (color matching the car) and detail image (gray).
-      $color_r = $car['color_r'] ?? 128;
-      $color_g = $car['color_g'] ?? 128;
-      $color_b = $car['color_b'] ?? 128;
-      $cover_file = $this->createDummyImage(sprintf('cover_%s.jpg', strtolower(str_replace(' ', '_', $car['title']))), $color_r, $color_g, $color_b);
-      $detail_file = $this->createDummyImage(sprintf('detail_%s.jpg', strtolower(str_replace(' ', '_', $car['title']))), 128, 128, 128);
+      // Copy actual category photo to public://car_images with a unique filename.
+      $car_type = $car['car_type'] ?? 'sedan';
+      $filename = sprintf('car_%s_%s.jpg', strtolower(str_replace(' ', '_', $car['brand'] . '_' . $car['model'])), substr(md5($car['vin'] ?? $car['title']), 0, 8));
+      
+      $cover_file = $this->createRealCarImage($car_type, $filename, $car['title']);
 
       $node_data['field_images'] = [
         [
           'target_id' => $cover_file->id(),
-          'alt' => sprintf('Cover of %s', $car['title']),
-        ],
-        [
-          'target_id' => $detail_file->id(),
-          'alt' => sprintf('Detail view of %s', $car['title']),
+          'alt' => sprintf('Photo of %s', $car['title']),
         ],
       ];
 
@@ -472,11 +502,12 @@ class DynamicFacetCascadeCommands extends DrushCommands {
 
       $node = Node::create($node_data);
       $node->save();
-      $this->output()->writeln(sprintf('Created car node with cover & address: %s', $car['title']));
+      $this->output()->writeln(sprintf('Created car node with photo & address: %s', $car['title']));
     }
 
     $this->logger()->success('Sample car nodes created successfully.');
   }
+
 
   /**
    * Helper to create an image field programmatically.
@@ -653,6 +684,52 @@ class DynamicFacetCascadeCommands extends DrushCommands {
     $file->save();
 
     return $file;
+  }
+
+  /**
+   * Helper to copy an actual car photo to public://car_images and create a file entity.
+   */
+  protected function createRealCarImage($car_type, $filename, $title) {
+    $file_system = \Drupal::service('file_system');
+    
+    // Check if the car_type matches one of our downloaded images.
+    $allowed_types = ['sedan', 'suv', 'sports', 'pickup', 'hatchback', 'electric'];
+    if (!in_array($car_type, $allowed_types)) {
+      $car_type = 'sedan'; // Fallback
+    }
+
+    $source = 'public://car_photos/' . $car_type . '.jpg';
+    $destination_dir = 'public://car_images';
+    $file_system->prepareDirectory($destination_dir, \Drupal\Core\File\FileSystemInterface::CREATE_DIRECTORY | \Drupal\Core\File\FileSystemInterface::MODIFY_PERMISSIONS);
+    
+    $destination = $destination_dir . '/' . $filename;
+    
+    // If it already exists in Drupal, load and return it.
+    $files = $this->entityTypeManager->getStorage('file')->loadByProperties(['uri' => $destination]);
+    if (!empty($files)) {
+      return reset($files);
+    }
+    
+    // Check if source exists.
+    if (file_exists($source)) {
+      try {
+        $uri = $file_system->copy($source, $destination, \Drupal\Core\File\FileSystemInterface::EXISTS_REPLACE);
+        if ($uri) {
+          $file = $this->entityTypeManager->getStorage('file')->create([
+            'uri' => $uri,
+            'uid' => 1,
+            'status' => 1,
+          ]);
+          $file->save();
+          return $file;
+        }
+      } catch (\Exception $e) {
+        $this->output()->writeln('Error copying image: ' . $e->getMessage());
+      }
+    }
+    
+    // Fallback to dummy color image if real photo is not found.
+    return $this->createDummyImage($filename, 100, 100, 100);
   }
 
   /**

@@ -1,0 +1,15 @@
+<?php
+
+/**
+ * @file
+ * Primary module hooks for Autotrueque Core module.
+ */
+
+use Drupal\Core\Form\FormStateInterface;
+
+/**
+ * Implements hook_form_alter().
+ */
+function autotrueque_core_form_alter(&$form, FormStateInterface $form_state, $form_id) {
+  // Add custom form alterations if needed for the car edit form or search facets.
+}

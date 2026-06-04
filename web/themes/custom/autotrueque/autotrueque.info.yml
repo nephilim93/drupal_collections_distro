@@ -1,0 +1,17 @@
+name: 'Autotrueque'
+type: theme
+description: 'A premium, high-end dark glassmorphic theme for the Autotrueque car auctions portal.'
+package: 'Custom'
+core_version_requirement: '^9 || ^10'
+base theme: olivero
+libraries:
+  - autotrueque/global-styling
+regions:
+  header: Header
+  primary_menu: 'Primary menu'
+  secondary_menu: 'Secondary menu'
+  breadcrumb: Breadcrumb
+  highlighted: Highlighted
+  content: Content
+  sidebar: Sidebar
+  footer: Footer
