@@ -1,6 +1,6 @@
-name: 'Autotrueque Core'
+name: 'EngineWorld Core'
 type: module
-description: 'Core site-specific functionality for the Autotrueque vehicle auctions portal.'
+description: 'Core site-specific functionality for the EngineWorld vehicle auctions portal.'
 package: 'Custom'
 core_version_requirement: '^9 || ^10'
 dependencies:

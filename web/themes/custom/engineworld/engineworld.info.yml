@@ -1,11 +1,11 @@
-name: 'Autotrueque'
+name: 'EngineWorld'
 type: theme
-description: 'A premium, high-end dark glassmorphic theme for the Autotrueque car auctions portal.'
+description: 'A premium, high-end dark glassmorphic theme for the EngineWorld car auctions portal.'
 package: 'Custom'
 core_version_requirement: '^9 || ^10'
 base theme: olivero
 libraries:
-  - autotrueque/global-styling
+  - engineworld/global-styling
 regions:
   header: Header
   primary_menu: 'Primary menu'
