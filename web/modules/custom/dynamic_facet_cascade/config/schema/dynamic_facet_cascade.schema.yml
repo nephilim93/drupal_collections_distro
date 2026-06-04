@@ -1,7 +1,13 @@
-dynamic_facet_cascade.settings:
-  type: config_object
-  label: 'Dynamic Facet Cascade Settings'
+dynamic_facet_cascade.preset.*:
+  type: config_entity
+  label: 'Dynamic Facet Cascade Preset'
   mapping:
+    id:
+      type: string
+      label: 'ID'
+    label:
+      type: string
+      label: 'Label'
     search_view_path:
       type: string
       label: 'Search View Path'

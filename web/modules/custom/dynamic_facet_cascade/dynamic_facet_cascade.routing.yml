@@ -1,7 +1,31 @@
-dynamic_facet_cascade.settings:
+entity.dynamic_facet_cascade_preset.collection:
   path: '/admin/config/search/dynamic-facet-cascade'
   defaults:
-    _form: '\Drupal\dynamic_facet_cascade\Form\DynamicFacetCascadeSettingsForm'
-    _title: 'Dynamic Facet Cascading Settings'
+    _entity_list: 'dynamic_facet_cascade_preset'
+    _title: 'Dynamic Facet Cascade Presets'
+  requirements:
+    _permission: 'administer site configuration'
+
+entity.dynamic_facet_cascade_preset.add_form:
+  path: '/admin/config/search/dynamic-facet-cascade/add'
+  defaults:
+    _entity_form: 'dynamic_facet_cascade_preset.add'
+    _title: 'Add Configuration Preset'
+  requirements:
+    _permission: 'administer site configuration'
+
+entity.dynamic_facet_cascade_preset.edit_form:
+  path: '/admin/config/search/dynamic-facet-cascade/{dynamic_facet_cascade_preset}/edit'
+  defaults:
+    _entity_form: 'dynamic_facet_cascade_preset.edit'
+    _title: 'Edit Configuration Preset'
+  requirements:
+    _permission: 'administer site configuration'
+
+entity.dynamic_facet_cascade_preset.delete_form:
+  path: '/admin/config/search/dynamic-facet-cascade/{dynamic_facet_cascade_preset}/delete'
+  defaults:
+    _entity_form: 'dynamic_facet_cascade_preset.delete'
+    _title: 'Delete Configuration Preset'
   requirements:
     _permission: 'administer site configuration'

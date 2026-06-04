@@ -4,6 +4,7 @@ namespace Drupal\dynamic_facet_cascade\Plugin\Block;
 
 use Drupal\Core\Block\BlockBase;
 use Drupal\Core\Form\FormBuilderInterface;
+use Drupal\Core\Form\FormStateInterface;
 use Drupal\Core\Plugin\ContainerFactoryPluginInterface;
 use Symfony\Component\DependencyInjection\ContainerInterface;
 
@@ -57,8 +58,50 @@ class DynamicFacetCascadeBlock extends BlockBase implements ContainerFactoryPlug
   /**
    * {@inheritdoc}
    */
+  public function blockForm($form, FormStateInterface $form_state) {
+    $form = parent::blockForm($form, $form_state);
+    $config = $this->getConfiguration();
+
+    // Load all configuration presets.
+    $presets = \Drupal::entityTypeManager()->getStorage('dynamic_facet_cascade_preset')->loadMultiple();
+    $options = [];
+    foreach ($presets as $preset) {
+      $options[$preset->id()] = sprintf('%s (%s)', $preset->label(), $preset->get('search_view_path'));
+    }
+
+    $form['preset'] = [
+      '#type' => 'select',
+      '#title' => $this->t('Configuration Preset'),
+      '#description' => $this->t('Select the configuration preset to display in this block.'),
+      '#options' => $options,
+      '#default_value' => $config['preset'] ?? '',
+      '#required' => TRUE,
+      '#empty_option' => $this->t('- Select -'),
+    ];
+
+    return $form;
+  }
+
+  /**
+   * {@inheritdoc}
+   */
+  public function blockSubmit($form, FormStateInterface $form_state) {
+    parent::blockSubmit($form, $form_state);
+    $this->setConfigurationValue('preset', $form_state->getValue('preset'));
+  }
+
+  /**
+   * {@inheritdoc}
+   */
   public function build() {
-    return $this->formBuilder->getForm('\Drupal\dynamic_facet_cascade\Form\DynamicFacetCascadeForm');
+    $config = $this->getConfiguration();
+    $preset_id = $config['preset'] ?? NULL;
+    if (!$preset_id) {
+      return [
+        '#markup' => $this->t('Please configure this block and select a preset.'),
+      ];
+    }
+    return $this->formBuilder->getForm('\Drupal\dynamic_facet_cascade\Form\DynamicFacetCascadeForm', $preset_id);
   }
 
   /**

@@ -1230,11 +1230,6 @@
     "description": "Mitsubishi Montero Lineup"
   },
   {
-    "name": "Montero Sport",
-    "parent_name": "Mitsubishi",
-    "description": "Mitsubishi Montero Sport Lineup"
-  },
-  {
     "name": "Outlander",
     "parent_name": "Mitsubishi",
     "description": "Mitsubishi Outlander Lineup"
@@ -1735,26 +1730,6 @@
     "description": "Audi e-tron Lineup"
   },
   {
-    "name": "e-tron GT",
-    "parent_name": "Audi",
-    "description": "Audi e-tron GT Lineup"
-  },
-  {
-    "name": "e-tron S",
-    "parent_name": "Audi",
-    "description": "Audi e-tron S Lineup"
-  },
-  {
-    "name": "e-tron S Sportback",
-    "parent_name": "Audi",
-    "description": "Audi e-tron S Sportback Lineup"
-  },
-  {
-    "name": "e-tron Sportback",
-    "parent_name": "Audi",
-    "description": "Audi e-tron Sportback Lineup"
-  },
-  {
     "name": "Q3",
     "parent_name": "Audi",
     "description": "Audi Q3 Lineup"
@@ -1773,11 +1748,6 @@
     "name": "Q5",
     "parent_name": "Audi",
     "description": "Audi Q5 Lineup"
-  },
-  {
-    "name": "Q5 Sportback",
-    "parent_name": "Audi",
-    "description": "Audi Q5 Sportback Lineup"
   },
   {
     "name": "Q7",
@@ -1855,11 +1825,6 @@
     "description": "Audi SQ5 Lineup"
   },
   {
-    "name": "SQ5 Sportback",
-    "parent_name": "Audi",
-    "description": "Audi SQ5 Sportback Lineup"
-  },
-  {
     "name": "SQ7",
     "parent_name": "Audi",
     "description": "Audi SQ7 Lineup"
@@ -1873,11 +1838,6 @@
     "name": "Bentayga",
     "parent_name": "Bentley",
     "description": "Bentley Bentayga Lineup"
-  },
-  {
-    "name": "Continental GT",
-    "parent_name": "Bentley",
-    "description": "Bentley Continental GT Lineup"
   },
   {
     "name": "Flying Spur",
@@ -2105,11 +2065,6 @@
     "description": "Chrysler 300 Lineup"
   },
   {
-    "name": "Pacifica Hybrid",
-    "parent_name": "Chrysler",
-    "description": "Chrysler Pacifica Hybrid Lineup"
-  },
-  {
     "name": "Voyager",
     "parent_name": "Chrysler",
     "description": "Chrysler Voyager Lineup"
@@ -2175,11 +2130,6 @@
     "description": "Ford Bronco Lineup"
   },
   {
-    "name": "Bronco Sport",
-    "parent_name": "Ford",
-    "description": "Ford Bronco Sport Lineup"
-  },
-  {
     "name": "EcoSport",
     "parent_name": "Ford",
     "description": "Ford EcoSport Lineup"
@@ -2188,11 +2138,6 @@
     "name": "Edge",
     "parent_name": "Ford",
     "description": "Ford Edge Lineup"
-  },
-  {
-    "name": "Escape Plug-in Hybrid",
-    "parent_name": "Ford",
-    "description": "Ford Escape Plug-in Hybrid Lineup"
   },
   {
     "name": "E-Transit 350 Cargo Van",
@@ -2395,21 +2340,6 @@
     "description": "GMC Yukon XL Lineup"
   },
   {
-    "name": "Accord Hybrid",
-    "parent_name": "Honda",
-    "description": "Honda Accord Hybrid Lineup"
-  },
-  {
-    "name": "Civic Type R",
-    "parent_name": "Honda",
-    "description": "Honda Civic Type R Lineup"
-  },
-  {
-    "name": "CR-V Hybrid",
-    "parent_name": "Honda",
-    "description": "Honda CR-V Hybrid Lineup"
-  },
-  {
     "name": "HR-V",
     "parent_name": "Honda",
     "description": "Honda HR-V Lineup"
@@ -2475,34 +2405,9 @@
     "description": "Hyundai Santa Cruz Lineup"
   },
   {
-    "name": "Santa Fe Hybrid",
-    "parent_name": "Hyundai",
-    "description": "Hyundai Santa Fe Hybrid Lineup"
-  },
-  {
-    "name": "Santa Fe Plug-in Hybrid",
-    "parent_name": "Hyundai",
-    "description": "Hyundai Santa Fe Plug-in Hybrid Lineup"
-  },
-  {
-    "name": "Sonata Hybrid",
-    "parent_name": "Hyundai",
-    "description": "Hyundai Sonata Hybrid Lineup"
-  },
-  {
     "name": "Tucson",
     "parent_name": "Hyundai",
     "description": "Hyundai Tucson Lineup"
-  },
-  {
-    "name": "Tucson Hybrid",
-    "parent_name": "Hyundai",
-    "description": "Hyundai Tucson Hybrid Lineup"
-  },
-  {
-    "name": "Tucson Plug-in Hybrid",
-    "parent_name": "Hyundai",
-    "description": "Hyundai Tucson Plug-in Hybrid Lineup"
   },
   {
     "name": "Veloster",
@@ -2645,29 +2550,9 @@
     "description": "Kia Niro Lineup"
   },
   {
-    "name": "Niro EV",
-    "parent_name": "Kia",
-    "description": "Kia Niro EV Lineup"
-  },
-  {
-    "name": "Niro Plug-in Hybrid",
-    "parent_name": "Kia",
-    "description": "Kia Niro Plug-in Hybrid Lineup"
-  },
-  {
     "name": "Seltos",
     "parent_name": "Kia",
     "description": "Kia Seltos Lineup"
-  },
-  {
-    "name": "Sorento Hybrid",
-    "parent_name": "Kia",
-    "description": "Kia Sorento Hybrid Lineup"
-  },
-  {
-    "name": "Sorento Plug-in Hybrid",
-    "parent_name": "Kia",
-    "description": "Kia Sorento Plug-in Hybrid Lineup"
   },
   {
     "name": "Soul",
@@ -2715,19 +2600,9 @@
     "description": "Land Rover Defender 90 Lineup"
   },
   {
-    "name": "Discovery Sport",
-    "parent_name": "Land Rover",
-    "description": "Land Rover Discovery Sport Lineup"
-  },
-  {
     "name": "Range Rover Evoque",
     "parent_name": "Land Rover",
     "description": "Land Rover Range Rover Evoque Lineup"
-  },
-  {
-    "name": "Range Rover Sport",
-    "parent_name": "Land Rover",
-    "description": "Land Rover Range Rover Sport Lineup"
   },
   {
     "name": "Range Rover Velar",
@@ -3055,16 +2930,6 @@
     "description": "Mitsubishi Mirage G4 Lineup"
   },
   {
-    "name": "Outlander PHEV",
-    "parent_name": "Mitsubishi",
-    "description": "Mitsubishi Outlander PHEV Lineup"
-  },
-  {
-    "name": "Outlander Sport",
-    "parent_name": "Mitsubishi",
-    "description": "Mitsubishi Outlander Sport Lineup"
-  },
-  {
     "name": "400Z",
     "parent_name": "Nissan",
     "description": "Nissan 400Z Lineup"
@@ -3088,11 +2953,6 @@
     "name": "Rogue",
     "parent_name": "Nissan",
     "description": "Nissan Rogue Lineup"
-  },
-  {
-    "name": "Rogue Sport",
-    "parent_name": "Nissan",
-    "description": "Nissan Rogue Sport Lineup"
   },
   {
     "name": "TITAN XD Crew Cab",
@@ -3295,16 +3155,6 @@
     "description": "Toyota 86 Lineup"
   },
   {
-    "name": "Avalon Hybrid",
-    "parent_name": "Toyota",
-    "description": "Toyota Avalon Hybrid Lineup"
-  },
-  {
-    "name": "Camry Hybrid",
-    "parent_name": "Toyota",
-    "description": "Toyota Camry Hybrid Lineup"
-  },
-  {
     "name": "C-HR",
     "parent_name": "Toyota",
     "description": "Toyota C-HR Lineup"
@@ -3320,11 +3170,6 @@
     "description": "Toyota Corolla Hatchback Lineup"
   },
   {
-    "name": "Corolla Hybrid",
-    "parent_name": "Toyota",
-    "description": "Toyota Corolla Hybrid Lineup"
-  },
-  {
     "name": "GR Supra",
     "parent_name": "Toyota",
     "description": "Toyota GR Supra Lineup"
@@ -3335,11 +3180,6 @@
     "description": "Toyota GR86 Lineup"
   },
   {
-    "name": "Highlander Hybrid",
-    "parent_name": "Toyota",
-    "description": "Toyota Highlander Hybrid Lineup"
-  },
-  {
     "name": "Mirai",
     "parent_name": "Toyota",
     "description": "Toyota Mirai Lineup"
@@ -3348,11 +3188,6 @@
     "name": "Prius Prime",
     "parent_name": "Toyota",
     "description": "Toyota Prius Prime Lineup"
-  },
-  {
-    "name": "RAV4 Hybrid",
-    "parent_name": "Toyota",
-    "description": "Toyota RAV4 Hybrid Lineup"
   },
   {
     "name": "RAV4 Prime",
@@ -3398,11 +3233,6 @@
     "name": "Golf GTI",
     "parent_name": "Volkswagen",
     "description": "Volkswagen Golf GTI Lineup"
-  },
-  {
-    "name": "Golf R",
-    "parent_name": "Volkswagen",
-    "description": "Volkswagen Golf R Lineup"
   },
   {
     "name": "ID.4",
@@ -3715,11 +3545,6 @@
     "description": "Hyundai Genesis Coupe Lineup"
   },
   {
-    "name": "Santa Fe Sport",
-    "parent_name": "Hyundai",
-    "description": "Hyundai Santa Fe Sport Lineup"
-  },
-  {
     "name": "EX",
     "parent_name": "INFINITI",
     "description": "INFINITI EX Lineup"
@@ -3958,16 +3783,6 @@
     "name": "Prius c",
     "parent_name": "Toyota",
     "description": "Toyota Prius c Lineup"
-  },
-  {
-    "name": "Prius Plug-in Hybrid",
-    "parent_name": "Toyota",
-    "description": "Toyota Prius Plug-in Hybrid Lineup"
-  },
-  {
-    "name": "Prius v",
-    "parent_name": "Toyota",
-    "description": "Toyota Prius v Lineup"
   },
   {
     "name": "Yaris",
@@ -4295,11 +4110,6 @@
     "description": "Lotus Elise Lineup"
   },
   {
-    "name": "Exige S",
-    "parent_name": "Lotus",
-    "description": "Lotus Exige S Lineup"
-  },
-  {
     "name": "57",
     "parent_name": "Maybach",
     "description": "Maybach 57 Lineup"
@@ -4455,24 +4265,9 @@
     "description": "BMW M2 Lineup"
   },
   {
-    "name": "Regal Sportback",
-    "parent_name": "Buick",
-    "description": "Buick Regal Sportback Lineup"
-  },
-  {
-    "name": "Regal TourX",
-    "parent_name": "Buick",
-    "description": "Buick Regal TourX Lineup"
-  },
-  {
     "name": "CT6",
     "parent_name": "Cadillac",
     "description": "Cadillac CT6 Lineup"
-  },
-  {
-    "name": "CT6-V",
-    "parent_name": "Cadillac",
-    "description": "Cadillac CT6-V Lineup"
   },
   {
     "name": "124 Spider",
@@ -4483,11 +4278,6 @@
     "name": "500L",
     "parent_name": "FIAT",
     "description": "FIAT 500L Lineup"
-  },
-  {
-    "name": "Fusion Plug-in Hybrid",
-    "parent_name": "Ford",
-    "description": "Ford Fusion Plug-in Hybrid Lineup"
   },
   {
     "name": "Sprinter 1500 Cargo",
@@ -4535,11 +4325,6 @@
     "description": "Honda Clarity Plug-in Hybrid Lineup"
   },
   {
-    "name": "Elantra GT",
-    "parent_name": "Hyundai",
-    "description": "Hyundai Elantra GT Lineup"
-  },
-  {
     "name": "Ioniq Electric",
     "parent_name": "Hyundai",
     "description": "Hyundai Ioniq Electric Lineup"
@@ -4558,16 +4343,6 @@
     "name": "K900",
     "parent_name": "Kia",
     "description": "Kia K900 Lineup"
-  },
-  {
-    "name": "Optima Hybrid",
-    "parent_name": "Kia",
-    "description": "Kia Optima Hybrid Lineup"
-  },
-  {
-    "name": "Optima Plug-in Hybrid",
-    "parent_name": "Kia",
-    "description": "Kia Optima Plug-in Hybrid Lineup"
   },
   {
     "name": "Continental",
@@ -4630,11 +4405,6 @@
     "description": "Ferrari 812 Superfast Lineup"
   },
   {
-    "name": "Evora GT",
-    "parent_name": "Lotus",
-    "description": "Lotus Evora GT Lineup"
-  },
-  {
     "name": "Mercedes-AMG G-Class",
     "parent_name": "Mercedes-Benz",
     "description": "Mercedes-Benz Mercedes-AMG G-Class Lineup"
@@ -4660,11 +4430,6 @@
     "description": "Rolls-Royce Wraith Lineup"
   },
   {
-    "name": "Rapide S",
-    "parent_name": "Aston Martin",
-    "description": "Aston Martin Rapide S Lineup"
-  },
-  {
     "name": "Vanquish",
     "parent_name": "Aston Martin",
     "description": "Aston Martin Vanquish Lineup"
@@ -4678,16 +4443,6 @@
     "name": "ELR",
     "parent_name": "Cadillac",
     "description": "Cadillac ELR Lineup"
-  },
-  {
-    "name": "Impala Limited",
-    "parent_name": "Chevrolet",
-    "description": "Chevrolet Impala Limited Lineup"
-  },
-  {
-    "name": "Spark EV",
-    "parent_name": "Chevrolet",
-    "description": "Chevrolet Spark EV Lineup"
   },
   {
     "name": "SS",
@@ -5475,11 +5230,6 @@
     "description": "Ford Econoline E350 Super Duty Passenger Lineup"
   },
   {
-    "name": "Explorer Sport",
-    "parent_name": "Ford",
-    "description": "Ford Explorer Sport Lineup"
-  },
-  {
     "name": "ZX2",
     "parent_name": "Ford",
     "description": "Ford ZX2 Lineup"
@@ -5493,11 +5243,6 @@
     "name": "Sonoma Extended Cab",
     "parent_name": "GMC",
     "description": "GMC Sonoma Extended Cab Lineup"
-  },
-  {
-    "name": "Rodeo Sport",
-    "parent_name": "Isuzu",
-    "description": "Isuzu Rodeo Sport Lineup"
   },
   {
     "name": "Discovery Series II",
@@ -6450,11 +6195,6 @@
     "description": "Alfa Romeo 4C Lineup"
   },
   {
-    "name": "Vanquish S",
-    "parent_name": "Aston Martin",
-    "description": "Aston Martin Vanquish S Lineup"
-  },
-  {
     "name": "A3 Sportback e-tron",
     "parent_name": "Audi",
     "description": "Audi A3 Sportback e-tron Lineup"
@@ -6463,16 +6203,6 @@
     "name": "Cascada",
     "parent_name": "Buick",
     "description": "Buick Cascada Lineup"
-  },
-  {
-    "name": "ATS-V",
-    "parent_name": "Cadillac",
-    "description": "Cadillac ATS-V Lineup"
-  },
-  {
-    "name": "CTS-V",
-    "parent_name": "Cadillac",
-    "description": "Cadillac CTS-V Lineup"
   },
   {
     "name": "City Express",
@@ -6540,11 +6270,6 @@
     "description": "Freightliner Sprinter WORKER Cargo Lineup"
   },
   {
-    "name": "Sonata Plug-in Hybrid",
-    "parent_name": "Hyundai",
-    "description": "Hyundai Sonata Plug-in Hybrid Lineup"
-  },
-  {
     "name": "QX30",
     "parent_name": "INFINITI",
     "description": "INFINITI QX30 Lineup"
@@ -6553,11 +6278,6 @@
     "name": "Forte5",
     "parent_name": "Kia",
     "description": "Kia Forte5 Lineup"
-  },
-  {
-    "name": "Soul EV",
-    "parent_name": "Kia",
-    "description": "Kia Soul EV Lineup"
   },
   {
     "name": "MKC",
@@ -6650,11 +6370,6 @@
     "description": "Volkswagen Golf SportWagen Lineup"
   },
   {
-    "name": "Tiguan Limited",
-    "parent_name": "Volkswagen",
-    "description": "Volkswagen Tiguan Limited Lineup"
-  },
-  {
     "name": "GT",
     "parent_name": "Ford",
     "description": "Ford GT Lineup"
@@ -6725,11 +6440,6 @@
     "description": "Dodge Hornet Lineup"
   },
   {
-    "name": "Elantra Hybrid",
-    "parent_name": "Hyundai",
-    "description": "Hyundai Elantra Hybrid Lineup"
-  },
-  {
     "name": "Grand Wagoneer L",
     "parent_name": "Jeep",
     "description": "Jeep Grand Wagoneer L Lineup"
@@ -6738,16 +6448,6 @@
     "name": "Wagoneer L",
     "parent_name": "Jeep",
     "description": "Jeep Wagoneer L Lineup"
-  },
-  {
-    "name": "Sportage Hybrid",
-    "parent_name": "Kia",
-    "description": "Kia Sportage Hybrid Lineup"
-  },
-  {
-    "name": "Sportage Plug-in Hybrid",
-    "parent_name": "Kia",
-    "description": "Kia Sportage Plug-in Hybrid Lineup"
   },
   {
     "name": "Defender 130",
@@ -6818,11 +6518,6 @@
     "name": "bZ4X",
     "parent_name": "Toyota",
     "description": "Toyota bZ4X Lineup"
-  },
-  {
-    "name": "Corolla Cross Hybrid",
-    "parent_name": "Toyota",
-    "description": "Toyota Corolla Cross Hybrid Lineup"
   },
   {
     "name": "Crown",
@@ -6925,21 +6620,6 @@
     "description": "Saab 9-4X Lineup"
   },
   {
-    "name": "DB9 GT",
-    "parent_name": "Aston Martin",
-    "description": "Aston Martin DB9 GT Lineup"
-  },
-  {
-    "name": "Cruze Limited",
-    "parent_name": "Chevrolet",
-    "description": "Chevrolet Cruze Limited Lineup"
-  },
-  {
-    "name": "Malibu Limited",
-    "parent_name": "Chevrolet",
-    "description": "Chevrolet Malibu Limited Lineup"
-  },
-  {
     "name": "Tucson Fuel Cell",
     "parent_name": "Hyundai",
     "description": "Hyundai Tucson Fuel Cell Lineup"
@@ -7025,19 +6705,9 @@
     "description": "smart fortwo EQ coupe Lineup"
   },
   {
-    "name": "A5 Sport",
-    "parent_name": "Audi",
-    "description": "Audi A5 Sport Lineup"
-  },
-  {
     "name": "Sprinter WORKER Passenger",
     "parent_name": "Freightliner",
     "description": "Freightliner Sprinter WORKER Passenger Lineup"
-  },
-  {
-    "name": "Acadia Limited",
-    "parent_name": "GMC",
-    "description": "GMC Acadia Limited Lineup"
   },
   {
     "name": "Sprinter WORKER Passenger",
@@ -7088,21 +6758,6 @@
     "name": "Celestiq",
     "parent_name": "Cadillac",
     "description": "Cadillac Celestiq Lineup"
-  },
-  {
-    "name": "Blazer EV",
-    "parent_name": "Chevrolet",
-    "description": "Chevrolet Blazer EV Lineup"
-  },
-  {
-    "name": "Equinox EV",
-    "parent_name": "Chevrolet",
-    "description": "Chevrolet Equinox EV Lineup"
-  },
-  {
-    "name": "Traverse Limited",
-    "parent_name": "Chevrolet",
-    "description": "Chevrolet Traverse Limited Lineup"
   },
   {
     "name": "Ocean",
@@ -7175,11 +6830,6 @@
     "description": "MAZDA CX-70 Lineup"
   },
   {
-    "name": "CX-90 PHEV",
-    "parent_name": "MAZDA",
-    "description": "MAZDA CX-90 PHEV Lineup"
-  },
-  {
     "name": "CLE",
     "parent_name": "Mercedes-Benz",
     "description": "Mercedes-Benz CLE Lineup"
@@ -7228,11 +6878,6 @@
     "name": "Grand Highlander",
     "parent_name": "Toyota",
     "description": "Toyota Grand Highlander Lineup"
-  },
-  {
-    "name": "Grand Highlander Hybrid",
-    "parent_name": "Toyota",
-    "description": "Toyota Grand Highlander Hybrid Lineup"
   },
   {
     "name": "Tacoma XtraCab",
@@ -7382,7 +7027,7 @@
   {
     "name": "Jaguar F-Type",
     "parent_name": "Jaguar",
-    "description": "Convertible roadster and coupé"
+    "description": "Convertible roadster and coup\u00e9"
   },
   {
     "name": "Alfa Romeo Giulia",

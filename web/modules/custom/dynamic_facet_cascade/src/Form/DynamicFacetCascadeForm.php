@@ -23,13 +23,31 @@ class DynamicFacetCascadeForm extends FormBase {
   /**
    * {@inheritdoc}
    */
-  public function buildForm(array $form, FormStateInterface $form_state) {
-    $config = $this->config('dynamic_facet_cascade.settings');
-    $tabs = $config->get('tabs') ?: [];
+  public function buildForm(array $form, FormStateInterface $form_state, $preset_id = NULL) {
+    if ($preset_id) {
+      $form_state->set('preset_id', $preset_id);
+    }
+    else {
+      $preset_id = $form_state->get('preset_id');
+    }
+
+    $preset = NULL;
+    if ($preset_id) {
+      $preset = \Drupal::entityTypeManager()->getStorage('dynamic_facet_cascade_preset')->load($preset_id);
+    }
+
+    if (!$preset) {
+      $form['empty_message'] = [
+        '#markup' => $this->t('Please configure search tabs and presets under admin/config/search/dynamic-facet-cascade.'),
+      ];
+      return $form;
+    }
+
+    $tabs = $preset->get('tabs') ?: [];
 
     if (empty($tabs)) {
       $form['empty_message'] = [
-        '#markup' => $this->t('Please configure search tabs at admin/config/search/dynamic-facet-cascade.'),
+        '#markup' => $this->t('Please configure search tabs for the selected preset.'),
       ];
       return $form;
     }
@@ -109,86 +127,105 @@ class DynamicFacetCascadeForm extends FormBase {
         ],
       ];
 
-      // Sort dropdowns by weight
-      $dropdowns_config = $tab['dropdowns'] ?? [];
-      uasort($dropdowns_config, function($a, $b) {
-        return ($a['weight'] ?? 0) <=> ($b['weight'] ?? 0);
-      });
+      $dominant_val = $form_state->getValue("tab_{$tab_idx}_dominant");
+      $level_1_val = $form_state->getValue("tab_{$tab_idx}_level_1");
+      $level_2_val = $form_state->getValue("tab_{$tab_idx}_level_2");
+      $level_3_val = $form_state->getValue("tab_{$tab_idx}_level_3");
 
-      foreach ($dropdowns_config as $key => $settings) {
-        if (empty($settings['enabled'])) {
-          continue;
+      // Cascading dependency reset logic
+      if (empty($dominant_val) && !empty($tab['dropdowns']['dominant']['enabled']) && !empty($tab['vocabulary'])) {
+        $form_state->setValue("tab_{$tab_idx}_level_1", '');
+        $form_state->setValue("tab_{$tab_idx}_level_2", '');
+        $form_state->setValue("tab_{$tab_idx}_level_3", '');
+        $level_1_val = '';
+        $level_2_val = '';
+        $level_3_val = '';
+      }
+      if (empty($level_1_val)) {
+        $form_state->setValue("tab_{$tab_idx}_level_2", '');
+        $form_state->setValue("tab_{$tab_idx}_level_3", '');
+        $level_2_val = '';
+        $level_3_val = '';
+      }
+      if (empty($level_2_val)) {
+        $form_state->setValue("tab_{$tab_idx}_level_3", '');
+        $level_3_val = '';
+      }
+
+      // 1. Dominant (Level 0) - Render first at the top
+      if (!empty($tab['dropdowns']['dominant']['enabled']) && !empty($tab['vocabulary'])) {
+        $pane_element['dropdowns_wrapper']["tab_{$tab_idx}_dominant"] = [
+          '#type' => 'select',
+          '#title' => $tab['label'],
+          '#options' => ['' => $this->t('- Select -')] + $this->getOptionsForLevel($preset, 'dominant', NULL, $tab['vocabulary']),
+          '#default_value' => $dominant_val ?: '',
+          '#ajax' => [
+            'callback' => '::updateDropdownsCallback',
+            'wrapper' => "dfc-tab-{$tab_idx}-dropdowns-wrapper",
+            'event' => 'change',
+          ],
+        ];
+      }
+
+      // 2. Level 1
+      if (!empty($tab['dropdowns']['level_1']['enabled'])) {
+        $level_1_options = $this->getOptionsForLevel($preset, 1);
+        $level_1_enabled = empty($tab['dropdowns']['dominant']['enabled']) || empty($tab['vocabulary']) || !empty($dominant_val);
+        $pane_element['dropdowns_wrapper']["tab_{$tab_idx}_level_1"] = [
+          '#type' => 'select',
+          '#title' => $preset->get('level_1_label') ?: $this->t('Make'),
+          '#options' => ['' => $this->t('- Select -')] + $level_1_options,
+          '#default_value' => $level_1_val ?: '',
+          '#disabled' => !$level_1_enabled,
+          '#ajax' => [
+            'callback' => '::updateDropdownsCallback',
+            'wrapper' => "dfc-tab-{$tab_idx}-dropdowns-wrapper",
+            'event' => 'change',
+          ],
+        ];
+      }
+
+      // 3. Level 2
+      if (!empty($tab['dropdowns']['level_2']['enabled'])) {
+        $level_2_options = [];
+        $level_2_enabled = FALSE;
+        $level_1_enabled = empty($tab['dropdowns']['dominant']['enabled']) || empty($tab['vocabulary']) || !empty($dominant_val);
+        if ($level_1_enabled && !empty($level_1_val)) {
+          $level_2_options = $this->getOptionsForLevel($preset, 2, $level_1_val);
+          $level_2_enabled = TRUE;
         }
+        $pane_element['dropdowns_wrapper']["tab_{$tab_idx}_level_2"] = [
+          '#type' => 'select',
+          '#title' => $preset->get('level_2_label') ?: $this->t('Model'),
+          '#options' => ['' => $this->t('- Select -')] + $level_2_options,
+          '#default_value' => $level_2_val ?: '',
+          '#disabled' => !$level_2_enabled,
+          '#ajax' => [
+            'callback' => '::updateDropdownsCallback',
+            'wrapper' => "dfc-tab-{$tab_idx}-dropdowns-wrapper",
+            'event' => 'change',
+          ],
+        ];
+      }
 
-        switch ($key) {
-          case 'level_1':
-            $level_1_options = $this->getOptionsForLevel(1);
-            $pane_element['dropdowns_wrapper']["tab_{$tab_idx}_level_1"] = [
-              '#type' => 'select',
-              '#title' => $config->get('level_1_label') ?: $this->t('Make'),
-              '#options' => ['' => $this->t('- Select -')] + $level_1_options,
-              '#default_value' => $form_state->getValue("tab_{$tab_idx}_level_1") ?: '',
-              '#ajax' => [
-                'callback' => '::updateDropdownsCallback',
-                'wrapper' => "dfc-tab-{$tab_idx}-dropdowns-wrapper",
-                'event' => 'change',
-              ],
-            ];
-            break;
-
-          case 'level_2':
-            $level_1_val = $form_state->getValue("tab_{$tab_idx}_level_1");
-            $level_2_options = [];
-            $level_2_enabled = FALSE;
-            if (!empty($level_1_val)) {
-              $level_2_options = $this->getOptionsForLevel(2, $level_1_val);
-              $level_2_enabled = TRUE;
-            }
-            $pane_element['dropdowns_wrapper']["tab_{$tab_idx}_level_2"] = [
-              '#type' => 'select',
-              '#title' => $config->get('level_2_label') ?: $this->t('Model'),
-              '#options' => ['' => $this->t('- Select -')] + $level_2_options,
-              '#default_value' => $form_state->getValue("tab_{$tab_idx}_level_2") ?: '',
-              '#disabled' => !$level_2_enabled,
-              '#ajax' => [
-                'callback' => '::updateDropdownsCallback',
-                'wrapper' => "dfc-tab-{$tab_idx}-dropdowns-wrapper",
-                'event' => 'change',
-              ],
-            ];
-            break;
-
-          case 'level_3':
-            $level_3_vid = $config->get('level_3_vocabulary');
-            if (!empty($level_3_vid)) {
-              $level_2_val = $form_state->getValue("tab_{$tab_idx}_level_2");
-              $level_3_options = [];
-              $level_3_enabled = FALSE;
-              if (!empty($level_2_val)) {
-                $level_3_options = $this->getOptionsForLevel(3, $level_2_val);
-                $level_3_enabled = TRUE;
-              }
-              $pane_element['dropdowns_wrapper']["tab_{$tab_idx}_level_3"] = [
-                '#type' => 'select',
-                '#title' => $config->get('level_3_label') ?: $this->t('Version'),
-                '#options' => ['' => $this->t('- Select -')] + $level_3_options,
-                '#default_value' => $form_state->getValue("tab_{$tab_idx}_level_3") ?: '',
-                '#disabled' => !$level_3_enabled,
-              ];
-            }
-            break;
-
-          case 'dominant':
-            if (!empty($tab['vocabulary'])) {
-              $pane_element['dropdowns_wrapper']["tab_{$tab_idx}_dominant"] = [
-                '#type' => 'select',
-                '#title' => $tab['label'],
-                '#options' => ['' => $this->t('- Select -')] + $this->getOptionsForLevel('dominant', NULL, $tab['vocabulary']),
-                '#default_value' => $form_state->getValue("tab_{$tab_idx}_dominant") ?: '',
-              ];
-            }
-            break;
+      // 4. Level 3
+      $level_3_vid = $preset->get('level_3_vocabulary');
+      if (!empty($tab['dropdowns']['level_3']['enabled']) && !empty($level_3_vid)) {
+        $level_3_options = [];
+        $level_3_enabled = FALSE;
+        $level_1_enabled = empty($tab['dropdowns']['dominant']['enabled']) || empty($tab['vocabulary']) || !empty($dominant_val);
+        $level_2_enabled = $level_1_enabled && !empty($level_1_val);
+        if ($level_2_enabled && !empty($level_2_val)) {
+          $level_3_options = $this->getOptionsForLevel($preset, 3, $level_2_val);
+          $level_3_enabled = TRUE;
         }
+        $pane_element['dropdowns_wrapper']["tab_{$tab_idx}_level_3"] = [
+          '#type' => 'select',
+          '#title' => $preset->get('level_3_label') ?: $this->t('Version'),
+          '#options' => ['' => $this->t('- Select -')] + $level_3_options,
+          '#default_value' => $level_3_val ?: '',
+          '#disabled' => !$level_3_enabled,
+        ];
       }
 
       if ($has_multiple_tabs) {
@@ -235,23 +272,21 @@ class DynamicFacetCascadeForm extends FormBase {
   /**
    * Helper to load options for a level.
    */
-  protected function getOptionsForLevel($level, $parent_id = NULL, $vocab_id = NULL) {
-    $config = $this->config('dynamic_facet_cascade.settings');
-
+  protected function getOptionsForLevel($preset, $level, $parent_id = NULL, $vocab_id = NULL) {
     if ($level === 'dominant') {
       $vid = $vocab_id;
     } else {
-      $vid = $config->get('level_' . $level . '_vocabulary');
+      $vid = $preset->get('level_' . $level . '_vocabulary');
     }
 
     if (empty($vid)) {
       return [];
     }
 
-    $hierarchy_type = $config->get('hierarchy_type') ?: 'hierarchical';
+    $hierarchy_type = $preset->get('hierarchy_type') ?: 'hierarchical';
 
     if ($hierarchy_type === 'hierarchical' && $level !== 'dominant') {
-      $hierarchical_vid = $config->get('level_1_vocabulary');
+      $hierarchical_vid = $preset->get('level_1_vocabulary');
       if (empty($hierarchical_vid)) {
         return [];
       }
@@ -273,7 +308,7 @@ class DynamicFacetCascadeForm extends FormBase {
         return $options;
       }
 
-      $reference_field = $config->get('level_' . $level . '_reference_field');
+      $reference_field = $preset->get('level_' . $level . '_reference_field');
       if (empty($reference_field)) {
         return [];
       }
@@ -303,10 +338,18 @@ class DynamicFacetCascadeForm extends FormBase {
    * {@inheritdoc}
    */
   public function submitForm(array &$form, FormStateInterface $form_state) {
-    $config = $this->config('dynamic_facet_cascade.settings');
-    $search_path = $config->get('search_view_path') ?: '/';
+    $preset_id = $form_state->get('preset_id');
+    $preset = NULL;
+    if ($preset_id) {
+      $preset = \Drupal::entityTypeManager()->getStorage('dynamic_facet_cascade_preset')->load($preset_id);
+    }
 
-    $tabs = $config->get('tabs') ?: [];
+    if (!$preset) {
+      return;
+    }
+
+    $search_path = $preset->get('search_view_path') ?: '/';
+    $tabs = $preset->get('tabs') ?: [];
     $active_tab_val = $form_state->getValue('active_tab') ?: 'tab_0';
 
     if (preg_match('/^tab_(\d+)$/', $active_tab_val, $matches)) {
@@ -321,7 +364,7 @@ class DynamicFacetCascadeForm extends FormBase {
     }
 
     $query = [];
-    $facet_value_type = $config->get('facet_value_type') ?: 'tid';
+    $facet_value_type = $preset->get('facet_value_type') ?: 'tid';
     $facet_values_f = [];
 
     $dropdowns_config = $tab['dropdowns'] ?? [];
@@ -353,8 +396,8 @@ class DynamicFacetCascadeForm extends FormBase {
         $facet_select = $tab['facet_select'] ?? '';
         $facet_key = $tab['facet_key'] ?? '';
       } else {
-        $facet_select = $config->get($key . '_facet_select');
-        $facet_key = $config->get($key . '_facet_key');
+        $facet_select = $preset->get($key . '_facet_select');
+        $facet_key = $preset->get($key . '_facet_key');
       }
 
       $facet_entity = NULL;

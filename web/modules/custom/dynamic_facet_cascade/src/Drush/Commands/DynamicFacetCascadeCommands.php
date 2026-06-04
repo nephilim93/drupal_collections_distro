@@ -308,6 +308,7 @@ class DynamicFacetCascadeCommands extends DrushCommands {
     $this->createEntityReferenceField('field_model', 'node', 'car', 'Model', 'car_models');
     $this->createEntityReferenceField('field_version', 'node', 'car', 'Version', 'car_versions');
     $this->createEntityReferenceField('field_year', 'node', 'car', 'Year', 'car_years');
+    $this->createEntityReferenceField('field_era', 'node', 'car', 'Era', 'car_eras');
 
     // Attach image and address fields.
     $this->createImageField('field_images', 'node', 'car', 'Images', -1);
@@ -432,6 +433,10 @@ class DynamicFacetCascadeCommands extends DrushCommands {
       }
       if ($year_tid = $this->getTermIdByName($car['year'], 'car_years')) {
         $node_data['field_year'] = $year_tid;
+      }
+      $era_name = $this->getEraForYear((int) $car['year']);
+      if ($era_name && $era_tid = $this->getTermIdByName($era_name, 'car_eras')) {
+        $node_data['field_era'] = $era_tid;
       }
 
       // Generate dummy cover image (color matching the car) and detail image (gray).
@@ -677,6 +682,12 @@ class DynamicFacetCascadeCommands extends DrushCommands {
           'property_path' => 'field_year',
           'type' => 'integer',
         ],
+        'field_era' => [
+          'label' => 'field_era',
+          'datasource_id' => 'entity:node',
+          'property_path' => 'field_era',
+          'type' => 'integer',
+        ],
         // Address components
         'field_address_locality' => [
           'label' => 'Location - City',
@@ -827,6 +838,18 @@ class DynamicFacetCascadeCommands extends DrushCommands {
 
     $term_storage = $this->entityTypeManager->getStorage('taxonomy_term');
     $brand_storage = $this->entityTypeManager->getStorage('taxonomy_term');
+
+    // Clean up the models vocabulary first to avoid leftover split models.
+    $tids = $term_storage->getQuery()
+      ->accessCheck(FALSE)
+      ->condition('vid', 'car_models')
+      ->execute();
+    if (!empty($tids)) {
+      $terms = $term_storage->loadMultiple($tids);
+      $term_storage->delete($terms);
+      $this->output()->writeln(sprintf('Deleted %d existing models to rebuild from JSON.', count($tids)));
+    }
+
     $processed = 0;
     $models_created = 0;
     $brands_created_on_the_fly = 0;
@@ -909,6 +932,422 @@ class DynamicFacetCascadeCommands extends DrushCommands {
     }
 
     $this->logger()->success(sprintf('Import complete. Created %d new models (and %d brands on the fly). Total records processed: %d.', $models_created, $brands_created_on_the_fly, $processed));
+  }
+
+  /**
+   * Imports car versions from JSON and links them to models.
+   *
+   * @command dynamic-facet-cascade:import-versions
+   * @aliases dfc-import-versions,dfciv
+   * @usage drush dfc-import-versions
+   */
+  public function importVersions() {
+    $this->output()->writeln('Starting import of car versions from JSON...');
+
+    // 1. Ensure vocabularies exist.
+    $this->createVocabulary('car_brands', 'Car Brands');
+    $this->createVocabulary('car_models', 'Car Models');
+    $this->createVocabulary('car_versions', 'Car Versions');
+
+    // 2. Ensure fields exist.
+    $this->createEntityReferenceField('field_brand', 'taxonomy_term', 'car_models', 'Brand Reference', 'car_brands');
+    $this->createEntityReferenceField('field_model', 'taxonomy_term', 'car_versions', 'Model Reference', 'car_models');
+
+    // 3. Clean up the versions vocabulary first.
+    $term_storage = $this->entityTypeManager->getStorage('taxonomy_term');
+    $tids = $term_storage->getQuery()
+      ->accessCheck(FALSE)
+      ->condition('vid', 'car_versions')
+      ->execute();
+    if (!empty($tids)) {
+      $terms = $term_storage->loadMultiple($tids);
+      $term_storage->delete($terms);
+      $this->output()->writeln(sprintf('Deleted %d existing versions to rebuild from JSON.', count($tids)));
+    }
+
+    // 4. Resolve path.
+    $module_handler = \Drupal::service('module_handler');
+    $module_path = $module_handler->getModule('dynamic_facet_cascade')->getPath();
+    $versions_filepath = \Drupal::root() . '/' . $module_path . '/collections/cars/vocabulary_versions.json';
+
+    if (!file_exists($versions_filepath)) {
+      $this->logger()->error(sprintf('Missing versions JSON file at: %s', $versions_filepath));
+      return;
+    }
+
+    $versions_data = json_decode(file_get_contents($versions_filepath), TRUE);
+    if (!is_array($versions_data)) {
+      $this->logger()->error('Invalid JSON structure in vocabulary_versions.json');
+      return;
+    }
+
+    // Load brands for lookup: [lowercase name => term_id]
+    $brand_terms = $term_storage->loadByProperties(['vid' => 'car_brands']);
+    $brands_map = [];
+    foreach ($brand_terms as $bt) {
+      $brands_map[strtolower(trim($bt->label()))] = $bt->id();
+    }
+
+    $processed = 0;
+    $versions_created = 0;
+    $models_created_on_the_fly = 0;
+
+    foreach ($versions_data as $version_item) {
+      $version_name = trim($version_item['name']);
+      $parent_model_name = trim($version_item['parent_name']);
+      $desc = isset($version_item['description']) ? trim($version_item['description']) : '';
+
+      if (empty($version_name) || empty($parent_model_name)) {
+        continue;
+      }
+
+      // Try to determine brand from description prefix
+      $brand_id = NULL;
+      foreach ($brands_map as $b_name => $bid) {
+        if (stripos($desc, $b_name) === 0) {
+          $brand_id = $bid;
+          break;
+        }
+      }
+
+      // Lookup the model in car_models
+      $model_term_id = NULL;
+      if ($brand_id) {
+        $model_tids = $term_storage->getQuery()
+          ->accessCheck(FALSE)
+          ->condition('vid', 'car_models')
+          ->condition('name', $parent_model_name)
+          ->condition('field_brand', $brand_id)
+          ->execute();
+        if (!empty($model_tids)) {
+          $model_term_id = reset($model_tids);
+        }
+      }
+      else {
+        // Fallback: search globally by name
+        $model_tids = $term_storage->getQuery()
+          ->accessCheck(FALSE)
+          ->condition('vid', 'car_models')
+          ->condition('name', $parent_model_name)
+          ->execute();
+        if (!empty($model_tids)) {
+          $model_term_id = reset($model_tids);
+        }
+      }
+
+      // If model not found, create it under the brand
+      if (!$model_term_id) {
+        $model_term = Term::create([
+          'name' => $parent_model_name,
+          'vid' => 'car_models',
+          'field_brand' => $brand_id,
+          'langcode' => 'en',
+          'status' => 1,
+        ]);
+        $model_term->save();
+        $model_term_id = $model_term->id();
+        $models_created_on_the_fly++;
+      }
+
+      // Create version term
+      $term = Term::create([
+        'name' => $version_name,
+        'vid' => 'car_versions',
+        'field_model' => $model_term_id,
+        'langcode' => 'en',
+        'status' => 1,
+        'description' => [
+          'value' => $desc,
+          'format' => 'plain_text',
+        ],
+      ]);
+      $term->save();
+      $versions_created++;
+
+      $processed++;
+      if ($processed % 200 === 0) {
+        $this->output()->writeln(sprintf('Processed %d versions...', $processed));
+        $term_storage->resetCache();
+        gc_collect_cycles();
+      }
+    }
+
+    $this->logger()->success(sprintf('Import complete. Created %d versions (and %d models on the fly). Total records: %d.', $versions_created, $models_created_on_the_fly, $processed));
+  }
+
+  /**
+   * Classifies existing car content using the taxonomy vocabularies.
+   *
+   * @command dynamic-facet-cascade:classify-content
+   * @aliases dfc-classify,dfcc
+   * @usage drush dfc-classify
+   */
+  public function classifyContent() {
+    $this->output()->writeln('Starting classification of existing car content...');
+
+    // 1. Ensure field_era exists on node type car
+    $this->createVocabulary('car_eras', 'Car Eras');
+    $this->createEntityReferenceField('field_era', 'node', 'car', 'Era', 'car_eras');
+
+    $node_storage = $this->entityTypeManager->getStorage('node');
+    $term_storage = $this->entityTypeManager->getStorage('taxonomy_term');
+
+    // Load all car nodes
+    $nids = $node_storage->getQuery()
+      ->accessCheck(FALSE)
+      ->condition('type', 'car')
+      ->execute();
+
+    if (empty($nids)) {
+      $this->logger()->warning('No car nodes found to classify.');
+      return;
+    }
+
+    $nodes = $node_storage->loadMultiple($nids);
+    $this->output()->writeln(sprintf('Found %d car nodes to process.', count($nodes)));
+
+    // Load brands, models, versions, years, eras into memory for fast lookup
+    $brands = $term_storage->loadByProperties(['vid' => 'car_brands']);
+    $brands_map = [];
+    foreach ($brands as $b) {
+      $brands_map[strtolower($b->label())] = $b->id();
+    }
+
+    $years = $term_storage->loadByProperties(['vid' => 'car_years']);
+    $years_map = [];
+    foreach ($years as $y) {
+      $years_map[trim($y->label())] = $y->id();
+    }
+
+    $eras = $term_storage->loadByProperties(['vid' => 'car_eras']);
+    $eras_map = [];
+    foreach ($eras as $e) {
+      $eras_map[trim($e->label())] = $e->id();
+    }
+
+    $processed = 0;
+    foreach ($nodes as $node) {
+      $title = trim($node->label());
+      $this->output()->writeln(sprintf('Processing node: "%s"', $title));
+
+      // Extract 4-digit year
+      $year = NULL;
+      if (preg_match('/\b(19\d{2}|20\d{2})\b/', $title, $matches)) {
+        $year = $matches[1];
+      }
+
+      // Extract brand name prefix
+      $brand_name = NULL;
+      $brand_id = NULL;
+      foreach ($brands_map as $b_name => $bid) {
+        if (stripos($title, $b_name) === 0) {
+          $brand_name = $b_name;
+          $brand_id = $bid;
+          break;
+        }
+      }
+
+      if (!$brand_id) {
+        $this->logger()->warning(sprintf('Could not infer brand from title: "%s". Skipping.', $title));
+        continue;
+      }
+
+      // Strip brand name and year from title to get remaining "{Model} {Version}"
+      $remaining = $title;
+      // Remove brand name (case-insensitive)
+      $remaining = preg_replace('/' . preg_quote($brand_name, '/') . '/i', '', $remaining, 1);
+      // Remove year
+      if ($year) {
+        $remaining = str_replace($year, '', $remaining);
+      }
+      $remaining = trim(preg_replace('/\s+/', ' ', $remaining));
+
+      // Now we have something like "Corolla LE" or "Civic Sport" or "F-150 Lariat"
+      // We want to find the Version (which is at the end of $remaining)
+      // Let's lookup version names in the car_versions vocabulary
+      $version_tids = $term_storage->getQuery()
+        ->accessCheck(FALSE)
+        ->condition('vid', 'car_versions')
+        ->execute();
+      $versions = $term_storage->loadMultiple($version_tids);
+      
+      $version_names = [];
+      foreach ($versions as $v) {
+        $version_names[strtolower(trim($v->label()))] = trim($v->label());
+      }
+      
+      $common_versions = ['Lariat', 'Sport', 'LE', 'XLE', 'SE', 'XSE', 'GT', 'LX', 'EX', 'Touring', 'Limited', 'XL', 'XLT', 'EcoBoost', 'Dark Horse'];
+      foreach ($common_versions as $cv) {
+        $version_names[strtolower($cv)] = $cv;
+      }
+      
+      // Order version names by length descending to match longest version name first
+      uksort($version_names, function($a, $b) {
+        return strlen($b) <=> strlen($a);
+      });
+
+      $matched_version_name = NULL;
+      foreach ($version_names as $lower_name => $v_name) {
+        $pattern = '/\b' . preg_quote($v_name, '/') . '$/i';
+        if (preg_match($pattern, $remaining)) {
+          $matched_version_name = $v_name;
+          break;
+        }
+      }
+
+      // Model is the rest of the remaining text before the version
+      $model_name = $remaining;
+      if ($matched_version_name !== NULL) {
+        $model_name = trim(substr($remaining, 0, -strlen($matched_version_name)));
+      }
+
+      if (empty($model_name)) {
+        $this->logger()->warning(sprintf('Could not infer model name for node: "%s". Using remaining: "%s".', $title, $remaining));
+        $model_name = $remaining;
+      }
+
+      // Lookup or create model term
+      $model_id = NULL;
+      $model_tids = $term_storage->getQuery()
+        ->accessCheck(FALSE)
+        ->condition('vid', 'car_models')
+        ->condition('name', $model_name)
+        ->condition('field_brand', $brand_id)
+        ->execute();
+      if (!empty($model_tids)) {
+        $model_id = reset($model_tids);
+      }
+      else {
+        // Create model
+        $model_term = Term::create([
+          'name' => $model_name,
+          'vid' => 'car_models',
+          'field_brand' => $brand_id,
+          'langcode' => 'en',
+          'status' => 1,
+        ]);
+        $model_term->save();
+        $model_id = $model_term->id();
+        $this->output()->writeln(sprintf('  Created model term: "%s" (%d)', $model_name, $model_id));
+      }
+
+      // Lookup or create version term linked to this model
+      if ($matched_version_name === NULL) {
+        $matched_version_name = 'Standard';
+      }
+
+      $version_id = NULL;
+      $v_tids = $term_storage->getQuery()
+        ->accessCheck(FALSE)
+        ->condition('vid', 'car_versions')
+        ->condition('name', $matched_version_name)
+        ->condition('field_model', $model_id)
+        ->execute();
+      if (!empty($v_tids)) {
+        $version_id = reset($v_tids);
+      }
+      else {
+        // Create version
+        $v_term = Term::create([
+          'name' => $matched_version_name,
+          'vid' => 'car_versions',
+          'field_model' => $model_id,
+          'langcode' => 'en',
+          'status' => 1,
+        ]);
+        $v_term->save();
+        $version_id = $v_term->id();
+        $this->output()->writeln(sprintf('  Created version term: "%s" (%d)', $matched_version_name, $version_id));
+      }
+
+      // Lookup or create year term
+      $year_id = NULL;
+      if ($year) {
+        if (isset($years_map[$year])) {
+          $year_id = $years_map[$year];
+        }
+        else {
+          $y_term = Term::create([
+            'name' => $year,
+            'vid' => 'car_years',
+          ]);
+          $y_term->save();
+          $year_id = $y_term->id();
+          $years_map[$year] = $year_id;
+          $this->output()->writeln(sprintf('  Created year term: "%s" (%d)', $year, $year_id));
+        }
+      }
+
+      // Determine Era
+      $era_id = NULL;
+      if ($year) {
+        $era_name = $this->getEraForYear((int) $year);
+        if ($era_name) {
+          if (isset($eras_map[$era_name])) {
+            $era_id = $eras_map[$era_name];
+          }
+          else {
+            $e_term = Term::create([
+              'name' => $era_name,
+              'vid' => 'car_eras',
+            ]);
+            $e_term->save();
+            $era_id = $e_term->id();
+            $eras_map[$era_name] = $era_id;
+            $this->output()->writeln(sprintf('  Created era term: "%s" (%d)', $era_name, $era_id));
+          }
+        }
+      }
+
+      // Set fields on the node
+      $node->set('field_brand', $brand_id);
+      $node->set('field_model', $model_id);
+      $node->set('field_version', $version_id);
+      if ($year_id) {
+        $node->set('field_year', $year_id);
+      }
+      if ($era_id) {
+        $node->set('field_era', $era_id);
+      }
+      $node->save();
+      $processed++;
+
+      $this->output()->writeln(sprintf('  Classified successfully: Brand=%d, Model=%d, Version=%d, Year=%s, Era=%s', 
+        $brand_id, $model_id, $version_id, $year_id ?: 'N/A', $era_id ?: 'N/A'));
+    }
+
+    $this->logger()->success(sprintf('Content classification complete. Successfully classified %d nodes.', $processed));
+
+    // Re-index Search API
+    $this->output()->writeln('Triggering Search API indexing...');
+    $index = Index::load('car_index');
+    if ($index) {
+      $index->reindex();
+      $index->indexItems();
+      $this->logger()->success('Search API index "car_index" updated and re-indexed.');
+    }
+  }
+
+  /**
+   * Helper to map a year to its era string.
+   */
+  protected function getEraForYear($year) {
+    if ($year >= 1950 && $year <= 1954) return '1950-1954';
+    if ($year >= 1955 && $year <= 1959) return '1955-1959';
+    if ($year >= 1960 && $year <= 1964) return '1960-1964';
+    if ($year >= 1965 && $year <= 1969) return '1965-1969';
+    if ($year >= 1970 && $year <= 1974) return '1970-1974';
+    if ($year >= 1975 && $year <= 1979) return '1975-1979';
+    if ($year >= 1980 && $year <= 1984) return '1980-1984';
+    if ($year >= 1985 && $year <= 1989) return '1985-1989';
+    if ($year >= 1990 && $year <= 1994) return '1990-1994';
+    if ($year >= 1995 && $year <= 1999) return '1995-1999';
+    if ($year >= 2000 && $year <= 2004) return '2000-2004';
+    if ($year >= 2005 && $year <= 2009) return '2005-2009';
+    if ($year >= 2010 && $year <= 2014) return '2010-2014';
+    if ($year >= 2015 && $year <= 2019) return '2015-2019';
+    if ($year >= 2020 && $year <= 2026) return '2020-2026';
+    return NULL;
   }
 
 }

@@ -2,34 +2,21 @@
 
 namespace Drupal\dynamic_facet_cascade\Form;
 
-use Drupal\Core\Form\ConfigFormBase;
+use Drupal\Core\Entity\EntityForm;
 use Drupal\Core\Form\FormStateInterface;
 use Drupal\taxonomy\Entity\Vocabulary;
 
 /**
- * Configure settings for Dynamic Facet Cascading Pre Filter.
+ * Form handler for the Dynamic Facet Cascade Preset add/edit forms.
  */
-class DynamicFacetCascadeSettingsForm extends ConfigFormBase {
-
-  /**
-   * {@inheritdoc}
-   */
-  public function getFormId() {
-    return 'dynamic_facet_cascade_settings_form';
-  }
-
-  /**
-   * {@inheritdoc}
-   */
-  protected function getEditableConfigNames() {
-    return ['dynamic_facet_cascade.settings'];
-  }
+class DynamicFacetCascadePresetForm extends EntityForm {
 
   /**
    * {@inheritdoc}
    */
   public function buildForm(array $form, FormStateInterface $form_state) {
-    $config = $this->config('dynamic_facet_cascade.settings');
+    $form = parent::buildForm($form, $form_state);
+    $preset = $this->entity;
 
     // Get all taxonomy vocabularies.
     $vocabularies = Vocabulary::loadMultiple();
@@ -47,6 +34,24 @@ class DynamicFacetCascadeSettingsForm extends ConfigFormBase {
       }
     }
 
+    $form['label'] = [
+      '#type' => 'textfield',
+      '#title' => $this->t('Label'),
+      '#maxlength' => 255,
+      '#default_value' => $preset->label(),
+      '#description' => $this->t('User-friendly label for this preset.'),
+      '#required' => TRUE,
+    ];
+
+    $form['id'] = [
+      '#type' => 'machine_name',
+      '#default_value' => $preset->id(),
+      '#machine_name' => [
+        'exists' => '\Drupal\dynamic_facet_cascade\Entity\DynamicFacetCascadePreset::load',
+      ],
+      '#disabled' => !$preset->isNew(),
+    ];
+
     $form['general'] = [
       '#type' => 'details',
       '#title' => $this->t('General Settings'),
@@ -57,7 +62,7 @@ class DynamicFacetCascadeSettingsForm extends ConfigFormBase {
       '#type' => 'textfield',
       '#title' => $this->t('Search View Path'),
       '#description' => $this->t('The path to the Solr index Search View (e.g., /search-results or /cars).'),
-      '#default_value' => $config->get('search_view_path'),
+      '#default_value' => $preset->get('search_view_path'),
       '#required' => TRUE,
     ];
 
@@ -69,7 +74,7 @@ class DynamicFacetCascadeSettingsForm extends ConfigFormBase {
         'hierarchical' => $this->t('Single Hierarchical Vocabulary (Parent -> Child -> Grandchild)'),
         'entity_reference' => $this->t('Separate Vocabularies linked by Entity Reference fields'),
       ],
-      '#default_value' => $config->get('hierarchy_type') ?: 'hierarchical',
+      '#default_value' => $preset->get('hierarchy_type') ?: 'hierarchical',
       '#required' => TRUE,
     ];
 
@@ -82,16 +87,15 @@ class DynamicFacetCascadeSettingsForm extends ConfigFormBase {
         'name' => $this->t('Term Name (e.g. Toyota)'),
         'slug' => $this->t('Clean URL Slug (e.g. toyota)'),
       ],
-      '#default_value' => $config->get('facet_value_type') ?: 'tid',
+      '#default_value' => $preset->get('facet_value_type') ?: 'tid',
       '#required' => TRUE,
     ];
 
     // Helper to generate facet select/key elements.
-    $add_facet_fields = function (&$group, $level_name, $level_id) use ($config, $facet_options) {
-      $saved_select = $config->get($level_id . '_facet_select');
-      $saved_key = $config->get($level_id . '_facet_key');
+    $add_facet_fields = function (&$group, $level_name, $level_id) use ($preset, $facet_options) {
+      $saved_select = $preset->get($level_id . '_facet_select');
+      $saved_key = $preset->get($level_id . '_facet_key');
 
-      // Detect if there's an existing custom key but no select saved yet (backward compat).
       $default_select = '';
       if ($saved_select !== NULL) {
         $default_select = $saved_select;
@@ -137,13 +141,13 @@ class DynamicFacetCascadeSettingsForm extends ConfigFormBase {
       '#type' => 'select',
       '#title' => $this->t('Vocabulary'),
       '#options' => $vocab_options,
-      '#default_value' => $config->get('level_1_vocabulary'),
+      '#default_value' => $preset->get('level_1_vocabulary'),
       '#required' => TRUE,
     ];
     $form['level_1']['level_1_label'] = [
       '#type' => 'textfield',
       '#title' => $this->t('Form Label'),
-      '#default_value' => $config->get('level_1_label') ?: $this->t('Make'),
+      '#default_value' => $preset->get('level_1_label') ?: $this->t('Make'),
       '#required' => TRUE,
     ];
     $add_facet_fields($form['level_1'], $this->t('Level 1'), 'level_1');
@@ -158,13 +162,13 @@ class DynamicFacetCascadeSettingsForm extends ConfigFormBase {
       '#type' => 'select',
       '#title' => $this->t('Vocabulary'),
       '#options' => $vocab_options,
-      '#default_value' => $config->get('level_2_vocabulary'),
+      '#default_value' => $preset->get('level_2_vocabulary'),
       '#required' => TRUE,
     ];
     $form['level_2']['level_2_label'] = [
       '#type' => 'textfield',
       '#title' => $this->t('Form Label'),
-      '#default_value' => $config->get('level_2_label') ?: $this->t('Model'),
+      '#default_value' => $preset->get('level_2_label') ?: $this->t('Model'),
       '#required' => TRUE,
     ];
     $add_facet_fields($form['level_2'], $this->t('Level 2'), 'level_2');
@@ -172,7 +176,7 @@ class DynamicFacetCascadeSettingsForm extends ConfigFormBase {
       '#type' => 'textfield',
       '#title' => $this->t('Entity Reference Field'),
       '#description' => $this->t('The machine name of the field on Level 2 terms that references the Level 1 term (e.g., field_make). Only used for Separate Vocabularies.'),
-      '#default_value' => $config->get('level_2_reference_field'),
+      '#default_value' => $preset->get('level_2_reference_field'),
       '#states' => [
         'visible' => [
           ':input[name="hierarchy_type"]' => ['value' => 'entity_reference'],
@@ -193,19 +197,19 @@ class DynamicFacetCascadeSettingsForm extends ConfigFormBase {
       '#type' => 'select',
       '#title' => $this->t('Vocabulary'),
       '#options' => $vocab_options,
-      '#default_value' => $config->get('level_3_vocabulary'),
+      '#default_value' => $preset->get('level_3_vocabulary'),
     ];
     $form['level_3']['level_3_label'] = [
       '#type' => 'textfield',
       '#title' => $this->t('Form Label'),
-      '#default_value' => $config->get('level_3_label') ?: $this->t('Version'),
+      '#default_value' => $preset->get('level_3_label') ?: $this->t('Version'),
     ];
     $add_facet_fields($form['level_3'], $this->t('Level 3'), 'level_3');
     $form['level_3']['level_3_reference_field'] = [
       '#type' => 'textfield',
       '#title' => $this->t('Entity Reference Field'),
       '#description' => $this->t('The machine name of the field on Level 3 terms that references the Level 2 term (e.g., field_model). Only used for Separate Vocabularies.'),
-      '#default_value' => $config->get('level_3_reference_field'),
+      '#default_value' => $preset->get('level_3_reference_field'),
       '#states' => [
         'visible' => [
           ':input[name="hierarchy_type"]' => ['value' => 'entity_reference'],
@@ -213,7 +217,7 @@ class DynamicFacetCascadeSettingsForm extends ConfigFormBase {
       ],
     ];
 
-    // Sync current inputs with form state tabs cache to prevent wiping out inputs during AJAX rebuilds
+    // Sync tabs cache in FormState
     $user_input = $form_state->getUserInput();
     if (isset($user_input['tabs_container']['tabs']) && is_array($user_input['tabs_container']['tabs'])) {
       $current_tabs = $form_state->get('tabs') ?: [];
@@ -235,7 +239,6 @@ class DynamicFacetCascadeSettingsForm extends ConfigFormBase {
       $form_state->set('tabs', $current_tabs);
     }
 
-    // Tabs Configuration Section
     $form['tabs_container'] = [
       '#type' => 'details',
       '#title' => $this->t('Tabs Configurations'),
@@ -248,7 +251,7 @@ class DynamicFacetCascadeSettingsForm extends ConfigFormBase {
 
     $num_tabs = $form_state->get('num_tabs');
     if ($num_tabs === NULL) {
-      $config_tabs = $config->get('tabs') ?: [];
+      $config_tabs = $preset->get('tabs') ?: [];
       $num_tabs = count($config_tabs);
       if ($num_tabs === 0) {
         $num_tabs = 1;
@@ -335,7 +338,7 @@ class DynamicFacetCascadeSettingsForm extends ConfigFormBase {
           '_custom' => $this->t('- Custom / Manual Key -'),
         ],
         '#default_value' => $default_select,
-        '#description' => $this->t('Choose the corresponding Search API Facet. If not listed, ensure it is created at admin/config/search/facets.'),
+        '#description' => $this->t('Choose the corresponding Search API Facet.'),
       ];
 
       $form['tabs_container']['tabs'][$i]['facet_key'] = [
@@ -356,7 +359,6 @@ class DynamicFacetCascadeSettingsForm extends ConfigFormBase {
       $form['tabs_container']['tabs'][$i]['dropdowns'] = [
         '#type' => 'fieldset',
         '#title' => $this->t('Exposed Dropdowns & Weights'),
-        '#description' => $this->t('Configure which dropdowns are visible under this tab and their layout order (lower weights display first).'),
       ];
 
       $dropdown_types = [
@@ -419,7 +421,7 @@ class DynamicFacetCascadeSettingsForm extends ConfigFormBase {
       '#attributes' => ['style' => 'margin-top: 15px;'],
     ];
 
-    return parent::buildForm($form, $form_state);
+    return $form;
   }
 
   /**
@@ -479,30 +481,8 @@ class DynamicFacetCascadeSettingsForm extends ConfigFormBase {
   /**
    * {@inheritdoc}
    */
-  public function submitForm(array &$form, FormStateInterface $form_state) {
-    $config = $this->config('dynamic_facet_cascade.settings');
-
-    $config
-      ->set('search_view_path', $form_state->getValue('search_view_path'))
-      ->set('hierarchy_type', $form_state->getValue('hierarchy_type'))
-      ->set('facet_value_type', $form_state->getValue('facet_value_type'))
-      
-      ->set('level_1_vocabulary', $form_state->getValue('level_1_vocabulary'))
-      ->set('level_1_label', $form_state->getValue('level_1_label'))
-      ->set('level_1_facet_select', $form_state->getValue('level_1_facet_select'))
-      ->set('level_1_facet_key', $form_state->getValue('level_1_facet_key'))
-
-      ->set('level_2_vocabulary', $form_state->getValue('level_2_vocabulary'))
-      ->set('level_2_label', $form_state->getValue('level_2_label'))
-      ->set('level_2_facet_select', $form_state->getValue('level_2_facet_select'))
-      ->set('level_2_facet_key', $form_state->getValue('level_2_facet_key'))
-      ->set('level_2_reference_field', $form_state->getValue('level_2_reference_field'))
-
-      ->set('level_3_vocabulary', $form_state->getValue('level_3_vocabulary'))
-      ->set('level_3_label', $form_state->getValue('level_3_label'))
-      ->set('level_3_facet_select', $form_state->getValue('level_3_facet_select'))
-      ->set('level_3_facet_key', $form_state->getValue('level_3_facet_key'))
-      ->set('level_3_reference_field', $form_state->getValue('level_3_reference_field'));
+  public function save(array $form, FormStateInterface $form_state) {
+    $preset = $this->entity;
 
     // Save dynamic tabs settings
     $tabs_data = [];
@@ -524,10 +504,22 @@ class DynamicFacetCascadeSettingsForm extends ConfigFormBase {
         'dropdowns' => $dropdowns,
       ];
     }
-    $config->set('tabs', $tabs_data);
-    $config->save();
+    $preset->set('tabs', $tabs_data);
 
-    parent::submitForm($form, $form_state);
+    $status = $preset->save();
+
+    if ($status === SAVED_NEW) {
+      $this->messenger()->addMessage($this->t('Created the %label configuration preset.', [
+        '%label' => $preset->label(),
+      ]));
+    }
+    else {
+      $this->messenger()->addMessage($this->t('Saved the %label configuration preset.', [
+        '%label' => $preset->label(),
+      ]));
+    }
+
+    $form_state->setRedirectUrl($preset->toUrl('collection'));
   }
 
 }

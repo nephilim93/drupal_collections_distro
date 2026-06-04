@@ -1071,11 +1071,6 @@
   },
   {
     "name": "Standard",
-    "parent_name": "LS",
-    "description": "Lincoln LS Standard Variant"
-  },
-  {
-    "name": "Standard",
     "parent_name": "Navigator",
     "description": "Lincoln Navigator Standard Variant"
   },
@@ -1230,9 +1225,9 @@
     "description": "Mitsubishi Montero Standard Variant"
   },
   {
-    "name": "Standard",
-    "parent_name": "Montero Sport",
-    "description": "Mitsubishi Montero Sport Standard Variant"
+    "name": "Sport",
+    "parent_name": "Montero",
+    "description": "Montero Sport Variant"
   },
   {
     "name": "Standard",
@@ -1735,24 +1730,24 @@
     "description": "Audi e-tron Standard Variant"
   },
   {
-    "name": "Standard",
-    "parent_name": "e-tron GT",
-    "description": "Audi e-tron GT Standard Variant"
+    "name": "GT",
+    "parent_name": "e-tron",
+    "description": "e-tron GT Variant"
   },
   {
-    "name": "Standard",
-    "parent_name": "e-tron S",
-    "description": "Audi e-tron S Standard Variant"
+    "name": "S",
+    "parent_name": "e-tron",
+    "description": "e-tron S Variant"
   },
   {
-    "name": "Standard",
-    "parent_name": "e-tron S Sportback",
-    "description": "Audi e-tron S Sportback Standard Variant"
+    "name": "S Sportback",
+    "parent_name": "e-tron",
+    "description": "e-tron S Sportback Variant"
   },
   {
-    "name": "Standard",
-    "parent_name": "e-tron Sportback",
-    "description": "Audi e-tron Sportback Standard Variant"
+    "name": "Sportback",
+    "parent_name": "e-tron",
+    "description": "e-tron Sportback Variant"
   },
   {
     "name": "Standard",
@@ -1775,9 +1770,9 @@
     "description": "Audi Q5 Standard Variant"
   },
   {
-    "name": "Standard",
-    "parent_name": "Q5 Sportback",
-    "description": "Audi Q5 Sportback Standard Variant"
+    "name": "Sportback",
+    "parent_name": "Q5",
+    "description": "Q5 Sportback Variant"
   },
   {
     "name": "Standard",
@@ -1855,9 +1850,9 @@
     "description": "Audi SQ5 Standard Variant"
   },
   {
-    "name": "Standard",
-    "parent_name": "SQ5 Sportback",
-    "description": "Audi SQ5 Sportback Standard Variant"
+    "name": "Sportback",
+    "parent_name": "SQ5",
+    "description": "SQ5 Sportback Variant"
   },
   {
     "name": "Standard",
@@ -1875,9 +1870,9 @@
     "description": "Bentley Bentayga Standard Variant"
   },
   {
-    "name": "Standard",
-    "parent_name": "Continental GT",
-    "description": "Bentley Continental GT Standard Variant"
+    "name": "GT",
+    "parent_name": "Continental",
+    "description": "Continental GT Variant"
   },
   {
     "name": "Standard",
@@ -2086,11 +2081,6 @@
   },
   {
     "name": "Standard",
-    "parent_name": "Trailblazer",
-    "description": "Chevrolet Trailblazer Standard Variant"
-  },
-  {
-    "name": "Standard",
     "parent_name": "Traverse",
     "description": "Chevrolet Traverse Standard Variant"
   },
@@ -2105,9 +2095,9 @@
     "description": "Chrysler 300 Standard Variant"
   },
   {
-    "name": "Standard",
-    "parent_name": "Pacifica Hybrid",
-    "description": "Chrysler Pacifica Hybrid Standard Variant"
+    "name": "Hybrid",
+    "parent_name": "Pacifica",
+    "description": "Pacifica Hybrid Variant"
   },
   {
     "name": "Standard",
@@ -2175,9 +2165,9 @@
     "description": "Ford Bronco Standard Variant"
   },
   {
-    "name": "Standard",
-    "parent_name": "Bronco Sport",
-    "description": "Ford Bronco Sport Standard Variant"
+    "name": "Sport",
+    "parent_name": "Bronco",
+    "description": "Bronco Sport Variant"
   },
   {
     "name": "Standard",
@@ -2190,9 +2180,9 @@
     "description": "Ford Edge Standard Variant"
   },
   {
-    "name": "Standard",
-    "parent_name": "Escape Plug-in Hybrid",
-    "description": "Ford Escape Plug-in Hybrid Standard Variant"
+    "name": "Plug-in Hybrid",
+    "parent_name": "Escape",
+    "description": "Escape Plug-in Hybrid Variant"
   },
   {
     "name": "Standard",
@@ -2395,19 +2385,19 @@
     "description": "GMC Yukon XL Standard Variant"
   },
   {
-    "name": "Standard",
-    "parent_name": "Accord Hybrid",
-    "description": "Honda Accord Hybrid Standard Variant"
+    "name": "Hybrid",
+    "parent_name": "Accord",
+    "description": "Accord Hybrid Variant"
   },
   {
-    "name": "Standard",
-    "parent_name": "Civic Type R",
-    "description": "Honda Civic Type R Standard Variant"
+    "name": "Type R",
+    "parent_name": "Civic",
+    "description": "Civic Type R Variant"
   },
   {
-    "name": "Standard",
-    "parent_name": "CR-V Hybrid",
-    "description": "Honda CR-V Hybrid Standard Variant"
+    "name": "Hybrid",
+    "parent_name": "CR-V",
+    "description": "CR-V Hybrid Variant"
   },
   {
     "name": "Standard",
@@ -2475,19 +2465,19 @@
     "description": "Hyundai Santa Cruz Standard Variant"
   },
   {
-    "name": "Standard",
-    "parent_name": "Santa Fe Hybrid",
-    "description": "Hyundai Santa Fe Hybrid Standard Variant"
+    "name": "Hybrid",
+    "parent_name": "Santa Fe",
+    "description": "Santa Fe Hybrid Variant"
   },
   {
-    "name": "Standard",
-    "parent_name": "Santa Fe Plug-in Hybrid",
-    "description": "Hyundai Santa Fe Plug-in Hybrid Standard Variant"
+    "name": "Plug-in Hybrid",
+    "parent_name": "Santa Fe",
+    "description": "Santa Fe Plug-in Hybrid Variant"
   },
   {
-    "name": "Standard",
-    "parent_name": "Sonata Hybrid",
-    "description": "Hyundai Sonata Hybrid Standard Variant"
+    "name": "Hybrid",
+    "parent_name": "Sonata",
+    "description": "Sonata Hybrid Variant"
   },
   {
     "name": "Standard",
@@ -2495,14 +2485,14 @@
     "description": "Hyundai Tucson Standard Variant"
   },
   {
-    "name": "Standard",
-    "parent_name": "Tucson Hybrid",
-    "description": "Hyundai Tucson Hybrid Standard Variant"
+    "name": "Hybrid",
+    "parent_name": "Tucson",
+    "description": "Tucson Hybrid Variant"
   },
   {
-    "name": "Standard",
-    "parent_name": "Tucson Plug-in Hybrid",
-    "description": "Hyundai Tucson Plug-in Hybrid Standard Variant"
+    "name": "Plug-in Hybrid",
+    "parent_name": "Tucson",
+    "description": "Tucson Plug-in Hybrid Variant"
   },
   {
     "name": "Standard",
@@ -2645,14 +2635,14 @@
     "description": "Kia Niro Standard Variant"
   },
   {
-    "name": "Standard",
-    "parent_name": "Niro EV",
-    "description": "Kia Niro EV Standard Variant"
+    "name": "EV",
+    "parent_name": "Niro",
+    "description": "Niro EV Variant"
   },
   {
-    "name": "Standard",
-    "parent_name": "Niro Plug-in Hybrid",
-    "description": "Kia Niro Plug-in Hybrid Standard Variant"
+    "name": "Plug-in Hybrid",
+    "parent_name": "Niro",
+    "description": "Niro Plug-in Hybrid Variant"
   },
   {
     "name": "Standard",
@@ -2660,14 +2650,14 @@
     "description": "Kia Seltos Standard Variant"
   },
   {
-    "name": "Standard",
-    "parent_name": "Sorento Hybrid",
-    "description": "Kia Sorento Hybrid Standard Variant"
+    "name": "Hybrid",
+    "parent_name": "Sorento",
+    "description": "Sorento Hybrid Variant"
   },
   {
-    "name": "Standard",
-    "parent_name": "Sorento Plug-in Hybrid",
-    "description": "Kia Sorento Plug-in Hybrid Standard Variant"
+    "name": "Plug-in Hybrid",
+    "parent_name": "Sorento",
+    "description": "Sorento Plug-in Hybrid Variant"
   },
   {
     "name": "Standard",
@@ -2715,9 +2705,9 @@
     "description": "Land Rover Defender 90 Standard Variant"
   },
   {
-    "name": "Standard",
-    "parent_name": "Discovery Sport",
-    "description": "Land Rover Discovery Sport Standard Variant"
+    "name": "Sport",
+    "parent_name": "Discovery",
+    "description": "Discovery Sport Variant"
   },
   {
     "name": "Standard",
@@ -2725,9 +2715,9 @@
     "description": "Land Rover Range Rover Evoque Standard Variant"
   },
   {
-    "name": "Standard",
-    "parent_name": "Range Rover Sport",
-    "description": "Land Rover Range Rover Sport Standard Variant"
+    "name": "Sport",
+    "parent_name": "Range Rover",
+    "description": "Range Rover Sport Variant"
   },
   {
     "name": "Standard",
@@ -2971,23 +2961,8 @@
   },
   {
     "name": "Standard",
-    "parent_name": "Sprinter 2500 Cargo",
-    "description": "Mercedes-Benz Sprinter 2500 Cargo Standard Variant"
-  },
-  {
-    "name": "Standard",
     "parent_name": "Sprinter 2500 Crew",
     "description": "Mercedes-Benz Sprinter 2500 Crew Standard Variant"
-  },
-  {
-    "name": "Standard",
-    "parent_name": "Sprinter 2500 Passenger",
-    "description": "Mercedes-Benz Sprinter 2500 Passenger Standard Variant"
-  },
-  {
-    "name": "Standard",
-    "parent_name": "Sprinter 3500 Cargo",
-    "description": "Mercedes-Benz Sprinter 3500 Cargo Standard Variant"
   },
   {
     "name": "Standard",
@@ -3055,14 +3030,14 @@
     "description": "Mitsubishi Mirage G4 Standard Variant"
   },
   {
-    "name": "Standard",
-    "parent_name": "Outlander PHEV",
-    "description": "Mitsubishi Outlander PHEV Standard Variant"
+    "name": "PHEV",
+    "parent_name": "Outlander",
+    "description": "Outlander PHEV Variant"
   },
   {
-    "name": "Standard",
-    "parent_name": "Outlander Sport",
-    "description": "Mitsubishi Outlander Sport Standard Variant"
+    "name": "Sport",
+    "parent_name": "Outlander",
+    "description": "Outlander Sport Variant"
   },
   {
     "name": "Standard",
@@ -3090,9 +3065,9 @@
     "description": "Nissan Rogue Standard Variant"
   },
   {
-    "name": "Standard",
-    "parent_name": "Rogue Sport",
-    "description": "Nissan Rogue Sport Standard Variant"
+    "name": "Sport",
+    "parent_name": "Rogue",
+    "description": "Rogue Sport Variant"
   },
   {
     "name": "Standard",
@@ -3295,14 +3270,14 @@
     "description": "Toyota 86 Standard Variant"
   },
   {
-    "name": "Standard",
-    "parent_name": "Avalon Hybrid",
-    "description": "Toyota Avalon Hybrid Standard Variant"
+    "name": "Hybrid",
+    "parent_name": "Avalon",
+    "description": "Avalon Hybrid Variant"
   },
   {
-    "name": "Standard",
-    "parent_name": "Camry Hybrid",
-    "description": "Toyota Camry Hybrid Standard Variant"
+    "name": "Hybrid",
+    "parent_name": "Camry",
+    "description": "Camry Hybrid Variant"
   },
   {
     "name": "Standard",
@@ -3320,9 +3295,9 @@
     "description": "Toyota Corolla Hatchback Standard Variant"
   },
   {
-    "name": "Standard",
-    "parent_name": "Corolla Hybrid",
-    "description": "Toyota Corolla Hybrid Standard Variant"
+    "name": "Hybrid",
+    "parent_name": "Corolla",
+    "description": "Corolla Hybrid Variant"
   },
   {
     "name": "Standard",
@@ -3335,9 +3310,9 @@
     "description": "Toyota GR86 Standard Variant"
   },
   {
-    "name": "Standard",
-    "parent_name": "Highlander Hybrid",
-    "description": "Toyota Highlander Hybrid Standard Variant"
+    "name": "Hybrid",
+    "parent_name": "Highlander",
+    "description": "Highlander Hybrid Variant"
   },
   {
     "name": "Standard",
@@ -3350,9 +3325,9 @@
     "description": "Toyota Prius Prime Standard Variant"
   },
   {
-    "name": "Standard",
-    "parent_name": "RAV4 Hybrid",
-    "description": "Toyota RAV4 Hybrid Standard Variant"
+    "name": "Hybrid",
+    "parent_name": "RAV4",
+    "description": "RAV4 Hybrid Variant"
   },
   {
     "name": "Standard",
@@ -3400,9 +3375,9 @@
     "description": "Volkswagen Golf GTI Standard Variant"
   },
   {
-    "name": "Standard",
-    "parent_name": "Golf R",
-    "description": "Volkswagen Golf R Standard Variant"
+    "name": "R",
+    "parent_name": "Golf",
+    "description": "Golf R Variant"
   },
   {
     "name": "Standard",
@@ -3656,26 +3631,6 @@
   },
   {
     "name": "Standard",
-    "parent_name": "Sprinter 2500 Cargo",
-    "description": "Freightliner Sprinter 2500 Cargo Standard Variant"
-  },
-  {
-    "name": "Standard",
-    "parent_name": "Sprinter 2500 Crew",
-    "description": "Freightliner Sprinter 2500 Crew Standard Variant"
-  },
-  {
-    "name": "Standard",
-    "parent_name": "Sprinter 2500 Passenger",
-    "description": "Freightliner Sprinter 2500 Passenger Standard Variant"
-  },
-  {
-    "name": "Standard",
-    "parent_name": "Sprinter 3500 Cargo",
-    "description": "Freightliner Sprinter 3500 Cargo Standard Variant"
-  },
-  {
-    "name": "Standard",
     "parent_name": "Sierra 3500 HD Extended Cab",
     "description": "GMC Sierra 3500 HD Extended Cab Standard Variant"
   },
@@ -3715,9 +3670,9 @@
     "description": "Hyundai Genesis Coupe Standard Variant"
   },
   {
-    "name": "Standard",
-    "parent_name": "Santa Fe Sport",
-    "description": "Hyundai Santa Fe Sport Standard Variant"
+    "name": "Sport",
+    "parent_name": "Santa Fe",
+    "description": "Santa Fe Sport Variant"
   },
   {
     "name": "Standard",
@@ -3926,11 +3881,6 @@
   },
   {
     "name": "Standard",
-    "parent_name": "Viper",
-    "description": "SRT Viper Standard Variant"
-  },
-  {
-    "name": "Standard",
     "parent_name": "Tribeca",
     "description": "Subaru Tribeca Standard Variant"
   },
@@ -3960,14 +3910,14 @@
     "description": "Toyota Prius c Standard Variant"
   },
   {
-    "name": "Standard",
-    "parent_name": "Prius Plug-in Hybrid",
-    "description": "Toyota Prius Plug-in Hybrid Standard Variant"
+    "name": "Plug-in Hybrid",
+    "parent_name": "Prius",
+    "description": "Prius Plug-in Hybrid Variant"
   },
   {
-    "name": "Standard",
-    "parent_name": "Prius v",
-    "description": "Toyota Prius v Standard Variant"
+    "name": "v",
+    "parent_name": "Prius",
+    "description": "Prius v Variant"
   },
   {
     "name": "Standard",
@@ -4295,9 +4245,9 @@
     "description": "Lotus Elise Standard Variant"
   },
   {
-    "name": "Standard",
-    "parent_name": "Exige S",
-    "description": "Lotus Exige S Standard Variant"
+    "name": "S",
+    "parent_name": "Exige",
+    "description": "Exige S Variant"
   },
   {
     "name": "Standard",
@@ -4455,14 +4405,14 @@
     "description": "BMW M2 Standard Variant"
   },
   {
-    "name": "Standard",
-    "parent_name": "Regal Sportback",
-    "description": "Buick Regal Sportback Standard Variant"
+    "name": "Sportback",
+    "parent_name": "Regal",
+    "description": "Regal Sportback Variant"
   },
   {
-    "name": "Standard",
-    "parent_name": "Regal TourX",
-    "description": "Buick Regal TourX Standard Variant"
+    "name": "TourX",
+    "parent_name": "Regal",
+    "description": "Regal TourX Variant"
   },
   {
     "name": "Standard",
@@ -4470,9 +4420,9 @@
     "description": "Cadillac CT6 Standard Variant"
   },
   {
-    "name": "Standard",
-    "parent_name": "CT6-V",
-    "description": "Cadillac CT6-V Standard Variant"
+    "name": "V",
+    "parent_name": "CT6",
+    "description": "CT6 V Variant"
   },
   {
     "name": "Standard",
@@ -4485,44 +4435,14 @@
     "description": "FIAT 500L Standard Variant"
   },
   {
-    "name": "Standard",
-    "parent_name": "Fusion Plug-in Hybrid",
-    "description": "Ford Fusion Plug-in Hybrid Standard Variant"
-  },
-  {
-    "name": "Standard",
-    "parent_name": "Sprinter 1500 Cargo",
-    "description": "Freightliner Sprinter 1500 Cargo Standard Variant"
-  },
-  {
-    "name": "Standard",
-    "parent_name": "Sprinter 1500 Passenger",
-    "description": "Freightliner Sprinter 1500 Passenger Standard Variant"
-  },
-  {
-    "name": "Standard",
-    "parent_name": "Sprinter 3500 Crew",
-    "description": "Freightliner Sprinter 3500 Crew Standard Variant"
-  },
-  {
-    "name": "Standard",
-    "parent_name": "Sprinter 3500 XD Crew",
-    "description": "Freightliner Sprinter 3500 XD Crew Standard Variant"
+    "name": "Plug-in Hybrid",
+    "parent_name": "Fusion",
+    "description": "Fusion Plug-in Hybrid Variant"
   },
   {
     "name": "Standard",
     "parent_name": "Sprinter 3500XD Cargo",
     "description": "Freightliner Sprinter 3500XD Cargo Standard Variant"
-  },
-  {
-    "name": "Standard",
-    "parent_name": "Sprinter 4500 Cargo",
-    "description": "Freightliner Sprinter 4500 Cargo Standard Variant"
-  },
-  {
-    "name": "Standard",
-    "parent_name": "Sprinter 4500 Crew",
-    "description": "Freightliner Sprinter 4500 Crew Standard Variant"
   },
   {
     "name": "Standard",
@@ -4535,9 +4455,9 @@
     "description": "Honda Clarity Plug-in Hybrid Standard Variant"
   },
   {
-    "name": "Standard",
-    "parent_name": "Elantra GT",
-    "description": "Hyundai Elantra GT Standard Variant"
+    "name": "GT",
+    "parent_name": "Elantra",
+    "description": "Elantra GT Variant"
   },
   {
     "name": "Standard",
@@ -4560,19 +4480,14 @@
     "description": "Kia K900 Standard Variant"
   },
   {
-    "name": "Standard",
-    "parent_name": "Optima Hybrid",
-    "description": "Kia Optima Hybrid Standard Variant"
+    "name": "Hybrid",
+    "parent_name": "Optima",
+    "description": "Optima Hybrid Variant"
   },
   {
-    "name": "Standard",
-    "parent_name": "Optima Plug-in Hybrid",
-    "description": "Kia Optima Plug-in Hybrid Standard Variant"
-  },
-  {
-    "name": "Standard",
-    "parent_name": "Continental",
-    "description": "Lincoln Continental Standard Variant"
+    "name": "Plug-in Hybrid",
+    "parent_name": "Optima",
+    "description": "Optima Plug-in Hybrid Variant"
   },
   {
     "name": "Standard",
@@ -4630,9 +4545,9 @@
     "description": "Ferrari 812 Superfast Standard Variant"
   },
   {
-    "name": "Standard",
-    "parent_name": "Evora GT",
-    "description": "Lotus Evora GT Standard Variant"
+    "name": "GT",
+    "parent_name": "Evora",
+    "description": "Evora GT Variant"
   },
   {
     "name": "Standard",
@@ -4660,9 +4575,9 @@
     "description": "Rolls-Royce Wraith Standard Variant"
   },
   {
-    "name": "Standard",
-    "parent_name": "Rapide S",
-    "description": "Aston Martin Rapide S Standard Variant"
+    "name": "S",
+    "parent_name": "Rapide",
+    "description": "Rapide S Variant"
   },
   {
     "name": "Standard",
@@ -4680,14 +4595,14 @@
     "description": "Cadillac ELR Standard Variant"
   },
   {
-    "name": "Standard",
-    "parent_name": "Impala Limited",
-    "description": "Chevrolet Impala Limited Standard Variant"
+    "name": "Limited",
+    "parent_name": "Impala",
+    "description": "Impala Limited Variant"
   },
   {
-    "name": "Standard",
-    "parent_name": "Spark EV",
-    "description": "Chevrolet Spark EV Standard Variant"
+    "name": "EV",
+    "parent_name": "Spark",
+    "description": "Spark EV Variant"
   },
   {
     "name": "Standard",
@@ -4806,11 +4721,6 @@
   },
   {
     "name": "Standard",
-    "parent_name": "1500 Regular Cab",
-    "description": "Chevrolet 1500 Regular Cab Standard Variant"
-  },
-  {
-    "name": "Standard",
     "parent_name": "2500 Extended Cab",
     "description": "Chevrolet 2500 Extended Cab Standard Variant"
   },
@@ -4821,23 +4731,8 @@
   },
   {
     "name": "Standard",
-    "parent_name": "2500 Regular Cab",
-    "description": "Chevrolet 2500 Regular Cab Standard Variant"
-  },
-  {
-    "name": "Standard",
-    "parent_name": "3500 Crew Cab",
-    "description": "Chevrolet 3500 Crew Cab Standard Variant"
-  },
-  {
-    "name": "Standard",
     "parent_name": "3500 Extended Cab",
     "description": "Chevrolet 3500 Extended Cab Standard Variant"
-  },
-  {
-    "name": "Standard",
-    "parent_name": "3500 Regular Cab",
-    "description": "Chevrolet 3500 Regular Cab Standard Variant"
   },
   {
     "name": "Standard",
@@ -5081,18 +4976,8 @@
   },
   {
     "name": "Standard",
-    "parent_name": "Tracker",
-    "description": "Geo Tracker Standard Variant"
-  },
-  {
-    "name": "Standard",
     "parent_name": "1500 Club Coupe",
     "description": "GMC 1500 Club Coupe Standard Variant"
-  },
-  {
-    "name": "Standard",
-    "parent_name": "1500 Regular Cab",
-    "description": "GMC 1500 Regular Cab Standard Variant"
   },
   {
     "name": "Standard",
@@ -5101,23 +4986,8 @@
   },
   {
     "name": "Standard",
-    "parent_name": "2500 Regular Cab",
-    "description": "GMC 2500 Regular Cab Standard Variant"
-  },
-  {
-    "name": "Standard",
     "parent_name": "3500 Club Coupe",
     "description": "GMC 3500 Club Coupe Standard Variant"
-  },
-  {
-    "name": "Standard",
-    "parent_name": "3500 Crew Cab",
-    "description": "GMC 3500 Crew Cab Standard Variant"
-  },
-  {
-    "name": "Standard",
-    "parent_name": "3500 Regular Cab",
-    "description": "GMC 3500 Regular Cab Standard Variant"
   },
   {
     "name": "Standard",
@@ -5138,16 +5008,6 @@
     "name": "Standard",
     "parent_name": "Sonoma Regular Cab",
     "description": "GMC Sonoma Regular Cab Standard Variant"
-  },
-  {
-    "name": "Standard",
-    "parent_name": "Suburban 1500",
-    "description": "GMC Suburban 1500 Standard Variant"
-  },
-  {
-    "name": "Standard",
-    "parent_name": "Suburban 2500",
-    "description": "GMC Suburban 2500 Standard Variant"
   },
   {
     "name": "Standard",
@@ -5311,16 +5171,6 @@
   },
   {
     "name": "Standard",
-    "parent_name": "Neon",
-    "description": "Plymouth Neon Standard Variant"
-  },
-  {
-    "name": "Standard",
-    "parent_name": "Voyager",
-    "description": "Plymouth Voyager Standard Variant"
-  },
-  {
-    "name": "Standard",
     "parent_name": "Firebird",
     "description": "Pontiac Firebird Standard Variant"
   },
@@ -5421,18 +5271,8 @@
   },
   {
     "name": "Standard",
-    "parent_name": "M",
-    "description": "BMW M Standard Variant"
-  },
-  {
-    "name": "Standard",
     "parent_name": "Z8",
     "description": "BMW Z8 Standard Variant"
-  },
-  {
-    "name": "Standard",
-    "parent_name": "Prizm",
-    "description": "Chevrolet Prizm Standard Variant"
   },
   {
     "name": "Standard",
@@ -5475,9 +5315,9 @@
     "description": "Ford Econoline E350 Super Duty Passenger Standard Variant"
   },
   {
-    "name": "Standard",
-    "parent_name": "Explorer Sport",
-    "description": "Ford Explorer Sport Standard Variant"
+    "name": "Sport",
+    "parent_name": "Explorer",
+    "description": "Explorer Sport Variant"
   },
   {
     "name": "Standard",
@@ -5495,9 +5335,9 @@
     "description": "GMC Sonoma Extended Cab Standard Variant"
   },
   {
-    "name": "Standard",
-    "parent_name": "Rodeo Sport",
-    "description": "Isuzu Rodeo Sport Standard Variant"
+    "name": "Sport",
+    "parent_name": "Rodeo",
+    "description": "Rodeo Sport Variant"
   },
   {
     "name": "Standard",
@@ -5676,11 +5516,6 @@
   },
   {
     "name": "Standard",
-    "parent_name": "Regular Cab",
-    "description": "Isuzu Regular Cab Standard Variant"
-  },
-  {
-    "name": "Standard",
     "parent_name": "Spacecab",
     "description": "Isuzu Spacecab Standard Variant"
   },
@@ -5751,11 +5586,6 @@
   },
   {
     "name": "Standard",
-    "parent_name": "Colt",
-    "description": "Plymouth Colt Standard Variant"
-  },
-  {
-    "name": "Standard",
     "parent_name": "Colt Vista",
     "description": "Plymouth Colt Vista Standard Variant"
   },
@@ -5798,11 +5628,6 @@
     "name": "Standard",
     "parent_name": "Samurai",
     "description": "Suzuki Samurai Standard Variant"
-  },
-  {
-    "name": "Standard",
-    "parent_name": "Regular Cab",
-    "description": "Toyota Regular Cab Standard Variant"
   },
   {
     "name": "Standard",
@@ -5921,28 +5746,13 @@
   },
   {
     "name": "Standard",
-    "parent_name": "2500 Crew Cab",
-    "description": "Chevrolet 2500 Crew Cab Standard Variant"
-  },
-  {
-    "name": "Standard",
     "parent_name": "2500 HD Regular Cab",
     "description": "Chevrolet 2500 HD Regular Cab Standard Variant"
   },
   {
     "name": "Standard",
-    "parent_name": "Metro",
-    "description": "Chevrolet Metro Standard Variant"
-  },
-  {
-    "name": "Standard",
     "parent_name": "Tahoe (New)",
     "description": "Chevrolet Tahoe (New) Standard Variant"
-  },
-  {
-    "name": "Standard",
-    "parent_name": "Grand Voyager",
-    "description": "Chrysler Grand Voyager Standard Variant"
   },
   {
     "name": "Standard",
@@ -5968,11 +5778,6 @@
     "name": "Standard",
     "parent_name": "Frontier Regular Cab",
     "description": "Nissan Frontier Regular Cab Standard Variant"
-  },
-  {
-    "name": "Standard",
-    "parent_name": "Prowler",
-    "description": "Plymouth Prowler Standard Variant"
   },
   {
     "name": "Standard",
@@ -6331,11 +6136,6 @@
   },
   {
     "name": "Standard",
-    "parent_name": "NX",
-    "description": "Nissan NX Standard Variant"
-  },
-  {
-    "name": "Standard",
     "parent_name": "Stanza",
     "description": "Nissan Stanza Standard Variant"
   },
@@ -6358,11 +6158,6 @@
     "name": "Standard",
     "parent_name": "Cressida",
     "description": "Toyota Cressida Standard Variant"
-  },
-  {
-    "name": "Standard",
-    "parent_name": "Cabriolet",
-    "description": "Volkswagen Cabriolet Standard Variant"
   },
   {
     "name": "Standard",
@@ -6393,26 +6188,6 @@
     "name": "Standard",
     "parent_name": "Astra",
     "description": "Saturn Astra Standard Variant"
-  },
-  {
-    "name": "Standard",
-    "parent_name": "2500 Crew Cab",
-    "description": "GMC 2500 Crew Cab Standard Variant"
-  },
-  {
-    "name": "Standard",
-    "parent_name": "2500 HD Extended Cab",
-    "description": "GMC 2500 HD Extended Cab Standard Variant"
-  },
-  {
-    "name": "Standard",
-    "parent_name": "2500 HD Regular Cab",
-    "description": "GMC 2500 HD Regular Cab Standard Variant"
-  },
-  {
-    "name": "Standard",
-    "parent_name": "3500 Extended Cab",
-    "description": "GMC 3500 Extended Cab Standard Variant"
   },
   {
     "name": "Standard",
@@ -6450,9 +6225,9 @@
     "description": "Alfa Romeo 4C Standard Variant"
   },
   {
-    "name": "Standard",
-    "parent_name": "Vanquish S",
-    "description": "Aston Martin Vanquish S Standard Variant"
+    "name": "S",
+    "parent_name": "Vanquish",
+    "description": "Vanquish S Variant"
   },
   {
     "name": "Standard",
@@ -6465,14 +6240,14 @@
     "description": "Buick Cascada Standard Variant"
   },
   {
-    "name": "Standard",
-    "parent_name": "ATS-V",
-    "description": "Cadillac ATS-V Standard Variant"
+    "name": "V",
+    "parent_name": "ATS",
+    "description": "ATS V Variant"
   },
   {
-    "name": "Standard",
-    "parent_name": "CTS-V",
-    "description": "Cadillac CTS-V Standard Variant"
+    "name": "V",
+    "parent_name": "CTS",
+    "description": "CTS V Variant"
   },
   {
     "name": "Standard",
@@ -6540,9 +6315,9 @@
     "description": "Freightliner Sprinter WORKER Cargo Standard Variant"
   },
   {
-    "name": "Standard",
-    "parent_name": "Sonata Plug-in Hybrid",
-    "description": "Hyundai Sonata Plug-in Hybrid Standard Variant"
+    "name": "Plug-in Hybrid",
+    "parent_name": "Sonata",
+    "description": "Sonata Plug-in Hybrid Variant"
   },
   {
     "name": "Standard",
@@ -6555,9 +6330,9 @@
     "description": "Kia Forte5 Standard Variant"
   },
   {
-    "name": "Standard",
-    "parent_name": "Soul EV",
-    "description": "Kia Soul EV Standard Variant"
+    "name": "EV",
+    "parent_name": "Soul",
+    "description": "Soul EV Variant"
   },
   {
     "name": "Standard",
@@ -6593,11 +6368,6 @@
     "name": "Standard",
     "parent_name": "SL",
     "description": "Mercedes-Benz SL Standard Variant"
-  },
-  {
-    "name": "Standard",
-    "parent_name": "Sprinter WORKER Cargo",
-    "description": "Mercedes-Benz Sprinter WORKER Cargo Standard Variant"
   },
   {
     "name": "Standard",
@@ -6650,9 +6420,9 @@
     "description": "Volkswagen Golf SportWagen Standard Variant"
   },
   {
-    "name": "Standard",
-    "parent_name": "Tiguan Limited",
-    "description": "Volkswagen Tiguan Limited Standard Variant"
+    "name": "Limited",
+    "parent_name": "Tiguan",
+    "description": "Tiguan Limited Variant"
   },
   {
     "name": "Standard",
@@ -6678,11 +6448,6 @@
     "name": "Standard",
     "parent_name": "Zephyr",
     "description": "Lincoln Zephyr Standard Variant"
-  },
-  {
-    "name": "Standard",
-    "parent_name": "Coupe",
-    "description": "Maserati Coupe Standard Variant"
   },
   {
     "name": "Standard",
@@ -6725,9 +6490,9 @@
     "description": "Dodge Hornet Standard Variant"
   },
   {
-    "name": "Standard",
-    "parent_name": "Elantra Hybrid",
-    "description": "Hyundai Elantra Hybrid Standard Variant"
+    "name": "Hybrid",
+    "parent_name": "Elantra",
+    "description": "Elantra Hybrid Variant"
   },
   {
     "name": "Standard",
@@ -6740,14 +6505,14 @@
     "description": "Jeep Wagoneer L Standard Variant"
   },
   {
-    "name": "Standard",
-    "parent_name": "Sportage Hybrid",
-    "description": "Kia Sportage Hybrid Standard Variant"
+    "name": "Hybrid",
+    "parent_name": "Sportage",
+    "description": "Sportage Hybrid Variant"
   },
   {
-    "name": "Standard",
-    "parent_name": "Sportage Plug-in Hybrid",
-    "description": "Kia Sportage Plug-in Hybrid Standard Variant"
+    "name": "Plug-in Hybrid",
+    "parent_name": "Sportage",
+    "description": "Sportage Plug-in Hybrid Variant"
   },
   {
     "name": "Standard",
@@ -6820,9 +6585,9 @@
     "description": "Toyota bZ4X Standard Variant"
   },
   {
-    "name": "Standard",
-    "parent_name": "Corolla Cross Hybrid",
-    "description": "Toyota Corolla Cross Hybrid Standard Variant"
+    "name": "Hybrid",
+    "parent_name": "Corolla Cross",
+    "description": "Corolla Cross Hybrid Variant"
   },
   {
     "name": "Standard",
@@ -6911,33 +6676,23 @@
   },
   {
     "name": "Standard",
-    "parent_name": "Dakota Crew Cab",
-    "description": "Ram Dakota Crew Cab Standard Variant"
-  },
-  {
-    "name": "Standard",
-    "parent_name": "Dakota Extended Cab",
-    "description": "Ram Dakota Extended Cab Standard Variant"
-  },
-  {
-    "name": "Standard",
     "parent_name": "9-4X",
     "description": "Saab 9-4X Standard Variant"
   },
   {
-    "name": "Standard",
-    "parent_name": "DB9 GT",
-    "description": "Aston Martin DB9 GT Standard Variant"
+    "name": "GT",
+    "parent_name": "DB9",
+    "description": "DB9 GT Variant"
   },
   {
-    "name": "Standard",
-    "parent_name": "Cruze Limited",
-    "description": "Chevrolet Cruze Limited Standard Variant"
+    "name": "Limited",
+    "parent_name": "Cruze",
+    "description": "Cruze Limited Variant"
   },
   {
-    "name": "Standard",
-    "parent_name": "Malibu Limited",
-    "description": "Chevrolet Malibu Limited Standard Variant"
+    "name": "Limited",
+    "parent_name": "Malibu",
+    "description": "Malibu Limited Variant"
   },
   {
     "name": "Standard",
@@ -7025,9 +6780,9 @@
     "description": "smart fortwo EQ coupe Standard Variant"
   },
   {
-    "name": "Standard",
-    "parent_name": "A5 Sport",
-    "description": "Audi A5 Sport Standard Variant"
+    "name": "Sport",
+    "parent_name": "A5",
+    "description": "A5 Sport Variant"
   },
   {
     "name": "Standard",
@@ -7035,14 +6790,9 @@
     "description": "Freightliner Sprinter WORKER Passenger Standard Variant"
   },
   {
-    "name": "Standard",
-    "parent_name": "Acadia Limited",
-    "description": "GMC Acadia Limited Standard Variant"
-  },
-  {
-    "name": "Standard",
-    "parent_name": "Sprinter WORKER Passenger",
-    "description": "Mercedes-Benz Sprinter WORKER Passenger Standard Variant"
+    "name": "Limited",
+    "parent_name": "Acadia",
+    "description": "Acadia Limited Variant"
   },
   {
     "name": "Standard",
@@ -7090,19 +6840,19 @@
     "description": "Cadillac Celestiq Standard Variant"
   },
   {
-    "name": "Standard",
-    "parent_name": "Blazer EV",
-    "description": "Chevrolet Blazer EV Standard Variant"
+    "name": "EV",
+    "parent_name": "Blazer",
+    "description": "Blazer EV Variant"
   },
   {
-    "name": "Standard",
-    "parent_name": "Equinox EV",
-    "description": "Chevrolet Equinox EV Standard Variant"
+    "name": "EV",
+    "parent_name": "Equinox",
+    "description": "Equinox EV Variant"
   },
   {
-    "name": "Standard",
-    "parent_name": "Traverse Limited",
-    "description": "Chevrolet Traverse Limited Standard Variant"
+    "name": "Limited",
+    "parent_name": "Traverse",
+    "description": "Traverse Limited Variant"
   },
   {
     "name": "Standard",
@@ -7113,11 +6863,6 @@
     "name": "Standard",
     "parent_name": "Electrified GV70",
     "description": "Genesis Electrified GV70 Standard Variant"
-  },
-  {
-    "name": "Standard",
-    "parent_name": "HUMMER EV Pickup",
-    "description": "GMC HUMMER EV Pickup Standard Variant"
   },
   {
     "name": "Standard",
@@ -7175,9 +6920,9 @@
     "description": "MAZDA CX-70 Standard Variant"
   },
   {
-    "name": "Standard",
-    "parent_name": "CX-90 PHEV",
-    "description": "MAZDA CX-90 PHEV Standard Variant"
+    "name": "PHEV",
+    "parent_name": "CX-90",
+    "description": "CX-90 PHEV Variant"
   },
   {
     "name": "Standard",
@@ -7230,14 +6975,9 @@
     "description": "Toyota Grand Highlander Standard Variant"
   },
   {
-    "name": "Standard",
-    "parent_name": "Grand Highlander Hybrid",
-    "description": "Toyota Grand Highlander Hybrid Standard Variant"
-  },
-  {
-    "name": "Standard",
-    "parent_name": "Tacoma XtraCab",
-    "description": "Toyota Tacoma XtraCab Standard Variant"
+    "name": "Hybrid",
+    "parent_name": "Grand Highlander",
+    "description": "Grand Highlander Hybrid Variant"
   },
   {
     "name": "Standard",
@@ -7300,9 +7040,9 @@
     "description": "Vintage Ford Thunderbird Classic 292 V8 Trim"
   },
   {
-    "name": "Hardtop Coupé",
+    "name": "Hardtop Coup\u00e9",
     "parent_name": "Thunderbird",
-    "description": "Vintage Ford Thunderbird Hardtop Coupé Trim"
+    "description": "Vintage Ford Thunderbird Hardtop Coup\u00e9 Trim"
   },
   {
     "name": "Convertible 312 V8",
@@ -7415,9 +7155,9 @@
     "description": "Vintage Chevrolet Impala Sport Sedan Trim"
   },
   {
-    "name": "Hardtop Coupé",
+    "name": "Hardtop Coup\u00e9",
     "parent_name": "Impala",
-    "description": "Vintage Chevrolet Impala Hardtop Coupé Trim"
+    "description": "Vintage Chevrolet Impala Hardtop Coup\u00e9 Trim"
   },
   {
     "name": "Z28 Coupe",
@@ -7465,9 +7205,9 @@
     "description": "Vintage Cadillac Eldorado Biarritz Convertible Trim"
   },
   {
-    "name": "Seville Hardtop Coupé",
+    "name": "Seville Hardtop Coup\u00e9",
     "parent_name": "Eldorado",
-    "description": "Vintage Cadillac Eldorado Seville Hardtop Coupé Trim"
+    "description": "Vintage Cadillac Eldorado Seville Hardtop Coup\u00e9 Trim"
   },
   {
     "name": "Brougham Luxury Sedan",
@@ -7615,9 +7355,9 @@
     "description": "Vintage Pontiac Firebird Formula 400 Trim"
   },
   {
-    "name": "Esprit Coupé",
+    "name": "Esprit Coup\u00e9",
     "parent_name": "Firebird",
-    "description": "Vintage Pontiac Firebird Esprit Coupé Trim"
+    "description": "Vintage Pontiac Firebird Esprit Coup\u00e9 Trim"
   },
   {
     "name": "'Cuda 440 Six-Pack",
