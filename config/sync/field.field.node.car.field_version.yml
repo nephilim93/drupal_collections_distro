@@ -1,0 +1,24 @@
+uuid: 9181dd75-f8ca-407a-97fd-90e86f3e0fcc
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_version
+    - node.type.car
+    - taxonomy.vocabulary.car_versions
+id: node.car.field_version
+field_name: field_version
+entity_type: node
+bundle: car
+label: Version
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      car_versions: car_versions
+field_type: entity_reference

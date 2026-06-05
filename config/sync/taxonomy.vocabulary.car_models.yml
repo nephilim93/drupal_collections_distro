@@ -1,0 +1,10 @@
+uuid: a5b3664e-2604-4a05-8c41-d2b00cc983ae
+langcode: en
+status: true
+dependencies: {  }
+name: 'Car Models'
+vid: car_models
+description: null
+weight: 0
+new_revision: false
+hierarchy: '2'

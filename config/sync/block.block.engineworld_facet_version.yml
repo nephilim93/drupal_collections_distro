@@ -1,0 +1,28 @@
+uuid: 4690cd75-aff8-49bb-80a1-97197880ea3d
+langcode: en
+status: true
+dependencies:
+  config:
+    - facets.facet.version
+  module:
+    - facets
+    - system
+  theme:
+    - engineworld
+id: engineworld_facet_version
+theme: engineworld
+region: sidebar
+weight: 2
+provider: null
+plugin: 'facet_block:version'
+settings:
+  id: 'facet_block:version'
+  label: Version
+  label_display: visible
+  provider: facets
+  show_title: true
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /car-search

@@ -1,0 +1,28 @@
+uuid: 3348f1b3-ee77-4c17-abb9-5f8e1437ba01
+langcode: en
+status: true
+dependencies:
+  config:
+    - facets.facet.year
+  module:
+    - facets
+    - system
+  theme:
+    - engineworld
+id: engineworld_facet_year
+theme: engineworld
+region: sidebar
+weight: 3
+provider: null
+plugin: 'facet_block:year'
+settings:
+  id: 'facet_block:year'
+  label: Year
+  label_display: visible
+  provider: facets
+  show_title: true
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /car-search

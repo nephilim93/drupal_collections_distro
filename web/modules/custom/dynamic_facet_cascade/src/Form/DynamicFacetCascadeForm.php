@@ -223,6 +223,16 @@ class DynamicFacetCascadeForm extends FormBase {
       }
 
       // 2. Cascade levels.
+      //
+      // Dominant type filter: if the active dominant term belongs to a vocabulary
+      // that is referenced by the level's vocabulary (e.g. car_types → field_car_type
+      // on car_models), apply it as an extra condition so only relevant terms show.
+      // Works for both locked/hidden dominants and user-selected visible ones.
+      $effective_dominant_tid = $dominant_val ?? ($locked_term ?: NULL);
+      // Pre-compute dominant → level type conditions once per tab.
+      // Key: level vocabulary; value: [field => tid] or [].
+      $dominant_type_conditions_cache = [];
+
       for ($l = 0; $l < $num_levels; $l++) {
         $level_key = 'level_' . ($l + 1);
         if (empty($tab['dropdowns'][$level_key]['enabled'])) {
@@ -230,18 +240,33 @@ class DynamicFacetCascadeForm extends FormBase {
         }
 
         $level_cfg = $this->resolveLevelConfig($preset, $l);
+        $level_vocab = $level_cfg['vocabulary'] ?? '';
         $level_options = [];
         $level_enabled = FALSE;
 
+        // Compute type conditions for this level's vocabulary.
+        // discoverReferenceField(level_vocab, dominant_vocab) finds the field
+        // on level_vocab terms that points to dominant_vocab (e.g. field_car_type).
+        $type_conditions = [];
+        if (!empty($effective_dominant_tid) && !empty($dominant_vocab) && !empty($level_vocab)) {
+          $cache_key_tc = $level_vocab . '|' . $dominant_vocab;
+          if (!isset($dominant_type_conditions_cache[$cache_key_tc])) {
+            $type_ref = $this->discoverReferenceField($level_vocab, $dominant_vocab);
+            $dominant_type_conditions_cache[$cache_key_tc] = $type_ref ? [$type_ref => $effective_dominant_tid] : [];
+          }
+          $type_conditions = $dominant_type_conditions_cache[$cache_key_tc];
+        }
+
         if ($l === 0) {
-          $level_options = $this->loadVocabularyOptions($level_cfg['vocabulary'] ?? '');
+          $level_options = $this->loadVocabularyOptions($level_vocab, '', NULL, $type_conditions);
           $level_enabled = TRUE;
         }
         elseif (!empty($level_vals[$l - 1])) {
           $level_options = $this->loadVocabularyOptions(
-            $level_cfg['vocabulary'] ?? '',
+            $level_vocab,
             $level_cfg['reference_field'] ?? '',
-            $level_vals[$l - 1]
+            $level_vals[$l - 1],
+            $type_conditions
           );
           $level_enabled = TRUE;
         }
@@ -535,18 +560,34 @@ class DynamicFacetCascadeForm extends FormBase {
    * that have $reference_field pointing to $parent_tid (entity_reference mode).
    * Otherwise loads root-level terms (hierarchical or flat vocabulary).
    */
-  protected function loadVocabularyOptions(string $vocabulary, string $reference_field = '', $parent_tid = NULL): array {
+  /**
+   * @param string   $vocabulary       Vocabulary machine name.
+   * @param string   $reference_field  Field on the terms that links to parent level.
+   * @param mixed    $parent_tid       TID to filter by via $reference_field.
+   * @param array    $extra_conditions Additional field => value conditions applied to the
+   *                                   term query (e.g. ['field_car_type' => $pickup_tid]).
+   *                                   Only used when loading via entity query (not loadTree).
+   */
+  protected function loadVocabularyOptions(string $vocabulary, string $reference_field = '', $parent_tid = NULL, array $extra_conditions = []): array {
     if (empty($vocabulary)) {
       return [];
     }
     $term_storage = \Drupal::entityTypeManager()->getStorage('taxonomy_term');
     $options = [];
 
-    if (!empty($reference_field) && $parent_tid !== NULL) {
+    // Use entity query when we have a parent reference or extra conditions to apply.
+    if ((!empty($reference_field) && $parent_tid !== NULL) || !empty($extra_conditions)) {
       $query = $term_storage->getQuery();
       $query->accessCheck(FALSE);
       $query->condition('vid', $vocabulary);
-      $query->condition($reference_field, $parent_tid);
+      if (!empty($reference_field) && $parent_tid !== NULL) {
+        $query->condition($reference_field, $parent_tid);
+      }
+      foreach ($extra_conditions as $field => $value) {
+        if (!empty($value)) {
+          $query->condition($field, $value);
+        }
+      }
       $tids = $query->execute();
       if (!empty($tids)) {
         foreach ($term_storage->loadMultiple($tids) as $term) {

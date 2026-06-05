@@ -1,0 +1,9 @@
+uuid: 584a4f35-3580-4255-8ed0-dd3242fb35a2
+langcode: en
+status: true
+dependencies: {  }
+name: 'Car Brands'
+vid: car_brands
+description: null
+weight: 0
+new_revision: false

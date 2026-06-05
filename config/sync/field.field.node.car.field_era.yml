@@ -1,0 +1,24 @@
+uuid: 914106b9-466b-4461-8733-196532ed191a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_era
+    - node.type.car
+    - taxonomy.vocabulary.car_eras
+id: node.car.field_era
+field_name: field_era
+entity_type: node
+bundle: car
+label: Era
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:filter_existing_terms'
+  handler_settings:
+    target_bundles:
+      car_eras: car_eras
+field_type: entity_reference

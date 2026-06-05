@@ -1,0 +1,21 @@
+uuid: 97a7b59c-e2f3-472e-94a0-d658d0a223f7
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_transmission
+    - node.type.car
+  module:
+    - options
+id: node.car.field_transmission
+field_name: field_transmission
+entity_type: node
+bundle: car
+label: Transmission
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

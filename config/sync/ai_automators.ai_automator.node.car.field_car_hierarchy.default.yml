@@ -1,0 +1,68 @@
+uuid: bc4f190d-c70d-48fd-adc9-402244dab309
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.car.field_car_hierarchy
+id: node.car.field_car_hierarchy.default
+label: 'Car Hierarchy Default'
+rule: llm_taxonomy
+input_mode: base
+weight: 100
+worker_type: direct
+entity_type: node
+bundle: car
+field_name: field_car_hierarchy
+edit_mode: false
+base_field: revision_log
+prompt: |-
+  Based on the text content below, choose up to {{ max_amount }} relevant category entries from the Category options list. Do not select terms outside of this list.
+
+  Category options:
+  {{ value_options_comma }}
+
+  Context:
+  {{ context }}
+
+  CRITICAL RULES:
+  - Identify the Make, Model, or Version present in the context text.
+  - Match them exactly to items in the Category options list above.
+  - Return the matched terms ONLY as a comma-separated list (e.g., BMW, 3 Series, 330i).
+  - Do not include conversational text, introductory filler, or markdown blocks.
+token: ''
+guardrail_set_id: null
+plugin_config:
+  automator_enabled: 1
+  automator_rule: llm_taxonomy
+  automator_mode: base
+  automator_base_field: revision_log
+  automator_prompt: |-
+    Based on the text content below, choose up to {{ max_amount }} relevant category entries from the Category options list. Do not select terms outside of this list.
+
+    Category options:
+    {{ value_options_comma }}
+
+    Context:
+    {{ context }}
+
+    CRITICAL RULES:
+    - Identify the Make, Model, or Version present in the context text.
+    - Match them exactly to items in the Category options list above.
+    - Return the matched terms ONLY as a comma-separated list (e.g., BMW, 3 Series, 330i).
+    - Do not include conversational text, introductory filler, or markdown blocks.
+  automator_token: ''
+  automator_edit_mode: 0
+  automator_label: 'Car Hierarchy Default'
+  automator_weight: '100'
+  automator_worker_type: direct
+  automator_guardrail_set_id: ''
+  automator_ai_provider: ollama
+  automator_ai_model: qwen2_5_coder_7b
+  automator_configuration_max_tokens: '1024'
+  automator_configuration_temperature: '1'
+  automator_configuration_frequency_penalty: '0'
+  automator_configuration_presence_penalty: '0'
+  automator_configuration_top_p: '1'
+  automator_configuration_image_field: ''
+  automator_configuration_image_style: ''
+  automator_clean_up: ''

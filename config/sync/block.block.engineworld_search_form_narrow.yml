@@ -1,0 +1,23 @@
+uuid: 54005f53-179b-47e5-871d-81fbea7495f0
+langcode: en
+status: true
+dependencies:
+  module:
+    - search
+  theme:
+    - engineworld
+_core:
+  default_config_hash: yEBET0cqDbk8dkWzaJw-8CKft0961VBflsISoSR6Lj8
+id: engineworld_search_form_narrow
+theme: engineworld
+region: primary_menu
+weight: -4
+provider: null
+plugin: search_form_block
+settings:
+  id: search_form_block
+  label: 'Search form (narrow)'
+  label_display: '0'
+  provider: search
+  page_id: ''
+visibility: {  }

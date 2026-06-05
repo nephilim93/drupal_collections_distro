@@ -1,0 +1,9 @@
+uuid: d8806839-6fce-4002-b8e7-e34624e5c2da
+langcode: en
+status: true
+dependencies: {  }
+name: 'Boat Brands'
+vid: boat_brands
+description: null
+weight: 0
+new_revision: false

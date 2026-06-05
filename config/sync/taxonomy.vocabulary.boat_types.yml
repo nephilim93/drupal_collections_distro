@@ -1,0 +1,9 @@
+uuid: 062f6181-8b09-4e2f-9b53-9ed2234bae19
+langcode: en
+status: true
+dependencies: {  }
+name: 'Boat Types'
+vid: boat_types
+description: null
+weight: 0
+new_revision: false

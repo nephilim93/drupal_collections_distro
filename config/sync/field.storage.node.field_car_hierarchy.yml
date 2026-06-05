@@ -1,0 +1,20 @@
+uuid: 4f60ea2c-c064-4782-a93e-8931ddf37767
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - taxonomy
+id: node.field_car_hierarchy
+field_name: field_car_hierarchy
+entity_type: node
+type: entity_reference
+settings:
+  target_type: taxonomy_term
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

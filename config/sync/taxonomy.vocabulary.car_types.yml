@@ -1,0 +1,9 @@
+uuid: ffd67a23-9d43-48ed-aefe-10ef98af70ad
+langcode: en
+status: true
+dependencies: {  }
+name: 'Car Types'
+vid: car_types
+description: null
+weight: 0
+new_revision: false

@@ -1,0 +1,11 @@
+uuid: c9c3ff37-4331-45ca-815c-e6615aea2b24
+langcode: en
+status: true
+dependencies:
+  module:
+    - search_api
+id: search_api_task.token
+label: Token
+description: ''
+targetEntityType: search_api_task
+cache: true

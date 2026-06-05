@@ -1,0 +1,92 @@
+uuid: e45b868a-7565-4398-8a02-8159e1eada41
+langcode: en
+status: true
+dependencies: {  }
+id: test_preset
+label: 'Test Preset'
+search_view_path: /car-search
+facet_value_type: tid
+cascade_existing_only: false
+cascade_levels:
+  -
+    facet_id: brand
+    label: Make
+  -
+    facet_id: model
+    label: Model
+  -
+    facet_id: version
+    label: Version
+tabs:
+  -
+    label: 'By Year'
+    dominant_facet_id: year
+    dominant_locked_term: ''
+    dominant_hidden: false
+    dropdowns:
+      level_1:
+        enabled: true
+        weight: 1
+      level_2:
+        enabled: true
+        weight: 2
+      level_3:
+        enabled: true
+        weight: 3
+      dominant:
+        enabled: true
+        weight: 0
+  -
+    label: 'By Type'
+    dominant_facet_id: car_type
+    dominant_locked_term: ''
+    dominant_hidden: false
+    dropdowns:
+      level_1:
+        enabled: true
+        weight: 0
+      level_2:
+        enabled: true
+        weight: 1
+      level_3:
+        enabled: true
+        weight: 2
+      dominant:
+        enabled: true
+        weight: 0
+  -
+    label: SUV
+    dominant_facet_id: car_type
+    dominant_locked_term: '23475'
+    dominant_hidden: false
+    dropdowns:
+      level_1:
+        enabled: true
+        weight: 0
+      level_2:
+        enabled: true
+        weight: 1
+      level_3:
+        enabled: true
+        weight: 2
+      dominant:
+        enabled: true
+        weight: 3
+  -
+    label: Pickup
+    dominant_facet_id: car_type
+    dominant_locked_term: '23477'
+    dominant_hidden: true
+    dropdowns:
+      level_1:
+        enabled: true
+        weight: 0
+      level_2:
+        enabled: true
+        weight: 1
+      level_3:
+        enabled: true
+        weight: 2
+      dominant:
+        enabled: true
+        weight: 3

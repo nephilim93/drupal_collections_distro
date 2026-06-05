@@ -1,0 +1,33 @@
+uuid: ae386d9d-31d7-4607-b09d-b9f3dfea60c2
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - options
+id: node.field_paperwork
+field_name: field_paperwork
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: clean
+      label: 'Clean Title'
+    -
+      value: salvage
+      label: 'Salvage Title'
+    -
+      value: rebuilt
+      label: 'Rebuilt Title'
+    -
+      value: missing
+      label: 'Missing Title'
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

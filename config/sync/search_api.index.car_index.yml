@@ -1,0 +1,198 @@
+uuid: b217f466-eae0-428c-8f6f-e88d3f5bb7e5
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_address
+    - field.storage.node.field_brand
+    - field.storage.node.field_car_hierarchy
+    - field.storage.node.field_car_type
+    - field.storage.node.field_era
+    - field.storage.node.field_mileage
+    - field.storage.node.field_model
+    - field.storage.node.field_paperwork
+    - field.storage.node.field_price
+    - field.storage.node.field_transmission
+    - field.storage.node.field_version
+    - field.storage.node.field_vin
+    - field.storage.node.field_year
+    - search_api.server.solr_server
+  module:
+    - node
+    - search_api_solr
+id: car_index
+name: 'Car Index'
+description: null
+read_only: false
+field_settings:
+  field_address_address_line1:
+    label: 'Location - Address Line 1'
+    datasource_id: 'entity:node'
+    property_path: 'field_address:address_line1'
+    type: string
+    dependencies:
+      config:
+        - field.storage.node.field_address
+  field_address_administrative_area:
+    label: 'Location - State'
+    datasource_id: 'entity:node'
+    property_path: 'field_address:administrative_area'
+    type: string
+    dependencies:
+      config:
+        - field.storage.node.field_address
+  field_address_country_code:
+    label: 'Location - Country'
+    datasource_id: 'entity:node'
+    property_path: 'field_address:country_code'
+    type: string
+    dependencies:
+      config:
+        - field.storage.node.field_address
+  field_address_locality:
+    label: 'Location - City'
+    datasource_id: 'entity:node'
+    property_path: 'field_address:locality'
+    type: string
+    dependencies:
+      config:
+        - field.storage.node.field_address
+  field_brand:
+    label: field_brand
+    datasource_id: 'entity:node'
+    property_path: field_brand
+    type: integer
+    dependencies:
+      config:
+        - field.storage.node.field_brand
+  field_car_hierarchy:
+    label: field_car_hierarchy
+    datasource_id: 'entity:node'
+    property_path: field_car_hierarchy
+    type: integer
+    dependencies:
+      config:
+        - field.storage.node.field_car_hierarchy
+  field_car_type:
+    label: field_car_type
+    datasource_id: 'entity:node'
+    property_path: field_car_type
+    type: integer
+    dependencies:
+      config:
+        - field.storage.node.field_car_type
+  field_era:
+    label: field_era
+    datasource_id: 'entity:node'
+    property_path: field_era
+    type: integer
+    dependencies:
+      config:
+        - field.storage.node.field_era
+  field_mileage:
+    label: field_mileage
+    datasource_id: 'entity:node'
+    property_path: field_mileage
+    type: integer
+    dependencies:
+      config:
+        - field.storage.node.field_mileage
+  field_model:
+    label: field_model
+    datasource_id: 'entity:node'
+    property_path: field_model
+    type: integer
+    dependencies:
+      config:
+        - field.storage.node.field_model
+  field_paperwork:
+    label: field_paperwork
+    datasource_id: 'entity:node'
+    property_path: field_paperwork
+    type: string
+    dependencies:
+      config:
+        - field.storage.node.field_paperwork
+  field_price:
+    label: field_price
+    datasource_id: 'entity:node'
+    property_path: field_price
+    type: integer
+    dependencies:
+      config:
+        - field.storage.node.field_price
+  field_transmission:
+    label: field_transmission
+    datasource_id: 'entity:node'
+    property_path: field_transmission
+    type: string
+    dependencies:
+      config:
+        - field.storage.node.field_transmission
+  field_version:
+    label: field_version
+    datasource_id: 'entity:node'
+    property_path: field_version
+    type: integer
+    dependencies:
+      config:
+        - field.storage.node.field_version
+  field_vin:
+    label: field_vin
+    datasource_id: 'entity:node'
+    property_path: field_vin
+    type: string
+    dependencies:
+      config:
+        - field.storage.node.field_vin
+  field_year:
+    label: field_year
+    datasource_id: 'entity:node'
+    property_path: field_year
+    type: integer
+    dependencies:
+      config:
+        - field.storage.node.field_year
+  nid:
+    label: nid
+    datasource_id: 'entity:node'
+    property_path: nid
+    type: integer
+    dependencies:
+      module:
+        - node
+  title:
+    label: title
+    datasource_id: 'entity:node'
+    property_path: title
+    type: text
+    dependencies:
+      module:
+        - node
+datasource_settings:
+  'entity:node':
+    bundles:
+      default: false
+      selected:
+        - car
+    languages:
+      default: true
+      selected: {  }
+processor_settings:
+  add_url: {  }
+  aggregated_field: {  }
+  auto_aggregated_fulltext_field: {  }
+  custom_value: {  }
+  entity_type: {  }
+  language_with_fallback: {  }
+  rendered_item: {  }
+  solr_date_range: {  }
+tracker_settings:
+  default:
+    indexing_order: fifo
+options:
+  cron_limit: 100
+  delete_on_fail: true
+  index_directly: true
+  track_changes_in_references: true
+server: solr_server

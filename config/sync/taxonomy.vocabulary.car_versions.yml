@@ -1,0 +1,9 @@
+uuid: 9d93dd10-46d8-47bb-863d-86a3f9a1cbb0
+langcode: en
+status: true
+dependencies: {  }
+name: 'Car Versions'
+vid: car_versions
+description: null
+weight: 0
+new_revision: false

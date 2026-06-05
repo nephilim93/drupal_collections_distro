@@ -1,0 +1,23 @@
+uuid: 3f716444-3b2b-4b4f-b18c-ced1ceab0969
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_mileage
+    - node.type.car
+id: node.car.field_mileage
+field_name: field_mileage
+entity_type: node
+bundle: car
+label: Mileage
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  min: null
+  max: null
+  prefix: ''
+  suffix: ''
+field_type: integer

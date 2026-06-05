@@ -1,0 +1,24 @@
+uuid: fd31519a-cf1c-4927-8491-7fc35fc0e27d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.taxonomy_term.field_model
+    - taxonomy.vocabulary.boat_models
+    - taxonomy.vocabulary.boat_versions
+id: taxonomy_term.boat_versions.field_model
+field_name: field_model
+entity_type: taxonomy_term
+bundle: boat_versions
+label: 'Model Reference'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:filter_existing_terms'
+  handler_settings:
+    target_bundles:
+      boat_models: boat_models
+field_type: entity_reference

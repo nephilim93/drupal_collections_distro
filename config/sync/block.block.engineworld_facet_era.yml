@@ -1,0 +1,28 @@
+uuid: 5b97a91a-28e4-49cc-9349-542eb8f4a403
+langcode: en
+status: true
+dependencies:
+  config:
+    - facets.facet.era
+  module:
+    - facets
+    - system
+  theme:
+    - engineworld
+id: engineworld_facet_era
+theme: engineworld
+region: sidebar
+weight: 4
+provider: null
+plugin: 'facet_block:era'
+settings:
+  id: 'facet_block:era'
+  label: Era
+  label_display: visible
+  provider: facets
+  show_title: true
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /car-search

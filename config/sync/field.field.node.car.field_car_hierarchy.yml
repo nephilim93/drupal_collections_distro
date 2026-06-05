@@ -1,0 +1,29 @@
+uuid: ba25dab4-ebb2-45ca-9cbf-4e41f88e5347
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_car_hierarchy
+    - node.type.car
+    - taxonomy.vocabulary.car_hierarchy
+id: node.car.field_car_hierarchy
+field_name: field_car_hierarchy
+entity_type: node
+bundle: car
+label: 'Car Hierarchy'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      car_hierarchy: car_hierarchy
+    sort:
+      field: name
+      direction: asc
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

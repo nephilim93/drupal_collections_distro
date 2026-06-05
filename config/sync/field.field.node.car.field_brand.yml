@@ -1,0 +1,24 @@
+uuid: 41fce789-48ce-4166-8d7d-07e095bdb837
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_brand
+    - node.type.car
+    - taxonomy.vocabulary.car_brands
+id: node.car.field_brand
+field_name: field_brand
+entity_type: node
+bundle: car
+label: Brand
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      car_brands: car_brands
+field_type: entity_reference

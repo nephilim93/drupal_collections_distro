@@ -1,0 +1,23 @@
+uuid: b9e27ec6-da25-4e18-b443-7428be994948
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_price
+    - node.type.car
+id: node.car.field_price
+field_name: field_price
+entity_type: node
+bundle: car
+label: Price
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  min: null
+  max: null
+  prefix: ''
+  suffix: ''
+field_type: integer

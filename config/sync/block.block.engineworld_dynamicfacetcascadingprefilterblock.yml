@@ -1,0 +1,20 @@
+uuid: 111ba4fa-b815-45d2-8d07-242d209a9d20
+langcode: en
+status: true
+dependencies:
+  module:
+    - dynamic_facet_cascade
+  theme:
+    - engineworld
+id: engineworld_dynamicfacetcascadingprefilterblock
+theme: engineworld
+region: content
+weight: -7
+provider: null
+plugin: 'dynamic_facet_cascade_block:test_preset'
+settings:
+  id: 'dynamic_facet_cascade_block:test_preset'
+  label: 'Test Preset'
+  label_display: visible
+  provider: dynamic_facet_cascade
+visibility: {  }

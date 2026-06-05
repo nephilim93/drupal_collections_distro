@@ -1,0 +1,9 @@
+uuid: 0ae4ff10-6d59-4300-bcb4-05105f136ed9
+langcode: en
+status: true
+dependencies: {  }
+name: 'Airplane Types'
+vid: airplane_types
+description: null
+weight: 0
+new_revision: false

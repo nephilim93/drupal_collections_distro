@@ -1,0 +1,24 @@
+uuid: 75a68b77-48cd-4934-b77b-c50593543c2d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_car_type
+    - node.type.car
+    - taxonomy.vocabulary.car_types
+id: node.car.field_car_type
+field_name: field_car_type
+entity_type: node
+bundle: car
+label: 'Car Type'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:filter_existing_terms'
+  handler_settings:
+    target_bundles:
+      car_types: car_types
+field_type: entity_reference

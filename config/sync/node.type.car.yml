@@ -1,0 +1,11 @@
+uuid: ec7aba01-116c-467f-a22d-57f714c68241
+langcode: en
+status: true
+dependencies: {  }
+name: Car
+type: car
+description: 'A content type to represent automobiles for dynamic facet search.'
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: true

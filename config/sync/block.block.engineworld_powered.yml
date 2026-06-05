@@ -1,0 +1,22 @@
+uuid: 7767c7b6-fa8f-4ab6-bb98-fd0de189c1cf
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - engineworld
+_core:
+  default_config_hash: eYL19CLDyinGTWYQfBD1DswWzglEotE_kHnHx3AxTXM
+id: engineworld_powered
+theme: engineworld
+region: footer
+weight: -7
+provider: null
+plugin: system_powered_by_block
+settings:
+  id: system_powered_by_block
+  label: 'Powered by Drupal'
+  label_display: '0'
+  provider: system
+visibility: {  }

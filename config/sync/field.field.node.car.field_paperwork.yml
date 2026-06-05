@@ -1,0 +1,21 @@
+uuid: bff8272d-73f5-4aa0-ac70-5ead5343db4a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_paperwork
+    - node.type.car
+  module:
+    - options
+id: node.car.field_paperwork
+field_name: field_paperwork
+entity_type: node
+bundle: car
+label: 'Paperwork / Title Status'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

@@ -1,0 +1,70 @@
+uuid: d097dccf-79b6-41b8-ae02-b0161f4db98e
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.search_result
+    - field.field.node.car.ai_automator_status
+    - field.field.node.car.field_address
+    - field.field.node.car.field_brand
+    - field.field.node.car.field_car_hierarchy
+    - field.field.node.car.field_car_type
+    - field.field.node.car.field_era
+    - field.field.node.car.field_images
+    - field.field.node.car.field_mileage
+    - field.field.node.car.field_model
+    - field.field.node.car.field_paperwork
+    - field.field.node.car.field_price
+    - field.field.node.car.field_transmission
+    - field.field.node.car.field_version
+    - field.field.node.car.field_vin
+    - field.field.node.car.field_year
+    - node.type.car
+  module:
+    - address
+    - image
+    - user
+id: node.car.search_result
+targetEntityType: node
+bundle: car
+mode: search_result
+content:
+  field_address:
+    type: address_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_images:
+    type: image
+    label: above
+    settings:
+      image_link: ''
+      image_style: ''
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  ai_automator_status: true
+  field_brand: true
+  field_car_hierarchy: true
+  field_car_type: true
+  field_era: true
+  field_mileage: true
+  field_model: true
+  field_paperwork: true
+  field_price: true
+  field_transmission: true
+  field_version: true
+  field_vin: true
+  field_year: true
+  langcode: true
+  search_api_excerpt: true

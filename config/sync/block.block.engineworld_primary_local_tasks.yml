@@ -1,0 +1,22 @@
+uuid: cef5c0d5-286e-453d-a135-ebc8bde60568
+langcode: en
+status: true
+dependencies:
+  theme:
+    - engineworld
+_core:
+  default_config_hash: nGE3EoPQQaQCuqTUtZgw0-KIzmrqdKDzdNQf2JyPUt4
+id: engineworld_primary_local_tasks
+theme: engineworld
+region: highlighted
+weight: -4
+provider: null
+plugin: local_tasks_block
+settings:
+  id: local_tasks_block
+  label: 'Primary tabs'
+  label_display: '0'
+  provider: core
+  primary: true
+  secondary: false
+visibility: {  }

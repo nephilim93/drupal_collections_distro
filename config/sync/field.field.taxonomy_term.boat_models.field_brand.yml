@@ -1,0 +1,24 @@
+uuid: 0b8c9017-6e0a-4b3f-b8b8-64bc32469ce8
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.taxonomy_term.field_brand
+    - taxonomy.vocabulary.boat_brands
+    - taxonomy.vocabulary.boat_models
+id: taxonomy_term.boat_models.field_brand
+field_name: field_brand
+entity_type: taxonomy_term
+bundle: boat_models
+label: 'Brand Reference'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:filter_existing_terms'
+  handler_settings:
+    target_bundles:
+      boat_brands: boat_brands
+field_type: entity_reference

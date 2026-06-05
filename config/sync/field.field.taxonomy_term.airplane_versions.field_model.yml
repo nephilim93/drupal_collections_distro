@@ -1,0 +1,24 @@
+uuid: dd53d833-a399-4da2-a757-b3ec5f256ac4
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.taxonomy_term.field_model
+    - taxonomy.vocabulary.airplane_models
+    - taxonomy.vocabulary.airplane_versions
+id: taxonomy_term.airplane_versions.field_model
+field_name: field_model
+entity_type: taxonomy_term
+bundle: airplane_versions
+label: 'Model Reference'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:filter_existing_terms'
+  handler_settings:
+    target_bundles:
+      airplane_models: airplane_models
+field_type: entity_reference

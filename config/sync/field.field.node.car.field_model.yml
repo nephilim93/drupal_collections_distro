@@ -1,0 +1,24 @@
+uuid: 7e619adf-ce7a-44ec-973a-70111bc2e3cf
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_model
+    - node.type.car
+    - taxonomy.vocabulary.car_models
+id: node.car.field_model
+field_name: field_model
+entity_type: node
+bundle: car
+label: Model
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      car_models: car_models
+field_type: entity_reference
