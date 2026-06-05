@@ -152,8 +152,16 @@ def main():
         
         prompt = f"""Act as a professional commercial maritime and yachting database generator.
 Generate a comprehensive, highly authentic list of at least 30 real-world commercial boats, yachts, and motor vessels that people can buy, sell, or trade, produced between {start_yr} and {end_yr} (e.g., Sea Ray Sundancer 320, Boston Whaler Outrage 330, Beneteau Oceanis 41).
-Ensure the names match genuine, real-world models and their actual variations/trims.
-Do NOT generate synthetic, hypothetical, or duplicated entries, and do NOT use sequential fake numbers (like Cruiser I, Cruiser II, etc.) to fake versions.
+STRICT RULES:
+1. NEVER use "Standard" as a version. Use the actual marketed trim or hull variant designation.
+2. Encode hull/engine/length variants IN the version field — not as a separate model.
+   - Sea Ray Sundancer → versions "260", "320", "370"              (NOT separate models)
+   - Boston Whaler Outrage → versions "190", "230", "270", "330"   (NOT separate models)
+   - Beneteau Oceanis → versions "35.1", "41.1", "46.1", "51.1"   (NOT separate models)
+   - Jeanneau Sun Odyssey → versions "319", "349", "380", "410"
+3. Every entry must be a real boat/yacht/vessel sold between {start_yr} and {end_yr}.
+4. Include diverse brands: Sea Ray, Boston Whaler, Beneteau, Jeanneau, Sunseeker, Azimut, Viking, Grady-White, Pursuit, Regal, Chris-Craft, Chaparral, Formula, Cobalt, etc.
+5. Do NOT invent models. Use the manufacturer's official model names and designations.
 """
         
         payload = {

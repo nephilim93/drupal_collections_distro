@@ -1,0 +1,26 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - facets.facet.model
+  module:
+    - facets
+  theme:
+    - engineworld
+id: engineworld_facet_model
+theme: engineworld
+region: sidebar
+weight: 1
+provider: null
+plugin: 'facet_block:model'
+settings:
+  id: 'facet_block:model'
+  label: 'Model'
+  label_display: visible
+  provider: facets
+  show_title: true
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /car-search

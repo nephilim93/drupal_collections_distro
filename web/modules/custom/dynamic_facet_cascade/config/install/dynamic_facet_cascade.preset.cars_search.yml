@@ -3,29 +3,26 @@ status: true
 dependencies: {  }
 id: cars_search
 label: 'Cars Search'
-search_view_path: /search/node
-hierarchy_type: entity_reference
+search_view_path: /car-search
 facet_value_type: slug
-level_1_vocabulary: car_brands
-level_1_label: Make
-level_1_facet_select: _custom
-level_1_facet_key: 'f[0]=brand'
-level_2_vocabulary: car_models
-level_2_label: Model
-level_2_facet_select: _custom
-level_2_facet_key: 'f[1]=model'
-level_2_reference_field: field_brand
-level_3_vocabulary: car_versions
-level_3_label: Version
-level_3_facet_select: _custom
-level_3_facet_key: 'f[2]=version'
-level_3_reference_field: field_model
+cascade_existing_only: false
+cascade_levels:
+  -
+    facet_id: brand
+    label: Make
+  -
+    facet_id: model
+    label: Model
+  -
+    facet_id: version
+    label: Version
+  -
+    facet_id: car_type
+    label: Style
 tabs:
   -
     label: 'By Year'
-    vocabulary: car_years
-    facet_select: _custom
-    facet_key: year
+    dominant_facet_id: year
     dropdowns:
       level_1:
         enabled: true
@@ -36,14 +33,15 @@ tabs:
       level_3:
         enabled: true
         weight: 2
-      dominant:
+      level_4:
         enabled: true
         weight: 3
+      dominant:
+        enabled: true
+        weight: 4
   -
     label: 'By Era'
-    vocabulary: car_eras
-    facet_select: _custom
-    facet_key: era
+    dominant_facet_id: era
     dropdowns:
       level_1:
         enabled: true
@@ -53,7 +51,10 @@ tabs:
         weight: 1
       level_3:
         enabled: true
+        weight: 2
+      level_4:
+        enabled: true
         weight: 3
       dominant:
         enabled: true
-        weight: 2
+        weight: 4

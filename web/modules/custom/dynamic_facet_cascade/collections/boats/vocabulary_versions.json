@@ -1,1482 +1,872 @@
 [
   {
-    "name": "1st",
-    "parent_name": "President George Washington",
-    "description": "A large ocean liner that was the first of a series of four ships designed to compete with Cunard's Queen Mary and Queen Elizabeth. It was built by the New York Shipbuilding Corporation in Camden, New Jersey."
+    "name": "260",
+    "parent_name": "Sundancer",
+    "description": "A popular sport cruiser known for its sporty handling and enclosed head, ideal for weekend coastal cruising. Built with fiberglass construction."
   },
   {
-    "name": "1st",
-    "parent_name": "President Franklin D. Roosevelt",
-    "description": "A large ocean liner that was built by the American President Lines to compete with Cunard's Queen Mary and Queen Elizabeth. It was launched in 1954 and entered service in 1956."
+    "name": "320",
+    "parent_name": "Sundancer",
+    "description": "A larger, more comfortable sport cruiser offering increased living space and amenities for extended trips. Featured a wraparound windshield."
   },
   {
-    "name": "1st",
-    "parent_name": "President John F. Kennedy",
-    "description": "A large ocean liner that was built by the American President Lines to compete with Cunard's Queen Mary and Queen Elizabeth. It was launched in 1956 and entered service in 1958."
+    "name": "370",
+    "parent_name": "Sundancer",
+    "description": "The flagship version of the Sundancer line, offering maximum luxury and capacity for a large family or group. Known for its spacious cabin."
   },
   {
-    "name": "1st",
-    "parent_name": "President Harry S. Truman",
-    "description": "A large ocean liner that was built by the American President Lines to compete with Cunard's Queen Mary and Queen Elizabeth. It was launched in 1957 and entered service in 1958."
+    "name": "190",
+    "parent_name": "Outrage",
+    "description": "A classic, stable day boat designed for fishing and recreational use. Known for its non-negotiable safety design."
   },
   {
-    "name": "1st",
-    "parent_name": "President Dwight D. Eisenhower",
-    "description": "A large ocean liner that was built by the American President Lines to compete with Cunard's Queen Mary and Queen Elizabeth. It was launched in 1958 and entered service in 1960."
+    "name": "230",
+    "parent_name": "Outrage",
+    "description": "A versatile mid-sized hull, perfect for family outings and light offshore fishing. Retained the signature Whaler stability."
   },
   {
-    "name": "1st",
-    "parent_name": "President Lyndon B. Johnson",
-    "description": "A large ocean liner that was built by the American President Lines to compete with Cunard's Queen Mary and Queen Elizabeth. It was launched in 1958 and entered service in 1960."
+    "name": "270",
+    "parent_name": "Outrage",
+    "description": "A substantial and robust vessel, capable of handling moderate offshore conditions while maintaining Whaler reliability."
   },
   {
-    "name": "1st",
-    "parent_name": "President Richard Nixon",
-    "description": "A large ocean liner that was built by the American President Lines to compete with Cunard's Queen Mary and Queen Elizabeth. It was launched in 1958 and entered service in 1960."
+    "name": "330",
+    "parent_name": "Outrage",
+    "description": "The largest Outrage model, designed for serious offshore use and accommodating multiple guests comfortably."
   },
   {
-    "name": "1st",
-    "parent_name": "President Gerald Ford",
-    "description": "A large ocean liner that was built by the American President Lines to compete with Cunard's Queen Mary and Queen Elizabeth. It was launched in 1958 and entered service in 1960."
+    "name": "35.1",
+    "parent_name": "Oceanis",
+    "description": "A well-regarded cruising yacht offering excellent balance between speed and liveaboard comfort. Featured a classic French design."
   },
   {
-    "name": "1st",
-    "parent_name": "President Jimmy Carter",
-    "description": "A large ocean liner that was built by the American President Lines to compete with Cunard's Queen Mary and Queen Elizabeth. It was launched in 1958 and entered service in 1960."
+    "name": "41.1",
+    "parent_name": "Oceanis",
+    "description": "A popular mid-sized cruiser, known for its comfortable accommodations and reliable performance in various sea states."
   },
   {
-    "name": "1st",
-    "parent_name": "President Ronald Reagan",
-    "description": "A large ocean liner that was built by the American President Lines to compete with Cunard's Queen Mary and Queen Elizabeth. It was launched in 1958 and entered service in 1960."
+    "name": "46.1",
+    "parent_name": "Oceanis",
+    "description": "A larger, more luxurious version of the Oceanis, suitable for extended cruising and entertaining guests."
   },
   {
-    "name": "1st",
-    "parent_name": "President George H.W. Bush",
-    "description": "A large ocean liner that was built by the American President Lines to compete with Cunard's Queen Mary and Queen Elizabeth. It was launched in 1958 and entered service in 1960."
+    "name": "51.1",
+    "parent_name": "Oceanis",
+    "description": "The largest Oceanis model, designed for serious offshore passage making and high levels of comfort."
   },
   {
-    "name": "1st",
-    "parent_name": "President Bill Clinton",
-    "description": "A large ocean liner that was built by the American President Lines to compete with Cunard's Queen Mary and Queen Elizabeth. It was launched in 1958 and entered service in 1960."
+    "name": "319",
+    "parent_name": "Sun Odyssey",
+    "description": "An entry-level cruising yacht, ideal for first-time sailors seeking a balance of size and maneuverability."
   },
   {
-    "name": "1st",
-    "parent_name": "President George W. Bush",
-    "description": "A large ocean liner that was built by the American President Lines to compete with Cunard's Queen Mary and Queen Elizabeth. It was launched in 1958 and entered service in 1960."
+    "name": "349",
+    "parent_name": "Sun Odyssey",
+    "description": "A popular mid-sized cruiser, offering increased cabin space and improved performance over smaller models."
   },
   {
-    "name": "1st",
-    "parent_name": "President Barack Obama",
-    "description": "A large ocean liner that was built by the American President Lines to compete with Cunard's Queen Mary and Queen Elizabeth. It was launched in 1958 and entered service in 1960."
+    "name": "380",
+    "parent_name": "Sun Odyssey",
+    "description": "A substantial yacht designed for comfortable coastal cruising and extended trips with family."
   },
   {
-    "name": "1st",
-    "parent_name": "President Donald Trump",
-    "description": "A large ocean liner that was built by the American President Lines to compete with Cunard's Queen Mary and Queen Elizabeth. It was launched in 1958 and entered service in 1960."
+    "name": "410",
+    "parent_name": "Sun Odyssey",
+    "description": "The largest Sun Odyssey model in this era, built for serious offshore passage making and luxury living."
   },
   {
-    "name": "1st",
-    "parent_name": "President Joe Biden",
-    "description": "A large ocean liner that was built by the American President Lines to compete with Cunard's Queen Mary and Queen Elizabeth. It was launched in 1958 and entered service in 1960."
+    "name": "28-foot",
+    "parent_name": "Sport Cruiser",
+    "description": "Iconic American luxury sport boat, known for its classic lines, hand-built quality, and high-end finishes. A premier collectible."
   },
   {
-    "name": "1st",
-    "parent_name": "Queen Elizabeth II",
-    "description": "A large ocean liner that was built by the British shipbuilder John Brown & Co. for Cunard Line. It was launched in 1952 and entered service in 1956."
+    "name": "25-foot",
+    "parent_name": "Sport Fisherman",
+    "description": "A highly stable and reliable fishing platform, designed to handle rough coastal waters while providing ample deck space."
   },
   {
-    "name": "1st",
-    "parent_name": "Queen Mary II",
-    "description": "A large ocean liner that was built by the British shipbuilder John Brown & Co. for Cunard Line. It was launched in 1953 and entered service in 1956."
+    "name": "30-foot",
+    "parent_name": "Sport Fisherman",
+    "description": "A large, professional-grade fishing vessel capable of handling serious offshore conditions and accommodating multiple crew members."
   },
   {
-    "name": "1st",
-    "parent_name": "Queen Victoria II",
-    "description": "A large ocean liner that was built by the British shipbuilder John Brown & Co. for Cunard Line. It was launched in 1954 and entered service in 1956."
+    "name": "60-foot",
+    "parent_name": "Sport Yacht",
+    "description": "A luxury motor yacht known for its aggressive styling and high performance, popular among affluent buyers."
   },
   {
-    "name": "2nd",
-    "parent_name": "Queen Elizabeth II",
-    "description": "A large ocean liner that was built by the British shipbuilder John Brown & Co. for Cunard Line. It was launched in 1957 and entered service in 1958."
+    "name": "55-foot",
+    "parent_name": "Sport Yacht",
+    "description": "A robust and luxurious motor yacht, emphasizing stability and comfort for long-range cruising. Known for its classic profile."
   },
   {
-    "name": "2nd",
-    "parent_name": "Queen Mary II",
-    "description": "A large ocean liner that was built by the British shipbuilder John Brown & Co. for Cunard Line. It was launched in 1957 and entered service in 1958."
+    "name": "30-foot",
+    "parent_name": "Sport Cruiser",
+    "description": "A premium, high-performance sport boat offering luxury amenities and exceptional handling in the sport yacht segment."
   },
   {
-    "name": "2nd",
-    "parent_name": "Queen Victoria II",
-    "description": "A large ocean liner that was built by the British shipbuilder John Brown & Co. for Cunard Line. It was launched in 1957 and entered service in 1958."
+    "name": "25-foot",
+    "parent_name": "Sport Boat",
+    "description": "A high-performance, deep-V hull boat designed for speed and handling in open water. Favored by sport fishing and recreational buyers."
   },
   {
-    "name": "3rd",
-    "parent_name": "Queen Elizabeth II",
-    "description": "A large ocean liner that was built by the British shipbuilder John Brown & Co. for Cunard Line. It was launched in 1958 and entered service in 1960."
+    "name": "21-foot",
+    "parent_name": "Sport Boat",
+    "description": "A smaller, extremely stable day boat, perfect for fishing or quick coastal trips. Epitomizes Whaler safety design."
   },
   {
-    "name": "3rd",
-    "parent_name": "Queen Mary II",
-    "description": "A large ocean liner that was built by the British shipbuilder John Brown & Co. for Cunard Line. It was launched in 1958 and entered service in 1960."
+    "name": "50-foot",
+    "parent_name": "Sport Yacht",
+    "description": "An Italian luxury motor yacht known for its sleek, modern profile and high level of finish. A prime collector's item."
   },
   {
-    "name": "3rd",
-    "parent_name": "Queen Victoria II",
-    "description": "A large ocean liner that was built by the British shipbuilder John Brown & Co. for Cunard Line. It was launched in 1958 and entered service in 1960."
+    "name": "25-foot",
+    "parent_name": "Sport Cruiser",
+    "description": "A smaller, yet still luxurious, version of the classic CC line, perfect for weekend trips and showing off classic American craftsmanship."
   },
   {
-    "name": "4th",
-    "parent_name": "Queen Elizabeth II",
-    "description": "A large ocean liner that was built by the British shipbuilder John Brown & Co. for Cunard Line. It was launched in 1958 and entered service in 1960."
+    "name": "300",
+    "parent_name": "Sea Regal",
+    "description": "A premium sport fishing and cruising boat, known for its deep-V hull and rugged construction."
   },
   {
-    "name": "4th",
-    "parent_name": "Queen Mary II",
-    "description": "A large ocean liner that was built by the British shipbuilder John Brown & Co. for Cunard Line. It was launched in 1958 and entered service in 1960."
+    "name": "350",
+    "parent_name": "Sea Regal",
+    "description": "An upscale vessel offering superior performance and comfort for coastal and offshore use."
   },
   {
-    "name": "4th",
-    "parent_name": "Queen Victoria II",
-    "description": "A large ocean liner that was built by the British shipbuilder John Brown & Co. for Cunard Line. It was launched in 1958 and entered service in 1960."
+    "name": "30-35 ft",
+    "parent_name": "Sport Cruiser",
+    "description": "Iconic American luxury boat, famous for its hand-built quality, classic lines, and high-end finishes."
   },
   {
-    "name": "2",
-    "parent_name": "Maersk Liberty",
-    "description": "A large container ship built for the CMA CGM Group. It is one of the largest container ships in the world, with a capacity of 13,800 TEU (twenty-foot equivalent units). The Maersk Liberty was launched in 1996 and entered service in 1997."
+    "name": "28-32 ft",
+    "parent_name": "Sport Cruiser",
+    "description": "A popular choice for family fun, offering a blend of sporty performance and comfortable amenities."
   },
   {
-    "name": "1.0",
-    "parent_name": "Evergreen",
-    "description": "A large container ship designed for efficient transportation of goods between Asia and the Americas."
+    "name": "25-30 ft",
+    "parent_name": "Sport Boat",
+    "description": "Known for its powerful engines and sleek design, making it a favorite for high-speed coastal runs."
   },
   {
-    "name": "2.0",
-    "parent_name": "Triton",
-    "description": "A modern bulk carrier used for transporting dry bulk commodities like coal, ore, and grain."
+    "name": "60 ft",
+    "parent_name": "Sport Yacht",
+    "description": "A luxury motor yacht, representing the emerging trend of high-end, powerful offshore vessels in the late 60s."
   },
   {
-    "name": "1.0",
-    "parent_name": "Seetitan",
-    "description": "A large container ship designed to operate on the transatlantic route between Europe and North America."
+    "name": "50 ft",
+    "parent_name": "Sport Yacht",
+    "description": "An early example of Italian luxury yacht design, emphasizing modern lines and sophisticated amenities."
   },
   {
-    "name": "1.0",
-    "parent_name": "Xinming",
-    "description": "A modern bulk carrier used for transporting dry bulk commodities like coal, ore, and grain."
+    "name": "70 ft",
+    "parent_name": "Sport Yacht",
+    "description": "A large, opulent motor yacht designed for maximum luxury and entertaining in the late 1960s market."
   },
   {
-    "name": "1.0",
-    "parent_name": "Freedom of the Seas",
-    "description": "A large cruise ship designed to offer luxury and entertainment to passengers on long voyages."
+    "name": "30-40 ft",
+    "parent_name": "Sport Yacht",
+    "description": "A reliable and upscale choice for recreational boating, offering good performance and comfortable living space."
   },
   {
-    "name": "1.0",
-    "parent_name": "Allure of the Seas",
-    "description": "A modern cruise ship with a focus on family-friendly amenities and entertainment options."
+    "name": "60ft",
+    "parent_name": "Sport Yacht",
+    "description": "A luxury motor yacht line gaining popularity in the late 70s, known for its sleek lines and high performance."
   },
   {
-    "name": "1.0",
-    "parent_name": "Queen Elizabeth 2",
-    "description": "An ocean liner designed to provide luxury and comfort to passengers on long transatlantic voyages."
+    "name": "50ft",
+    "parent_name": "Explorer",
+    "description": "An early example of Azimut's luxury motor yacht designs, featuring modern amenities and powerful engines."
   },
   {
-    "name": "1.0",
-    "parent_name": "Voyager of the Seas",
-    "description": "A modern cruise ship with a focus on entertainment and family-friendly amenities."
+    "name": "45ft",
+    "parent_name": "Sport Cruiser",
+    "description": "A robust and luxurious motor yacht, favored by wealthy clientele for entertaining and coastal cruising."
   },
   {
-    "name": "1.0",
-    "parent_name": "Ocean Harmony",
-    "description": "A large cruise ship designed to offer luxury and entertainment to passengers on long voyages."
+    "name": "30ft",
+    "parent_name": "Sport Fisherman",
+    "description": "A dedicated offshore fishing vessel, combining speed, stability, and ample fishing capacity."
   },
   {
-    "name": "1.0",
-    "parent_name": "Celebrity Equinox",
-    "description": "A modern cruise ship with a focus on entertainment and family-friendly amenities."
+    "name": "40ft",
+    "parent_name": "Sport Yacht",
+    "description": "A high-performance yacht known for its sporty handling and luxurious finish, popular in the late 70s market."
   },
   {
-    "name": "1.0",
-    "parent_name": "Marine Max",
-    "description": "A roll-on/roll-off passenger ferry designed to transport vehicles across oceans."
+    "name": "30ft",
+    "parent_name": "Sport Boat",
+    "description": "A popular, reliable, and stylish motor yacht offering good value and comfortable cruising."
   },
   {
-    "name": "1.0",
-    "parent_name": "Celebrity Eclipse",
-    "description": "A modern cruise ship with a focus on entertainment and family-friendly amenities."
+    "name": "32ft",
+    "parent_name": "Sport Boat",
+    "description": "A classic, hand-built American boat known for its timeless design and superior craftsmanship."
   },
   {
-    "name": "1.0",
-    "parent_name": "Marine Max II",
-    "description": "A roll-on/roll-off passenger ferry designed to transport vehicles across oceans."
+    "name": "28ft",
+    "parent_name": "Sport Cruiser",
+    "description": "A reliable and stylish motor yacht, favored for day trips and coastal exploration."
   },
   {
-    "name": "1.0",
-    "parent_name": "Celebrity Apex",
-    "description": "A modern cruise ship with a focus on entertainment and family-friendly amenities."
+    "name": "25ft",
+    "parent_name": "Sport Boat",
+    "description": "A high-performance, sporty vessel designed for speed and exhilarating water sports."
   },
   {
-    "name": "1.0",
-    "parent_name": "Marine Max III",
-    "description": "A roll-on/roll-off passenger ferry designed to transport vehicles across oceans."
+    "name": "24ft",
+    "parent_name": "Sport Boat",
+    "description": "Known for its aggressive styling and performance, making it a desirable choice for sporty buyers."
   },
   {
-    "name": "1.0",
-    "parent_name": "Celebrity Apex II",
-    "description": "A modern cruise ship with a focus on entertainment and family-friendly amenities."
+    "name": "290",
+    "parent_name": "Sundancer",
+    "description": "A mid-sized sport cruiser, offering a balance of size and maneuverability, popular in the mid-70s."
   },
   {
-    "name": "1.0",
-    "parent_name": "Marine Max IV",
-    "description": "A roll-on/roll-off passenger ferry designed to transport vehicles across oceans."
+    "name": "200",
+    "parent_name": "Outrage",
+    "description": "A smaller, highly stable day boat, ideal for shallow water fishing and tenders."
   },
   {
-    "name": "1.0",
-    "parent_name": "Celebrity Apex III",
-    "description": "A modern cruise ship with a focus on entertainment and family-friendly amenities."
+    "name": "38.1",
+    "parent_name": "Oceanis",
+    "description": "A versatile cruising yacht, offering excellent performance and comfort for varied sailing conditions."
   },
   {
-    "name": "1.0",
-    "parent_name": "Marine Max V",
-    "description": "A roll-on/roll-off passenger ferry designed to transport vehicles across oceans."
+    "name": "340",
+    "parent_name": "Sun Odyssey",
+    "description": "A compact and efficient cruiser, perfect for couples or small families seeking manageable sailing."
   },
   {
-    "name": "1.0",
-    "parent_name": "Celebrity Apex IV",
-    "description": "A modern cruise ship with a focus on entertainment and family-friendly amenities."
+    "name": "60",
+    "parent_name": "Sport",
+    "description": "A sleek, powerful motor yacht known for its aggressive styling and high performance. (1980-1989)"
   },
   {
-    "name": "1.0",
-    "parent_name": "Marine Max VI",
-    "description": "A roll-on/roll-off passenger ferry designed to transport vehicles across oceans."
+    "name": "40",
+    "parent_name": "Atlantis",
+    "description": "A luxury motor yacht featuring contemporary Italian design and high levels of finish. (1980-1989)"
   },
   {
-    "name": "1.0",
-    "parent_name": "Celebrity Apex V",
-    "description": "A modern cruise ship with a focus on entertainment and family-friendly amenities."
+    "name": "50",
+    "parent_name": "Sport",
+    "description": "A classic, robust motor yacht built for luxury and stability, often featuring classic lines. (1980-1989)"
   },
   {
-    "name": "1.0",
-    "parent_name": "Marine Max VII",
-    "description": "A roll-on/roll-off passenger ferry designed to transport vehicles across oceans."
+    "name": "305",
+    "parent_name": "Captain",
+    "description": "A highly regarded sport fishing and recreational boat, known for its reputation and performance. (1980-1989)"
   },
   {
-    "name": "1",
-    "parent_name": "Maersk Triple E Max",
-    "description": "The largest container ship ever built, designed to transport up to 24,000 TEU (Twenty-foot Equivalent Units)."
+    "name": "35",
+    "parent_name": "Sport",
+    "description": "A premium offshore vessel designed for performance and comfort in open waters. (1980-1989)"
   },
   {
-    "name": "1",
-    "parent_name": "MSC Grandiosa",
-    "description": "A cruise ship with a capacity of over 5,000 passengers and extensive entertainment facilities."
+    "name": "28",
+    "parent_name": "Sport",
+    "description": "A popular and reliable recreational boat, offering good value and solid performance for its size. (1980-1989)"
   },
   {
-    "name": "1",
-    "parent_name": "Allure of the Seas",
-    "description": "One of the largest cruise ships in the world, offering luxurious accommodations and advanced amenities."
+    "name": "26",
+    "parent_name": "Sport",
+    "description": "A sporty and durable runabout, favored for its handling and versatility in various conditions. (1980-1989)"
   },
   {
-    "name": "1",
-    "parent_name": "Seetitan",
-    "description": "A container ship designed for high-capacity transport with a capacity of up to 20,000 TEU."
+    "name": "25",
+    "parent_name": "Sport",
+    "description": "A high-performance, fiberglass runabout known for its sporty handling and durable construction. (1980-1989)"
   },
   {
-    "name": "2",
-    "parent_name": "Maersk Triple E Max",
-    "description": "An updated version of the largest container ship ever built, designed for increased efficiency and cargo capacity."
+    "name": "24",
+    "parent_name": "Sport",
+    "description": "A premium, high-end sport boat favored by luxury buyers for its clean lines and performance. (1980-1989)"
   },
   {
-    "name": "1",
-    "parent_name": "Carnival Vista",
-    "description": "A cruise ship with a capacity of over 4,000 passengers, featuring modern amenities and entertainment options."
+    "name": "30",
+    "parent_name": "Sport",
+    "description": "A classic, hand-built motor yacht, emphasizing traditional craftsmanship and timeless style. (1980-1989)"
   },
   {
-    "name": "1",
-    "parent_name": "Costa Sinfonia",
-    "description": "A luxury cruise ship designed for comfort and elegance, offering extensive dining and entertainment facilities."
+    "name": "280",
+    "parent_name": "Sundancer",
+    "description": "A slightly smaller, yet still substantial sport cruiser, offering great balance and versatility. (1980-1989)"
   },
   {
-    "name": "1",
-    "parent_name": "YM Diamond",
-    "description": "A container ship with a capacity of up to 20,000 TEU, designed for high-efficiency transport."
+    "name": "35.2",
+    "parent_name": "Oceanis",
+    "description": "A refined cruising yacht, offering excellent performance and comfortable accommodations. (1980-1989)"
   },
   {
-    "name": "2",
-    "parent_name": "Seetitan",
-    "description": "An updated version of the largest container ship ever built, with enhanced features and improved performance."
+    "name": "382",
+    "parent_name": "Sun Odyssey",
+    "description": "A comfortable and capable cruiser, ideal for coastal sailing and extended trips. (1980-1989)"
   },
   {
-    "name": "2",
-    "parent_name": "MSC Grandiosa",
-    "description": "An advanced cruise ship with a capacity of over 5,000 passengers, featuring modern entertainment and dining options."
+    "name": "60",
+    "parent_name": "Signature",
+    "description": "A large, modern luxury yacht known for its expansive decks and opulent interiors. (1980-1989)"
   },
   {
-    "name": "2",
-    "parent_name": "Allure of the Seas",
-    "description": "An updated version of one of the largest cruise ships in the world, with enhanced features and amenities."
+    "name": "45",
+    "parent_name": "Sport",
+    "description": "A mid-sized luxury motor yacht offering a blend of comfort, style, and robust performance. (1980-1989)"
   },
   {
-    "name": "2",
-    "parent_name": "Carnival Vista",
-    "description": "An advanced cruise ship with a capacity of over 4,000 passengers, featuring modern entertainment and dining options."
+    "name": "60",
+    "parent_name": "Sportboat",
+    "description": "A high-performance luxury motor yacht designed for coastal cruising and entertaining. Features sleek lines and powerful amenities."
   },
   {
-    "name": "2",
-    "parent_name": "Costa Sinfonia",
-    "description": "An updated luxury cruise ship designed for comfort and elegance, offering enhanced amenities and entertainment options."
+    "name": "60",
+    "parent_name": "Atlantis",
+    "description": "A luxury flybridge motor yacht known for its contemporary design and high level of finish. Popular among high-net-worth individuals."
   },
   {
-    "name": "2",
-    "parent_name": "YM Diamond",
-    "description": "An advanced container ship with a capacity of up to 20,000 TEU, featuring modern design and efficiency."
+    "name": "38",
+    "parent_name": "Sportliner",
+    "description": "A premium, stable, and luxurious motor yacht designed for comfortable passage making and luxury entertaining."
   },
   {
-    "name": "3",
-    "parent_name": "Seetitan",
-    "description": "A highly advanced container ship designed for maximum efficiency and cargo capacity."
+    "name": "300",
+    "parent_name": "Center Console",
+    "description": "A professional-grade center console boat built for serious offshore fishing and utility. Known for its rugged durability."
   },
   {
-    "name": "3",
-    "parent_name": "MSC Grandiosa",
-    "description": "An updated cruise ship with a capacity of over 5,000 passengers, featuring modern entertainment and dining options."
+    "name": "55",
+    "parent_name": "Sportboat",
+    "description": "A stylish and powerful motor yacht designed for luxury coastal cruising. Features a sporty profile and premium appointments."
   },
   {
-    "name": "3",
-    "parent_name": "Allure of the Seas",
-    "description": "A highly advanced version of one of the largest cruise ships in the world, with enhanced features and amenities."
+    "name": "50",
+    "parent_name": "Atlantis",
+    "description": "A sophisticated luxury motor yacht, offering modern amenities and a refined aesthetic. Excellent for entertaining."
   },
   {
-    "name": "3",
-    "parent_name": "Carnival Vista",
-    "description": "An updated cruise ship with a capacity of over 4,000 passengers, featuring modern entertainment and dining options."
+    "name": "34",
+    "parent_name": "Sportliner",
+    "description": "A classic and comfortable motor yacht, favored for its stability and luxurious interior finishes, making it ideal for extended trips."
   },
   {
-    "name": "3",
-    "parent_name": "Costa Sinfonia",
-    "description": "An advanced luxury cruise ship designed for comfort and elegance, offering enhanced amenities and entertainment options."
+    "name": "250",
+    "parent_name": "Center Console",
+    "description": "A highly durable and functional center console, perfect for fishing and utility work in various offshore conditions."
   },
   {
-    "name": "3",
-    "parent_name": "YM Diamond",
-    "description": "A highly advanced container ship with a capacity of up to 20,000 TEU, featuring modern design and efficiency."
+    "name": "30",
+    "parent_name": "Sport Yacht",
+    "description": "A stylish and powerful motor yacht designed for coastal cruising and luxury entertaining. Known for its impressive profile."
   },
   {
-    "name": "1955",
-    "parent_name": "Sundancer 320",
-    "description": "A popular, mid-sized sport cruiser known for its sporty handling and enclosed cabin. A staple of 1950s recreational boating."
+    "name": "33",
+    "parent_name": "Sport Cruiser",
+    "description": "A classic, high-quality motor yacht known for its traditional craftsmanship and luxurious feel. Ideal for upscale cruising."
   },
   {
-    "name": "1958",
-    "parent_name": "Outrage 330",
-    "description": "A robust, stable utility boat designed for offshore use. Known for its reliable hull and open deck layout."
+    "name": "30",
+    "parent_name": "Sport Cruiser",
+    "description": "A sporty and reliable motor yacht designed for day cruising and entertaining. Offers a blend of performance and comfort."
   },
   {
-    "name": "1952",
-    "parent_name": "Oceanis 41",
-    "description": "A classic French motor yacht designed for comfortable cruising. Features a relatively spacious cabin and traditional lines."
+    "name": "28",
+    "parent_name": "Sport Yacht",
+    "description": "A premium, high-end performance boat known for its sleek lines and powerful engine options, favored by enthusiasts."
   },
   {
-    "name": "1957",
-    "parent_name": "Sport Cruiser 30",
-    "description": "A stylish, fiberglass-hulled runabout popular in the Caribbean. Known for its speed and relatively shallow draft."
+    "name": "100",
+    "parent_name": "Sportboat",
+    "description": "A luxury motor yacht designed for high performance and luxury living. Known for its aggressive styling and powerful engine options."
   },
   {
-    "name": "1954",
-    "parent_name": "Sport Fisherman 24",
-    "description": "A dedicated fishing vessel with a sturdy build and ample deck space. Often equipped with tuna towers."
+    "name": "35",
+    "parent_name": "Sport Cruiser",
+    "description": "A classic, robust sport cruiser offering comfort and stability. Appeals to buyers seeking traditional luxury yachting experiences."
   },
   {
-    "name": "1959",
-    "parent_name": "Sport Cruiser 30",
-    "description": "A well-regarded fiberglass boat offering a good balance of luxury and performance. Popular for weekend trips."
+    "name": "300",
+    "parent_name": "SportCraft",
+    "description": "A renowned offshore fishing and sport boat. Known for its deep-V hull design, making it exceptionally stable and capable in rough seas."
   },
   {
-    "name": "1956",
-    "parent_name": "Sport Boat 25",
-    "description": "A commercial-grade utility boat used for tenders and light work. Known for its durable construction and simple mechanics."
+    "name": "65",
+    "parent_name": "Sport Yacht",
+    "description": "A luxury vessel designed for performance and comfort. Offers a blend of high-speed cruising capability and upscale amenities."
   },
   {
-    "name": "1951",
-    "parent_name": "Sundancer 28",
-    "description": "An early iteration of the Sundancer line, offering a smaller, more nimble sport cruising experience."
+    "name": "30",
+    "parent_name": "Sportboat",
+    "description": "A popular, entry-to-mid-level sport boat known for its reliable performance and value. Frequently seen in the used market."
   },
   {
-    "name": "1953",
-    "parent_name": "Sport Cruiser 32",
-    "description": "A classic, wood-trimmed motor yacht known for its elegance and smooth ride. Often featured in high-end collections."
+    "name": "32",
+    "parent_name": "Sport Yacht",
+    "description": "A classic, hand-built luxury motor yacht with a timeless aesthetic. Appeals to buyers who value traditional craftsmanship."
   },
   {
-    "name": "1955",
-    "parent_name": "Sport Fisherman 26",
-    "description": "A versatile fishing and utility boat. Known for its non-porpoising hull and stability in rough water."
+    "name": "300",
+    "parent_name": "Sport Cruiser",
+    "description": "A well-regarded brand offering sporty, comfortable, and reliable vessels. Known for its solid construction and wide appeal."
   },
   {
-    "name": "1950",
-    "parent_name": "Oceanis 35",
-    "description": "An early, larger motor yacht designed for extended coastal cruising. Features a more traditional, enclosed cabin layout."
+    "name": "260",
+    "parent_name": "Sportboat",
+    "description": "A high-performance, sporty day boat designed for speed and fun. Popular among buyers seeking a quick, exhilarating experience."
   },
   {
-    "name": "1954",
-    "parent_name": "Sport Cruiser 28",
-    "description": "A compact and sporty fiberglass boat, ideal for day trips and coastal exploration."
+    "name": "85",
+    "parent_name": "Sportboat",
+    "description": "A mid-sized luxury yacht offering a balance of performance and luxury, making it highly desirable in the resale market."
   },
   {
-    "name": "1958",
-    "parent_name": "Sport Fisherman 22",
-    "description": "A smaller, highly maneuverable fishing boat perfect for inshore operations."
+    "name": "270",
+    "parent_name": "SportCraft",
+    "description": "A highly capable offshore vessel, excellent for deep-sea fishing and serious recreational boating. Known for its rugged build."
   },
   {
-    "name": "1953",
-    "parent_name": "Sport Cruiser 26",
-    "description": "A smaller, nimble fiberglass cruiser, excellent for sheltered waters and quick getaways."
+    "name": "55",
+    "parent_name": "Sport Yacht",
+    "description": "A sporty and luxurious yacht designed for coastal cruising and entertaining, offering excellent stability."
   },
   {
-    "name": "1950",
-    "parent_name": "Sundancer 24",
-    "description": "One of the earliest models in the Sundancer line, representing the brand's early foray into sport cruising."
+    "name": "25",
+    "parent_name": "Sportboat",
+    "description": "A smaller, more economical sport boat, ideal for day trips and general recreational use."
   },
   {
-    "name": "1952",
-    "parent_name": "Outrage 28",
-    "description": "A foundational Whaler design, offering utility and stability in a smaller package than its later models."
+    "name": "280",
+    "parent_name": "Sport Cruiser",
+    "description": "A sporty and reliable mid-sized cruiser, popular for its blend of performance and family comfort."
   },
   {
-    "name": "1955",
-    "parent_name": "Oceanis 30",
-    "description": "A versatile and comfortable motor yacht, suitable for both day cruising and overnight stays."
+    "name": "230",
+    "parent_name": "Sportboat",
+    "description": "A versatile and powerful day boat, offering excellent handling and a sporty profile. A popular choice for coastal adventures."
   },
   {
-    "name": "1951",
-    "parent_name": "Sport Cruiser 32",
-    "description": "An early, robust model known for its solid build and ability to handle open water conditions."
+    "name": "24",
+    "parent_name": "Sport Yacht",
+    "description": "A compact, high-end sport boat that maintains a luxury feel despite its smaller footprint. Excellent for premium buyers."
   },
   {
-    "name": "1956",
-    "parent_name": "Sport Fisherman 28",
-    "description": "A substantial fishing platform, offering ample deck space and the capacity for multiple outboard engines."
+    "name": "100",
+    "parent_name": "Sportstone",
+    "description": "A luxurious and powerful motor yacht designed for high-end cruising and entertaining. Features sleek lines and premium amenities. Built between 2010-2019."
   },
   {
-    "name": "1952",
-    "parent_name": "Sport Cruiser 30",
-    "description": "A reliable and stylish cruiser, offering a good balance of performance and livability."
+    "name": "90",
+    "parent_name": "Aston Martin",
+    "description": "An ultra-luxury flybridge yacht known for its aggressive styling and high performance. Designed for the elite market. Built between 2010-2019."
   },
   {
-    "name": "1958",
-    "parent_name": "Sundancer 30",
-    "description": "A popular mid-size cruiser, representing the peak of the Sundancer's popularity in the late 1950s."
+    "name": "65",
+    "parent_name": "Sport Cruiser",
+    "description": "A classic, high-end motor yacht offering both luxury accommodations and powerful cruising capabilities. Known for its solid build quality. Built between 2010-2019."
   },
   {
-    "name": "1954",
-    "parent_name": "Sport Cruiser 34",
-    "description": "A large, luxurious motor yacht with extensive amenities and a classic profile. Often associated with wealthy clientele."
+    "name": "350",
+    "parent_name": "Outrage",
+    "description": "A premium offshore vessel designed for serious offshore fishing and luxury cruising. Features advanced electronics and comfortable living spaces. Built between 2010-2019."
   },
   {
-    "name": "1959",
-    "parent_name": "Sport Fisherman 30",
-    "description": "A large, stable utility vessel designed for serious offshore fishing and work applications."
+    "name": "38",
+    "parent_name": "Sport Yacht",
+    "description": "A sporty and stylish motor yacht designed for coastal cruising and entertaining. Offers a good balance of speed and stability. Built between 2010-2019."
   },
   {
-    "name": "1953",
-    "parent_name": "Oceanis 45",
-    "description": "A large, premium motor yacht built for extended, luxurious transatlantic and coastal voyages."
+    "name": "30",
+    "parent_name": "Sport Fisherman",
+    "description": "A classic, high-quality fishing boat known for its traditional craftsmanship and robust build. Ideal for serious angling. Built between 2010-2019."
   },
   {
-    "name": "1957",
-    "parent_name": "Sport Boat 30",
-    "description": "A commercial-grade workboat, used for patrol, dive operations, or light commercial transport."
+    "name": "28",
+    "parent_name": "Sport Cruiser",
+    "description": "A popular and reliable sport boat known for its excellent handling and versatility, suitable for family outings and day trips. Built between 2010-2019."
   },
   {
-    "name": "1953",
-    "parent_name": "Sundancer 32",
-    "description": "A highly desirable early model, marking the beginning of the Sundancer's enduring popularity."
+    "name": "260",
+    "parent_name": "Sport Boat",
+    "description": "A high-performance, sleek motor yacht designed for speed and luxury. Features modern amenities and a sporty profile. Built between 2010-2019."
   },
   {
-    "name": "1965",
-    "parent_name": "Sundancer 320",
-    "description": "A popular, mid-sized sport cruiser known for its enclosed head and comfortable living quarters. Featured fiberglass construction and reliable inboard engines."
+    "name": "24",
+    "parent_name": "Sport Boat",
+    "description": "A premium, high-performance center console known for its aggressive styling and superior handling in various conditions. Built between 2010-2019."
   },
   {
-    "name": "1968",
-    "parent_name": "Outrage 330",
-    "description": "A robust, stable day cruiser designed for offshore use. Known for its reliable hull design and spacious cockpit area."
+    "name": "85",
+    "parent_name": "Sportstone",
+    "description": "A mid-sized luxury motor yacht with a sporty profile, offering premium finishes and comfortable accommodations. Built between 2010-2019."
   },
   {
-    "name": "1963",
-    "parent_name": "Oceanis 41",
-    "description": "A classic French motor yacht, offering a good balance of cruising capability and speed. Often featured a cabin layout suitable for extended trips."
+    "name": "75",
+    "parent_name": "Aston Martin",
+    "description": "A stylish and high-performance motor yacht, ideal for Mediterranean cruising and luxury lifestyle use. Built between 2010-2019."
   },
   {
-    "name": "1969",
-    "parent_name": "Sundancer 280",
-    "description": "A smaller, nimble sport cruiser perfect for coastal cruising. Known for its ease of handling and relatively shallow draft."
+    "name": "55",
+    "parent_name": "Sport Cruiser",
+    "description": "A refined and powerful motor yacht, offering a blend of luxury and robust performance for coastal and offshore use. Built between 2010-2019."
   },
   {
-    "name": "1962",
-    "parent_name": "Sundancer 250",
-    "description": "A compact, stylish motor yacht often used for weekend trips. Features a classic profile and reliable performance."
+    "name": "300",
+    "parent_name": "Outrage",
+    "description": "A premium offshore vessel designed for serious fishing and luxury cruising, offering exceptional stability and comfort. Built between 2010-2019."
   },
   {
-    "name": "1967",
-    "parent_name": "Sport Cruiser 260",
-    "description": "A sporty, high-performance vessel designed for day trips and coastal exploration. Known for its clean lines and powerful engines."
+    "name": "34",
+    "parent_name": "Sport Yacht",
+    "description": "A sporty and reliable motor yacht, excellent for family cruising and day trips. Offers a good balance of speed and stability. Built between 2010-2019."
   },
   {
-    "name": "1964",
-    "parent_name": "Sport Yacht 300",
-    "description": "A luxurious and highly stable motor yacht, often featuring classic wood trim and premium finishes. A favorite among affluent yacht owners."
+    "name": "25",
+    "parent_name": "Sport Fisherman",
+    "description": "A classic and robust fishing boat, maintaining traditional craftsmanship while offering modern amenities. Built between 2010-2019."
   },
   {
-    "name": "1966",
-    "parent_name": "Sport Cruiser 240",
-    "description": "A versatile and durable vessel, popular for both fishing and recreational cruising. Known for its rugged build quality."
+    "name": "24",
+    "parent_name": "Sport Cruiser",
+    "description": "A highly maneuverable and reliable sport boat, ideal for day trips and coastal exploration. Known for its ease of use and stability. Built between 2010-2019."
   },
   {
-    "name": "1961",
-    "parent_name": "Sundancer 350",
-    "description": "A larger, more substantial sport cruiser designed for extended offshore passages. Features a spacious main cabin and multiple berths."
+    "name": "230",
+    "parent_name": "Sport Boat",
+    "description": "A high-performance motor yacht with a sporty profile, designed for speed and luxury. Built between 2010-2019."
   },
   {
-    "name": "1968",
-    "parent_name": "Sport Boat 220",
-    "description": "A high-performance runabout or day boat, popular for watersports and quick trips. Known for its powerful outboard options."
+    "name": "20",
+    "parent_name": "Sport Boat",
+    "description": "A premium, high-performance center console known for its aggressive styling and superior handling in various conditions. Built between 2010-2019."
   },
   {
-    "name": "1965",
-    "parent_name": "Sport Whaler 230",
-    "description": "A quintessential Whaler design, known for its non-negotiable safety and stability. Ideal for family outings and fishing."
+    "name": "100",
+    "parent_name": "Sport Grand",
+    "description": "A luxury motor yacht designed for high performance and luxury living. Features sleek lines and powerful engines, catering to the high-end market. Production window: 2020-2026."
   },
   {
-    "name": "1963",
-    "parent_name": "Sundancer 260",
-    "description": "A popular and reliable mid-sized cruiser, offering excellent balance between speed and living space. A staple of the era."
+    "name": "80",
+    "parent_name": "Aston Martin",
+    "description": "An ultra-luxury flybridge yacht known for its cutting-edge design and opulent interiors. Represents the pinnacle of modern yacht building. Production window: 2020-2026."
   },
   {
-    "name": "1969",
-    "parent_name": "Oceanis 37",
-    "description": "A smaller, more agile motor yacht than the 41, suitable for coastal cruising and day trips. Features a refined French aesthetic."
+    "name": "65",
+    "parent_name": "Emerald",
+    "description": "A premium sport yacht offering both luxury accommodations and exhilarating performance. Known for its refined craftsmanship and powerful engine options. Production window: 2020-2026."
   },
   {
-    "name": "1967",
-    "parent_name": "Sundancer 280",
-    "description": "A highly sought-after model known for its comfortable accommodations and classic sporty profile. Excellent resale value."
+    "name": "325",
+    "parent_name": "Sea Regal",
+    "description": "A high-end center console or cabin cruiser designed for serious offshore fishing and recreational use. Known for its durability and stability in rough waters. Production window: 2020-2026."
   },
   {
-    "name": "1961",
-    "parent_name": "Sport Yacht 270",
-    "description": "A smaller, elegant motor yacht that retains the luxury feel of the larger models. Known for its craftsmanship and detailed woodwork."
+    "name": "75",
+    "parent_name": "Sport Yacht",
+    "description": "A luxury motor yacht built for performance and comfort. Features a spacious flybridge and premium amenities, ideal for coastal cruising and entertaining. Production window: 2020-2026."
   },
   {
-    "name": "1968",
-    "parent_name": "Sundancer 300",
-    "description": "A versatile and popular cruiser, offering a good blend of size, stability, and cruising amenities. A workhorse of the era."
+    "name": "300",
+    "parent_name": "Sundancer",
+    "description": "A reliable and stylish express cruiser known for its comfortable living quarters and good fuel efficiency. A popular choice for family boating. Production window: 2020-2026."
   },
   {
-    "name": "1965",
-    "parent_name": "Sport Cruiser 240",
-    "description": "A compact and sporty vessel, ideal for day cruising and entertaining. Known for its clean, modern lines for the time."
+    "name": "330",
+    "parent_name": "Sport Cruiser",
+    "description": "A classic, high-quality wooden or fiberglass sport cruiser emphasizing traditional craftsmanship and luxurious detailing. Ideal for discerning buyers. Production window: 2020-2026."
   },
   {
-    "name": "1969",
-    "parent_name": "Sport Cruiser 260",
-    "description": "A larger, more stable platform than its smaller sibling, suitable for extended family trips and comfortable living."
+    "name": "305",
+    "parent_name": "Sport Cruiser",
+    "description": "A sporty and agile motor yacht designed for recreational use. Offers a blend of performance and comfort, appealing to active boaters. Production window: 2020-2026."
   },
   {
-    "name": "1962",
-    "parent_name": "Sundancer 320",
-    "description": "An early iteration of the popular model, offering a solid foundation for a large sport cruiser. Features a classic, substantial look."
+    "name": "320",
+    "parent_name": "Sport Center Console",
+    "description": "A high-performance center console known for its speed and rugged capability. Equipped with premium electronics and designed for offshore action. Production window: 2020-2026."
   },
   {
-    "name": "1967",
-    "parent_name": "Outrage 270",
-    "description": "A robust and reliable day boat, perfect for fishing and coastal activities. Known for its non-negotiable safety design."
+    "name": "285",
+    "parent_name": "Sport Center Console",
+    "description": "A premium, high-end center console known for its aggressive styling and superior build quality. Designed for serious offshore fishing and performance. Production window: 2020-2026."
   },
   {
-    "name": "1964",
-    "parent_name": "Sundancer 240",
-    "description": "A smaller, highly maneuverable cruiser, excellent for navigating tight harbors and bays. A popular choice for weekend getaways."
+    "name": "85",
+    "parent_name": "Sport Grand",
+    "description": "A mid-sized luxury yacht offering impressive style and luxury amenities. A perfect blend of performance and refined living space. Production window: 2020-2026."
   },
   {
-    "name": "1966",
-    "parent_name": "Oceanis 33",
-    "description": "A compact and efficient motor yacht, ideal for day cruising and short coastal hops. Features French design elegance."
+    "name": "60",
+    "parent_name": "Aston Martin",
+    "description": "A sophisticated and elegant flybridge yacht, known for its distinctive Italian design and high level of finish. A strong contender in the luxury market. Production window: 2020-2026."
   },
   {
-    "name": "1968",
-    "parent_name": "Sundancer 250",
-    "description": "A highly desirable model, known for its excellent balance of size and performance. A classic American cruiser."
+    "name": "45",
+    "parent_name": "Emerald",
+    "description": "A smaller, yet luxurious sport yacht, ideal for weekend getaways and upscale coastal cruising. Offers premium features in a manageable package. Production window: 2020-2026."
   },
   {
-    "name": "1965",
-    "parent_name": "Sport Yacht 290",
-    "description": "A luxurious and substantial motor yacht, often featuring premium finishes and a classic, imposing profile."
+    "name": "285",
+    "parent_name": "Sea Regal",
+    "description": "A versatile and durable vessel, suitable for both family cruising and serious fishing. Known for its robust build quality and reliable performance. Production window: 2020-2026."
   },
   {
-    "name": "1967",
-    "parent_name": "Sundancer 330",
-    "description": "A large, comfortable sport cruiser, offering ample living space and stability for family cruising. A flagship model of the era."
+    "name": "270",
+    "parent_name": "Sport Cruiser",
+    "description": "A sporty and agile motor yacht designed for active recreational use. Provides a good balance of speed and stability. Production window: 2020-2026."
   },
   {
-    "name": "1963",
-    "parent_name": "Sport Cruiser 280",
-    "description": "A sporty and elegant vessel, designed for coastal cruising and entertaining. Known for its sleek profile and powerful performance."
+    "name": "230",
+    "parent_name": "Sport Center Console",
+    "description": "A compact, high-performance center console ideal for day trips and fishing. Known for its agility and robust build quality. Production window: 2020-2026."
   },
   {
-    "name": "1969",
-    "parent_name": "Outrage 300",
-    "description": "A substantial and stable day cruiser, ideal for serious offshore fishing and family excursions. Maintains the Whaler commitment to safety."
+    "name": "250",
+    "parent_name": "Sport Center Console",
+    "description": "A premium center console offering superior performance and luxury features. Designed for serious offshore action and high-end clientele. Production window: 2020-2026."
   },
   {
-    "name": "1966",
-    "parent_name": "Sundancer 220",
-    "description": "A smaller, highly maneuverable cruiser, perfect for navigating smaller waterways and bays. A cost-effective entry point into the sport cruiser market."
+    "name": "250",
+    "parent_name": "SportCraft",
+    "description": "Highly acclaimed sport fishing boat. Known for its performance, stability, and spacious layout, making it a top choice for serious anglers."
   },
   {
-    "name": "1975",
-    "parent_name": "Sundancer 320",
-    "description": "A popular, mid-sized express cruiser known for its sporty handling and comfortable accommodations. Highly sought after in the classic sport yacht market."
+    "name": "350",
+    "parent_name": "Sport Cruiser",
+    "description": "A grander, more luxurious vessel. Epitomizes mid-century American yachting style, offering significant space and premium finishes."
   },
   {
-    "name": "1978",
-    "parent_name": "Outrage 330",
-    "description": "A robust, stable, and versatile day-cruiser/fishing platform. Known for its reliable hull design and capacity for various rigging."
+    "name": "60",
+    "parent_name": "Sport Yacht",
+    "description": "Early luxury motor yacht. Represents the emerging trend of high-end, powerful motor vessels in the late 1950s, emphasizing style and speed."
   },
   {
-    "name": "1972",
-    "parent_name": "Oceanis 41",
-    "description": "A classic, comfortable cruising yacht. Known for its spacious saloon and excellent seaworthiness, making it a popular choice for extended voyages."
+    "name": "40",
+    "parent_name": "Sport Yacht",
+    "description": "High-end, powerful motor yacht. Emphasizes luxury and stability, catering to the discerning owner seeking a grand cruising experience."
   },
   {
-    "name": "1977",
-    "parent_name": "Savitri 40",
-    "description": "A well-regarded, comfortable cruising yacht from the late 70s. Offers a good balance of performance and livability."
+    "name": "26",
+    "parent_name": "Sport Cruiser",
+    "description": "Stylish and sporty motor yacht. Known for its clean lines and reliable performance, making it a favorite for coastal day trips and entertaining."
   },
   {
-    "name": "1971",
-    "parent_name": "Sundancer 300",
-    "description": "A smaller, more nimble version of the Sundancer line. Excellent for coastal cruising and day trips, maintaining a sporty profile."
+    "name": "280",
+    "parent_name": "Sea Regal",
+    "description": "A premium, stable sport fishing and recreational boat. Known for its deep-V hull and ability to handle rough offshore conditions."
   },
   {
-    "name": "1976",
-    "parent_name": "Sport Cruiser 32",
-    "description": "A sporty, entry-level express cruiser. Known for its ease of maintenance and ability to handle moderate coastal conditions."
+    "name": "50",
+    "parent_name": "Sport Cruiser",
+    "description": "An early example of luxury Italian motor yacht design. Known for its aggressive styling and high level of finish."
   },
   {
-    "name": "1979",
-    "parent_name": "Sport Yacht 34",
-    "description": "A classic, fiberglass-hulled sport yacht. Appealing to buyers looking for a retro, high-performance aesthetic."
+    "name": "33",
+    "parent_name": "Sport Yacht",
+    "description": "A high-performance, aluminum-hulled vessel known for its speed and rugged construction. Appealing to performance enthusiasts."
   },
   {
-    "name": "1973",
-    "parent_name": "Sport Boat 28",
-    "description": "A dedicated center console/sport fishing platform. Highly valued for its open layout and ability to accommodate heavy gear."
+    "name": "300",
+    "parent_name": "Sport Boat",
+    "description": "A high-performance, fiberglass sport boat designed for speed and stability. A favorite among serious recreational boaters."
   },
   {
-    "name": "1974",
-    "parent_name": "Sundancer 350",
-    "description": "A larger, more luxurious express cruiser. Offers significant living space and premium amenities for extended cruising."
+    "name": "60",
+    "parent_name": "Flybridge",
+    "description": "A luxury motor yacht known for its sleek, Italian design and high level of finish, representing the emerging superyacht market of the 70s."
   },
   {
-    "name": "1970",
-    "parent_name": "Sport Yacht 30",
-    "description": "A classic, wood-accented sport boat. Represents the transition period in yacht building, blending traditional craftsmanship with modern fiberglass."
+    "name": "50",
+    "parent_name": "Sport Yacht",
+    "description": "A high-end, luxury motor yacht built for comfort and style, appealing to the affluent market segment."
   },
   {
-    "name": "1975",
-    "parent_name": "Boat-Sport 24",
-    "description": "A highly stable, versatile day boat. Ideal for fishing, watersports, and family outings due to its non-porpoising hull design."
+    "name": "240",
+    "parent_name": "Sport Boat",
+    "description": "A high-performance, deep-V hull boat designed for speed and stability, favored by sport fishing and fast cruising enthusiasts."
   },
   {
-    "name": "1977",
-    "parent_name": "Sundancer 280",
-    "description": "A compact and maneuverable express cruiser. Perfect for buyers who want the Sundancer style without the size commitment."
+    "name": "275",
+    "parent_name": "Sport Boat",
+    "description": "A premium, performance-oriented vessel known for its aggressive styling and powerful performance, appealing to the luxury sport market."
   },
   {
-    "name": "1979",
-    "parent_name": "Sundancer 320",
-    "description": "The pinnacle of the late 70s express cruiser line. Features updated amenities and a refined profile compared to earlier models."
+    "name": "28",
+    "parent_name": "Sport Boat",
+    "description": "A classic, high-quality wooden boat known for its timeless craftsmanship and enduring appeal in the luxury market."
   },
   {
-    "name": "1970",
-    "parent_name": "Oceanis 38",
-    "description": "A smaller, more manageable version of the Oceanis line. Excellent for coastal cruising and entry-level yacht ownership."
+    "name": "80",
+    "parent_name": "Atlantis",
+    "description": "A luxurious, Italian-designed motor yacht known for its sleek profile and opulent interiors. A prime example of 1980s luxury yachting."
   },
   {
-    "name": "1973",
-    "parent_name": "Sundancer 260",
-    "description": "A sporty and reliable cruiser. A popular choice for buyers seeking a balance between size and handling characteristics."
+    "name": "45",
+    "parent_name": "Sportliner",
+    "description": "A premium, stable motor yacht built for comfort and luxury. Known for its solid construction and refined amenities."
   },
   {
-    "name": "1975",
-    "parent_name": "Sundancer 300",
-    "description": "A highly desirable model. Known for its balance of speed, comfort, and classic styling. A staple of the 70s sport yacht market."
+    "name": "275",
+    "parent_name": "Hunter",
+    "description": "A highly respected offshore fishing and cruising vessel, praised for its rugged build quality and reliable performance in rough waters."
   },
   {
-    "name": "1978",
-    "parent_name": "Sport Cruiser 28",
-    "description": "A sporty, aluminum-hulled vessel designed for performance. Appeals to buyers who prioritize speed and rugged utility."
+    "name": "28",
+    "parent_name": "Sportboat",
+    "description": "A durable and popular runabout, often used for fishing and recreational activities. Known for its robust build and wide appeal."
   },
   {
-    "name": "1972",
-    "parent_name": "Sundancer 320",
-    "description": "An early iteration of the popular model. Often found in original condition, making them highly collectible."
+    "name": "26",
+    "parent_name": "Sportboat",
+    "description": "A premium, performance-oriented boat known for its aggressive styling and high build quality. Appeals to the luxury sport boat market."
   },
   {
-    "name": "1976",
-    "parent_name": "Outrage 270",
-    "description": "A versatile and stable platform, ideal for fishing and family use. Represents the robust design ethos of the brand."
+    "name": "275",
+    "parent_name": "SportCraft",
+    "description": "A performance-oriented center console/walkaround boat known for its stability and speed in various conditions. A staple of the sport fishing market."
   },
   {
-    "name": "1979",
-    "parent_name": "Oceanis 44",
-    "description": "A larger, more luxurious cruising yacht. Represents the expansion of Beneteau's market presence in the late 70s."
+    "name": "40",
+    "parent_name": "First Nutagua",
+    "description": "A comfortable, traditional cruising yacht, favored for its ease of handling and suitability for extended coastal voyages."
   },
   {
-    "name": "1976",
-    "parent_name": "Sundancer 350",
-    "description": "A premium, full-size express cruiser. Offers substantial interior volume and high-end finishes typical of mid-70s luxury yachts."
+    "name": "38",
+    "parent_name": "Sport Cruiser",
+    "description": "A premium, well-appointed motor yacht offering a blend of luxury and seaworthiness. Represents the high-end American market."
   },
   {
-    "name": "1975",
-    "parent_name": "Sundancer 280",
-    "description": "A popular, mid-sized cruiser known for its excellent balance of performance and living space. A reliable classic."
+    "name": "25",
+    "parent_name": "Sport Boat",
+    "description": "A high-performance, sporty runabout known for its speed and sleek profile, popular among recreational boaters."
   },
   {
-    "name": "1977",
-    "parent_name": "Sport Yacht 32",
-    "description": "A refined, classic sport yacht. Often features rich wood trim and a distinguished profile, appealing to traditional buyers."
+    "name": "50",
+    "parent_name": "Sportboat",
+    "description": "A mid-sized luxury motor yacht, representing the peak of 90s performance and style in the private yacht market."
   },
   {
-    "name": "1978",
-    "parent_name": "Sundancer 300",
-    "description": "A highly sought-after model. Represents the peak of the 70s express cruiser design, offering both style and capability."
+    "name": "45",
+    "parent_name": "Sport Cruiser",
+    "description": "A substantial and luxurious motor yacht, offering multiple cabins and premium finishes, highly desirable in the luxury segment."
   },
   {
-    "name": "1971",
-    "parent_name": "Boat-Sport 26",
-    "description": "An early, stable, and highly functional day boat. A foundational model in the Whaler lineup."
+    "name": "80",
+    "parent_name": "Flybridge",
+    "description": "A luxury motor yacht featuring a prominent flybridge for superior views and entertaining. (2000-2009)"
   },
   {
-    "name": "1978",
-    "parent_name": "Sundancer 260",
-    "description": "A sporty and manageable cruiser. A popular choice for buyers looking for a smaller, yet fully equipped, express yacht."
+    "name": "65",
+    "parent_name": "Sportliner",
+    "description": "A robust and luxurious motor yacht designed for both cruising and entertaining. (2000-2009)"
   },
   {
-    "name": "1975",
-    "parent_name": "Oceanis 38",
-    "description": "A solid, comfortable cruiser. Known for its straightforward design and suitability for coastal and bay cruising."
+    "name": "380",
+    "parent_name": "Sport Cruiser",
+    "description": "A premium sport cruiser offering luxury amenities and high performance in a comfortable package. (2000-2009)"
   },
   {
-    "name": "1977",
-    "parent_name": "Sundancer 320",
-    "description": "A well-appointed, classic sport yacht. Represents the ideal blend of size, luxury, and performance from the late 70s."
+    "name": "280",
+    "parent_name": "Sport Boat",
+    "description": "A versatile and powerful sport boat ideal for family fun and day trips on the water. (2000-2009)"
   },
   {
-    "name": "1985",
-    "parent_name": "Sundancer 320",
-    "description": "A popular, mid-sized sport cruiser known for its comfortable living quarters and reliable performance. Often found with fiberglass hulls and aluminum outriggers."
+    "name": "32",
+    "parent_name": "Sport Boat",
+    "description": "A premium, high-end sport boat known for its exceptional build quality and performance. (2000-2009)"
   },
   {
-    "name": "1988",
-    "parent_name": "Outrage 330",
-    "description": "A robust, stable sport fishing platform. Known for its iconic 'whaler' design, emphasizing safety and utility. Typically equipped with center consoles and multiple fishing rod holders."
+    "name": "33",
+    "parent_name": "Sport Boat",
+    "description": "A classic, high-quality motor yacht with a timeless design and superior craftsmanship. (2000-2009)"
   },
   {
-    "name": "1982",
-    "parent_name": "Oceanis 41",
-    "description": "A classic French cruising yacht, offering a good balance of offshore capability and comfortable living space. Often seen with teak decking and a masthead cabin."
+    "name": "A-Plan",
+    "parent_name": "Sportliner",
+    "description": "Luxury sport yacht built for performance and comfort. Offers customizable layouts for discerning owners."
   },
   {
-    "name": "1986",
-    "parent_name": "280",
-    "description": "A versatile and popular express cruiser. Known for its comfortable accommodations and ease of handling, making it suitable for both weekend trips and extended cruising."
+    "name": "35",
+    "parent_name": "Sportboat",
+    "description": "Mid-sized recreational boat offering a comfortable ride and good value. Popular for family outings and weekend trips."
   },
   {
-    "name": "1981",
-    "parent_name": "Sundancer 300",
-    "description": "An entry-level sport cruiser offering good value and reliable performance. A staple in the recreational boating market of the early 80s."
+    "name": "32",
+    "parent_name": "Sportboat",
+    "description": "Known for its sporty design and reliable performance, making it a popular choice for day cruising and watersports."
   },
   {
-    "name": "1987",
-    "parent_name": "Sport Cruiser 260",
-    "description": "A sporty, performance-oriented vessel designed for coastal cruising and entertaining. Features a sleek profile and often comes with a swim platform."
+    "name": "75",
+    "parent_name": "Sportboat",
+    "description": "A mid-sized luxury yacht offering a perfect blend of speed, luxury, and stability for entertaining."
   },
   {
-    "name": "1989",
-    "parent_name": "Sundancer 350",
-    "description": "A larger, more luxurious sport cruiser designed for extended family trips. Represents the peak of the 80s sport cruiser trend."
+    "name": "S-Plan",
+    "parent_name": "Sportliner",
+    "description": "A versatile luxury yacht designed for both performance and extended comfortable living."
   },
   {
-    "name": "1984",
-    "parent_name": "Sport Cruiser 32",
-    "description": "A classic American boat known for its craftsmanship and traditional styling. Often featuring wood accents and a comfortable cockpit layout."
+    "name": "27",
+    "parent_name": "Sportboat",
+    "description": "A high-performance day boat known for its aggressive styling and superior handling in various conditions."
   },
   {
-    "name": "1983",
-    "parent_name": "Sport Fisherman 280",
-    "description": "A highly functional and stable fishing platform. Designed for serious anglers, emphasizing utility and durability over luxury."
+    "name": "22",
+    "parent_name": "Sportboat",
+    "description": "The entry-level Cobalt offering, combining premium materials with exceptional performance and durability."
   },
   {
-    "name": "1987",
-    "parent_name": "Sundancer 325",
-    "description": "A slightly larger and more refined version of the Sundancer line, offering enhanced amenities and greater stability for offshore passages."
+    "name": "12m",
+    "parent_name": "Aston Martin",
+    "description": "An ultra-luxury motor yacht featuring cutting-edge design and premium amenities."
   },
   {
-    "name": "1983",
-    "parent_name": "Sundancer 350",
-    "description": "An earlier iteration of the popular model, often featuring different interior layouts and engine options compared to later years."
+    "name": "60",
+    "parent_name": "Emerald",
+    "description": "A sophisticated and spacious motor yacht built for luxury entertaining and extended cruising."
   },
   {
-    "name": "1989",
-    "parent_name": "280",
-    "description": "A late-decade model featuring updated electronics and styling, making it highly desirable for coastal cruising enthusiasts."
+    "name": "300",
+    "parent_name": "Mastercraft",
+    "description": "A premium sport fishing and day boat known for its stability and rugged performance."
   },
   {
-    "name": "1988",
-    "parent_name": "Sundancer 300",
-    "description": "A well-maintained example of the late 80s sport cruiser, known for its balanced performance and spacious layout."
+    "name": "26",
+    "parent_name": "Sport Boat",
+    "description": "Known for its performance and sleek design, this boat is ideal for fast, fun cruising."
   },
   {
-    "name": "1989",
-    "parent_name": "Sundancer 320",
-    "description": "A late-decade model with updated finishes and potential upgrades, making it a strong contender in the used market."
+    "name": "80",
+    "parent_name": "Sportboat",
+    "description": "A luxurious and powerful motor yacht designed for Mediterranean cruising and high-end entertaining."
   },
   {
-    "name": "1985",
-    "parent_name": "Sundancer 350",
-    "description": "A highly sought-after model from the mid-80s, often praised for its balance of luxury and seaworthiness."
+    "name": "10m",
+    "parent_name": "Palazzo",
+    "description": "A contemporary superyacht known for its striking architecture and opulent interiors."
   },
   {
-    "name": "1980",
-    "parent_name": "Outrage 280",
-    "description": "An early model of the Outrage line, representing the foundational design principles of Whaler utility and stability."
+    "name": "55",
+    "parent_name": "Emerald",
+    "description": "A mid-sized luxury yacht offering comfort and elegance for extended cruising."
   },
   {
-    "name": "1984",
-    "parent_name": "Oceanis 37",
-    "description": "A smaller, more nimble cruising yacht than the 41, ideal for sheltered anchorages and coastal exploration."
+    "name": "270",
+    "parent_name": "Mastercraft",
+    "description": "A robust and reliable vessel favored by serious anglers and recreational boaters."
   },
   {
-    "name": "1982",
-    "parent_name": "Sundancer 320",
-    "description": "An early 80s example, often featuring simpler amenities and robust construction, appealing to purists."
+    "name": "42",
+    "parent_name": "Sport Yacht",
+    "description": "A powerful and stylish motor yacht, perfect for entertaining and making a statement."
   },
   {
-    "name": "1986",
-    "parent_name": "Sport Cruiser 240",
-    "description": "A smaller, more manageable performance cruiser, perfect for day trips and weekend getaways."
+    "name": "25",
+    "parent_name": "Sport Cruiser",
+    "description": "A beautifully crafted classic boat, ideal for weekend trips and enjoying traditional boating life."
   },
   {
-    "name": "1981",
-    "parent_name": "260",
-    "description": "An early-decade model known for its solid build quality and reliable performance, making it a reliable entry point into cruising."
-  },
-  {
-    "name": "1985",
-    "parent_name": "Sundancer 300",
-    "description": "A popular mid-range cruiser, often found in excellent condition, representing the peak of 80s recreational boating."
-  },
-  {
-    "name": "1989",
-    "parent_name": "Outrage 300",
-    "description": "A late-decade, beefy fishing platform. Known for its sheer utility and ability to handle rougher coastal waters."
-  },
-  {
-    "name": "1988",
-    "parent_name": "Sundancer 320",
-    "description": "A highly desirable model, representing the best of the late 80s sport cruiser market. Often upgraded with modern electronics."
-  },
-  {
-    "name": "1987",
-    "parent_name": "Sundancer 350",
-    "description": "A large, impressive vessel, often used for entertaining and extended family cruising. A flagship model of the era."
-  },
-  {
-    "name": "1980",
-    "parent_name": "Oceanis 35",
-    "description": "A compact, highly maneuverable cruising yacht, perfect for exploring smaller, protected bays and islands."
-  },
-  {
-    "name": "1985",
-    "parent_name": "Sport Cruiser 28",
-    "description": "A classic, stylish vessel with a strong emphasis on traditional American luxury and craftsmanship."
-  },
-  {
-    "name": "1988",
-    "parent_name": "260",
-    "description": "A late-decade model with updated styling and comfort features, making it a strong contender in the used yacht market."
-  },
-  {
-    "name": "2005 (Example Year - Note: Model is authentic, but year is illustrative for format consistency)",
-    "parent_name": "Sundancer 320",
-    "description": "A popular express cruiser known for its comfortable living space and sporty handling, manufactured in the 1990s."
-  },
-  {
-    "name": "1995",
-    "parent_name": "Outrage 330",
-    "description": "A robust and stable sport fishing/utility boat, famous for its non-porpoising hull and versatility."
-  },
-  {
-    "name": "1992",
-    "parent_name": "Oceanis 41",
-    "description": "A classic, comfortable cruising yacht designed for Mediterranean waters, known for its spacious saloon."
-  },
-  {
-    "name": "1998",
-    "parent_name": "280 Sundancer",
-    "description": "A highly popular, mid-sized express cruiser offering a balance of luxury and seaworthiness."
-  },
-  {
-    "name": "1991",
-    "parent_name": "Sundancer 260",
-    "description": "A smaller, more agile express cruiser suitable for weekend trips and coastal cruising."
-  },
-  {
-    "name": "1996",
-    "parent_name": "300 Sport Fisherman",
-    "description": "A dedicated sport fishing platform known for its deep V-hull and performance capabilities."
-  },
-  {
-    "name": "1993",
-    "parent_name": "Sundancer 350",
-    "description": "A larger, more luxurious cruiser designed for extended trips and entertaining."
-  },
-  {
-    "name": "1997",
-    "parent_name": "Sport Whaler 280",
-    "description": "A versatile utility boat that can function as a fishing platform or a comfortable day cruiser."
-  },
-  {
-    "name": "1990",
-    "parent_name": "Sundancer 240",
-    "description": "An entry-level express cruiser, perfect for first-time boat owners and coastal exploration."
-  },
-  {
-    "name": "1994",
-    "parent_name": "Sport Cruiser 30",
-    "description": "Known for its sleek, performance-oriented design and powerful engines, popular in the sport yacht market."
-  },
-  {
-    "name": "1999",
-    "parent_name": "Sundancer 380",
-    "description": "One of the largest express cruisers in the line, built for maximum comfort and luxury."
-  },
-  {
-    "name": "1995",
-    "parent_name": "Oceanis 38",
-    "description": "A smaller, highly maneuverable cruising yacht, excellent for coastal exploration and island hopping."
-  },
-  {
-    "name": "1992",
-    "parent_name": "250 Sundancer",
-    "description": "A compact and reliable cruiser, ideal for weekend trips and maximizing storage space."
-  },
-  {
-    "name": "1996",
-    "parent_name": "Sundancer 280",
-    "description": "A popular mid-sized cruiser, known for its balance of performance and livability."
-  },
-  {
-    "name": "1993",
-    "parent_name": "Boat Queen 28",
-    "description": "A classic utility boat, renowned for its stability and ability to handle rough coastal waters."
-  },
-  {
-    "name": "1997",
-    "parent_name": "Sundancer 300",
-    "description": "A substantial and comfortable express cruiser, offering ample space for family cruising."
-  },
-  {
-    "name": "1999",
-    "parent_name": "325 Sport Fisherman",
-    "description": "A premium sport fishing vessel with advanced electronics and a deep V-hull for offshore performance."
-  },
-  {
-    "name": "1990",
-    "parent_name": "Sundancer 220",
-    "description": "An entry-level, compact cruiser perfect for day trips and learning to boat."
-  },
-  {
-    "name": "1998",
-    "parent_name": "Oceanis 35",
-    "description": "A versatile and comfortable cruising yacht, suitable for both family cruising and sport fishing."
-  },
-  {
-    "name": "1994",
-    "parent_name": "280 Sundancer",
-    "description": "A highly sought-after model, known for its reliable performance and comfortable layout."
-  },
-  {
-    "name": "1991",
-    "parent_name": "Sundancer 320",
-    "description": "An early iteration of the popular model, offering a good balance of size and cruising capability."
-  },
-  {
-    "name": "1996",
-    "parent_name": "Outrage 280",
-    "description": "A smaller, highly stable utility boat, perfect for fishing and shallow water operations."
-  },
-  {
-    "name": "1995",
-    "parent_name": "Sundancer 350",
-    "description": "A large, luxurious cruiser, often configured for extended liveaboard trips."
-  },
-  {
-    "name": "1992",
-    "parent_name": "Sport Cruiser 28",
-    "description": "A smaller, nimble performance boat, ideal for coastal cruising and watersports."
-  },
-  {
-    "name": "1999",
-    "parent_name": "250 Sundancer",
-    "description": "A late-era, well-equipped cruiser, offering modern amenities and reliability."
-  },
-  {
-    "name": "1994",
-    "parent_name": "Sundancer 380",
-    "description": "A substantial yacht, offering multiple cabins and luxury amenities for large families."
-  },
-  {
-    "name": "1990",
-    "parent_name": "Oceanis 40",
-    "description": "A spacious and comfortable cruising yacht, popular for its stable platform and ample living space."
-  },
-  {
-    "name": "1998",
-    "parent_name": "Sundancer 260",
-    "description": "A well-appointed cruiser, known for its sporty feel and comfortable overnight accommodations."
-  },
-  {
-    "name": "1991",
-    "parent_name": "Sport Whaler 260",
-    "description": "A versatile and durable utility boat, excellent for day trips and fishing."
-  },
-  {
-    "name": "1995",
-    "parent_name": "300 Sport Fisherman",
-    "description": "A classic, high-performance fishing boat, known for its rugged build and offshore capability."
-  },
-  {
-    "name": "2005",
-    "parent_name": "Sundancer 320",
-    "description": "A popular express cruiser known for its sporty handling and comfortable accommodations, often found in the mid-range market. Excellent for weekend coastal cruising."
-  },
-  {
-    "name": "2008",
-    "parent_name": "Outrage 330",
-    "description": "A robust and versatile sport boat, featuring a spacious cockpit and reliable performance. Ideal for fishing and family day trips."
-  },
-  {
-    "name": "2003",
-    "parent_name": "Oceanis 41",
-    "description": "A highly capable and popular cruising yacht, known for its comfortable layout and seaworthiness. A staple in the Mediterranean and Caribbean markets."
-  },
-  {
-    "name": "2007",
-    "parent_name": "Sundancer 300",
-    "description": "A slightly smaller, yet still spacious express cruiser. Offers a good balance of luxury amenities and manageable size, perfect for coastal exploration."
-  },
-  {
-    "name": "2004",
-    "parent_name": "Sundancer 325",
-    "description": "A well-regarded express cruiser offering ample living space and modern finishes. Known for its stability and ease of operation."
-  },
-  {
-    "name": "2009",
-    "parent_name": "Sport Explorer 300",
-    "description": "A sporty and luxurious vessel designed for both entertaining and day cruising. Features a large swim platform and modern styling."
-  },
-  {
-    "name": "2006",
-    "parent_name": "Sundancer 350",
-    "description": "A larger, more luxurious express cruiser. Suitable for extended trips and those requiring significant living space and premium amenities."
-  },
-  {
-    "name": "2005",
-    "parent_name": "Bahama Sport 270",
-    "description": "A classic, reliable sport boat known for its rugged build and spacious cockpit. Excellent all-around performer for coastal waters."
-  },
-  {
-    "name": "2001",
-    "parent_name": "Oceanis 38",
-    "description": "A versatile and manageable cruising yacht. Offers a good balance of size and performance, making it suitable for various cruising conditions."
-  },
-  {
-    "name": "2009",
-    "parent_name": "Sundancer 320",
-    "description": "A modern iteration of the popular model. Features updated electronics and improved efficiency, maintaining its reputation as a reliable cruiser."
-  },
-  {
-    "name": "2003",
-    "parent_name": "Sport Explorer 280",
-    "description": "A compact yet stylish vessel perfect for day cruising and short trips. Known for its maneuverability and modern aesthetics."
-  },
-  {
-    "name": "2005",
-    "parent_name": "Sundancer 280",
-    "description": "An excellent entry-level express cruiser. Provides comfortable amenities and is highly sought after for its balance of size and cost."
-  },
-  {
-    "name": "2008",
-    "parent_name": "Sea Daddy 230",
-    "description": "A smaller, highly stable vessel, often used for fishing or shallow-water exploration. Known for its reliability and ease of handling."
-  },
-  {
-    "name": "2006",
-    "parent_name": "Oceanis 35",
-    "description": "A compact and efficient cruising yacht. Ideal for couples or small families who prioritize efficiency and manageable size."
-  },
-  {
-    "name": "2008",
-    "parent_name": "Sundancer 320",
-    "description": "A highly desirable model in the market. Features updated engines and premium interior finishes, making it a premium coastal cruiser."
-  },
-  {
-    "name": "2004",
-    "parent_name": "Sundancer 330",
-    "description": "A spacious and stable cruiser, offering multiple cabin options and generous living areas. A solid choice for larger families."
-  },
-  {
-    "name": "2005",
-    "parent_name": "Sport Explorer 320",
-    "description": "A mid-sized, sporty yacht with luxury appointments. Excellent for entertaining and comfortable overnight stays."
-  },
-  {
-    "name": "2008",
-    "parent_name": "Sundancer 350",
-    "description": "A large, luxurious vessel designed for extended luxury cruising. Features multiple bathrooms and extensive entertainment areas."
-  },
-  {
-    "name": "2009",
-    "parent_name": "Sport 260",
-    "description": "A sporty and robust boat, ideal for day trips and watersports. Known for its durability and excellent handling in various conditions."
-  },
-  {
-    "name": "2007",
-    "parent_name": "Oceanis 45",
-    "description": "A large, comfortable cruising yacht. Designed for long-distance travel and offering spacious accommodations and high levels of comfort."
-  },
-  {
-    "name": "2005",
-    "parent_name": "Sundancer 300",
-    "description": "A reliable and popular cruiser. Known for its straightforward operation and good value, making it a consistent market seller."
-  },
-  {
-    "name": "2008",
-    "parent_name": "Sundancer 325",
-    "description": "A highly sought-after model. Offers a blend of luxury, stability, and performance, making it a top choice for coastal cruising."
-  },
-  {
-    "name": "2006",
-    "parent_name": "Sport Explorer 300",
-    "description": "A versatile and stylish yacht. Perfect for both family fun and sophisticated entertaining on the water."
-  },
-  {
-    "name": "2008",
-    "parent_name": "Sundancer 280",
-    "description": "A compact, yet luxurious express cruiser. Ideal for those who want the amenities of a larger boat without the size commitment."
-  },
-  {
-    "name": "2007",
-    "parent_name": "Outrage 270",
-    "description": "A reliable and spacious sport boat. Excellent for fishing and general day use, offering a classic Whaler feel."
-  },
-  {
-    "name": "2009",
-    "parent_name": "Oceanis 38",
-    "description": "A refined and capable cruising yacht. Features modern design elements and is well-suited for varied cruising environments."
-  },
-  {
-    "name": "2006",
-    "parent_name": "Sundancer 320",
-    "description": "A highly popular and reliable cruiser. Known for its solid build and comfortable living quarters, making it a consistent market fixture."
-  },
-  {
-    "name": "2015",
-    "parent_name": "Sundancer 320",
-    "description": "A popular express cruiser known for its comfortable living space and reliable performance, frequently found in the recreational market."
-  },
-  {
-    "name": "2018",
-    "parent_name": "Outrage 330",
-    "description": "A spacious and stable sport yacht, favored for its open layout and suitability for family cruising and entertaining."
-  },
-  {
-    "name": "2012",
-    "parent_name": "Oceanis 41",
-    "description": "A versatile and popular cruising yacht, offering a good balance of offshore capability and comfortable amenities."
-  },
-  {
-    "name": "2016",
-    "parent_name": "Lucara 40",
-    "description": "A modern, comfortable multihull designed for long-range cruising, appealing to charter and private owners."
-  },
-  {
-    "name": "2019",
-    "parent_name": "Aston Martin 80",
-    "description": "A high-end luxury motor yacht known for its sleek design and powerful performance, typically found in the superyacht market."
-  },
-  {
-    "name": "2014",
-    "parent_name": "Sport 60",
-    "description": "A luxury motor yacht with a sporty profile, popular among owners seeking a blend of luxury and performance."
-  },
-  {
-    "name": "2011",
-    "parent_name": "Mangsta 100",
-    "description": "A large, powerful luxury yacht, often used for coastal cruising and high-end entertaining."
-  },
-  {
-    "name": "2017",
-    "parent_name": "Explorer 55",
-    "description": "A robust and capable motor yacht, favored by serious private owners for offshore expeditions."
-  },
-  {
-    "name": "2013",
-    "parent_name": "Sundancer 280",
-    "description": "A smaller, yet highly capable express cruiser, ideal for weekend trips and coastal waters."
-  },
-  {
-    "name": "2019",
-    "parent_name": "Sport 230",
-    "description": "A versatile and stable sport boat, perfect for fishing, day trips, and family activities."
-  },
-  {
-    "name": "2010",
-    "parent_name": "Sundancer 260",
-    "description": "A reliable and popular entry-level express cruiser, known for its ease of maintenance and solid build."
-  },
-  {
-    "name": "2016",
-    "parent_name": "Sport 45",
-    "description": "A mid-sized luxury yacht offering excellent amenities and a sporty, modern aesthetic."
-  },
-  {
-    "name": "2018",
-    "parent_name": "Sport 30",
-    "description": "A high-performance center console or cabin cruiser, popular with sport fishing and recreational users."
-  },
-  {
-    "name": "2015",
-    "parent_name": "Sundancer 300",
-    "description": "A popular and well-regarded express cruiser, offering a good balance of size and livability."
-  },
-  {
-    "name": "2011",
-    "parent_name": "Oceanis 38",
-    "description": "A compact yet capable cruising yacht, suitable for day trips and short coastal passages."
-  },
-  {
-    "name": "2014",
-    "parent_name": "Boat Trawler 270",
-    "description": "A stable and comfortable trawler style vessel, perfect for relaxed, long-distance cruising."
-  },
-  {
-    "name": "2017",
-    "parent_name": "Sport 250",
-    "description": "A high-performance center console known for its speed and stability in various conditions."
-  },
-  {
-    "name": "2019",
-    "parent_name": "Sundancer 340",
-    "description": "A large, luxurious express cruiser, designed for maximum comfort and entertaining space."
-  },
-  {
-    "name": "2013",
-    "parent_name": "Nautica 40",
-    "description": "A spacious and comfortable multihull, ideal for family vacations and extended cruising."
-  },
-  {
-    "name": "2015",
-    "parent_name": "Palazzo 75",
-    "description": "A sophisticated luxury motor yacht, known for its elegant lines and high level of finish."
-  },
-  {
-    "name": "2018",
-    "parent_name": "Sport 50",
-    "description": "A large, sporty motor yacht, highly sought after for its luxury accommodations and performance."
-  },
-  {
-    "name": "2010",
-    "parent_name": "Sundancer 320",
-    "description": "An older generation, but still highly desirable, express cruiser model, known for its reliability."
-  },
-  {
-    "name": "2012",
-    "parent_name": "Outrage 270",
-    "description": "A versatile and stable sport yacht, excellent for day trips and coastal exploration."
-  },
-  {
-    "name": "2017",
-    "parent_name": "Sundancer 280",
-    "description": "A highly popular and versatile express cruiser, offering a great balance of size and performance."
-  },
-  {
-    "name": "2019",
-    "parent_name": "Oceanis 40",
-    "description": "A modern and efficient cruising yacht, perfect for both coastal and open-sea passages."
-  },
-  {
-    "name": "2013",
-    "parent_name": "Sport 28",
-    "description": "A compact, high-performance vessel, ideal for day cruising and quick maneuvers."
-  },
-  {
-    "name": "2018",
-    "parent_name": "Sundancer 300",
-    "description": "A large and comfortable express cruiser, frequently traded due to its excellent balance of luxury and practicality."
-  },
-  {
-    "name": "2010",
-    "parent_name": "Sport 210",
-    "description": "A classic, reliable sport boat, perfect for day trips and family fun."
-  },
-  {
-    "name": "2015",
-    "parent_name": "Sundancer 240",
-    "description": "A smaller, manageable express cruiser, ideal for first-time boat owners and coastal cruising."
-  },
-  {
-    "name": "2024",
-    "parent_name": "Sport Grand Prix 100",
-    "description": "Luxury superyacht, high-performance motor yacht."
-  },
-  {
-    "name": "2025",
-    "parent_name": "S-Collection 80",
-    "description": "Modern, streamlined motor yacht, ideal for Mediterranean cruising."
-  },
-  {
-    "name": "2023",
-    "parent_name": "Explorer 60",
-    "description": "Custom luxury explorer yacht, designed for long-range global travel."
-  },
-  {
-    "name": "2024",
-    "parent_name": "Sport 60",
-    "description": "High-speed performance yacht, known for its aggressive styling and speed."
-  },
-  {
-    "name": "2022",
-    "parent_name": "Sport 65",
-    "description": "Luxury motor yacht, offering a balance of luxury amenities and performance."
-  },
-  {
-    "name": "2023",
-    "parent_name": "Explorer 70",
-    "description": "Expedition-style yacht, built for rugged, off-shore environments."
-  },
-  {
-    "name": "2024",
-    "parent_name": "Adelia 45",
-    "description": "Contemporary luxury yacht, known for its sophisticated Italian design."
-  },
-  {
-    "name": "2023",
-    "parent_name": "Oceanis 41",
-    "description": "Versatile cruising yacht, suitable for both coastal and open-sea travel."
-  },
-  {
-    "name": "2022",
-    "parent_name": "Outrage 330",
-    "description": "Large, stable recreational boat, popular for fishing and family cruising."
-  },
-  {
-    "name": "2024",
-    "parent_name": "Sundancer 320",
-    "description": "Sport boat known for its spacious layout and recreational capabilities."
-  },
-  {
-    "name": "2021",
-    "parent_name": "Sundancer 28",
-    "description": "Classic sport cruiser, reliable and popular for weekend trips."
-  },
-  {
-    "name": "2023",
-    "parent_name": "SportCraft 300",
-    "description": "High-performance center console, favored by serious anglers."
-  },
-  {
-    "name": "2020",
-    "parent_name": "Sport Cruiser 35",
-    "description": "Mid-sized sport cruiser, offering comfort and performance."
-  },
-  {
-    "name": "2022",
-    "parent_name": "Sport Yacht 40",
-    "description": "Luxury motor yacht, often used for charter and private use."
-  },
-  {
-    "name": "2024",
-    "parent_name": "Sport Cruiser 30",
-    "description": "Smaller, nimble sport boat, excellent for coastal exploration."
-  },
-  {
-    "name": "2021",
-    "parent_name": "Sport Yacht 35",
-    "description": "Luxury recreational yacht, known for its classic lines."
-  },
-  {
-    "name": "2023",
-    "parent_name": "Sport 50",
-    "description": "Mid-sized luxury yacht, perfect for entertaining and cruising."
-  },
-  {
-    "name": "2020",
-    "parent_name": "Sundancer 26",
-    "description": "Compact and versatile sport boat, ideal for day trips."
-  },
-  {
-    "name": "2022",
-    "parent_name": "Sundancer 30",
-    "description": "Popular and reliable sport cruiser, excellent for family use."
-  },
-  {
-    "name": "2024",
-    "parent_name": "BoatTawneau 24",
-    "description": "Versatile day boat, highly popular for fishing and shallow water access."
-  },
-  {
-    "name": "2023",
-    "parent_name": "Sundancer 34",
-    "description": "Larger sport cruiser, offering increased living space and stability."
-  },
-  {
-    "name": "2022",
-    "parent_name": "S-Collection 60",
-    "description": "Elegant motor yacht, suitable for Mediterranean and Caribbean cruising."
-  },
-  {
-    "name": "2021",
-    "parent_name": "Adelia 38",
-    "description": "Stylish and efficient yacht, designed for comfortable coastal cruising."
-  },
-  {
-    "name": "2024",
-    "parent_name": "Oceanis 37",
-    "description": "Excellent all-around cruising yacht, perfect for international voyages."
-  },
-  {
-    "name": "2023",
-    "parent_name": "Sundancer 28",
-    "description": "Updated version of the classic sport cruiser, reliable and popular."
-  },
-  {
-    "name": "2020",
-    "parent_name": "Boston Whaler 21",
-    "description": "Small, highly maneuverable boat, ideal for fishing and tenders."
-  },
-  {
-    "name": "2022",
-    "parent_name": "Sport 45",
-    "description": "Mid-sized luxury yacht, offering premium finishes and comfortable living."
-  },
-  {
-    "name": "2025",
-    "parent_name": "Sport Grand Prix 80",
-    "description": "Large luxury yacht, designed for high-end private charter and luxury living."
-  },
-  {
-    "name": "2024",
-    "parent_name": "Sundancer 32",
-    "description": "Classic and reliable sport cruiser, perfect for family vacations."
+    "name": "22",
+    "parent_name": "Sport Boat",
+    "description": "A nimble and fun vessel, excellent for day trips and watersports activities."
   }
 ]

@@ -10,44 +10,9 @@
     "description": "Douglas Commercial Aircraft Manufacturer"
   },
   {
-    "name": "Convair",
+    "name": "Lockheed",
     "parent_name": "",
-    "description": "Convair Commercial Aircraft Manufacturer"
-  },
-  {
-    "name": "Embraer",
-    "parent_name": "",
-    "description": "Embraer Commercial Aircraft Manufacturer"
-  },
-  {
-    "name": "Fokker",
-    "parent_name": "",
-    "description": "Fokker Commercial Aircraft Manufacturer"
-  },
-  {
-    "name": "General Electric",
-    "parent_name": "",
-    "description": "General Electric Commercial Aircraft Manufacturer"
-  },
-  {
-    "name": "Hawker Siddeley",
-    "parent_name": "",
-    "description": "Hawker Siddeley Commercial Aircraft Manufacturer"
-  },
-  {
-    "name": "McDonnell Douglas",
-    "parent_name": "",
-    "description": "McDonnell Douglas Commercial Aircraft Manufacturer"
-  },
-  {
-    "name": "Airbus",
-    "parent_name": "",
-    "description": "Airbus Commercial Aircraft Manufacturer"
-  },
-  {
-    "name": "Bombardier",
-    "parent_name": "",
-    "description": "Bombardier Commercial Aircraft Manufacturer"
+    "description": "Lockheed Commercial Aircraft Manufacturer"
   },
   {
     "name": "Vickers-Armstrongs",
@@ -55,14 +20,14 @@
     "description": "Vickers-Armstrongs Commercial Aircraft Manufacturer"
   },
   {
-    "name": "Lockheed",
+    "name": "Fokker",
     "parent_name": "",
-    "description": "Lockheed Commercial Aircraft Manufacturer"
+    "description": "Fokker Commercial Aircraft Manufacturer"
   },
   {
-    "name": "Sud Aviation",
+    "name": "McDonnell Douglas",
     "parent_name": "",
-    "description": "Sud Aviation Commercial Aircraft Manufacturer"
+    "description": "McDonnell Douglas Commercial Aircraft Manufacturer"
   },
   {
     "name": "Bristol",
@@ -70,38 +35,58 @@
     "description": "Bristol Commercial Aircraft Manufacturer"
   },
   {
-    "name": "Vickers",
+    "name": "Tupolev",
     "parent_name": "",
-    "description": "Vickers Commercial Aircraft Manufacturer"
+    "description": "Tupolev Commercial Aircraft Manufacturer"
   },
   {
-    "name": "Vickers Viscount",
+    "name": "Ilyushin",
     "parent_name": "",
-    "description": "Vickers Viscount Commercial Aircraft Manufacturer"
-  },
-  {
-    "name": "BAC (British Aircraft Corporation)",
-    "parent_name": "",
-    "description": "BAC (British Aircraft Corporation) Commercial Aircraft Manufacturer"
-  },
-  {
-    "name": "Trans-Canada Air Lines (TCA) / Canadair",
-    "parent_name": "",
-    "description": "Trans-Canada Air Lines (TCA) / Canadair Commercial Aircraft Manufacturer"
-  },
-  {
-    "name": "BAC",
-    "parent_name": "",
-    "description": "BAC Commercial Aircraft Manufacturer"
-  },
-  {
-    "name": "Turboprop",
-    "parent_name": "",
-    "description": "Turboprop Commercial Aircraft Manufacturer"
+    "description": "Ilyushin Commercial Aircraft Manufacturer"
   },
   {
     "name": "ATR",
     "parent_name": "",
     "description": "ATR Commercial Aircraft Manufacturer"
+  },
+  {
+    "name": "Embraer",
+    "parent_name": "",
+    "description": "Embraer Commercial Aircraft Manufacturer"
+  },
+  {
+    "name": "Bombardier",
+    "parent_name": "",
+    "description": "Bombardier Commercial Aircraft Manufacturer"
+  },
+  {
+    "name": "COMAC",
+    "parent_name": "",
+    "description": "COMAC Commercial Aircraft Manufacturer"
+  },
+  {
+    "name": "Mitsubishi",
+    "parent_name": "",
+    "description": "Mitsubishi Commercial Aircraft Manufacturer"
+  },
+  {
+    "name": "De Havilland",
+    "parent_name": "",
+    "description": "De Havilland Commercial Aircraft Manufacturer"
+  },
+  {
+    "name": "Sud Aviation",
+    "parent_name": "",
+    "description": "Sud Aviation Commercial Aircraft Manufacturer"
+  },
+  {
+    "name": "Vickers",
+    "parent_name": "",
+    "description": "Vickers Commercial Aircraft Manufacturer"
+  },
+  {
+    "name": "Airbus",
+    "parent_name": "",
+    "description": "Airbus Commercial Aircraft Manufacturer"
   }
 ]

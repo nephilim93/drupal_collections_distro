@@ -3,30 +3,79 @@ status: true
 dependencies: {  }
 id: test_preset
 label: 'Test Preset'
-search_view_path: /test-search
-hierarchy_type: entity_reference
+search_view_path: /car-search
 facet_value_type: tid
-cascade_existing_only: true
-level_1_vocabulary: car_brands
-level_1_label: Make
-level_1_facet_select: brand
-level_1_facet_key: ''
-level_2_vocabulary: car_models
-level_2_label: Model
-level_2_facet_select: model
-level_2_facet_key: ''
-level_2_reference_field: field_brand
-level_3_vocabulary: ''
-level_3_label: Version
-level_3_facet_select: ''
-level_3_facet_key: ''
-level_3_reference_field: ''
+cascade_existing_only: false
+cascade_levels:
+  -
+    facet_id: brand
+    label: Make
+  -
+    facet_id: model
+    label: Model
+  -
+    facet_id: version
+    label: Version
 tabs:
   -
     label: 'By Year'
-    vocabulary: car_years
-    facet_select: year
-    facet_key: ''
+    dominant_facet_id: year
+    dominant_locked_term: ''
+    dominant_hidden: false
+    dropdowns:
+      level_1:
+        enabled: true
+        weight: 1
+      level_2:
+        enabled: true
+        weight: 2
+      level_3:
+        enabled: true
+        weight: 3
+      dominant:
+        enabled: true
+        weight: 0
+  -
+    label: 'By Type'
+    dominant_facet_id: car_type
+    dominant_locked_term: ''
+    dominant_hidden: false
+    dropdowns:
+      level_1:
+        enabled: true
+        weight: 0
+      level_2:
+        enabled: true
+        weight: 1
+      level_3:
+        enabled: true
+        weight: 2
+      dominant:
+        enabled: true
+        weight: 0
+  -
+    label: SUV
+    dominant_facet_id: car_type
+    dominant_locked_term: '23475'
+    dominant_hidden: false
+    dropdowns:
+      level_1:
+        enabled: true
+        weight: 0
+      level_2:
+        enabled: true
+        weight: 1
+      level_3:
+        enabled: true
+        weight: 2
+      dominant:
+        enabled: true
+        weight: 3
+  -
+    label: Pickup
+    dominant_facet_id: car_type
+    dominant_locked_term: '23477'
+    dominant_hidden: true
     dropdowns:
       level_1:
         enabled: true

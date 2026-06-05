@@ -35,102 +35,72 @@ use Drupal\Core\Config\Entity\ConfigEntityBase;
  *     "id",
  *     "label",
  *     "search_view_path",
- *     "hierarchy_type",
  *     "facet_value_type",
- *     "level_1_vocabulary",
- *     "level_1_label",
- *     "level_1_facet_select",
- *     "level_1_facet_key",
- *     "level_2_vocabulary",
- *     "level_2_label",
- *     "level_2_facet_select",
- *     "level_2_facet_key",
- *     "level_2_reference_field",
- *     "level_3_vocabulary",
- *     "level_3_label",
- *     "level_3_facet_select",
- *     "level_3_facet_key",
- *     "level_3_reference_field",
- *     "tabs",
- *     "cascade_existing_only"
+ *     "cascade_existing_only",
+ *     "cascade_levels",
+ *     "tabs"
  *   }
  * )
  */
 class DynamicFacetCascadePreset extends ConfigEntityBase {
 
-  /**
-   * The Preset ID.
-   *
-   * @var string
-   */
+  /** @var string */
   protected $id;
 
-  /**
-   * The Preset label.
-   *
-   * @var string
-   */
+  /** @var string */
   protected $label;
 
-  /**
-   * The Search View Path.
-   *
-   * @var string
-   */
+  /** @var string */
   public $search_view_path;
 
-  /**
-   * The Hierarchy Type.
-   *
-   * @var string
-   */
-  public $hierarchy_type;
-
-  /**
-   * The Facet Value Type.
-   *
-   * @var string
-   */
+  /** @var string */
   public $facet_value_type;
 
-  /**
-   * Cascade on existing content only setting.
-   *
-   * @var bool
-   */
+  /** @var bool */
   public $cascade_existing_only;
 
   /**
-   * Level 1 settings.
+   * Ordered cascade level definitions.
+   *
+   * Each element: ['facet_id' => 'brand', 'label' => 'Make']
+   * The facet_id references a configured Facets entity for the selected view.
+   * All other details (field, vocabulary, URL alias) are derived at runtime.
+   *
+   * @var array
    */
-  public $level_1_vocabulary;
-  public $level_1_label;
-  public $level_1_facet_select;
-  public $level_1_facet_key;
+  public $cascade_levels;
 
   /**
-   * Level 2 settings.
-   */
-  public $level_2_vocabulary;
-  public $level_2_label;
-  public $level_2_facet_select;
-  public $level_2_facet_key;
-  public $level_2_reference_field;
-
-  /**
-   * Level 3 settings.
-   */
-  public $level_3_vocabulary;
-  public $level_3_label;
-  public $level_3_facet_select;
-  public $level_3_facet_key;
-  public $level_3_reference_field;
-
-  /**
-   * The tabs settings.
+   * Tab variation definitions.
    *
    * @var array
    */
   public $tabs;
+
+  /**
+   * Returns the cascade levels configuration.
+   *
+   * New format: [['index_field' => ..., 'label' => ...], ...]
+   *
+   * Backward-compat: if a level was saved in the old format (has 'vocabulary'
+   * but no 'index_field') it is returned as-is so old presets don't crash on
+   * read. They just need to be re-saved via the admin form to upgrade.
+   */
+  public function getLevels(): array {
+    $stored = $this->get('cascade_levels');
+    if (is_array($stored) && !empty($stored)) {
+      return $stored;
+    }
+    return [];
+  }
+
+  /**
+   * Returns the dominant Facets entity ID for a given tab index.
+   */
+  public function getTabDominantFacetId(int $tab_idx): ?string {
+    $tabs = $this->get('tabs') ?: [];
+    // Support both new (dominant_facet_id) and old (dominant_field) keys.
+    return $tabs[$tab_idx]['dominant_facet_id'] ?? $tabs[$tab_idx]['dominant_field'] ?? NULL;
+  }
 
 }

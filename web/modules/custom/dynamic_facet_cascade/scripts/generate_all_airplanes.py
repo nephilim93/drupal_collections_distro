@@ -152,8 +152,16 @@ def main():
         
         prompt = f"""Act as a professional commercial aviation database generator.
 Generate a comprehensive, highly authentic list of at least 30 real-world commercial airplane models and their actual versions/variants/models produced between {start_yr} and {end_yr} (e.g., Boeing 737-800, Airbus A320-200, Embraer E190).
-Ensure the names match genuine commercial aircraft that airlines or operators actually buy, sell, or operate.
-Do NOT generate synthetic, hypothetical, or duplicated entries, and do NOT use sequential fake numbers (like Tucano I, Tucano II, Tucano III, etc.) to fake versions.
+STRICT RULES:
+1. NEVER use "Standard" as a version. Use the actual marketed variant designation (e.g. "737-800", "A320neo", "E175").
+2. Encode sub-variants and engine/range variants IN the version field — not as a separate model.
+   - Boeing 737 → versions "737-800", "737 MAX 8", "737 MAX 10"   (NOT separate models)
+   - Airbus A320 → versions "A320-200", "A320neo", "A321XLR"      (NOT separate models)
+   - ATR 72 → versions "ATR 72-600", "ATR 72-500"
+   - Embraer E-Jet → versions "E170", "E175", "E190", "E195"      (all under one model)
+3. Every entry must be a real aircraft that entered service between {start_yr} and {end_yr}.
+4. Include diverse manufacturers across eras: Boeing, Airbus, Embraer, Bombardier, ATR, de Havilland, Fokker, McDonnell Douglas, Douglas, Lockheed, Tupolev, Ilyushin, COMAC, Mitsubishi SpaceJet etc.
+5. Do NOT invent aircraft. Use official commercial designations only.
 """
         
         payload = {

@@ -157,10 +157,31 @@ def main():
     for start_yr, end_yr in eras:
         print(f"\n--- Querying Ollama for era {start_yr}-{end_yr} ---")
         
-        prompt = f"""Act as a professional automotive database generator.
-Generate a comprehensive, highly authentic list of at least 30 real-world commercial vehicle models and their actual versions/trims produced between {start_yr} and {end_yr}.
-Ensure the names match genuine production cars (such as Honda Accord EX, Ford Mustang GT, Toyota Camry SE).
-Do NOT generate synthetic, hypothetical, or duplicated entries, and do NOT use sequential numbers (like Model I, Model II, etc.) to fake versions.
+        prompt = f"""You are a professional automotive database curator with deep knowledge of every vehicle sold globally.
+
+Generate at least 40 real-world production vehicles from {start_yr} to {end_yr}.
+
+STRICT RULES:
+1. NEVER use "Standard" as a version. Use the actual marketed trim name (Base, LX, LE, EX, SE, Sport, Limited, GT, XL, XLT, Lariat, etc.).
+2. When a model has named sub-variants (body styles, powertrains, or derivative nameplates), encode the sub-variant IN the version field — not as a separate model.
+   Examples:
+   - Toyota Corolla → version "Cross XSE"  (NOT a separate model "Corolla Cross")
+   - Toyota Corolla → version "Hatchback SE"
+   - Toyota Corolla → version "Hybrid LE"
+   - Toyota RAV4 → version "Prime SE"      (NOT a separate model "RAV4 Prime")
+   - Ford F-150 → version "Raptor"         (NOT a separate model "F-150 Raptor")
+   - Honda Civic → version "Type R"        (NOT a separate model "Civic Type R")
+3. Each (brand, model, version) triplet must be a real vehicle sold between {start_yr} and {end_yr}.
+4. Include diverse brands: American (Ford, GM, Chrysler/Stellantis), Japanese (Toyota, Honda, Nissan, Mazda, Subaru), European (BMW, Mercedes-Benz, Audi, VW, Volvo), Korean (Hyundai, Kia), and others relevant to the era.
+5. Do NOT invent models. Do NOT use sequential numbers or letters to fake trims.
+6. Use the exact commercial name as sold in North America where applicable.
+
+Correct trim naming examples by brand:
+- Toyota Camry: LE, SE, XSE, XLE, TRD, Hybrid LE, Hybrid XLE
+- Ford F-150: XL, XLT, Lariat, King Ranch, Platinum, Limited, Tremor, Raptor, Raptor R
+- Honda Civic: LX, Sport, EX, EX-L, Touring, Si, Type R
+- BMW 3 Series: 330i, 330e xDrive, M340i, M3, M3 Competition
+- Chevrolet Silverado: WT, Custom, LT, RST, LTZ, High Country, ZR2
 """
         
         payload = {

@@ -2,6 +2,8 @@ name: 'EngineWorld Core'
 type: module
 description: 'Core site-specific functionality for the EngineWorld vehicle auctions portal.'
 package: 'Custom'
-core_version_requirement: '^9 || ^10'
+core_version_requirement: '^9 || ^10 || ^11'
 dependencies:
   - dynamic_facet_cascade:dynamic_facet_cascade
+  - facets:facets
+  - search_api:search_api

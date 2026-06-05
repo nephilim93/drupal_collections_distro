@@ -1,118 +1,98 @@
 [
   {
-    "name": "707-328",
+    "name": "707",
     "parent_name": "Boeing",
-    "description": "Boeing 707-328 Aircraft Family"
+    "description": "Boeing Boeing 707 Aircraft Family"
   },
   {
-    "name": "727-100",
+    "name": "DC-6",
+    "parent_name": "Douglas",
+    "description": "Douglas Douglas DC-6 Aircraft Family"
+  },
+  {
+    "name": "737",
     "parent_name": "Boeing",
-    "description": "Boeing 727-100 Aircraft Family"
+    "description": "Boeing Boeing 737 Aircraft Family"
+  },
+  {
+    "name": "L-1049",
+    "parent_name": "Lockheed",
+    "description": "Lockheed Lockheed L-1049 Aircraft Family"
+  },
+  {
+    "name": "DC-3",
+    "parent_name": "Douglas",
+    "description": "Douglas Douglas DC-3 Aircraft Family"
+  },
+  {
+    "name": "Vickers Viscount",
+    "parent_name": "Vickers-Armstrongs",
+    "description": "Vickers-Armstrongs Vickers Viscount Aircraft Family"
+  },
+  {
+    "name": "F27",
+    "parent_name": "Fokker",
+    "description": "Fokker Fokker F27 Aircraft Family"
+  },
+  {
+    "name": "DC-8",
+    "parent_name": "McDonnell Douglas",
+    "description": "McDonnell Douglas McDonnell Douglas DC-8 Aircraft Family"
   },
   {
     "name": "DC-8",
     "parent_name": "Douglas",
-    "description": "Douglas DC-8 Aircraft Family"
+    "description": "Douglas Douglas DC-8 Aircraft Family"
   },
   {
-    "name": "B-36 Peacemaker",
-    "parent_name": "Convair",
-    "description": "Convair B-36 Peacemaker Aircraft Family"
+    "name": "Britannia",
+    "parent_name": "Bristol",
+    "description": "Bristol Bristol Britannia Aircraft Family"
   },
   {
-    "name": "C-97 Stratofreighter",
-    "parent_name": "Convair",
-    "description": "Convair C-97 Stratofreighter Aircraft Family"
+    "name": "Constellation",
+    "parent_name": "Lockheed",
+    "description": "Lockheed Lockheed Constellation Aircraft Family"
   },
   {
-    "name": "Tucano",
+    "name": "Tu-104",
+    "parent_name": "Tupolev",
+    "description": "Tupolev Tupolev Tu-104 Aircraft Family"
+  },
+  {
+    "name": "Il-12",
+    "parent_name": "Ilyushin",
+    "description": "Ilyushin Ilyushin Il-12 Aircraft Family"
+  },
+  {
+    "name": "42",
+    "parent_name": "ATR",
+    "description": "ATR ATR 42 Aircraft Family"
+  },
+  {
+    "name": "72",
+    "parent_name": "ATR",
+    "description": "ATR ATR 72 Aircraft Family"
+  },
+  {
+    "name": "E-Jet",
     "parent_name": "Embraer",
-    "description": "Embraer Tucano Aircraft Family"
+    "description": "Embraer E-Jet Aircraft Family"
   },
   {
-    "name": "F27 Friendship",
-    "parent_name": "Fokker",
-    "description": "Fokker F27 Friendship Aircraft Family"
+    "name": "CRJ",
+    "parent_name": "Bombardier",
+    "description": "Bombardier Bombardier CRJ Aircraft Family"
   },
   {
-    "name": "F28 Fellowship",
-    "parent_name": "Fokker",
-    "description": "Fokker F28 Fellowship Aircraft Family"
+    "name": "C919",
+    "parent_name": "COMAC",
+    "description": "COMAC COMAC C919 Aircraft Family"
   },
   {
-    "name": "F29 Friendship",
-    "parent_name": "Fokker",
-    "description": "Fokker F29 Friendship Aircraft Family"
-  },
-  {
-    "name": "T-48",
-    "parent_name": "General Electric",
-    "description": "General Electric T-48 Aircraft Family"
-  },
-  {
-    "name": "HS 125",
-    "parent_name": "Hawker Siddeley",
-    "description": "Hawker Siddeley HS 125 Aircraft Family"
-  },
-  {
-    "name": "HS 125-300",
-    "parent_name": "Hawker Siddeley",
-    "description": "Hawker Siddeley HS 125-300 Aircraft Family"
-  },
-  {
-    "name": "HS 125-400",
-    "parent_name": "Hawker Siddeley",
-    "description": "Hawker Siddeley HS 125-400 Aircraft Family"
-  },
-  {
-    "name": "HS 125-600",
-    "parent_name": "Hawker Siddeley",
-    "description": "Hawker Siddeley HS 125-600 Aircraft Family"
-  },
-  {
-    "name": "HS 125-800",
-    "parent_name": "Hawker Siddeley",
-    "description": "Hawker Siddeley HS 125-800 Aircraft Family"
-  },
-  {
-    "name": "HS 125-900",
-    "parent_name": "Hawker Siddeley",
-    "description": "Hawker Siddeley HS 125-900 Aircraft Family"
-  },
-  {
-    "name": "HS 125-1000",
-    "parent_name": "Hawker Siddeley",
-    "description": "Hawker Siddeley HS 125-1000 Aircraft Family"
-  },
-  {
-    "name": "HS 125-1100",
-    "parent_name": "Hawker Siddeley",
-    "description": "Hawker Siddeley HS 125-1100 Aircraft Family"
-  },
-  {
-    "name": "HS 125-1200",
-    "parent_name": "Hawker Siddeley",
-    "description": "Hawker Siddeley HS 125-1200 Aircraft Family"
-  },
-  {
-    "name": "HS 125-1300",
-    "parent_name": "Hawker Siddeley",
-    "description": "Hawker Siddeley HS 125-1300 Aircraft Family"
-  },
-  {
-    "name": "HS 125-1400",
-    "parent_name": "Hawker Siddeley",
-    "description": "Hawker Siddeley HS 125-1400 Aircraft Family"
-  },
-  {
-    "name": "HS 125-1500",
-    "parent_name": "Hawker Siddeley",
-    "description": "Hawker Siddeley HS 125-1500 Aircraft Family"
-  },
-  {
-    "name": "HS 125-1600",
-    "parent_name": "Hawker Siddeley",
-    "description": "Hawker Siddeley HS 125-1600 Aircraft Family"
+    "name": "SpaceJet",
+    "parent_name": "Mitsubishi",
+    "description": "Mitsubishi Mitsubishi SpaceJet Aircraft Family"
   },
   {
     "name": "727",
@@ -120,14 +100,64 @@
     "description": "Boeing 727 Aircraft Family"
   },
   {
-    "name": "737",
-    "parent_name": "Boeing",
-    "description": "Boeing 737 Aircraft Family"
+    "name": "DC-9",
+    "parent_name": "McDonnell Douglas",
+    "description": "McDonnell Douglas DC-9 Aircraft Family"
   },
   {
     "name": "747",
     "parent_name": "Boeing",
     "description": "Boeing 747 Aircraft Family"
+  },
+  {
+    "name": "Comet",
+    "parent_name": "De Havilland",
+    "description": "De Havilland Comet Aircraft Family"
+  },
+  {
+    "name": "Tu-134",
+    "parent_name": "Tupolev",
+    "description": "Tupolev Tu-134 Aircraft Family"
+  },
+  {
+    "name": "Il-18",
+    "parent_name": "Ilyushin",
+    "description": "Ilyushin Il-18 Aircraft Family"
+  },
+  {
+    "name": "Sud Etendur",
+    "parent_name": "Sud Aviation",
+    "description": "Sud Aviation Sud Etendur Aircraft Family"
+  },
+  {
+    "name": "Viscount",
+    "parent_name": "Vickers",
+    "description": "Vickers Vickers Viscount Aircraft Family"
+  },
+  {
+    "name": "F28",
+    "parent_name": "Fokker",
+    "description": "Fokker Fokker F28 Aircraft Family"
+  },
+  {
+    "name": "Tu-154",
+    "parent_name": "Tupolev",
+    "description": "Tupolev Tu-154 Aircraft Family"
+  },
+  {
+    "name": "Il-14",
+    "parent_name": "Ilyushin",
+    "description": "Ilyushin Il-14 Aircraft Family"
+  },
+  {
+    "name": "Sud Constellation",
+    "parent_name": "Sud Aviation",
+    "description": "Sud Aviation Sud Constellation Aircraft Family"
+  },
+  {
+    "name": "BD-727",
+    "parent_name": "Bombardier",
+    "description": "Bombardier BD-727 Aircraft Family"
   },
   {
     "name": "757",
@@ -140,14 +170,39 @@
     "description": "Boeing 767 Aircraft Family"
   },
   {
-    "name": "MD-80",
-    "parent_name": "McDonnell Douglas",
-    "description": "McDonnell Douglas MD-80 Aircraft Family"
+    "name": "DC-9",
+    "parent_name": "Douglas",
+    "description": "Douglas DC-9 Aircraft Family"
   },
   {
-    "name": "E270",
-    "parent_name": "Embraer",
-    "description": "Embraer E270 Aircraft Family"
+    "name": "MD-11",
+    "parent_name": "McDonnell Douglas",
+    "description": "McDonnell Douglas MD-11 Aircraft Family"
+  },
+  {
+    "name": "100",
+    "parent_name": "Fokker",
+    "description": "Fokker Fokker 100 Aircraft Family"
+  },
+  {
+    "name": "Il-76",
+    "parent_name": "Ilyushin",
+    "description": "Ilyushin Il-76 Aircraft Family"
+  },
+  {
+    "name": "Commuter",
+    "parent_name": "Bombardier",
+    "description": "Bombardier Commuter Aircraft Family"
+  },
+  {
+    "name": "50",
+    "parent_name": "Fokker",
+    "description": "Fokker Fokker 50 Aircraft Family"
+  },
+  {
+    "name": "DC-10",
+    "parent_name": "McDonnell Douglas",
+    "description": "McDonnell Douglas DC-10 Aircraft Family"
   },
   {
     "name": "A300",
@@ -155,214 +210,14 @@
     "description": "Airbus A300 Aircraft Family"
   },
   {
-    "name": "E275",
-    "parent_name": "Embraer",
-    "description": "Embraer E275 Aircraft Family"
-  },
-  {
-    "name": "DC-9",
-    "parent_name": "Douglas",
-    "description": "Douglas DC-9 Aircraft Family"
-  },
-  {
-    "name": "E280",
-    "parent_name": "Embraer",
-    "description": "Embraer E280 Aircraft Family"
-  },
-  {
-    "name": "E295",
-    "parent_name": "Embraer",
-    "description": "Embraer E295 Aircraft Family"
-  },
-  {
-    "name": "A310",
-    "parent_name": "Airbus",
-    "description": "Airbus A310 Aircraft Family"
-  },
-  {
-    "name": "E275-200",
-    "parent_name": "Embraer",
-    "description": "Embraer E275-200 Aircraft Family"
-  },
-  {
-    "name": "E285",
-    "parent_name": "Embraer",
-    "description": "Embraer E285 Aircraft Family"
-  },
-  {
-    "name": "747-100/200",
-    "parent_name": "Boeing",
-    "description": "Boeing 747-100/200 Aircraft Family"
-  },
-  {
-    "name": "747-300/400",
-    "parent_name": "Boeing",
-    "description": "Boeing 747-300/400 Aircraft Family"
-  },
-  {
-    "name": "737-200/300",
-    "parent_name": "Boeing",
-    "description": "Boeing 737-200/300 Aircraft Family"
-  },
-  {
-    "name": "737-400/500",
-    "parent_name": "Boeing",
-    "description": "Boeing 737-400/500 Aircraft Family"
-  },
-  {
-    "name": "757-200/300",
-    "parent_name": "Boeing",
-    "description": "Boeing 757-200/300 Aircraft Family"
-  },
-  {
-    "name": "757-400/500",
-    "parent_name": "Boeing",
-    "description": "Boeing 757-400/500 Aircraft Family"
-  },
-  {
-    "name": "767-200/300",
-    "parent_name": "Boeing",
-    "description": "Boeing 767-200/300 Aircraft Family"
-  },
-  {
-    "name": "767-400/500",
-    "parent_name": "Boeing",
-    "description": "Boeing 767-400/500 Aircraft Family"
-  },
-  {
-    "name": "777-200/300",
-    "parent_name": "Boeing",
-    "description": "Boeing 777-200/300 Aircraft Family"
-  },
-  {
-    "name": "777-200ER/300ER",
-    "parent_name": "Boeing",
-    "description": "Boeing 777-200ER/300ER Aircraft Family"
-  },
-  {
-    "name": "E-Jet E2",
-    "parent_name": "Embraer",
-    "description": "Embraer E-Jet E2 Aircraft Family"
-  },
-  {
-    "name": "E-Jet E1",
-    "parent_name": "Embraer",
-    "description": "Embraer E-Jet E1 Aircraft Family"
-  },
-  {
-    "name": "Phenom 300/310",
-    "parent_name": "Embraer",
-    "description": "Embraer Phenom 300/310 Aircraft Family"
-  },
-  {
-    "name": "Tucano II",
-    "parent_name": "Embraer",
-    "description": "Embraer Tucano II Aircraft Family"
-  },
-  {
-    "name": "Tucano III",
-    "parent_name": "Embraer",
-    "description": "Embraer Tucano III Aircraft Family"
-  },
-  {
-    "name": "Tucano IV",
-    "parent_name": "Embraer",
-    "description": "Embraer Tucano IV Aircraft Family"
-  },
-  {
-    "name": "Tucano V",
-    "parent_name": "Embraer",
-    "description": "Embraer Tucano V Aircraft Family"
-  },
-  {
-    "name": "Tucano VI",
-    "parent_name": "Embraer",
-    "description": "Embraer Tucano VI Aircraft Family"
-  },
-  {
-    "name": "Tucano VII",
-    "parent_name": "Embraer",
-    "description": "Embraer Tucano VII Aircraft Family"
-  },
-  {
-    "name": "Tucano VIII",
-    "parent_name": "Embraer",
-    "description": "Embraer Tucano VIII Aircraft Family"
-  },
-  {
-    "name": "Tucano IX",
-    "parent_name": "Embraer",
-    "description": "Embraer Tucano IX Aircraft Family"
-  },
-  {
-    "name": "Tucano X",
-    "parent_name": "Embraer",
-    "description": "Embraer Tucano X Aircraft Family"
-  },
-  {
     "name": "A320",
     "parent_name": "Airbus",
     "description": "Airbus A320 Aircraft Family"
   },
   {
-    "name": "777",
-    "parent_name": "Boeing",
-    "description": "Boeing 777 Aircraft Family"
-  },
-  {
-    "name": "A318",
-    "parent_name": "Airbus",
-    "description": "Airbus A318 Aircraft Family"
-  },
-  {
-    "name": "E-Jet",
-    "parent_name": "Embraer",
-    "description": "Embraer E-Jet Aircraft Family"
-  },
-  {
-    "name": "CRJ900ER",
-    "parent_name": "Bombardier",
-    "description": "Bombardier CRJ900ER Aircraft Family"
-  },
-  {
-    "name": "Global 6000ER",
-    "parent_name": "Bombardier",
-    "description": "Bombardier Global 6000ER Aircraft Family"
-  },
-  {
-    "name": "A350 XWB",
-    "parent_name": "Airbus",
-    "description": "Airbus A350 XWB Aircraft Family"
-  },
-  {
-    "name": "A380",
-    "parent_name": "Airbus",
-    "description": "Airbus A380 Aircraft Family"
-  },
-  {
-    "name": "787 Dreamliner",
-    "parent_name": "Boeing",
-    "description": "Boeing 787 Dreamliner Aircraft Family"
-  },
-  {
-    "name": "Tupolev Tu-134",
-    "parent_name": "Embraer",
-    "description": "Embraer Tupolev Tu-134 Aircraft Family"
-  },
-  {
-    "name": "CRJ900",
-    "parent_name": "Bombardier",
-    "description": "Bombardier CRJ900 Aircraft Family"
-  },
-  {
-    "name": "CSeries",
-    "parent_name": "Bombardier",
-    "description": "Bombardier CSeries Aircraft Family"
-  },
-  {
-    "name": "CRJ700",
-    "parent_name": "Bombardier",
-    "description": "Bombardier CRJ700 Aircraft Family"
+    "name": "70",
+    "parent_name": "Fokker",
+    "description": "Fokker Fokker 70 Aircraft Family"
   },
   {
     "name": "A321",
@@ -370,739 +225,54 @@
     "description": "Airbus A321 Aircraft Family"
   },
   {
-    "name": "737 Max",
-    "parent_name": "Boeing",
-    "description": "Boeing 737 Max Aircraft Family"
-  },
-  {
-    "name": "E-Jet E190",
-    "parent_name": "Embraer",
-    "description": "Embraer E-Jet E190 Aircraft Family"
-  },
-  {
-    "name": "E-Jet E195-E2",
-    "parent_name": "Embraer",
-    "description": "Embraer E-Jet E195-E2 Aircraft Family"
-  },
-  {
-    "name": "A350-1000",
-    "parent_name": "Airbus",
-    "description": "Airbus A350-1000 Aircraft Family"
-  },
-  {
-    "name": "787-9 Dreamliner",
-    "parent_name": "Boeing",
-    "description": "Boeing 787-9 Dreamliner Aircraft Family"
-  },
-  {
-    "name": "CS300",
+    "name": "MD-80",
     "parent_name": "Bombardier",
-    "description": "Bombardier CS300 Aircraft Family"
+    "description": "Bombardier MD-80 Aircraft Family"
   },
   {
-    "name": "A321XLR",
-    "parent_name": "Airbus",
-    "description": "Airbus A321XLR Aircraft Family"
+    "name": "MD-1",
+    "parent_name": "Mitsubishi",
+    "description": "Mitsubishi MD-1 Aircraft Family"
   },
   {
-    "name": "777-9",
-    "parent_name": "Boeing",
-    "description": "Boeing 777-9 Aircraft Family"
+    "name": "Model 3",
+    "parent_name": "COMAC",
+    "description": "COMAC Model 3 Aircraft Family"
   },
   {
-    "name": "CRJ900NEO",
-    "parent_name": "Bombardier",
-    "description": "Bombardier CRJ900NEO Aircraft Family"
-  },
-  {
-    "name": "A321neo",
-    "parent_name": "Airbus",
-    "description": "Airbus A321neo Aircraft Family"
-  },
-  {
-    "name": "787-10 Dreamliner",
-    "parent_name": "Boeing",
-    "description": "Boeing 787-10 Dreamliner Aircraft Family"
-  },
-  {
-    "name": "Boeing 707-320",
-    "parent_name": "Boeing",
-    "description": "Boeing Boeing 707-320 Aircraft Family"
-  },
-  {
-    "name": "Boeing 737-200",
-    "parent_name": "Boeing",
-    "description": "Boeing Boeing 737-200 Aircraft Family"
-  },
-  {
-    "name": "Boeing 747-100",
-    "parent_name": "Boeing",
-    "description": "Boeing Boeing 747-100 Aircraft Family"
-  },
-  {
-    "name": "Douglas DC-6B",
-    "parent_name": "Douglas",
-    "description": "Douglas Douglas DC-6B Aircraft Family"
-  },
-  {
-    "name": "Douglas DC-3",
-    "parent_name": "Douglas",
-    "description": "Douglas Douglas DC-3 Aircraft Family"
-  },
-  {
-    "name": "Convair CV-240",
-    "parent_name": "Convair",
-    "description": "Convair Convair CV-240 Aircraft Family"
-  },
-  {
-    "name": "Vickers Viscount",
-    "parent_name": "Vickers-Armstrongs",
-    "description": "Vickers-Armstrongs Vickers Viscount Aircraft Family"
-  },
-  {
-    "name": "Lockheed L-1049 Super Constellation",
-    "parent_name": "Lockheed",
-    "description": "Lockheed Lockheed L-1049 Super Constellation Aircraft Family"
-  },
-  {
-    "name": "Boeing 377 Stratocruiser",
-    "parent_name": "Boeing",
-    "description": "Boeing Boeing 377 Stratocruiser Aircraft Family"
-  },
-  {
-    "name": "Sud Aviation Caravelle",
-    "parent_name": "Sud Aviation",
-    "description": "Sud Aviation Sud Aviation Caravelle Aircraft Family"
-  },
-  {
-    "name": "Bristol Britannia",
-    "parent_name": "Bristol",
-    "description": "Bristol Bristol Britannia Aircraft Family"
-  },
-  {
-    "name": "McDonnell Douglas DC-8-53",
+    "name": "MD-80",
     "parent_name": "McDonnell Douglas",
-    "description": "McDonnell Douglas McDonnell Douglas DC-8-53 Aircraft Family"
+    "description": "McDonnell Douglas MD-80 Aircraft Family"
   },
   {
-    "name": "Douglas DC-4",
-    "parent_name": "Douglas",
-    "description": "Douglas Douglas DC-4 Aircraft Family"
+    "name": "A330",
+    "parent_name": "Airbus",
+    "description": "Airbus A330 Aircraft Family"
   },
   {
-    "name": "Boeing 707-121",
-    "parent_name": "Boeing",
-    "description": "Boeing Boeing 707-121 Aircraft Family"
-  },
-  {
-    "name": "Vickers Viscount 800",
-    "parent_name": "Vickers-Armstrongs",
-    "description": "Vickers-Armstrongs Vickers Viscount 800 Aircraft Family"
-  },
-  {
-    "name": "Convair CV-340",
-    "parent_name": "Convair",
-    "description": "Convair Convair CV-340 Aircraft Family"
-  },
-  {
-    "name": "Douglas DC-6-30",
-    "parent_name": "Douglas",
-    "description": "Douglas Douglas DC-6-30 Aircraft Family"
-  },
-  {
-    "name": "Boeing 377-200",
-    "parent_name": "Boeing",
-    "description": "Boeing Boeing 377-200 Aircraft Family"
-  },
-  {
-    "name": "Sud Aviation Caravelle VI",
-    "parent_name": "Sud Aviation",
-    "description": "Sud Aviation Sud Aviation Caravelle VI Aircraft Family"
-  },
-  {
-    "name": "Bristol Britannia 300",
-    "parent_name": "Bristol",
-    "description": "Bristol Bristol Britannia 300 Aircraft Family"
-  },
-  {
-    "name": "McDonnell Douglas DC-8-45",
-    "parent_name": "McDonnell Douglas",
-    "description": "McDonnell Douglas McDonnell Douglas DC-8-45 Aircraft Family"
-  },
-  {
-    "name": "Douglas DC-3-1",
-    "parent_name": "Douglas",
-    "description": "Douglas Douglas DC-3-1 Aircraft Family"
-  },
-  {
-    "name": "Convair CV-244",
-    "parent_name": "Convair",
-    "description": "Convair Convair CV-244 Aircraft Family"
-  },
-  {
-    "name": "Boeing 707-320 (Military Conversion)",
-    "parent_name": "Boeing",
-    "description": "Boeing Boeing 707-320 (Military Conversion) Aircraft Family"
-  },
-  {
-    "name": "Vickers Viscount 800 (Military)",
-    "parent_name": "Vickers-Armstrongs",
-    "description": "Vickers-Armstrongs Vickers Viscount 800 (Military) Aircraft Family"
-  },
-  {
-    "name": "Lockheed L-1049 Super Constellation (Military)",
+    "name": "L-1011",
     "parent_name": "Lockheed",
-    "description": "Lockheed Lockheed L-1049 Super Constellation (Military) Aircraft Family"
+    "description": "Lockheed L-1011 Aircraft Family"
   },
   {
-    "name": "707-320",
+    "name": "Il-86",
+    "parent_name": "Ilyushin",
+    "description": "Ilyushin Il-86 Aircraft Family"
+  },
+  {
+    "name": "777",
     "parent_name": "Boeing",
-    "description": "Boeing 707-320 Aircraft Family"
+    "description": "Boeing 777 Aircraft Family"
   },
   {
-    "name": "727-200",
-    "parent_name": "Boeing",
-    "description": "Boeing 727-200 Aircraft Family"
-  },
-  {
-    "name": "737-200",
-    "parent_name": "Boeing",
-    "description": "Boeing 737-200 Aircraft Family"
-  },
-  {
-    "name": "DC-8-50",
-    "parent_name": "Douglas",
-    "description": "Douglas DC-8-50 Aircraft Family"
-  },
-  {
-    "name": "DC-8-60",
-    "parent_name": "Douglas",
-    "description": "Douglas DC-8-60 Aircraft Family"
-  },
-  {
-    "name": "CV-240",
-    "parent_name": "Convair",
-    "description": "Convair CV-240 Aircraft Family"
-  },
-  {
-    "name": "Sud Etendard",
-    "parent_name": "Sud Aviation",
-    "description": "Sud Aviation Sud Etendard Aircraft Family"
-  },
-  {
-    "name": "DC-9-10",
-    "parent_name": "McDonnell Douglas",
-    "description": "McDonnell Douglas DC-9-10 Aircraft Family"
-  },
-  {
-    "name": "V-bomber/Transport Variants",
-    "parent_name": "Vickers",
-    "description": "Vickers V-bomber/Transport Variants Aircraft Family"
-  },
-  {
-    "name": "707-317",
-    "parent_name": "Boeing",
-    "description": "Boeing 707-317 Aircraft Family"
-  },
-  {
-    "name": "DC-8-53",
-    "parent_name": "Douglas",
-    "description": "Douglas DC-8-53 Aircraft Family"
-  },
-  {
-    "name": "Fokker F27-DC",
-    "parent_name": "Fokker",
-    "description": "Fokker Fokker F27-DC Aircraft Family"
-  },
-  {
-    "name": "Viscount 800",
-    "parent_name": "Vickers Viscount",
-    "description": "Vickers Viscount Viscount 800 Aircraft Family"
-  },
-  {
-    "name": "BAC One-Eleven",
-    "parent_name": "BAC (British Aircraft Corporation)",
-    "description": "BAC (British Aircraft Corporation) BAC One-Eleven Aircraft Family"
-  },
-  {
-    "name": "CL-448",
-    "parent_name": "Trans-Canada Air Lines (TCA) / Canadair",
-    "description": "Trans-Canada Air Lines (TCA) / Canadair CL-448 Aircraft Family"
-  },
-  {
-    "name": "727-200B",
-    "parent_name": "Boeing",
-    "description": "Boeing 727-200B Aircraft Family"
-  },
-  {
-    "name": "DC-8-63",
-    "parent_name": "Douglas",
-    "description": "Douglas DC-8-63 Aircraft Family"
-  },
-  {
-    "name": "Sud Caravelle",
-    "parent_name": "Sud Aviation",
-    "description": "Sud Aviation Sud Caravelle Aircraft Family"
-  },
-  {
-    "name": "Fokker F28-100",
-    "parent_name": "Fokker",
-    "description": "Fokker Fokker F28-100 Aircraft Family"
-  },
-  {
-    "name": "BR.101",
-    "parent_name": "Bristol",
-    "description": "Bristol BR.101 Aircraft Family"
-  },
-  {
-    "name": "737-100",
-    "parent_name": "Boeing",
-    "description": "Boeing 737-100 Aircraft Family"
-  },
-  {
-    "name": "DC-6-30",
-    "parent_name": "Douglas",
-    "description": "Douglas DC-6-30 Aircraft Family"
-  },
-  {
-    "name": "A300B2",
-    "parent_name": "Airbus",
-    "description": "Airbus A300B2 Aircraft Family"
-  },
-  {
-    "name": "BAC One-Eleven 50",
-    "parent_name": "BAC",
-    "description": "BAC BAC One-Eleven 50 Aircraft Family"
-  },
-  {
-    "name": "E-Jet (Conceptual)",
-    "parent_name": "Embraer",
-    "description": "Embraer E-Jet (Conceptual) Aircraft Family"
-  },
-  {
-    "name": "Sud Dauphin",
-    "parent_name": "Sud Aviation",
-    "description": "Sud Aviation Sud Dauphin Aircraft Family"
-  },
-  {
-    "name": "707-320C",
-    "parent_name": "Boeing",
-    "description": "Boeing 707-320C Aircraft Family"
-  },
-  {
-    "name": "DC-8-50C",
-    "parent_name": "Douglas",
-    "description": "Douglas DC-8-50C Aircraft Family"
-  },
-  {
-    "name": "Fokker F27-DC-50",
-    "parent_name": "Fokker",
-    "description": "Fokker Fokker F27-DC-50 Aircraft Family"
-  },
-  {
-    "name": "747-200",
-    "parent_name": "Boeing",
-    "description": "Boeing 747-200 Aircraft Family"
-  },
-  {
-    "name": "747-200B",
-    "parent_name": "Boeing",
-    "description": "Boeing 747-200B Aircraft Family"
-  },
-  {
-    "name": "767-200ER",
-    "parent_name": "Boeing",
-    "description": "Boeing 767-200ER Aircraft Family"
-  },
-  {
-    "name": "737-200-300",
-    "parent_name": "Boeing",
-    "description": "Boeing 737-200-300 Aircraft Family"
-  },
-  {
-    "name": "DC-9-50",
-    "parent_name": "Douglas",
-    "description": "Douglas DC-9-50 Aircraft Family"
-  },
-  {
-    "name": "L-1011-300",
-    "parent_name": "Lockheed",
-    "description": "Lockheed L-1011-300 Aircraft Family"
-  },
-  {
-    "name": "Vickers Viscount",
-    "parent_name": "Vickers",
-    "description": "Vickers Vickers Viscount Aircraft Family"
-  },
-  {
-    "name": "Sud Constellation",
-    "parent_name": "Sud Aviation",
-    "description": "Sud Aviation Sud Constellation Aircraft Family"
-  },
-  {
-    "name": "737-200-100",
-    "parent_name": "Boeing",
-    "description": "Boeing 737-200-100 Aircraft Family"
-  },
-  {
-    "name": "747-200-100",
-    "parent_name": "Boeing",
-    "description": "Boeing 747-200-100 Aircraft Family"
-  },
-  {
-    "name": "767-200",
-    "parent_name": "Boeing",
-    "description": "Boeing 767-200 Aircraft Family"
-  },
-  {
-    "name": "ERJ-145",
-    "parent_name": "Embraer",
-    "description": "Embraer ERJ-145 Aircraft Family"
-  },
-  {
-    "name": "ATR 42",
-    "parent_name": "Turboprop",
-    "description": "Turboprop ATR 42 Aircraft Family"
-  },
-  {
-    "name": "DC-9-70",
-    "parent_name": "Douglas",
-    "description": "Douglas DC-9-70 Aircraft Family"
-  },
-  {
-    "name": "747-200-300",
-    "parent_name": "Boeing",
-    "description": "Boeing 747-200-300 Aircraft Family"
-  },
-  {
-    "name": "MD-82",
-    "parent_name": "McDonnell Douglas",
-    "description": "McDonnell Douglas MD-82 Aircraft Family"
-  },
-  {
-    "name": "727-200-300",
-    "parent_name": "Boeing",
-    "description": "Boeing 727-200-300 Aircraft Family"
-  },
-  {
-    "name": "L-1011-500",
-    "parent_name": "Lockheed",
-    "description": "Lockheed L-1011-500 Aircraft Family"
-  },
-  {
-    "name": "747-200B/200B",
-    "parent_name": "Boeing",
-    "description": "Boeing 747-200B/200B Aircraft Family"
-  },
-  {
-    "name": "757-200",
-    "parent_name": "Boeing",
-    "description": "Boeing 757-200 Aircraft Family"
-  },
-  {
-    "name": "A300B4",
-    "parent_name": "Airbus",
-    "description": "Airbus A300B4 Aircraft Family"
-  },
-  {
-    "name": "A320-100",
-    "parent_name": "Airbus",
-    "description": "Airbus A320-100 Aircraft Family"
-  },
-  {
-    "name": "737-300",
-    "parent_name": "Boeing",
-    "description": "Boeing 737-300 Aircraft Family"
-  },
-  {
-    "name": "A321-200",
-    "parent_name": "Airbus",
-    "description": "Airbus A321-200 Aircraft Family"
-  },
-  {
-    "name": "C-58 Transport",
-    "parent_name": "Sud Aviation",
-    "description": "Sud Aviation C-58 Transport Aircraft Family"
-  },
-  {
-    "name": "ATR 42-300",
+    "name": "ATR",
     "parent_name": "ATR",
-    "description": "ATR ATR 42-300 Aircraft Family"
+    "description": "ATR ATR Aircraft Family"
   },
   {
-    "name": "L-1011 TriStar",
-    "parent_name": "Lockheed",
-    "description": "Lockheed L-1011 TriStar Aircraft Family"
-  },
-  {
-    "name": "DC-10-30",
-    "parent_name": "McDonnell Douglas",
-    "description": "McDonnell Douglas DC-10-30 Aircraft Family"
-  },
-  {
-    "name": "DC-9-71",
-    "parent_name": "Douglas",
-    "description": "Douglas DC-9-71 Aircraft Family"
-  },
-  {
-    "name": "CRJ-200",
-    "parent_name": "Bombardier",
-    "description": "Bombardier CRJ-200 Aircraft Family"
-  },
-  {
-    "name": "737-300ER",
-    "parent_name": "Boeing",
-    "description": "Boeing 737-300ER Aircraft Family"
-  },
-  {
-    "name": "737-400",
-    "parent_name": "Boeing",
-    "description": "Boeing 737-400 Aircraft Family"
-  },
-  {
-    "name": "767-300ER",
-    "parent_name": "Boeing",
-    "description": "Boeing 767-300ER Aircraft Family"
-  },
-  {
-    "name": "747-400",
-    "parent_name": "Boeing",
-    "description": "Boeing 747-400 Aircraft Family"
-  },
-  {
-    "name": "A320-200",
-    "parent_name": "Airbus",
-    "description": "Airbus A320-200 Aircraft Family"
-  },
-  {
-    "name": "A330-200",
-    "parent_name": "Airbus",
-    "description": "Airbus A330-200 Aircraft Family"
-  },
-  {
-    "name": "A319-100",
-    "parent_name": "Airbus",
-    "description": "Airbus A319-100 Aircraft Family"
-  },
-  {
-    "name": "ERJ 135",
-    "parent_name": "Embraer",
-    "description": "Embraer ERJ 135 Aircraft Family"
-  },
-  {
-    "name": "42-300",
-    "parent_name": "ATR",
-    "description": "ATR 42-300 Aircraft Family"
-  },
-  {
-    "name": "737-600ER",
-    "parent_name": "Boeing",
-    "description": "Boeing 737-600ER Aircraft Family"
-  },
-  {
-    "name": "747-8",
-    "parent_name": "Boeing",
-    "description": "Boeing 747-8 Aircraft Family"
-  },
-  {
-    "name": "777-200ER",
-    "parent_name": "Boeing",
-    "description": "Boeing 777-200ER Aircraft Family"
-  },
-  {
-    "name": "737-500",
-    "parent_name": "Boeing",
-    "description": "Boeing 737-500 Aircraft Family"
-  },
-  {
-    "name": "E145",
-    "parent_name": "Embraer",
-    "description": "Embraer E145 Aircraft Family"
-  },
-  {
-    "name": "72-500",
-    "parent_name": "ATR",
-    "description": "ATR 72-500 Aircraft Family"
-  },
-  {
-    "name": "Dash 8-180",
-    "parent_name": "Bombardier",
-    "description": "Bombardier Dash 8-180 Aircraft Family"
-  },
-  {
-    "name": "A320-300",
-    "parent_name": "Airbus",
-    "description": "Airbus A320-300 Aircraft Family"
-  },
-  {
-    "name": "A330-300",
-    "parent_name": "Airbus",
-    "description": "Airbus A330-300 Aircraft Family"
-  },
-  {
-    "name": "757-300",
-    "parent_name": "Boeing",
-    "description": "Boeing 757-300 Aircraft Family"
-  },
-  {
-    "name": "737-800",
-    "parent_name": "Boeing",
-    "description": "Boeing 737-800 Aircraft Family"
-  },
-  {
-    "name": "787-8",
-    "parent_name": "Boeing",
-    "description": "Boeing 787-8 Aircraft Family"
-  },
-  {
-    "name": "E170",
-    "parent_name": "Embraer",
-    "description": "Embraer E170 Aircraft Family"
-  },
-  {
-    "name": "E190",
-    "parent_name": "Embraer",
-    "description": "Embraer E190 Aircraft Family"
-  },
-  {
-    "name": "72-600",
-    "parent_name": "ATR",
-    "description": "ATR 72-600 Aircraft Family"
-  },
-  {
-    "name": "CRJ-2000",
-    "parent_name": "Bombardier",
-    "description": "Bombardier CRJ-2000 Aircraft Family"
-  },
-  {
-    "name": "737-700",
-    "parent_name": "Boeing",
-    "description": "Boeing 737-700 Aircraft Family"
-  },
-  {
-    "name": "747-400B",
-    "parent_name": "Boeing",
-    "description": "Boeing 747-400B Aircraft Family"
-  },
-  {
-    "name": "A321-220",
-    "parent_name": "Airbus",
-    "description": "Airbus A321-220 Aircraft Family"
-  },
-  {
-    "name": "CRJ-1000",
-    "parent_name": "Bombardier",
-    "description": "Bombardier CRJ-1000 Aircraft Family"
-  },
-  {
-    "name": "A330-300M3",
-    "parent_name": "Airbus",
-    "description": "Airbus A330-300M3 Aircraft Family"
-  },
-  {
-    "name": "E195-E2",
-    "parent_name": "Embraer",
-    "description": "Embraer E195-E2 Aircraft Family"
-  },
-  {
-    "name": "72-80",
-    "parent_name": "ATR",
-    "description": "ATR 72-80 Aircraft Family"
-  },
-  {
-    "name": "737-800ER",
-    "parent_name": "Boeing",
-    "description": "Boeing 737-800ER Aircraft Family"
-  },
-  {
-    "name": "A320neo",
-    "parent_name": "Airbus",
-    "description": "Airbus A320neo Aircraft Family"
-  },
-  {
-    "name": "737 MAX 8",
-    "parent_name": "Boeing",
-    "description": "Boeing 737 MAX 8 Aircraft Family"
-  },
-  {
-    "name": "A350-900",
-    "parent_name": "Airbus",
-    "description": "Airbus A350-900 Aircraft Family"
-  },
-  {
-    "name": "E175",
-    "parent_name": "Embraer",
-    "description": "Embraer E175 Aircraft Family"
-  },
-  {
-    "name": "CRJ-900ER",
-    "parent_name": "Bombardier",
-    "description": "Bombardier CRJ-900ER Aircraft Family"
-  },
-  {
-    "name": "ATR 72-600",
-    "parent_name": "ATR",
-    "description": "ATR ATR 72-600 Aircraft Family"
-  },
-  {
-    "name": "A220-300",
-    "parent_name": "Airbus",
-    "description": "Airbus A220-300 Aircraft Family"
-  },
-  {
-    "name": "A380-800",
-    "parent_name": "Airbus",
-    "description": "Airbus A380-800 Aircraft Family"
-  },
-  {
-    "name": "A318-100",
-    "parent_name": "Airbus",
-    "description": "Airbus A318-100 Aircraft Family"
-  },
-  {
-    "name": "CL-600",
-    "parent_name": "Bombardier",
-    "description": "Bombardier CL-600 Aircraft Family"
-  },
-  {
-    "name": "777-300ER",
-    "parent_name": "Boeing",
-    "description": "Boeing 777-300ER Aircraft Family"
-  },
-  {
-    "name": "A321LR",
-    "parent_name": "Airbus",
-    "description": "Airbus A321LR Aircraft Family"
-  },
-  {
-    "name": "E195",
-    "parent_name": "Embraer",
-    "description": "Embraer E195 Aircraft Family"
-  },
-  {
-    "name": "A330neo",
-    "parent_name": "Airbus",
-    "description": "Airbus A330neo Aircraft Family"
-  },
-  {
-    "name": "A350",
-    "parent_name": "Airbus",
-    "description": "Airbus A350 Aircraft Family"
-  },
-  {
-    "name": "ATR 72",
-    "parent_name": "ATR",
-    "description": "ATR ATR 72 Aircraft Family"
-  },
-  {
-    "name": "CRJ",
-    "parent_name": "Bombardier",
-    "description": "Bombardier CRJ Aircraft Family"
-  },
-  {
-    "name": "A220",
-    "parent_name": "Airbus",
-    "description": "Airbus A220 Aircraft Family"
+    "name": "Dash 8",
+    "parent_name": "de Havilland",
+    "description": "de Havilland Dash 8 Aircraft Family"
   },
   {
     "name": "A319",
@@ -1110,8 +280,43 @@
     "description": "Airbus A319 Aircraft Family"
   },
   {
-    "name": "A330",
+    "name": "Q400",
+    "parent_name": "Bombardier",
+    "description": "Bombardier Q400 Aircraft Family"
+  },
+  {
+    "name": "787",
+    "parent_name": "Boeing",
+    "description": "Boeing 787 Aircraft Family"
+  },
+  {
+    "name": "A350",
     "parent_name": "Airbus",
-    "description": "Airbus A330 Aircraft Family"
+    "description": "Airbus A350 Aircraft Family"
+  },
+  {
+    "name": "Chard",
+    "parent_name": "Bombardier",
+    "description": "Bombardier Chard Aircraft Family"
+  },
+  {
+    "name": "100L",
+    "parent_name": "Fokker",
+    "description": "Fokker 100L Aircraft Family"
+  },
+  {
+    "name": "C-130",
+    "parent_name": "Lockheed",
+    "description": "Lockheed C-130 Aircraft Family"
+  },
+  {
+    "name": "Tu-204",
+    "parent_name": "Tupolev",
+    "description": "Tupolev Tu-204 Aircraft Family"
+  },
+  {
+    "name": "Il-96",
+    "parent_name": "Ilyushin",
+    "description": "Ilyushin Il-96 Aircraft Family"
   }
 ]

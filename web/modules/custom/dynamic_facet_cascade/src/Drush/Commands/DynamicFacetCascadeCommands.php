@@ -1458,8 +1458,11 @@ class DynamicFacetCascadeCommands extends DrushCommands {
       // Extract brand name prefix
       $brand_name = NULL;
       $brand_id = NULL;
+      // Titles are "YEAR BRAND MODEL VERSION" — strip the year first so brand
+      // lookup can match at the start of the remaining string.
+      $title_for_brand = $year ? trim(str_replace($year, '', $title)) : $title;
       foreach ($brands_map as $b_name => $bid) {
-        if (stripos($title, $b_name) === 0) {
+        if (stripos($title_for_brand, $b_name) === 0) {
           $brand_name = $b_name;
           $brand_id = $bid;
           break;
@@ -1473,86 +1476,127 @@ class DynamicFacetCascadeCommands extends DrushCommands {
 
       // Strip brand name and year from title to get remaining "{Model} {Version}"
       $remaining = $title;
-      // Remove brand name (case-insensitive)
       $remaining = preg_replace('/' . preg_quote($brand_name, '/') . '/i', '', $remaining, 1);
-      // Remove year
       if ($year) {
         $remaining = str_replace($year, '', $remaining);
       }
       $remaining = trim(preg_replace('/\s+/', ' ', $remaining));
 
-      // Now we have something like "Corolla LE" or "Civic Sport" or "F-150 Lariat"
-      // We want to find the Version (which is at the end of $remaining)
-      // Let's lookup version names in the car_versions vocabulary
-      $version_tids = $term_storage->getQuery()
-        ->accessCheck(FALSE)
-        ->condition('vid', 'car_versions')
-        ->execute();
-      $versions = $term_storage->loadMultiple($version_tids);
-      
-      $version_names = [];
-      foreach ($versions as $v) {
-        $version_names[strtolower(trim($v->label()))] = trim($v->label());
-      }
-      
-      $common_versions = ['Lariat', 'Sport', 'LE', 'XLE', 'SE', 'XSE', 'GT', 'LX', 'EX', 'Touring', 'Limited', 'XL', 'XLT', 'EcoBoost', 'Dark Horse'];
-      foreach ($common_versions as $cv) {
-        $version_names[strtolower($cv)] = $cv;
-      }
-      
-      // Order version names by length descending to match longest version name first
-      uksort($version_names, function($a, $b) {
-        return strlen($b) <=> strlen($a);
-      });
-
+      // -----------------------------------------------------------------------
+      // Taxonomy-aware matching: try every (model, version) pair for this brand
+      // and find the one whose concatenation best matches $remaining.
+      // This correctly handles versions like "Cross XSE" where the sub-model
+      // name is part of the version string, not a separate model entry.
+      // -----------------------------------------------------------------------
+      $model_id = NULL;
+      $model_name = NULL;
       $matched_version_name = NULL;
-      foreach ($version_names as $lower_name => $v_name) {
-        $pattern = '/\b' . preg_quote($v_name, '/') . '$/i';
-        if (preg_match($pattern, $remaining)) {
-          $matched_version_name = $v_name;
-          break;
+
+      // Load all models for this brand.
+      $brand_model_tids = $term_storage->getQuery()
+        ->accessCheck(FALSE)
+        ->condition('vid', 'car_models')
+        ->condition('field_brand', $brand_id)
+        ->execute();
+
+      $best_match_len = 0;
+
+      foreach ($term_storage->loadMultiple($brand_model_tids) as $model_term) {
+        $m_name = $model_term->label();
+        $m_lower = strtolower($m_name);
+        $remaining_lower = strtolower($remaining);
+
+        // Load versions for this model.
+        $ver_tids = $term_storage->getQuery()
+          ->accessCheck(FALSE)
+          ->condition('vid', 'car_versions')
+          ->condition('field_model', $model_term->id())
+          ->execute();
+
+        foreach ($term_storage->loadMultiple($ver_tids) as $ver_term) {
+          $v_name = $ver_term->label();
+          $candidate = $m_lower . ' ' . strtolower($v_name);
+          $candidate_len = strlen($candidate);
+
+          // Exact match wins; longer exact matches beat shorter ones.
+          if ($remaining_lower === $candidate && $candidate_len > $best_match_len) {
+            $best_match_len = $candidate_len;
+            $model_id = $model_term->id();
+            $model_name = $m_name;
+            $matched_version_name = $v_name;
+          }
+        }
+
+        // Also try matching just the model name (no version suffix) for cases
+        // where the title only contains brand + model (e.g. "Toyota Camry").
+        if ($remaining_lower === $m_lower && strlen($m_lower) > $best_match_len) {
+          $best_match_len = strlen($m_lower);
+          $model_id = $model_term->id();
+          $model_name = $m_name;
+          $matched_version_name = NULL;
         }
       }
 
-      // Model is the rest of the remaining text before the version
-      $model_name = $remaining;
-      if ($matched_version_name !== NULL) {
-        $model_name = trim(substr($remaining, 0, -strlen($matched_version_name)));
-      }
+      // -----------------------------------------------------------------------
+      // Fallback: no taxonomy match — derive model/version from string parsing.
+      // Load all version labels (longest-first) and look for a suffix match.
+      // -----------------------------------------------------------------------
+      if ($model_id === NULL) {
+        $all_ver_tids = $term_storage->getQuery()
+          ->accessCheck(FALSE)
+          ->condition('vid', 'car_versions')
+          ->execute();
+        $ver_suffix_map = [];
+        foreach ($term_storage->loadMultiple($all_ver_tids) as $vt) {
+          $lbl = trim($vt->label());
+          $ver_suffix_map[strtolower($lbl)] = $lbl;
+        }
+        foreach (['Lariat', 'Sport', 'LE', 'XLE', 'SE', 'XSE', 'GT', 'LX', 'EX', 'Touring', 'Limited', 'XL', 'XLT'] as $cv) {
+          $ver_suffix_map[strtolower($cv)] = $cv;
+        }
+        uksort($ver_suffix_map, fn($a, $b) => strlen($b) <=> strlen($a));
 
-      if (empty($model_name)) {
-        $this->logger()->warning(sprintf('Could not infer model name for node: "%s". Using remaining: "%s".', $title, $remaining));
+        foreach ($ver_suffix_map as $lower_v => $v_name) {
+          if (preg_match('/\b' . preg_quote($v_name, '/') . '$/i', $remaining)) {
+            $matched_version_name = $v_name;
+            break;
+          }
+        }
+
         $model_name = $remaining;
+        if ($matched_version_name !== NULL) {
+          $model_name = trim(substr($remaining, 0, -strlen($matched_version_name)));
+        }
+        if (empty($model_name)) {
+          $model_name = $remaining;
+        }
+
+        // Lookup or create model term.
+        $fb_model_tids = $term_storage->getQuery()
+          ->accessCheck(FALSE)
+          ->condition('vid', 'car_models')
+          ->condition('name', $model_name)
+          ->condition('field_brand', $brand_id)
+          ->execute();
+        if (!empty($fb_model_tids)) {
+          $model_id = reset($fb_model_tids);
+        }
+        else {
+          $new_model = Term::create([
+            'name' => $model_name,
+            'vid' => 'car_models',
+            'field_brand' => $brand_id,
+            'langcode' => 'en',
+            'status' => 1,
+          ]);
+          $new_model->save();
+          $model_id = $new_model->id();
+          $this->output()->writeln(sprintf('  [Fallback] Created model term: "%s" (%d)', $model_name, $model_id));
+        }
       }
 
-      // Lookup or create model term
-      $model_id = NULL;
-      $model_tids = $term_storage->getQuery()
-        ->accessCheck(FALSE)
-        ->condition('vid', 'car_models')
-        ->condition('name', $model_name)
-        ->condition('field_brand', $brand_id)
-        ->execute();
-      if (!empty($model_tids)) {
-        $model_id = reset($model_tids);
-      }
-      else {
-        // Create model
-        $model_term = Term::create([
-          'name' => $model_name,
-          'vid' => 'car_models',
-          'field_brand' => $brand_id,
-          'langcode' => 'en',
-          'status' => 1,
-        ]);
-        $model_term->save();
-        $model_id = $model_term->id();
-        $this->output()->writeln(sprintf('  Created model term: "%s" (%d)', $model_name, $model_id));
-      }
-
-      // Lookup or create version term linked to this model
       if ($matched_version_name === NULL) {
-        $matched_version_name = 'Standard';
+        $matched_version_name = 'Base';
       }
 
       $version_id = NULL;
