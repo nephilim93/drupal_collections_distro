@@ -85,3 +85,82 @@
     transform: translateY(0);
   }
 }
+
+/* ==========================================================================
+   DFC Dropdowns Inline Grid Layout
+   ========================================================================== */
+
+.dfc-dropdowns-grid {
+  display: grid !important;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)) !important;
+  gap: 1.5rem !important;
+  align-items: center !important;
+  margin-bottom: 1.25rem !important;
+  width: 100% !important;
+}
+
+/* Make each dropdown form item a inline grid container so label and select appear inline */
+.dfc-dropdowns-grid .form-item {
+  display: grid !important;
+  grid-template-columns: auto 1fr !important;
+  align-items: center !important;
+  gap: 0.75rem !important;
+  margin: 0 !important;
+  width: 100% !important;
+}
+
+/* Ensure the label doesn't wrap and is vertically centered */
+.dfc-dropdowns-grid .form-item label {
+  font-weight: 600 !important;
+  font-size: 0.88rem !important;
+  color: #0f172a !important;
+  white-space: nowrap !important;
+  margin: 0 !important;
+}
+
+/* Ensure select element takes up the remaining space and matches theme style */
+.dfc-dropdowns-grid .form-item select {
+  width: 100% !important;
+  padding: 8px 12px !important;
+  border-radius: 8px !important;
+  border: 1px solid rgba(15, 23, 42, 0.12) !important;
+  background-color: #ffffff !important;
+  color: #0f172a !important;
+  font-size: 0.9rem !important;
+  cursor: pointer !important;
+  transition: border-color 0.2s, box-shadow 0.2s !important;
+}
+
+.dfc-dropdowns-grid .form-item select:focus {
+  outline: none !important;
+  border-color: #10b981 !important;
+  box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.15) !important;
+}
+
+/* Style DFC form actions and submit button */
+form[id^="dynamic-facet-cascade-form"] .form-actions {
+  display: flex !important;
+  justify-content: flex-end !important;
+  margin-top: 1rem !important;
+  background: none !important;
+  border: none !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+}
+
+form[id^="dynamic-facet-cascade-form"] input[type="submit"] {
+  background-color: #10b981 !important;
+  color: white !important;
+  font-weight: 600 !important;
+  padding: 10px 24px !important;
+  border-radius: 8px !important;
+  border: none !important;
+  cursor: pointer !important;
+  transition: all 0.2s ease !important;
+}
+
+form[id^="dynamic-facet-cascade-form"] input[type="submit"]:hover {
+  background-color: #059669 !important;
+  transform: translateY(-1px) !important;
+  box-shadow: 0 4px 12px rgba(16, 185, 129, 0.15) !important;
+}

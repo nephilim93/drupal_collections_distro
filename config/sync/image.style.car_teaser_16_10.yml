@@ -1,0 +1,15 @@
+uuid: 43b935fb-761f-4d5d-a0b8-2961b0bc445a
+langcode: en
+status: true
+dependencies: {  }
+name: car_teaser_16_10
+label: 'Car Teaser (16:10)'
+effects:
+  302612b2-65ed-420e-b90e-c31f8fd9b3db:
+    uuid: 302612b2-65ed-420e-b90e-c31f8fd9b3db
+    id: image_scale_and_crop
+    weight: 0
+    data:
+      width: 640
+      height: 400
+      anchor: center-center

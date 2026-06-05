@@ -1,0 +1,31 @@
+<?php
+
+/**
+ * @file
+ * Functions to support theming in the EngineWorld theme.
+ */
+
+use Drupal\image\Entity\ImageStyle;
+
+/**
+ * Implements hook_preprocess_node().
+ */
+function engineworld_preprocess_node(&$variables) {
+  $node = $variables['node'];
+  if ($node->getType() == 'car' && $variables['view_mode'] == 'teaser') {
+    if (!$node->get('field_images')->isEmpty()) {
+      $image = $node->get('field_images')->first();
+      if ($image && $image->entity) {
+        $uri = $image->entity->getFileUri();
+        // Load image style and build URL
+        $style = ImageStyle::load('car_teaser_16_10');
+        if ($style) {
+          $variables['car_teaser_image'] = $style->buildUrl($uri);
+        }
+        else {
+          $variables['car_teaser_image'] = \Drupal::service('file_url_generator')->generateString($uri);
+        }
+      }
+    }
+  }
+}

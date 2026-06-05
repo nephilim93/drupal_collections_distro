@@ -1,0 +1,25 @@
+uuid: df97b83d-31b3-4fba-9de3-ee783984f1a2
+langcode: en
+status: true
+dependencies:
+  module:
+    - engineworld_core
+    - system
+  theme:
+    - engineworld
+id: engineworld_sidebar_new_listings
+theme: engineworld
+region: sidebar
+weight: 11
+provider: null
+plugin: engineworld_sidebar_new_listings
+settings:
+  id: engineworld_sidebar_new_listings
+  label: 'New Listings'
+  label_display: '0'
+  provider: engineworld_core
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /car-search

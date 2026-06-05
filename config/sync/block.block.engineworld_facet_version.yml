@@ -25,4 +25,4 @@ visibility:
   request_path:
     id: request_path
     negate: false
-    pages: /car-search
+    pages: "/car-search\r\n<front>"

@@ -126,7 +126,10 @@ class DynamicFacetCascadeForm extends FormBase {
       ];
       $pane_element['dropdowns_wrapper'] = [
         '#type' => 'container',
-        '#attributes' => ['id' => "dfc-tab-{$tab_idx}-dropdowns-wrapper"],
+        '#attributes' => [
+          'id' => "dfc-tab-{$tab_idx}-dropdowns-wrapper",
+          'class' => ['dfc-dropdowns-grid'],
+        ],
       ];
 
       // Resolve dominant facet entity (new: dominant_facet_id; compat: dominant_field).

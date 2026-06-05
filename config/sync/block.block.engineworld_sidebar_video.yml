@@ -1,0 +1,25 @@
+uuid: 6bb8d56c-17a4-4df1-bc4a-928d3ef711a3
+langcode: en
+status: true
+dependencies:
+  module:
+    - engineworld_core
+    - system
+  theme:
+    - engineworld
+id: engineworld_sidebar_video
+theme: engineworld
+region: sidebar
+weight: 10
+provider: null
+plugin: engineworld_sidebar_video
+settings:
+  id: engineworld_sidebar_video
+  label: 'Sidebar Video'
+  label_display: '0'
+  provider: engineworld_core
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /car-search

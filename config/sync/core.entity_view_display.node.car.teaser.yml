@@ -1,0 +1,52 @@
+uuid: 60cc9b4e-068b-4f6d-bf33-5a1e7a2fbb10
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.car.ai_automator_status
+    - field.field.node.car.field_address
+    - field.field.node.car.field_brand
+    - field.field.node.car.field_car_hierarchy
+    - field.field.node.car.field_car_type
+    - field.field.node.car.field_era
+    - field.field.node.car.field_images
+    - field.field.node.car.field_mileage
+    - field.field.node.car.field_model
+    - field.field.node.car.field_paperwork
+    - field.field.node.car.field_price
+    - field.field.node.car.field_transmission
+    - field.field.node.car.field_version
+    - field.field.node.car.field_vin
+    - field.field.node.car.field_year
+    - node.type.car
+  module:
+    - user
+id: node.car.teaser
+targetEntityType: node
+bundle: car
+mode: teaser
+content:
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  ai_automator_status: true
+  field_address: true
+  field_brand: true
+  field_car_hierarchy: true
+  field_car_type: true
+  field_era: true
+  field_images: true
+  field_mileage: true
+  field_model: true
+  field_paperwork: true
+  field_price: true
+  field_transmission: true
+  field_version: true
+  field_vin: true
+  field_year: true
+  langcode: true
+  search_api_excerpt: true
