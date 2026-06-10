@@ -421,10 +421,6 @@ class DynamicFacetCascadePresetForm extends EntityForm {
     return $form;
   }
 
-  // ---------------------------------------------------------------------------
-  // AJAX callbacks
-  // ---------------------------------------------------------------------------
-
   /**
    * Replaces both the levels and tabs containers when the view path changes.
    *
@@ -452,10 +448,6 @@ class DynamicFacetCascadePresetForm extends EntityForm {
   public function levelsAjaxCallback(array &$form, FormStateInterface $form_state) {
     return $form['levels_container'];
   }
-
-  // ---------------------------------------------------------------------------
-  // Add / Remove submit handlers.
-  // ---------------------------------------------------------------------------
 
   /**
    * Submit handler: appends a new empty cascade level and rebuilds the form.
@@ -521,10 +513,6 @@ class DynamicFacetCascadePresetForm extends EntityForm {
     $form_state->setRebuild(TRUE);
   }
 
-  // ---------------------------------------------------------------------------
-  // Save
-  // ---------------------------------------------------------------------------
-
   /**
    * Saves the preset config entity with the submitted form values.
    *
@@ -556,7 +544,7 @@ class DynamicFacetCascadePresetForm extends EntityForm {
     }
     $preset->set('cascade_levels', $cascade_levels);
 
-    // Build tabs array, normalising all values to their expected types.
+    // Build tabs array, normalizing all values to their expected types.
     $tabs_data = [];
     foreach ($form_state->getValue(['tabs_container', 'tabs']) ?: [] as $tab_val) {
       $dropdowns = [];
@@ -588,10 +576,6 @@ class DynamicFacetCascadePresetForm extends EntityForm {
 
     $form_state->setRedirectUrl($preset->toUrl('collection'));
   }
-
-  // ---------------------------------------------------------------------------
-  // Helpers
-  // ---------------------------------------------------------------------------
 
   /**
    * Returns a [path => label] options array of Search API-backed view pages.

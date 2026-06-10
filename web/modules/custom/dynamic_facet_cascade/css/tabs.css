@@ -6,23 +6,25 @@
 
 .dfc-tabs-nav {
   display: flex;
-  gap: 0.5rem;
-  border-bottom: 2px solid rgba(226, 232, 240, 0.8);
-  padding-bottom: 0.25rem;
   margin-bottom: 1.25rem;
+  padding-bottom: 0.25rem;
+  border-bottom: 2px solid rgba(226, 232, 240, 0.8);
+  gap: 0.5rem;
 }
 
 .dfc-tab {
-  background: transparent;
-  border: none;
+  position: relative;
   padding: 0.6rem 1.2rem;
+  cursor: pointer;
+  transition:
+    color 0.25s ease,
+    background-color 0.25s ease;
+  color: #64748b;
+  border: none;
+  border-radius: 6px 6px 0 0;
+  background: transparent;
   font-size: 0.95rem;
   font-weight: 600;
-  color: #64748b;
-  cursor: pointer;
-  border-radius: 6px 6px 0 0;
-  position: relative;
-  transition: color 0.25s ease, background-color 0.25s ease;
 }
 
 .dfc-tab:hover {
@@ -36,22 +38,22 @@
 
 /* Vibrant slide underline for active state */
 .dfc-tab.active::after {
-  content: "";
   position: absolute;
   bottom: -4px;
   left: 0;
   width: 100%;
   height: 3px;
-  background: linear-gradient(90deg, #4f46e5 0%, #06b6d4 100%);
+  content: "";
+  animation: dfc-slide-in 0.3s ease forwards;
   border-radius: 2px;
-  animation: dfcSlideIn 0.3s ease forwards;
+  background: linear-gradient(90deg, #4f46e5 0%, #06b6d4 100%);
 }
 
 .dfc-tab-panes {
-  background: rgba(255, 255, 255, 0.4);
+  padding: 1.25rem;
   border: 1px solid rgba(226, 232, 240, 0.6);
   border-radius: 8px;
-  padding: 1.25rem;
+  background: rgba(255, 255, 255, 0.4);
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.02);
   backdrop-filter: blur(8px);
 }
@@ -62,11 +64,11 @@
 
 .dfc-tab-pane.active {
   display: block;
-  animation: dfcFadeIn 0.3s ease-in-out;
+  animation: dfc-fade-in 0.3s ease-in-out;
 }
 
 /* Animations */
-@keyframes dfcSlideIn {
+@keyframes dfc-slide-in {
   from {
     transform: scaleX(0);
   }
@@ -75,14 +77,14 @@
   }
 }
 
-@keyframes dfcFadeIn {
+@keyframes dfc-fade-in {
   from {
-    opacity: 0;
     transform: translateY(4px);
+    opacity: 0;
   }
   to {
-    opacity: 1;
     transform: translateY(0);
+    opacity: 1;
   }
 }
 
@@ -93,47 +95,49 @@
 .dfc-dropdowns-grid {
   display: grid !important;
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)) !important;
-  gap: 1.5rem !important;
   align-items: center !important;
-  margin-bottom: 1.25rem !important;
   width: 100% !important;
+  margin-bottom: 1.25rem !important;
+  gap: 1.5rem !important;
 }
 
-/* Make each dropdown form item a inline grid container so label and select appear inline */
+/* Make each dropdown form item an inline grid container so label and select appear inline */
 .dfc-dropdowns-grid .form-item {
   display: grid !important;
   grid-template-columns: auto 1fr !important;
   align-items: center !important;
-  gap: 0.75rem !important;
-  margin: 0 !important;
   width: 100% !important;
+  margin: 0 !important;
+  gap: 0.75rem !important;
 }
 
 /* Ensure the label doesn't wrap and is vertically centered */
 .dfc-dropdowns-grid .form-item label {
-  font-weight: 600 !important;
-  font-size: 0.88rem !important;
-  color: #0f172a !important;
-  white-space: nowrap !important;
   margin: 0 !important;
+  white-space: nowrap !important;
+  color: #0f172a !important;
+  font-size: 0.88rem !important;
+  font-weight: 600 !important;
 }
 
 /* Ensure select element takes up the remaining space and matches theme style */
 .dfc-dropdowns-grid .form-item select {
   width: 100% !important;
   padding: 8px 12px !important;
-  border-radius: 8px !important;
-  border: 1px solid rgba(15, 23, 42, 0.12) !important;
-  background-color: #ffffff !important;
-  color: #0f172a !important;
-  font-size: 0.9rem !important;
   cursor: pointer !important;
-  transition: border-color 0.2s, box-shadow 0.2s !important;
+  transition:
+    border-color 0.2s,
+    box-shadow 0.2s !important;
+  color: #0f172a !important;
+  border: 1px solid rgba(15, 23, 42, 0.12) !important;
+  border-radius: 8px !important;
+  background-color: #fff !important;
+  font-size: 0.9rem !important;
 }
 
 .dfc-dropdowns-grid .form-item select:focus {
-  outline: none !important;
   border-color: #10b981 !important;
+  outline: none !important;
   box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.15) !important;
 }
 
@@ -142,25 +146,25 @@ form[id^="dynamic-facet-cascade-form"] .form-actions {
   display: flex !important;
   justify-content: flex-end !important;
   margin-top: 1rem !important;
-  background: none !important;
-  border: none !important;
-  box-shadow: none !important;
   padding: 0 !important;
+  border: none !important;
+  background: none !important;
+  box-shadow: none !important;
 }
 
 form[id^="dynamic-facet-cascade-form"] input[type="submit"] {
-  background-color: #10b981 !important;
-  color: white !important;
-  font-weight: 600 !important;
   padding: 10px 24px !important;
-  border-radius: 8px !important;
-  border: none !important;
   cursor: pointer !important;
   transition: all 0.2s ease !important;
+  color: white !important;
+  border: none !important;
+  border-radius: 8px !important;
+  background-color: #10b981 !important;
+  font-weight: 600 !important;
 }
 
 form[id^="dynamic-facet-cascade-form"] input[type="submit"]:hover {
-  background-color: #059669 !important;
   transform: translateY(-1px) !important;
+  background-color: #059669 !important;
   box-shadow: 0 4px 12px rgba(16, 185, 129, 0.15) !important;
 }

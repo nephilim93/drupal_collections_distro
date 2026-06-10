@@ -133,7 +133,7 @@ class DynamicFacetCascadeForm extends FormBase {
 
     if (!$preset) {
       $form['empty_message'] = [
-        '#markup' => $this->t('Please configure search tabs and presets under admin/config/search/dynamic-facet-cascade.'),
+        '#markup' => $this->t('Configure search tabs and presets under admin/config/search/dynamic-facet-cascade.'),
       ];
       return $form;
     }
@@ -142,7 +142,7 @@ class DynamicFacetCascadeForm extends FormBase {
 
     if (empty($tabs)) {
       $form['empty_message'] = [
-        '#markup' => $this->t('Please configure search tabs for the selected preset.'),
+        '#markup' => $this->t('Configure search tabs for the selected preset.'),
       ];
       return $form;
     }
@@ -303,9 +303,9 @@ class DynamicFacetCascadeForm extends FormBase {
           if ($preset->get('cascade_existing_only') && !empty($dom_options) && !empty($dominant_field_id)) {
             $conditions = [];
             for ($l = 0; $l < $num_levels; $l++) {
-              $pcfg = $this->resolveLevelConfig($preset, $l);
-              if (!empty($level_vals[$l]) && !empty($pcfg['field_id'])) {
-                $conditions[$pcfg['field_id']] = $level_vals[$l];
+              $level_config = $this->resolveLevelConfig($preset, $l);
+              if (!empty($level_vals[$l]) && !empty($level_config['field_id'])) {
+                $conditions[$level_config['field_id']] = $level_vals[$l];
               }
             }
             $dom_options = $this->filterOptionsByIndex($preset, $dominant_field_id, $conditions, $dom_options);
@@ -402,9 +402,9 @@ class DynamicFacetCascadeForm extends FormBase {
         if ($level_enabled && $preset->get('cascade_existing_only') && !empty($level_options)) {
           $conditions = [];
           for ($p = 0; $p < $l; $p++) {
-            $pcfg = $this->resolveLevelConfig($preset, $p);
-            if (!empty($level_vals[$p]) && !empty($pcfg['field_id'])) {
-              $conditions[$pcfg['field_id']] = $level_vals[$p];
+            $level_config = $this->resolveLevelConfig($preset, $p);
+            if (!empty($level_vals[$p]) && !empty($level_config['field_id'])) {
+              $conditions[$level_config['field_id']] = $level_vals[$p];
             }
           }
           if (!empty($dominant_val) && !empty($dominant_field_id)) {
@@ -477,10 +477,6 @@ class DynamicFacetCascadeForm extends FormBase {
     }
     return $form;
   }
-
-  // ---------------------------------------------------------------------------
-  // Runtime derivation helpers
-  // ---------------------------------------------------------------------------
 
   /**
    * Resolves the Views view_id and display_id from a page path.
@@ -745,10 +741,6 @@ class DynamicFacetCascadeForm extends FormBase {
     return $facet_key;
   }
 
-  // ---------------------------------------------------------------------------
-  // Taxonomy option loading
-  // ---------------------------------------------------------------------------
-
   /**
    * Loads select options for a taxonomy vocabulary.
    *
@@ -950,10 +942,6 @@ class DynamicFacetCascadeForm extends FormBase {
     }
   }
 
-  // ---------------------------------------------------------------------------
-  // Value resolution helpers (POST → form state → URL params)
-  // ---------------------------------------------------------------------------
-
   /**
    * Resolves a form field value from the best available source.
    *
@@ -1090,10 +1078,6 @@ class DynamicFacetCascadeForm extends FormBase {
     }
     return NULL;
   }
-
-  // ---------------------------------------------------------------------------
-  // Form submit
-  // ---------------------------------------------------------------------------
 
   /**
    * Builds the redirect URL from the active tab's dropdown selections.

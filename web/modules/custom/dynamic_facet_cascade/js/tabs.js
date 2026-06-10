@@ -1,36 +1,47 @@
-(function ($, Drupal, once) {
+/**
+ * @file
+ * Tab switching behavior for the Dynamic Facet Cascade block.
+ */
+
+(($, Drupal, once) => {
   Drupal.behaviors.dfcTabs = {
-    attach: function (context, settings) {
-      once('dfc-tabs', '.dfc-tabs-wrapper', context).forEach(function (wrapper) {
-        var $wrapper = $(wrapper);
-        var $tabs = $wrapper.find('.dfc-tab');
-        var $panes = $wrapper.find('.dfc-tab-pane');
-        var $hiddenInput = $wrapper.find('.dfc-active-tab-input');
+    attach(context) {
+      once('dfc-tabs', '.dfc-tabs-wrapper', context).forEach((wrapper) => {
+        const $wrapper = $(wrapper);
+        const $tabs = $wrapper.find('.dfc-tab');
+        const $panes = $wrapper.find('.dfc-tab-pane');
+        const hiddenInput = wrapper.querySelector('.dfc-active-tab-input');
 
-        $tabs.on('click', function (e) {
+        $tabs.on('click', (e) => {
           e.preventDefault();
-          var $clickedTab = $(this);
-          var targetPane = $clickedTab.data('tab-target');
+          const $clickedTab = $(e.currentTarget);
+          const targetPane = $clickedTab.data('tab-target');
 
-          // Toggle active class on tabs
+          // Toggle active class on tabs.
           $tabs.removeClass('active').attr('aria-selected', 'false');
           $clickedTab.addClass('active').attr('aria-selected', 'true');
 
-          // Toggle visibility on panes
+          // Toggle visibility on panes.
           $panes.hide().removeClass('active');
-          var $activePane = $wrapper.find('[data-tab-pane="' + targetPane + '"]');
+          const $activePane = $wrapper.find(`[data-tab-pane="${targetPane}"]`);
           $activePane.show().addClass('active');
 
-          // Sync value with the hidden tracking element
-          $hiddenInput.val(targetPane);
+          // Sync value with the hidden tracking element.
+          if (hiddenInput) {
+            hiddenInput.value = targetPane;
+          }
         });
 
-        // Set initial state from existing input value or first tab
-        var activeTab = $hiddenInput.val() || $tabs.first().data('tab-target');
+        // Set initial state from existing input value or first tab.
+        const activeTab =
+          (hiddenInput && hiddenInput.value) ||
+          $tabs.first().data('tab-target');
         if (activeTab) {
-          $wrapper.find('.dfc-tab[data-tab-target="' + activeTab + '"]').trigger('click');
+          $wrapper
+            .find(`.dfc-tab[data-tab-target="${activeTab}"]`)
+            .trigger('click');
         }
       });
-    }
+    },
   };
 })(jQuery, Drupal, once);
