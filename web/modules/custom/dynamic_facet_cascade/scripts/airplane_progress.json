@@ -1,0 +1,667 @@
+{
+  "makes_done": [],
+  "models_done": {
+    "Cessna": {
+      "make_tid": 30866,
+      "count": 111,
+      "models_created": 37
+    },
+    "Adam Aircraft": {
+      "make_tid": 30897,
+      "count": 3,
+      "models_created": 3
+    },
+    "Aeronca": {
+      "make_tid": 30898,
+      "count": 4,
+      "models_created": 4
+    },
+    "Aeroprakt": {
+      "make_tid": 30863,
+      "count": 4,
+      "models_created": 4
+    },
+    "Affordaplane": {
+      "make_tid": 30899,
+      "count": 0
+    },
+    "AgustaWestland": {
+      "make_tid": 30900,
+      "count": 4,
+      "models_created": 4
+    },
+    "Airbus": {
+      "make_tid": 22310,
+      "count": 1,
+      "models_created": 1
+    },
+    "Airbus Helicopters (formerly Eurocopter)": {
+      "make_tid": 30901,
+      "count": 5,
+      "models_created": 5
+    },
+    "Alpi Aviation": {
+      "make_tid": 30902,
+      "count": 4,
+      "models_created": 4
+    },
+    "American Champion": {
+      "make_tid": 30903,
+      "count": 6,
+      "models_created": 6
+    },
+    "American Legend": {
+      "make_tid": 30904,
+      "count": 0
+    },
+    "Aqua Air": {
+      "make_tid": 30905,
+      "count": 0
+    },
+    "ATR": {
+      "make_tid": 22322,
+      "count": 2,
+      "models_created": 2
+    },
+    "AutoGyro": {
+      "make_tid": 30906,
+      "count": 1,
+      "models_created": 1
+    },
+    "Aventura": {
+      "make_tid": 30907,
+      "count": 0
+    },
+    "BAC": {
+      "make_tid": 22320,
+      "count": 6,
+      "models_created": 6
+    },
+    "BAC (British Aircraft Corporation)": {
+      "make_tid": 22318,
+      "count": 4,
+      "models_created": 4
+    },
+    "Beechcraft": {
+      "make_tid": 30864,
+      "count": 6,
+      "models_created": 6
+    },
+    "Bell": {
+      "make_tid": 30909,
+      "count": 6,
+      "models_created": 6
+    },
+    "Bell Helicopter": {
+      "make_tid": 30865,
+      "count": 6,
+      "models_created": 6
+    },
+    "Bellanca": {
+      "make_tid": 30910,
+      "count": 7,
+      "models_created": 7
+    },
+    "Blackshape": {
+      "make_tid": 30911,
+      "count": 0
+    },
+    "Boeing": {
+      "make_tid": 22302,
+      "count": 4,
+      "models_created": 4
+    },
+    "Bombardier": {
+      "make_tid": 22311,
+      "count": 2,
+      "models_created": 2
+    },
+    "Bristol": {
+      "make_tid": 22315,
+      "count": 5,
+      "models_created": 5
+    },
+    "BRM Aero": {
+      "make_tid": 30908,
+      "count": 0
+    },
+    "Cabri": {
+      "make_tid": 30913,
+      "count": 0
+    },
+    "Calidus": {
+      "make_tid": 30914,
+      "count": 0
+    },
+    "CGS Aviation": {
+      "make_tid": 30912,
+      "count": 7,
+      "models_created": 7
+    },
+    "Cirrus": {
+      "make_tid": 30915,
+      "count": 4,
+      "models_created": 3
+    },
+    "Cirrus Aircraft": {
+      "make_tid": 30867,
+      "count": 3,
+      "models_created": 3
+    },
+    "COMAC": {
+      "make_tid": 26398,
+      "count": 0
+    },
+    "Convair": {
+      "make_tid": 22304,
+      "count": 11,
+      "models_created": 11
+    },
+    "Culver": {
+      "make_tid": 30916,
+      "count": 2,
+      "models_created": 2
+    },
+    "Curtiss": {
+      "make_tid": 30917,
+      "count": 4,
+      "models_created": 4
+    },
+    "Daher": {
+      "make_tid": 30918,
+      "count": 10,
+      "models_created": 10
+    },
+    "Dassault Aviation": {
+      "make_tid": 30868,
+      "count": 4,
+      "models_created": 4
+    },
+    "De Havilland": {
+      "make_tid": 26400,
+      "count": 8,
+      "models_created": 8
+    },
+    "de Havilland Canada": {
+      "make_tid": 30896,
+      "count": 6,
+      "models_created": 6
+    },
+    "Diamond Aircraft": {
+      "make_tid": 30869,
+      "count": 3,
+      "models_created": 3
+    },
+    "Douglas": {
+      "make_tid": 22303,
+      "count": 3,
+      "models_created": 1
+    },
+    "Eclipse Aviation": {
+      "make_tid": 30919,
+      "count": 1,
+      "models_created": 1
+    },
+    "Edo Aircraft": {
+      "make_tid": 30920,
+      "count": 0
+    },
+    "Embraer": {
+      "make_tid": 22305,
+      "count": 4,
+      "models_created": 3
+    },
+    "Enstrom": {
+      "make_tid": 30921,
+      "count": 4,
+      "models_created": 4
+    },
+    "Enstrom Helicopters": {
+      "make_tid": 30870,
+      "count": 2,
+      "models_created": 2
+    },
+    "Ercoupe": {
+      "make_tid": 30922,
+      "count": 1,
+      "models_created": 1
+    },
+    "Evektor": {
+      "make_tid": 30923,
+      "count": 1,
+      "models_created": 1
+    },
+    "Fairchild": {
+      "make_tid": 30924,
+      "count": 2,
+      "models_created": 2
+    },
+    "Fairchild Aircraft": {
+      "make_tid": 30871,
+      "count": 3,
+      "models_created": 3
+    },
+    "Fisher": {
+      "make_tid": 30925,
+      "count": 0
+    },
+    "Flight Design": {
+      "make_tid": 30872,
+      "count": 0
+    },
+    "Fokker": {
+      "make_tid": 22306,
+      "count": 4,
+      "models_created": 3
+    },
+    "Found Aircraft": {
+      "make_tid": 30926,
+      "count": 0
+    },
+    "General Electric": {
+      "make_tid": 22307,
+      "count": 0
+    },
+    "Glasair": {
+      "make_tid": 30927,
+      "count": 0
+    },
+    "Globe/Temco Swift": {
+      "make_tid": 30928,
+      "count": 2,
+      "models_created": 2
+    },
+    "Grumman": {
+      "make_tid": 30873,
+      "count": 5,
+      "models_created": 5
+    },
+    "Guimbal": {
+      "make_tid": 30929,
+      "count": 0
+    },
+    "Gulfstream": {
+      "make_tid": 30930,
+      "count": 10,
+      "models_created": 10
+    },
+    "Gulfstream Aerospace": {
+      "make_tid": 30874,
+      "count": 9,
+      "models_created": 9
+    },
+    "Hawker Beechcraft": {
+      "make_tid": 30931,
+      "count": 7,
+      "models_created": 7
+    },
+    "Hawker Siddeley": {
+      "make_tid": 22308,
+      "count": 3,
+      "models_created": 3
+    },
+    "Hiller": {
+      "make_tid": 30932,
+      "count": 4,
+      "models_created": 4
+    },
+    "Hiller Aircraft": {
+      "make_tid": 30875,
+      "count": 3,
+      "models_created": 3
+    },
+    "Honda Aircraft": {
+      "make_tid": 30876,
+      "count": 1,
+      "models_created": 1
+    },
+    "HondaJet": {
+      "make_tid": 30933,
+      "count": 1,
+      "models_created": 1
+    },
+    "Hughes": {
+      "make_tid": 30934,
+      "count": 84,
+      "models_created": 42
+    },
+    "Hughes Helicopters": {
+      "make_tid": 30877,
+      "count": 4,
+      "models_created": 4
+    },
+    "Icon Aircraft": {
+      "make_tid": 30935,
+      "count": 1,
+      "models_created": 1
+    },
+    "Icon Aviation": {
+      "make_tid": 30878,
+      "count": 1,
+      "models_created": 1
+    },
+    "Ilyushin": {
+      "make_tid": 26397,
+      "count": 7,
+      "models_created": 3
+    },
+    "Interstate": {
+      "make_tid": 30936,
+      "count": 0
+    },
+    "Jabiru": {
+      "make_tid": 30937,
+      "count": 1,
+      "models_created": 1
+    },
+    "Kitfox": {
+      "make_tid": 30938,
+      "count": 3,
+      "models_created": 3
+    },
+    "Kolb": {
+      "make_tid": 30939,
+      "count": 0
+    },
+    "Lake Aircraft": {
+      "make_tid": 30879,
+      "count": 4,
+      "models_created": 4
+    },
+    "Lancair": {
+      "make_tid": 30880,
+      "count": 4,
+      "models_created": 4
+    },
+    "Legal Eagle": {
+      "make_tid": 30940,
+      "count": 0
+    },
+    "Lockheed": {
+      "make_tid": 22313,
+      "count": 6,
+      "models_created": 6
+    },
+    "Luscombe": {
+      "make_tid": 30941,
+      "count": 2,
+      "models_created": 2
+    },
+    "Magni Gyro": {
+      "make_tid": 30942,
+      "count": 3,
+      "models_created": 3
+    },
+    "Maule": {
+      "make_tid": 30943,
+      "count": 5,
+      "models_created": 5
+    },
+    "McDonnell Douglas": {
+      "make_tid": 22309,
+      "count": 4,
+      "models_created": 4
+    },
+    "MD Helicopters": {
+      "make_tid": 30881,
+      "count": 4,
+      "models_created": 4
+    },
+    "Meyers": {
+      "make_tid": 30944,
+      "count": 0
+    },
+    "Mitsubishi": {
+      "make_tid": 26399,
+      "count": 5,
+      "models_created": 5
+    },
+    "Mooney Aircraft": {
+      "make_tid": 30882,
+      "count": 4,
+      "models_created": 4
+    },
+    "Mosquito": {
+      "make_tid": 30945,
+      "count": 1,
+      "models_created": 1
+    },
+    "Murphy": {
+      "make_tid": 30946,
+      "count": 3,
+      "models_created": 3
+    },
+    "Navion": {
+      "make_tid": 30947,
+      "count": 4,
+      "models_created": 4
+    },
+    "North American Aviation": {
+      "make_tid": 30883,
+      "count": 5,
+      "models_created": 5
+    },
+    "P2008": {
+      "make_tid": 30948,
+      "count": 0
+    },
+    "Pilatus": {
+      "make_tid": 30949,
+      "count": 4,
+      "models_created": 4
+    },
+    "Pilatus Aircraft": {
+      "make_tid": 30884,
+      "count": 3,
+      "models_created": 3
+    },
+    "Piper": {
+      "make_tid": 30950,
+      "count": 127,
+      "models_created": 38
+    },
+    "Piper Aircraft": {
+      "make_tid": 30885,
+      "count": 9,
+      "models_created": 9
+    },
+    "Pipistrel": {
+      "make_tid": 30886,
+      "count": 4,
+      "models_created": 4
+    },
+    "Porterfield": {
+      "make_tid": 30951,
+      "count": 0
+    },
+    "Progressive Aerodyne": {
+      "make_tid": 30952,
+      "count": 3,
+      "models_created": 3
+    },
+    "Quad City": {
+      "make_tid": 30953,
+      "count": 0
+    },
+    "RAF 2000": {
+      "make_tid": 30954,
+      "count": 8,
+      "models_created": 8
+    },
+    "Rans": {
+      "make_tid": 30955,
+      "count": 1,
+      "models_created": 1
+    },
+    "Reims Aviation": {
+      "make_tid": 30956,
+      "count": 1,
+      "models_created": 1
+    },
+    "Robin": {
+      "make_tid": 30957,
+      "count": 4,
+      "models_created": 4
+    },
+    "Robin Aircraft": {
+      "make_tid": 30887,
+      "count": 3,
+      "models_created": 3
+    },
+    "Robinson": {
+      "make_tid": 30958,
+      "count": 3,
+      "models_created": 3
+    },
+    "Robinson Helicopter Company": {
+      "make_tid": 30888,
+      "count": 2,
+      "models_created": 2
+    },
+    "Ryan": {
+      "make_tid": 30959,
+      "count": 6,
+      "models_created": 6
+    },
+    "Safari": {
+      "make_tid": 30960,
+      "count": 0
+    },
+    "Savannah": {
+      "make_tid": 30961,
+      "count": 0
+    },
+    "Schweizer": {
+      "make_tid": 30962,
+      "count": 4,
+      "models_created": 4
+    },
+    "Schweizer Helicopter": {
+      "make_tid": 30889,
+      "count": 3,
+      "models_created": 3
+    },
+    "Sikorsky (civilian)": {
+      "make_tid": 30963,
+      "count": 4,
+      "models_created": 4
+    },
+    "Sling Aircraft": {
+      "make_tid": 30890,
+      "count": 6,
+      "models_created": 6
+    },
+    "Socata": {
+      "make_tid": 30891,
+      "count": 5,
+      "models_created": 5
+    },
+    "Sonex": {
+      "make_tid": 30964,
+      "count": 0
+    },
+    "SportStar": {
+      "make_tid": 30965,
+      "count": 8,
+      "models_created": 8
+    },
+    "Stearman/Boeing": {
+      "make_tid": 30966,
+      "count": 1,
+      "models_created": 1
+    },
+    "Sud Aviation": {
+      "make_tid": 22314,
+      "count": 3,
+      "models_created": 3
+    },
+    "Taylorcraft": {
+      "make_tid": 30968,
+      "count": 5,
+      "models_created": 5
+    },
+    "Tecnam": {
+      "make_tid": 30892,
+      "count": 4,
+      "models_created": 4
+    },
+    "Thurston": {
+      "make_tid": 30969,
+      "count": 0
+    },
+    "TL Ultralight": {
+      "make_tid": 30967,
+      "count": 4,
+      "models_created": 4
+    },
+    "Trans-Canada Air Lines (TCA) / Canadair": {
+      "make_tid": 22319,
+      "count": 4,
+      "models_created": 4
+    },
+    "Tupolev": {
+      "make_tid": 26396,
+      "count": 6,
+      "models_created": 3
+    },
+    "Turboprop": {
+      "make_tid": 22321,
+      "count": 0
+    },
+    "Van's Aircraft": {
+      "make_tid": 30893,
+      "count": 7,
+      "models_created": 7
+    },
+    "Vans": {
+      "make_tid": 30970,
+      "count": 92,
+      "models_created": 20
+    },
+    "Vickers": {
+      "make_tid": 22316,
+      "count": 3,
+      "models_created": 2
+    },
+    "Vickers Viscount": {
+      "make_tid": 22317,
+      "count": 1,
+      "models_created": 1
+    },
+    "Vickers-Armstrongs": {
+      "make_tid": 22312,
+      "count": 5,
+      "models_created": 5
+    },
+    "Wipaire": {
+      "make_tid": 30971,
+      "count": 6,
+      "models_created": 6
+    },
+    "Zenair": {
+      "make_tid": 30972,
+      "count": 1,
+      "models_created": 1
+    },
+    "Zenith": {
+      "make_tid": 30973,
+      "count": 7,
+      "models_created": 7
+    },
+    "Zenith Aircraft": {
+      "make_tid": 30894,
+      "count": 110,
+      "models_created": 26
+    },
+    "Zlin": {
+      "make_tid": 30974,
+      "count": 5,
+      "models_created": 5
+    },
+    "Zlin Aircraft": {
+      "make_tid": 30895,
+      "count": 5,
+      "models_created": 5
+    }
+  }
+}

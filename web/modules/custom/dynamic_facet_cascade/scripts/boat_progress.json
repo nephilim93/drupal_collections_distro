@@ -1,0 +1,529 @@
+{
+  "brands_done": [],
+  "models_done": {
+    "AB Inflatables": {
+      "brand_tid": 31934,
+      "count": 5,
+      "models_created": 5
+    },
+    "Absolute": {
+      "brand_tid": 31935,
+      "count": 0
+    },
+    "Almar": {
+      "brand_tid": 31936,
+      "count": 0
+    },
+    "Alumacraft": {
+      "brand_tid": 31937,
+      "count": 7,
+      "models_created": 7
+    },
+    "American President Lines": {
+      "brand_tid": 22881,
+      "count": 0
+    },
+    "Apreamare": {
+      "brand_tid": 31938,
+      "count": 2,
+      "models_created": 2
+    },
+    "Avon": {
+      "brand_tid": 31939,
+      "count": 0
+    },
+    "Azimut": {
+      "brand_tid": 22912,
+      "count": 5,
+      "models_created": 3
+    },
+    "Azzam": {
+      "brand_tid": 22919,
+      "count": 0
+    },
+    "Bassmaster": {
+      "brand_tid": 31940,
+      "count": 6,
+      "models_created": 6
+    },
+    "Bavaria": {
+      "brand_tid": 31941,
+      "count": 5,
+      "models_created": 5
+    },
+    "Bayliner": {
+      "brand_tid": 31942,
+      "count": 6,
+      "models_created": 6
+    },
+    "Beneteau": {
+      "brand_tid": 22898,
+      "count": 6,
+      "models_created": 5
+    },
+    "Bennington": {
+      "brand_tid": 31943,
+      "count": 5,
+      "models_created": 5
+    },
+    "Boston Whaler": {
+      "brand_tid": 22897,
+      "count": 9,
+      "models_created": 9
+    },
+    "Cape Horn": {
+      "brand_tid": 31944,
+      "count": 0
+    },
+    "Capelli": {
+      "brand_tid": 31945,
+      "count": 2,
+      "models_created": 2
+    },
+    "Caribe": {
+      "brand_tid": 31946,
+      "count": 5,
+      "models_created": 5
+    },
+    "Carnival Corporation & plc": {
+      "brand_tid": 22892,
+      "count": 0
+    },
+    "Catalina": {
+      "brand_tid": 31947,
+      "count": 5,
+      "models_created": 5
+    },
+    "Center State": {
+      "brand_tid": 22921,
+      "count": 0
+    },
+    "Chaparral": {
+      "brand_tid": 26466,
+      "count": 5,
+      "models_created": 4
+    },
+    "Chris-Craft": {
+      "brand_tid": 22903,
+      "count": 5,
+      "models_created": 4
+    },
+    "CMA CGM": {
+      "brand_tid": 22883,
+      "count": 0
+    },
+    "Cobalt": {
+      "brand_tid": 26468,
+      "count": 4,
+      "models_created": 4
+    },
+    "Contender": {
+      "brand_tid": 31948,
+      "count": 2,
+      "models_created": 2
+    },
+    "COSCO Shipping": {
+      "brand_tid": 22884,
+      "count": 0
+    },
+    "Costa Cruises": {
+      "brand_tid": 22891,
+      "count": 0
+    },
+    "Crestliner": {
+      "brand_tid": 31949,
+      "count": 6,
+      "models_created": 6
+    },
+    "CSCL": {
+      "brand_tid": 22887,
+      "count": 0
+    },
+    "Cunard Line": {
+      "brand_tid": 22882,
+      "count": 0
+    },
+    "DeFever": {
+      "brand_tid": 31950,
+      "count": 0
+    },
+    "Dufour": {
+      "brand_tid": 31951,
+      "count": 3,
+      "models_created": 3
+    },
+    "Fairline": {
+      "brand_tid": 22901,
+      "count": 0
+    },
+    "Falcon": {
+      "brand_tid": 31952,
+      "count": 0
+    },
+    "Feadship": {
+      "brand_tid": 22917,
+      "count": 0
+    },
+    "Ferretti": {
+      "brand_tid": 31953,
+      "count": 6,
+      "models_created": 6
+    },
+    "Fiart": {
+      "brand_tid": 31954,
+      "count": 6,
+      "models_created": 6
+    },
+    "Formula": {
+      "brand_tid": 22905,
+      "count": 4,
+      "models_created": 3
+    },
+    "Fountain": {
+      "brand_tid": 22910,
+      "count": 3,
+      "models_created": 3
+    },
+    "Fountaine Pajot": {
+      "brand_tid": 22906,
+      "count": 4,
+      "models_created": 4
+    },
+    "Four Winns": {
+      "brand_tid": 31955,
+      "count": 5,
+      "models_created": 5
+    },
+    "Glastron": {
+      "brand_tid": 31956,
+      "count": 3,
+      "models_created": 3
+    },
+    "Glen-Lough": {
+      "brand_tid": 22915,
+      "count": 5,
+      "models_created": 5
+    },
+    "Glen-Lurigan": {
+      "brand_tid": 22923,
+      "count": 4,
+      "models_created": 4
+    },
+    "Godfrey": {
+      "brand_tid": 31957,
+      "count": 1,
+      "models_created": 1
+    },
+    "Grady-White": {
+      "brand_tid": 22909,
+      "count": 4,
+      "models_created": 4
+    },
+    "Grand Banks": {
+      "brand_tid": 31958,
+      "count": 7,
+      "models_created": 7
+    },
+    "Hallberg-Rassy": {
+      "brand_tid": 31959,
+      "count": 4,
+      "models_created": 4
+    },
+    "Hanse": {
+      "brand_tid": 31960,
+      "count": 6,
+      "models_created": 6
+    },
+    "Hapag-Lloyd": {
+      "brand_tid": 22886,
+      "count": 0
+    },
+    "Harris": {
+      "brand_tid": 31961,
+      "count": 4,
+      "models_created": 4
+    },
+    "Honda Aquatrax": {
+      "brand_tid": 31962,
+      "count": 0
+    },
+    "Hunter": {
+      "brand_tid": 31963,
+      "count": 2,
+      "models_created": 2
+    },
+    "Island Packet": {
+      "brand_tid": 31964,
+      "count": 2,
+      "models_created": 2
+    },
+    "Jeanneau": {
+      "brand_tid": 26465,
+      "count": 5,
+      "models_created": 4
+    },
+    "Kawasaki Jet Ski": {
+      "brand_tid": 31965,
+      "count": 3,
+      "models_created": 3
+    },
+    "Lanai": {
+      "brand_tid": 22899,
+      "count": 5,
+      "models_created": 5
+    },
+    "Larson": {
+      "brand_tid": 31966,
+      "count": 5,
+      "models_created": 5
+    },
+    "Legend": {
+      "brand_tid": 31967,
+      "count": 5,
+      "models_created": 5
+    },
+    "Lund": {
+      "brand_tid": 31968,
+      "count": 3,
+      "models_created": 3
+    },
+    "Maersk Line": {
+      "brand_tid": 22885,
+      "count": 0
+    },
+    "Mainship": {
+      "brand_tid": 31969,
+      "count": 3,
+      "models_created": 3
+    },
+    "Mako": {
+      "brand_tid": 31970,
+      "count": 5,
+      "models_created": 5
+    },
+    "Manitou": {
+      "brand_tid": 31971,
+      "count": 4,
+      "models_created": 4
+    },
+    "Mercury Marine": {
+      "brand_tid": 22902,
+      "count": 7,
+      "models_created": 7
+    },
+    "MirroCraft": {
+      "brand_tid": 31972,
+      "count": 7,
+      "models_created": 7
+    },
+    "Monterey": {
+      "brand_tid": 22911,
+      "count": 4,
+      "models_created": 4
+    },
+    "MSC": {
+      "brand_tid": 22894,
+      "count": 0
+    },
+    "MSC Cruising": {
+      "brand_tid": 22888,
+      "count": 0
+    },
+    "Nitro": {
+      "brand_tid": 31973,
+      "count": 0
+    },
+    "Nordhavn": {
+      "brand_tid": 31974,
+      "count": 1,
+      "models_created": 1
+    },
+    "Old Town": {
+      "brand_tid": 31975,
+      "count": 0
+    },
+    "P&O Cruises": {
+      "brand_tid": 22890,
+      "count": 0
+    },
+    "Perception": {
+      "brand_tid": 31976,
+      "count": 4,
+      "models_created": 4
+    },
+    "Pershing": {
+      "brand_tid": 22918,
+      "count": 4,
+      "models_created": 4
+    },
+    "Phoenix": {
+      "brand_tid": 31977,
+      "count": 4,
+      "models_created": 4
+    },
+    "Princess": {
+      "brand_tid": 31978,
+      "count": 5,
+      "models_created": 5
+    },
+    "Princess Yachts": {
+      "brand_tid": 22913,
+      "count": 3,
+      "models_created": 3
+    },
+    "Pursuit": {
+      "brand_tid": 26469,
+      "count": 4,
+      "models_created": 2
+    },
+    "Quicksilver": {
+      "brand_tid": 31979,
+      "count": 5,
+      "models_created": 5
+    },
+    "Ranger": {
+      "brand_tid": 31980,
+      "count": 5,
+      "models_created": 5
+    },
+    "Regal": {
+      "brand_tid": 22904,
+      "count": 5,
+      "models_created": 2
+    },
+    "Regal Marine": {
+      "brand_tid": 22907,
+      "count": 4,
+      "models_created": 4
+    },
+    "Regal Yacht": {
+      "brand_tid": 22908,
+      "count": 4,
+      "models_created": 4
+    },
+    "Riviera": {
+      "brand_tid": 31981,
+      "count": 5,
+      "models_created": 5
+    },
+    "Robalo": {
+      "brand_tid": 31982,
+      "count": 3,
+      "models_created": 3
+    },
+    "Royal Caribbean International": {
+      "brand_tid": 22889,
+      "count": 0
+    },
+    "Sanlorenzo": {
+      "brand_tid": 22920,
+      "count": 7,
+      "models_created": 7
+    },
+    "Sea Ray": {
+      "brand_tid": 22896,
+      "count": 3,
+      "models_created": 0
+    },
+    "Sea Week": {
+      "brand_tid": 22922,
+      "count": 7,
+      "models_created": 7
+    },
+    "Sea-Doo": {
+      "brand_tid": 31983,
+      "count": 4,
+      "models_created": 4
+    },
+    "Seaspan Corporation": {
+      "brand_tid": 22893,
+      "count": 0
+    },
+    "Selene": {
+      "brand_tid": 31984,
+      "count": 4,
+      "models_created": 4
+    },
+    "Shenley": {
+      "brand_tid": 22900,
+      "count": 7,
+      "models_created": 7
+    },
+    "Skeeter": {
+      "brand_tid": 31985,
+      "count": 3,
+      "models_created": 3
+    },
+    "Smoker Craft": {
+      "brand_tid": 31986,
+      "count": 8,
+      "models_created": 8
+    },
+    "Stratos": {
+      "brand_tid": 31987,
+      "count": 0
+    },
+    "Sun Tracker": {
+      "brand_tid": 31988,
+      "count": 0
+    },
+    "Sunseeker": {
+      "brand_tid": 22914,
+      "count": 4,
+      "models_created": 3
+    },
+    "Sweetwater": {
+      "brand_tid": 31989,
+      "count": 0
+    },
+    "Sylvan": {
+      "brand_tid": 31990,
+      "count": 5,
+      "models_created": 5
+    },
+    "Tracker": {
+      "brand_tid": 31991,
+      "count": 4,
+      "models_created": 4
+    },
+    "Triton": {
+      "brand_tid": 22916,
+      "count": 4,
+      "models_created": 4
+    },
+    "Viking": {
+      "brand_tid": 26467,
+      "count": 2,
+      "models_created": 1
+    },
+    "Viking Yachts": {
+      "brand_tid": 26470,
+      "count": 2,
+      "models_created": 2
+    },
+    "Wilderness Systems": {
+      "brand_tid": 31992,
+      "count": 2,
+      "models_created": 2
+    },
+    "Yamaha": {
+      "brand_tid": 31993,
+      "count": 6,
+      "models_created": 6
+    },
+    "Yamaha WaveRunner": {
+      "brand_tid": 31994,
+      "count": 4,
+      "models_created": 4
+    },
+    "Yang Ming Marine Transport Corporation": {
+      "brand_tid": 22895,
+      "count": 0
+    },
+    "Zodiac": {
+      "brand_tid": 31995,
+      "count": 6,
+      "models_created": 6
+    }
+  }
+}

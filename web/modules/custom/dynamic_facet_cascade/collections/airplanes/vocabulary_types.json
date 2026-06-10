@@ -1,26 +1,35 @@
 [
   {
-    "name": "Single-Engine Piston",
-    "description": "Airplanes powered by a single piston engine."
+    "name": "Piston Single"
   },
   {
-    "name": "Multi-Engine / Twin",
-    "description": "Airplanes equipped with two or more engines for redundancy and power."
+    "name": "Piston Twin"
   },
   {
-    "name": "Turboprop & Jet",
-    "description": "High-speed gas turbine-driven propeller or pure jet aircraft."
+    "name": "Turboprop"
   },
   {
-    "name": "Experimental & Homebuilt",
-    "description": "Amateur-built or experimental research aircraft."
+    "name": "Jet Aircraft"
   },
   {
-    "name": "Light Sport & Ultralight",
-    "description": "Lightweight, simple aircraft designed for recreational flight."
+    "name": "Light Sport Aircraft"
   },
   {
-    "name": "Vintage & Warbirds",
-    "description": "Historic and military aircraft from previous eras."
+    "name": "Experimental"
+  },
+  {
+    "name": "Floatplanes"
+  },
+  {
+    "name": "Helicopters"
+  },
+  {
+    "name": "Warbirds"
+  },
+  {
+    "name": "Incomplete Projects"
+  },
+  {
+    "name": "Salvage"
   }
 ]

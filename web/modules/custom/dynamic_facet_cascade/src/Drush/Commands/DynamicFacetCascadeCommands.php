@@ -86,6 +86,33 @@ class DynamicFacetCascadeCommands extends DrushCommands {
   }
 
   /**
+   * Create a multi-value entity reference field programmatically.
+   */
+  protected function createEntityReferenceFieldMultiple($field_name, $entity_type, $bundle, $label, $target_vocabulary) {
+    if (!FieldStorageConfig::loadByName($entity_type, $field_name)) {
+      FieldStorageConfig::create([
+        'field_name' => $field_name,
+        'entity_type' => $entity_type,
+        'type' => 'entity_reference',
+        'cardinality' => -1,
+        'settings' => ['target_type' => 'taxonomy_term'],
+      ])->save();
+    }
+    if (!FieldConfig::loadByName($entity_type, $bundle, $field_name)) {
+      FieldConfig::create([
+        'field_name' => $field_name,
+        'entity_type' => $entity_type,
+        'bundle' => $bundle,
+        'label' => $label,
+        'settings' => [
+          'handler' => 'default:taxonomy_term',
+          'handler_settings' => ['target_bundles' => [$target_vocabulary => $target_vocabulary]],
+        ],
+      ])->save();
+    }
+  }
+
+  /**
    * Helper to create a vocabulary if it doesn't exist.
    */
   protected function createVocabulary($vid, $name) {
@@ -987,14 +1014,27 @@ class DynamicFacetCascadeCommands extends DrushCommands {
 
     $this->output()->writeln(sprintf('Starting import of %s models from JSON...', $collection));
 
+    // Collection-specific vocabulary IDs.
+    $mission_types_vid = $prefix . '_mission_types';
+
     // 1. Ensure vocabularies exist.
     $this->createVocabulary($brands_vid, $brands_label);
     $this->createVocabulary($models_vid, $models_label);
     $this->createVocabulary($eras_vid, $eras_label);
     $this->createVocabulary($types_vid, $types_label);
+    $this->createVocabulary($mission_types_vid, $label_prefix . ' Mission Types');
 
     // 2. Ensure field_brand reference field is created on models.
     $this->createEntityReferenceField('field_brand', 'taxonomy_term', $models_vid, 'Brand Reference', $brands_vid);
+    // For airplanes/boats: ensure type and mission_type fields exist.
+    if ($collection === 'airplanes') {
+      $this->createEntityReferenceField('field_airplane_type', 'taxonomy_term', $models_vid, 'Aircraft Type', $types_vid);
+      $this->createEntityReferenceFieldMultiple('field_mission_type', 'taxonomy_term', $models_vid, 'Mission Type', $mission_types_vid);
+    }
+    if ($collection === 'boats') {
+      $this->createEntityReferenceField('field_boat_type', 'taxonomy_term', $models_vid, 'Boat Type', $types_vid);
+      $this->createEntityReferenceFieldMultiple('field_mission_type', 'taxonomy_term', $models_vid, 'Mission Type', $mission_types_vid);
+    }
 
     // 3. Resolve module path.
     $module_handler = \Drupal::service('module_handler');
@@ -1032,6 +1072,30 @@ class DynamicFacetCascadeCommands extends DrushCommands {
         }
         if ($types_created > 0) {
           $this->logger()->success(sprintf('Imported %d new types into "%s" vocabulary.', $types_created, $types_vid));
+        }
+      }
+    }
+
+    // 4b. Import Mission Types (airplanes only)
+    $mission_filepath = \Drupal::root() . '/' . $module_path . '/collections/' . $collection . '/vocabulary_mission_types.json';
+    if (file_exists($mission_filepath)) {
+      $mission_data = json_decode(file_get_contents($mission_filepath), TRUE);
+      if (is_array($mission_data)) {
+        $mission_storage = $this->entityTypeManager->getStorage('taxonomy_term');
+        $missions_created = 0;
+        foreach ($mission_data as $item) {
+          $name = trim($item['name']);
+          if (empty($name)) {
+            continue;
+          }
+          $existing = $mission_storage->loadByProperties(['name' => $name, 'vid' => $mission_types_vid]);
+          if (empty($existing)) {
+            Term::create(['name' => $name, 'vid' => $mission_types_vid, 'langcode' => 'en', 'status' => 1])->save();
+            $missions_created++;
+          }
+        }
+        if ($missions_created > 0) {
+          $this->logger()->success(sprintf('Imported %d new mission types into "%s".', $missions_created, $mission_types_vid));
         }
       }
     }
@@ -1143,6 +1207,18 @@ class DynamicFacetCascadeCommands extends DrushCommands {
     $models_created = 0;
     $brands_created_on_the_fly = 0;
 
+    // Build type and mission lookup maps for airplanes and boats.
+    $type_map = [];
+    $mission_map = [];
+    if ($collection === 'airplanes' || $collection === 'boats') {
+      foreach ($term_storage->loadByProperties(['vid' => $types_vid]) as $t) {
+        $type_map[$t->getName()] = $t->id();
+      }
+      foreach ($term_storage->loadByProperties(['vid' => $mission_types_vid]) as $t) {
+        $mission_map[$t->getName()] = $t->id();
+      }
+    }
+
     foreach ($models_data as $model) {
       $name = trim($model['name']);
       $parent_name = trim($model['parent_name']);
@@ -1194,19 +1270,33 @@ class DynamicFacetCascadeCommands extends DrushCommands {
       $existing_tids = $query->execute();
 
       if (empty($existing_tids)) {
-        // Create the Model term.
-        $model_term = Term::create([
+        $fields = [
           'name' => $name,
           'vid' => $models_vid,
           'field_brand' => $brand_id,
           'langcode' => 'en',
           'status' => 1,
-          'description' => [
-            'value' => $desc,
-            'format' => 'plain_text',
-          ],
-        ]);
-        $model_term->save();
+          'description' => ['value' => $desc, 'format' => 'plain_text'],
+        ];
+        // Airplane/boat-specific: set type and mission_type from JSON.
+        if ($collection === 'airplanes' || $collection === 'boats') {
+          $type_name = $model['type'] ?? '';
+          $type_field = ($collection === 'boats') ? 'field_boat_type' : 'field_airplane_type';
+          if ($type_name && isset($type_map[$type_name])) {
+            $fields[$type_field] = [['target_id' => $type_map[$type_name]]];
+          }
+          $mission_names = $model['mission_types'] ?? [];
+          $mission_refs = [];
+          foreach ($mission_names as $mn) {
+            if (isset($mission_map[$mn])) {
+              $mission_refs[] = ['target_id' => $mission_map[$mn]];
+            }
+          }
+          if ($mission_refs) {
+            $fields['field_mission_type'] = $mission_refs;
+          }
+        }
+        Term::create($fields)->save();
         $models_created++;
       }
 
@@ -1300,98 +1390,84 @@ class DynamicFacetCascadeCommands extends DrushCommands {
       return;
     }
 
-    // Load brands for lookup: [lowercase name => term_id]
-    $brand_terms = $term_storage->loadByProperties(['vid' => $brands_vid]);
-    $brands_map = [];
-    foreach ($brand_terms as $bt) {
-      $brands_map[strtolower(trim($bt->label()))] = $bt->id();
-    }
-
     $processed = 0;
     $versions_created = 0;
+    $versions_updated = 0;
     $models_created_on_the_fly = 0;
+
+    // In-memory maps to avoid repeated DB queries.
+    $version_name_map = [];  // lowercase name => tid (for deduplication)
+    $model_name_map   = [];  // lowercase name => tid
+
+    // Seed model map from existing terms.
+    foreach ($term_storage->loadByProperties(['vid' => $models_vid]) as $mt) {
+      $model_name_map[strtolower(trim($mt->label()))] = $mt->id();
+    }
 
     foreach ($versions_data as $version_item) {
       $version_name = trim($version_item['name']);
       $parent_model_name = trim($version_item['parent_name']);
-      $desc = isset($version_item['description']) ? trim($version_item['description']) : '';
 
       if (empty($version_name) || empty($parent_model_name)) {
         continue;
       }
 
-      // Try to determine brand from description prefix
-      $brand_id = NULL;
-      foreach ($brands_map as $b_name => $bid) {
-        if (stripos($desc, $b_name) === 0) {
-          $brand_id = $bid;
-          break;
-        }
-      }
-
-      // Lookup the model in models vocabulary
-      $model_term_id = NULL;
-      if ($brand_id) {
-        $model_tids = $term_storage->getQuery()
-          ->accessCheck(FALSE)
-          ->condition('vid', $models_vid)
-          ->condition('name', $parent_model_name)
-          ->condition('field_brand', $brand_id)
-          ->execute();
-        if (!empty($model_tids)) {
-          $model_term_id = reset($model_tids);
-        }
+      // Resolve model term ID.
+      $model_key = strtolower($parent_model_name);
+      if (isset($model_name_map[$model_key])) {
+        $model_term_id = $model_name_map[$model_key];
       }
       else {
-        // Fallback: search globally by name
-        $model_tids = $term_storage->getQuery()
-          ->accessCheck(FALSE)
-          ->condition('vid', $models_vid)
-          ->condition('name', $parent_model_name)
-          ->execute();
-        if (!empty($model_tids)) {
-          $model_term_id = reset($model_tids);
-        }
-      }
-
-      // If model not found, create it under the brand
-      if (!$model_term_id) {
+        // Create missing model.
         $model_term = Term::create([
           'name' => $parent_model_name,
           'vid' => $models_vid,
-          'field_brand' => $brand_id,
           'langcode' => 'en',
           'status' => 1,
         ]);
         $model_term->save();
         $model_term_id = $model_term->id();
+        $model_name_map[$model_key] = $model_term_id;
         $models_created_on_the_fly++;
       }
 
-      // Create version term
-      $term = Term::create([
-        'name' => $version_name,
-        'vid' => $versions_vid,
-        'field_model' => $model_term_id,
-        'langcode' => 'en',
-        'status' => 1,
-        'description' => [
-          'value' => $desc,
-          'format' => 'plain_text',
-        ],
-      ]);
-      $term->save();
-      $versions_created++;
+      // Deduplicate versions by name: reuse existing term, add model to field_model.
+      $version_key = strtolower($version_name);
+      if (isset($version_name_map[$version_key])) {
+        $vterm = $term_storage->load($version_name_map[$version_key]);
+        $current_refs = array_column($vterm->get('field_model')->getValue(), 'target_id');
+        if (!in_array($model_term_id, $current_refs)) {
+          $current_refs[] = $model_term_id;
+          $vterm->set('field_model', array_map(fn($id) => ['target_id' => $id], $current_refs));
+          $vterm->save();
+          $versions_updated++;
+        }
+      }
+      else {
+        $vterm = Term::create([
+          'name' => $version_name,
+          'vid' => $versions_vid,
+          'field_model' => [['target_id' => $model_term_id]],
+          'langcode' => 'en',
+          'status' => 1,
+        ]);
+        $vterm->save();
+        $version_name_map[$version_key] = $vterm->id();
+        $versions_created++;
+      }
 
       $processed++;
       if ($processed % 200 === 0) {
-        $this->output()->writeln(sprintf('Processed %d versions...', $processed));
+        $this->output()->writeln(sprintf('Processed %d version rows...', $processed));
         $term_storage->resetCache();
         gc_collect_cycles();
       }
     }
 
-    $this->logger()->success(sprintf('Import complete. Created %d versions (and %d models on the fly). Total records: %d.', $versions_created, $models_created_on_the_fly, $processed));
+    $this->logger()->success(sprintf(
+      'Import complete. Created %d versions, updated %d (multi-model), %d models on the fly. Total rows: %d.',
+      $versions_created, $versions_updated, $models_created_on_the_fly, $processed
+    ));
   }
 
   /**

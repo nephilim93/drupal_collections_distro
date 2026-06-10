@@ -5,7 +5,18 @@ namespace Drupal\dynamic_facet_cascade\Entity;
 use Drupal\Core\Config\Entity\ConfigEntityBase;
 
 /**
- * Defines the Dynamic Facet Cascade Preset entity.
+ * Defines the Dynamic Facet Cascade Preset config entity.
+ *
+ * One preset = one block variant in the Block Layout UI. A preset describes:
+ *  - Which Search API view to redirect to on submit.
+ *  - The ordered cascade chain (Brand → Model → Version), each pointing to a
+ *    configured Facets entity. All runtime details (vocabulary, reference
+ *    field, URL alias) are derived from the Facets entity — not stored here.
+ *  - One or more named tabs, each with an independent "dominant" dimension
+ *    (e.g. Year, Era) and per-tab dropdown visibility/weight settings.
+ *
+ * Config is exported under the "dynamic_facet_cascade.preset.*" key and can be
+ * deployed via config:import / Features like any Drupal config entity.
  *
  * @ConfigEntityType(
  *   id = "dynamic_facet_cascade_preset",
@@ -44,27 +55,64 @@ use Drupal\Core\Config\Entity\ConfigEntityBase;
  */
 class DynamicFacetCascadePreset extends ConfigEntityBase {
 
-  /** @var string */
+  /**
+   * Machine name, also used as the block derivative ID.
+   *
+   * @var string
+   */
   protected $id;
 
-  /** @var string */
+  /**
+   * Human-readable label shown in the Block Layout UI.
+   *
+   * @var string
+   */
   protected $label;
 
-  /** @var string */
+  /**
+   * Path of the Search API view page to redirect to on submit.
+   *
+   * E.g. "/search" or "/vehicles/search".
+   *
+   * @var string
+   */
   public $search_view_path;
 
-  /** @var string */
+  /**
+   * How selected term IDs are encoded in the redirect URL.
+   *
+   * One of: 'tid' (numeric TID), 'name' (raw label), 'slug' (CSS-clean slug).
+   *
+   * @var string
+   */
   public $facet_value_type;
 
-  /** @var bool */
+  /**
+   * Whether dropdown options are limited to terms with indexed content.
+   *
+   * When TRUE, options are filtered against the Search API index
+   * (content-based cascade mode). When FALSE (default), all taxonomy terms
+   * are shown regardless of content (taxonomy-based cascade mode — faster,
+   * curated catalogs).
+   *
+   * @var bool
+   */
   public $cascade_existing_only;
 
   /**
-   * Ordered cascade level definitions.
+   * Ordered list of cascade level definitions.
    *
-   * Each element: ['facet_id' => 'brand', 'label' => 'Make']
-   * The facet_id references a configured Facets entity for the selected view.
-   * All other details (field, vocabulary, URL alias) are derived at runtime.
+   * Current format (stored since Facets-entity refactor):
+   *   [['facet_id' => 'car_brand', 'label' => 'Make'], ...]
+   *
+   * Legacy format (saved before the refactor — transparently supported):
+   *   [['vocabulary' => 'car_brands', 'reference_field' => 'field_brand',
+   *     'index_field' => 'field_brand', 'facet_key' => 'f[0]=brand',
+   *     'label' => 'Make'], ...]
+   *
+   * All runtime details (vocabulary, reference_field, url_alias) are derived
+   * from the Facets entity at request time — not stored here. Re-saving via
+   * the admin form upgrades a legacy preset to the current format.
    *
    * @var array
    */
@@ -73,18 +121,36 @@ class DynamicFacetCascadePreset extends ConfigEntityBase {
   /**
    * Tab variation definitions.
    *
+   * Each element:
+   * [
+   *   'label'                => 'By Year',
+   *   'dominant_facet_id'    => 'car_year',       // Facets entity ID
+   *   'dominant_locked_term' => '',                // TID or '' for open
+   *   'dominant_hidden'      => FALSE,             // silent injection flag
+   *   'dropdowns' => [
+   *     'dominant'  => ['enabled' => 1, 'weight' => 2],
+   *     'level_1'   => ['enabled' => 1, 'weight' => 0],
+   *     'level_2'   => ['enabled' => 1, 'weight' => 1],
+   *   ],
+   * ]
+   *
    * @var array
    */
   public $tabs;
 
   /**
-   * Returns the cascade levels configuration.
+   * Returns the cascade levels configuration array.
    *
-   * New format: [['index_field' => ..., 'label' => ...], ...]
+   * Handles the transition between old and new config formats:
+   * - Current format: ['facet_id', 'label']
+   * - Old format: ['vocabulary', 'reference_field', 'index_field', ...]
    *
-   * Backward-compat: if a level was saved in the old format (has 'vocabulary'
-   * but no 'index_field') it is returned as-is so old presets don't crash on
-   * read. They just need to be re-saved via the admin form to upgrade.
+   * Old-format presets are returned as-is (they still work at runtime via the
+   * backward-compat paths in DynamicFacetCascadeForm::resolveLevelConfig()).
+   * They only need a re-save to be upgraded to the new format.
+   *
+   * @return array
+   *   The stored cascade_levels array, or [] if not set.
    */
   public function getLevels(): array {
     $stored = $this->get('cascade_levels');
@@ -96,10 +162,18 @@ class DynamicFacetCascadePreset extends ConfigEntityBase {
 
   /**
    * Returns the dominant Facets entity ID for a given tab index.
+   *
+   * Supports both the current key ('dominant_facet_id') and the legacy key
+   * ('dominant_field') written by earlier versions of the module.
+   *
+   * @param int $tab_idx
+   *   Zero-based tab index.
+   *
+   * @return string|null
+   *   Facets entity machine name, or NULL if not set.
    */
   public function getTabDominantFacetId(int $tab_idx): ?string {
     $tabs = $this->get('tabs') ?: [];
-    // Support both new (dominant_facet_id) and old (dominant_field) keys.
     return $tabs[$tab_idx]['dominant_facet_id'] ?? $tabs[$tab_idx]['dominant_field'] ?? NULL;
   }
 

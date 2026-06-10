@@ -1,872 +1,4050 @@
 [
   {
-    "name": "260",
-    "parent_name": "Sundancer",
-    "description": "A popular sport cruiser known for its sporty handling and enclosed head, ideal for weekend coastal cruising. Built with fiberglass construction."
+    "name": "Base",
+    "parent_name": "21"
+  },
+  {
+    "name": "Base",
+    "parent_name": "25"
+  },
+  {
+    "name": "Base",
+    "parent_name": "30"
+  },
+  {
+    "name": "350",
+    "parent_name": "350"
+  },
+  {
+    "name": "Base",
+    "parent_name": "35"
+  },
+  {
+    "name": "400",
+    "parent_name": "400"
+  },
+  {
+    "name": "Base",
+    "parent_name": "40"
+  },
+  {
+    "name": "500",
+    "parent_name": "500"
+  },
+  {
+    "name": "220",
+    "parent_name": "Accumulator"
+  },
+  {
+    "name": "250",
+    "parent_name": "Accumulator"
+  },
+  {
+    "name": "280",
+    "parent_name": "Alpha"
   },
   {
     "name": "320",
-    "parent_name": "Sundancer",
-    "description": "A larger, more comfortable sport cruiser offering increased living space and amenities for extended trips. Featured a wraparound windshield."
-  },
-  {
-    "name": "370",
-    "parent_name": "Sundancer",
-    "description": "The flagship version of the Sundancer line, offering maximum luxury and capacity for a large family or group. Known for its spacious cabin."
-  },
-  {
-    "name": "190",
-    "parent_name": "Outrage",
-    "description": "A classic, stable day boat designed for fishing and recreational use. Known for its non-negotiable safety design."
-  },
-  {
-    "name": "230",
-    "parent_name": "Outrage",
-    "description": "A versatile mid-sized hull, perfect for family outings and light offshore fishing. Retained the signature Whaler stability."
-  },
-  {
-    "name": "270",
-    "parent_name": "Outrage",
-    "description": "A substantial and robust vessel, capable of handling moderate offshore conditions while maintaining Whaler reliability."
-  },
-  {
-    "name": "330",
-    "parent_name": "Outrage",
-    "description": "The largest Outrage model, designed for serious offshore use and accommodating multiple guests comfortably."
-  },
-  {
-    "name": "35.1",
-    "parent_name": "Oceanis",
-    "description": "A well-regarded cruising yacht offering excellent balance between speed and liveaboard comfort. Featured a classic French design."
-  },
-  {
-    "name": "41.1",
-    "parent_name": "Oceanis",
-    "description": "A popular mid-sized cruiser, known for its comfortable accommodations and reliable performance in various sea states."
-  },
-  {
-    "name": "46.1",
-    "parent_name": "Oceanis",
-    "description": "A larger, more luxurious version of the Oceanis, suitable for extended cruising and entertaining guests."
-  },
-  {
-    "name": "51.1",
-    "parent_name": "Oceanis",
-    "description": "The largest Oceanis model, designed for serious offshore passage making and high levels of comfort."
-  },
-  {
-    "name": "319",
-    "parent_name": "Sun Odyssey",
-    "description": "An entry-level cruising yacht, ideal for first-time sailors seeking a balance of size and maneuverability."
-  },
-  {
-    "name": "349",
-    "parent_name": "Sun Odyssey",
-    "description": "A popular mid-sized cruiser, offering increased cabin space and improved performance over smaller models."
-  },
-  {
-    "name": "380",
-    "parent_name": "Sun Odyssey",
-    "description": "A substantial yacht designed for comfortable coastal cruising and extended trips with family."
-  },
-  {
-    "name": "410",
-    "parent_name": "Sun Odyssey",
-    "description": "The largest Sun Odyssey model in this era, built for serious offshore passage making and luxury living."
-  },
-  {
-    "name": "28-foot",
-    "parent_name": "Sport Cruiser",
-    "description": "Iconic American luxury sport boat, known for its classic lines, hand-built quality, and high-end finishes. A premier collectible."
-  },
-  {
-    "name": "25-foot",
-    "parent_name": "Sport Fisherman",
-    "description": "A highly stable and reliable fishing platform, designed to handle rough coastal waters while providing ample deck space."
-  },
-  {
-    "name": "30-foot",
-    "parent_name": "Sport Fisherman",
-    "description": "A large, professional-grade fishing vessel capable of handling serious offshore conditions and accommodating multiple crew members."
-  },
-  {
-    "name": "60-foot",
-    "parent_name": "Sport Yacht",
-    "description": "A luxury motor yacht known for its aggressive styling and high performance, popular among affluent buyers."
-  },
-  {
-    "name": "55-foot",
-    "parent_name": "Sport Yacht",
-    "description": "A robust and luxurious motor yacht, emphasizing stability and comfort for long-range cruising. Known for its classic profile."
-  },
-  {
-    "name": "30-foot",
-    "parent_name": "Sport Cruiser",
-    "description": "A premium, high-performance sport boat offering luxury amenities and exceptional handling in the sport yacht segment."
-  },
-  {
-    "name": "25-foot",
-    "parent_name": "Sport Boat",
-    "description": "A high-performance, deep-V hull boat designed for speed and handling in open water. Favored by sport fishing and recreational buyers."
-  },
-  {
-    "name": "21-foot",
-    "parent_name": "Sport Boat",
-    "description": "A smaller, extremely stable day boat, perfect for fishing or quick coastal trips. Epitomizes Whaler safety design."
-  },
-  {
-    "name": "50-foot",
-    "parent_name": "Sport Yacht",
-    "description": "An Italian luxury motor yacht known for its sleek, modern profile and high level of finish. A prime collector's item."
-  },
-  {
-    "name": "25-foot",
-    "parent_name": "Sport Cruiser",
-    "description": "A smaller, yet still luxurious, version of the classic CC line, perfect for weekend trips and showing off classic American craftsmanship."
-  },
-  {
-    "name": "300",
-    "parent_name": "Sea Regal",
-    "description": "A premium sport fishing and cruising boat, known for its deep-V hull and rugged construction."
-  },
-  {
-    "name": "350",
-    "parent_name": "Sea Regal",
-    "description": "An upscale vessel offering superior performance and comfort for coastal and offshore use."
-  },
-  {
-    "name": "30-35 ft",
-    "parent_name": "Sport Cruiser",
-    "description": "Iconic American luxury boat, famous for its hand-built quality, classic lines, and high-end finishes."
-  },
-  {
-    "name": "28-32 ft",
-    "parent_name": "Sport Cruiser",
-    "description": "A popular choice for family fun, offering a blend of sporty performance and comfortable amenities."
-  },
-  {
-    "name": "25-30 ft",
-    "parent_name": "Sport Boat",
-    "description": "Known for its powerful engines and sleek design, making it a favorite for high-speed coastal runs."
-  },
-  {
-    "name": "60 ft",
-    "parent_name": "Sport Yacht",
-    "description": "A luxury motor yacht, representing the emerging trend of high-end, powerful offshore vessels in the late 60s."
-  },
-  {
-    "name": "50 ft",
-    "parent_name": "Sport Yacht",
-    "description": "An early example of Italian luxury yacht design, emphasizing modern lines and sophisticated amenities."
-  },
-  {
-    "name": "70 ft",
-    "parent_name": "Sport Yacht",
-    "description": "A large, opulent motor yacht designed for maximum luxury and entertaining in the late 1960s market."
-  },
-  {
-    "name": "30-40 ft",
-    "parent_name": "Sport Yacht",
-    "description": "A reliable and upscale choice for recreational boating, offering good performance and comfortable living space."
-  },
-  {
-    "name": "60ft",
-    "parent_name": "Sport Yacht",
-    "description": "A luxury motor yacht line gaining popularity in the late 70s, known for its sleek lines and high performance."
-  },
-  {
-    "name": "50ft",
-    "parent_name": "Explorer",
-    "description": "An early example of Azimut's luxury motor yacht designs, featuring modern amenities and powerful engines."
-  },
-  {
-    "name": "45ft",
-    "parent_name": "Sport Cruiser",
-    "description": "A robust and luxurious motor yacht, favored by wealthy clientele for entertaining and coastal cruising."
-  },
-  {
-    "name": "30ft",
-    "parent_name": "Sport Fisherman",
-    "description": "A dedicated offshore fishing vessel, combining speed, stability, and ample fishing capacity."
-  },
-  {
-    "name": "40ft",
-    "parent_name": "Sport Yacht",
-    "description": "A high-performance yacht known for its sporty handling and luxurious finish, popular in the late 70s market."
-  },
-  {
-    "name": "30ft",
-    "parent_name": "Sport Boat",
-    "description": "A popular, reliable, and stylish motor yacht offering good value and comfortable cruising."
-  },
-  {
-    "name": "32ft",
-    "parent_name": "Sport Boat",
-    "description": "A classic, hand-built American boat known for its timeless design and superior craftsmanship."
-  },
-  {
-    "name": "28ft",
-    "parent_name": "Sport Cruiser",
-    "description": "A reliable and stylish motor yacht, favored for day trips and coastal exploration."
-  },
-  {
-    "name": "25ft",
-    "parent_name": "Sport Boat",
-    "description": "A high-performance, sporty vessel designed for speed and exhilarating water sports."
-  },
-  {
-    "name": "24ft",
-    "parent_name": "Sport Boat",
-    "description": "Known for its aggressive styling and performance, making it a desirable choice for sporty buyers."
-  },
-  {
-    "name": "290",
-    "parent_name": "Sundancer",
-    "description": "A mid-sized sport cruiser, offering a balance of size and maneuverability, popular in the mid-70s."
-  },
-  {
-    "name": "200",
-    "parent_name": "Outrage",
-    "description": "A smaller, highly stable day boat, ideal for shallow water fishing and tenders."
-  },
-  {
-    "name": "38.1",
-    "parent_name": "Oceanis",
-    "description": "A versatile cruising yacht, offering excellent performance and comfort for varied sailing conditions."
-  },
-  {
-    "name": "340",
-    "parent_name": "Sun Odyssey",
-    "description": "A compact and efficient cruiser, perfect for couples or small families seeking manageable sailing."
+    "parent_name": "Alpha"
   },
   {
     "name": "60",
-    "parent_name": "Sport",
-    "description": "A sleek, powerful motor yacht known for its aggressive styling and high performance. (1980-1989)"
+    "parent_name": "America"
   },
   {
-    "name": "40",
-    "parent_name": "Atlantis",
-    "description": "A luxury motor yacht featuring contemporary Italian design and high levels of finish. (1980-1989)"
+    "name": "70",
+    "parent_name": "America"
   },
   {
-    "name": "50",
-    "parent_name": "Sport",
-    "description": "A classic, robust motor yacht built for luxury and stability, often featuring classic lines. (1980-1989)"
-  },
-  {
-    "name": "305",
-    "parent_name": "Captain",
-    "description": "A highly regarded sport fishing and recreational boat, known for its reputation and performance. (1980-1989)"
-  },
-  {
-    "name": "35",
-    "parent_name": "Sport",
-    "description": "A premium offshore vessel designed for performance and comfort in open waters. (1980-1989)"
-  },
-  {
-    "name": "28",
-    "parent_name": "Sport",
-    "description": "A popular and reliable recreational boat, offering good value and solid performance for its size. (1980-1989)"
-  },
-  {
-    "name": "26",
-    "parent_name": "Sport",
-    "description": "A sporty and durable runabout, favored for its handling and versatility in various conditions. (1980-1989)"
-  },
-  {
-    "name": "25",
-    "parent_name": "Sport",
-    "description": "A high-performance, fiberglass runabout known for its sporty handling and durable construction. (1980-1989)"
-  },
-  {
-    "name": "24",
-    "parent_name": "Sport",
-    "description": "A premium, high-end sport boat favored by luxury buyers for its clean lines and performance. (1980-1989)"
-  },
-  {
-    "name": "30",
-    "parent_name": "Sport",
-    "description": "A classic, hand-built motor yacht, emphasizing traditional craftsmanship and timeless style. (1980-1989)"
-  },
-  {
-    "name": "280",
-    "parent_name": "Sundancer",
-    "description": "A slightly smaller, yet still substantial sport cruiser, offering great balance and versatility. (1980-1989)"
-  },
-  {
-    "name": "35.2",
-    "parent_name": "Oceanis",
-    "description": "A refined cruising yacht, offering excellent performance and comfortable accommodations. (1980-1989)"
-  },
-  {
-    "name": "382",
-    "parent_name": "Sun Odyssey",
-    "description": "A comfortable and capable cruiser, ideal for coastal sailing and extended trips. (1980-1989)"
-  },
-  {
-    "name": "60",
-    "parent_name": "Signature",
-    "description": "A large, modern luxury yacht known for its expansive decks and opulent interiors. (1980-1989)"
-  },
-  {
-    "name": "45",
-    "parent_name": "Sport",
-    "description": "A mid-sized luxury motor yacht offering a blend of comfort, style, and robust performance. (1980-1989)"
-  },
-  {
-    "name": "60",
-    "parent_name": "Sportboat",
-    "description": "A high-performance luxury motor yacht designed for coastal cruising and entertaining. Features sleek lines and powerful amenities."
-  },
-  {
-    "name": "60",
-    "parent_name": "Atlantis",
-    "description": "A luxury flybridge motor yacht known for its contemporary design and high level of finish. Popular among high-net-worth individuals."
-  },
-  {
-    "name": "38",
-    "parent_name": "Sportliner",
-    "description": "A premium, stable, and luxurious motor yacht designed for comfortable passage making and luxury entertaining."
-  },
-  {
-    "name": "300",
-    "parent_name": "Center Console",
-    "description": "A professional-grade center console boat built for serious offshore fishing and utility. Known for its rugged durability."
-  },
-  {
-    "name": "55",
-    "parent_name": "Sportboat",
-    "description": "A stylish and powerful motor yacht designed for luxury coastal cruising. Features a sporty profile and premium appointments."
-  },
-  {
-    "name": "50",
-    "parent_name": "Atlantis",
-    "description": "A sophisticated luxury motor yacht, offering modern amenities and a refined aesthetic. Excellent for entertaining."
-  },
-  {
-    "name": "34",
-    "parent_name": "Sportliner",
-    "description": "A classic and comfortable motor yacht, favored for its stability and luxurious interior finishes, making it ideal for extended trips."
+    "name": "220",
+    "parent_name": "Angler"
   },
   {
     "name": "250",
-    "parent_name": "Center Console",
-    "description": "A highly durable and functional center console, perfect for fishing and utility work in various offshore conditions."
+    "parent_name": "Angler"
   },
   {
-    "name": "30",
-    "parent_name": "Sport Yacht",
-    "description": "A stylish and powerful motor yacht designed for coastal cruising and luxury entertaining. Known for its impressive profile."
-  },
-  {
-    "name": "33",
-    "parent_name": "Sport Cruiser",
-    "description": "A classic, high-quality motor yacht known for its traditional craftsmanship and luxurious feel. Ideal for upscale cruising."
-  },
-  {
-    "name": "30",
-    "parent_name": "Sport Cruiser",
-    "description": "A sporty and reliable motor yacht designed for day cruising and entertaining. Offers a blend of performance and comfort."
-  },
-  {
-    "name": "28",
-    "parent_name": "Sport Yacht",
-    "description": "A premium, high-end performance boat known for its sleek lines and powerful engine options, favored by enthusiasts."
-  },
-  {
-    "name": "100",
-    "parent_name": "Sportboat",
-    "description": "A luxury motor yacht designed for high performance and luxury living. Known for its aggressive styling and powerful engine options."
-  },
-  {
-    "name": "35",
-    "parent_name": "Sport Cruiser",
-    "description": "A classic, robust sport cruiser offering comfort and stability. Appeals to buyers seeking traditional luxury yachting experiences."
-  },
-  {
-    "name": "300",
-    "parent_name": "SportCraft",
-    "description": "A renowned offshore fishing and sport boat. Known for its deep-V hull design, making it exceptionally stable and capable in rough seas."
-  },
-  {
-    "name": "65",
-    "parent_name": "Sport Yacht",
-    "description": "A luxury vessel designed for performance and comfort. Offers a blend of high-speed cruising capability and upscale amenities."
-  },
-  {
-    "name": "30",
-    "parent_name": "Sportboat",
-    "description": "A popular, entry-to-mid-level sport boat known for its reliable performance and value. Frequently seen in the used market."
-  },
-  {
-    "name": "32",
-    "parent_name": "Sport Yacht",
-    "description": "A classic, hand-built luxury motor yacht with a timeless aesthetic. Appeals to buyers who value traditional craftsmanship."
-  },
-  {
-    "name": "300",
-    "parent_name": "Sport Cruiser",
-    "description": "A well-regarded brand offering sporty, comfortable, and reliable vessels. Known for its solid construction and wide appeal."
-  },
-  {
-    "name": "260",
-    "parent_name": "Sportboat",
-    "description": "A high-performance, sporty day boat designed for speed and fun. Popular among buyers seeking a quick, exhilarating experience."
-  },
-  {
-    "name": "85",
-    "parent_name": "Sportboat",
-    "description": "A mid-sized luxury yacht offering a balance of performance and luxury, making it highly desirable in the resale market."
-  },
-  {
-    "name": "270",
-    "parent_name": "SportCraft",
-    "description": "A highly capable offshore vessel, excellent for deep-sea fishing and serious recreational boating. Known for its rugged build."
-  },
-  {
-    "name": "55",
-    "parent_name": "Sport Yacht",
-    "description": "A sporty and luxurious yacht designed for coastal cruising and entertaining, offering excellent stability."
-  },
-  {
-    "name": "25",
-    "parent_name": "Sportboat",
-    "description": "A smaller, more economical sport boat, ideal for day trips and general recreational use."
-  },
-  {
-    "name": "280",
-    "parent_name": "Sport Cruiser",
-    "description": "A sporty and reliable mid-sized cruiser, popular for its blend of performance and family comfort."
-  },
-  {
-    "name": "230",
-    "parent_name": "Sportboat",
-    "description": "A versatile and powerful day boat, offering excellent handling and a sporty profile. A popular choice for coastal adventures."
+    "name": "Base",
+    "parent_name": "Angler"
   },
   {
     "name": "24",
-    "parent_name": "Sport Yacht",
-    "description": "A compact, high-end sport boat that maintains a luxury feel despite its smaller footprint. Excellent for premium buyers."
-  },
-  {
-    "name": "100",
-    "parent_name": "Sportstone",
-    "description": "A luxurious and powerful motor yacht designed for high-end cruising and entertaining. Features sleek lines and premium amenities. Built between 2010-2019."
-  },
-  {
-    "name": "90",
-    "parent_name": "Aston Martin",
-    "description": "An ultra-luxury flybridge yacht known for its aggressive styling and high performance. Designed for the elite market. Built between 2010-2019."
-  },
-  {
-    "name": "65",
-    "parent_name": "Sport Cruiser",
-    "description": "A classic, high-end motor yacht offering both luxury accommodations and powerful cruising capabilities. Known for its solid build quality. Built between 2010-2019."
-  },
-  {
-    "name": "350",
-    "parent_name": "Outrage",
-    "description": "A premium offshore vessel designed for serious offshore fishing and luxury cruising. Features advanced electronics and comfortable living spaces. Built between 2010-2019."
-  },
-  {
-    "name": "38",
-    "parent_name": "Sport Yacht",
-    "description": "A sporty and stylish motor yacht designed for coastal cruising and entertaining. Offers a good balance of speed and stability. Built between 2010-2019."
-  },
-  {
-    "name": "30",
-    "parent_name": "Sport Fisherman",
-    "description": "A classic, high-quality fishing boat known for its traditional craftsmanship and robust build. Ideal for serious angling. Built between 2010-2019."
-  },
-  {
-    "name": "28",
-    "parent_name": "Sport Cruiser",
-    "description": "A popular and reliable sport boat known for its excellent handling and versatility, suitable for family outings and day trips. Built between 2010-2019."
-  },
-  {
-    "name": "260",
-    "parent_name": "Sport Boat",
-    "description": "A high-performance, sleek motor yacht designed for speed and luxury. Features modern amenities and a sporty profile. Built between 2010-2019."
-  },
-  {
-    "name": "24",
-    "parent_name": "Sport Boat",
-    "description": "A premium, high-performance center console known for its aggressive styling and superior handling in various conditions. Built between 2010-2019."
-  },
-  {
-    "name": "85",
-    "parent_name": "Sportstone",
-    "description": "A mid-sized luxury motor yacht with a sporty profile, offering premium finishes and comfortable accommodations. Built between 2010-2019."
-  },
-  {
-    "name": "75",
-    "parent_name": "Aston Martin",
-    "description": "A stylish and high-performance motor yacht, ideal for Mediterranean cruising and luxury lifestyle use. Built between 2010-2019."
-  },
-  {
-    "name": "55",
-    "parent_name": "Sport Cruiser",
-    "description": "A refined and powerful motor yacht, offering a blend of luxury and robust performance for coastal and offshore use. Built between 2010-2019."
-  },
-  {
-    "name": "300",
-    "parent_name": "Outrage",
-    "description": "A premium offshore vessel designed for serious fishing and luxury cruising, offering exceptional stability and comfort. Built between 2010-2019."
-  },
-  {
-    "name": "34",
-    "parent_name": "Sport Yacht",
-    "description": "A sporty and reliable motor yacht, excellent for family cruising and day trips. Offers a good balance of speed and stability. Built between 2010-2019."
-  },
-  {
-    "name": "25",
-    "parent_name": "Sport Fisherman",
-    "description": "A classic and robust fishing boat, maintaining traditional craftsmanship while offering modern amenities. Built between 2010-2019."
-  },
-  {
-    "name": "24",
-    "parent_name": "Sport Cruiser",
-    "description": "A highly maneuverable and reliable sport boat, ideal for day trips and coastal exploration. Known for its ease of use and stability. Built between 2010-2019."
-  },
-  {
-    "name": "230",
-    "parent_name": "Sport Boat",
-    "description": "A high-performance motor yacht with a sporty profile, designed for speed and luxury. Built between 2010-2019."
-  },
-  {
-    "name": "20",
-    "parent_name": "Sport Boat",
-    "description": "A premium, high-performance center console known for its aggressive styling and superior handling in various conditions. Built between 2010-2019."
-  },
-  {
-    "name": "100",
-    "parent_name": "Sport Grand",
-    "description": "A luxury motor yacht designed for high performance and luxury living. Features sleek lines and powerful engines, catering to the high-end market. Production window: 2020-2026."
-  },
-  {
-    "name": "80",
-    "parent_name": "Aston Martin",
-    "description": "An ultra-luxury flybridge yacht known for its cutting-edge design and opulent interiors. Represents the pinnacle of modern yacht building. Production window: 2020-2026."
-  },
-  {
-    "name": "65",
-    "parent_name": "Emerald",
-    "description": "A premium sport yacht offering both luxury accommodations and exhilarating performance. Known for its refined craftsmanship and powerful engine options. Production window: 2020-2026."
-  },
-  {
-    "name": "325",
-    "parent_name": "Sea Regal",
-    "description": "A high-end center console or cabin cruiser designed for serious offshore fishing and recreational use. Known for its durability and stability in rough waters. Production window: 2020-2026."
-  },
-  {
-    "name": "75",
-    "parent_name": "Sport Yacht",
-    "description": "A luxury motor yacht built for performance and comfort. Features a spacious flybridge and premium amenities, ideal for coastal cruising and entertaining. Production window: 2020-2026."
-  },
-  {
-    "name": "300",
-    "parent_name": "Sundancer",
-    "description": "A reliable and stylish express cruiser known for its comfortable living quarters and good fuel efficiency. A popular choice for family boating. Production window: 2020-2026."
-  },
-  {
-    "name": "330",
-    "parent_name": "Sport Cruiser",
-    "description": "A classic, high-quality wooden or fiberglass sport cruiser emphasizing traditional craftsmanship and luxurious detailing. Ideal for discerning buyers. Production window: 2020-2026."
-  },
-  {
-    "name": "305",
-    "parent_name": "Sport Cruiser",
-    "description": "A sporty and agile motor yacht designed for recreational use. Offers a blend of performance and comfort, appealing to active boaters. Production window: 2020-2026."
-  },
-  {
-    "name": "320",
-    "parent_name": "Sport Center Console",
-    "description": "A high-performance center console known for its speed and rugged capability. Equipped with premium electronics and designed for offshore action. Production window: 2020-2026."
-  },
-  {
-    "name": "285",
-    "parent_name": "Sport Center Console",
-    "description": "A premium, high-end center console known for its aggressive styling and superior build quality. Designed for serious offshore fishing and performance. Production window: 2020-2026."
-  },
-  {
-    "name": "85",
-    "parent_name": "Sport Grand",
-    "description": "A mid-sized luxury yacht offering impressive style and luxury amenities. A perfect blend of performance and refined living space. Production window: 2020-2026."
-  },
-  {
-    "name": "60",
-    "parent_name": "Aston Martin",
-    "description": "A sophisticated and elegant flybridge yacht, known for its distinctive Italian design and high level of finish. A strong contender in the luxury market. Production window: 2020-2026."
-  },
-  {
-    "name": "45",
-    "parent_name": "Emerald",
-    "description": "A smaller, yet luxurious sport yacht, ideal for weekend getaways and upscale coastal cruising. Offers premium features in a manageable package. Production window: 2020-2026."
-  },
-  {
-    "name": "285",
-    "parent_name": "Sea Regal",
-    "description": "A versatile and durable vessel, suitable for both family cruising and serious fishing. Known for its robust build quality and reliable performance. Production window: 2020-2026."
-  },
-  {
-    "name": "270",
-    "parent_name": "Sport Cruiser",
-    "description": "A sporty and agile motor yacht designed for active recreational use. Provides a good balance of speed and stability. Production window: 2020-2026."
-  },
-  {
-    "name": "230",
-    "parent_name": "Sport Center Console",
-    "description": "A compact, high-performance center console ideal for day trips and fishing. Known for its agility and robust build quality. Production window: 2020-2026."
-  },
-  {
-    "name": "250",
-    "parent_name": "Sport Center Console",
-    "description": "A premium center console offering superior performance and luxury features. Designed for serious offshore action and high-end clientele. Production window: 2020-2026."
-  },
-  {
-    "name": "250",
-    "parent_name": "SportCraft",
-    "description": "Highly acclaimed sport fishing boat. Known for its performance, stability, and spacious layout, making it a top choice for serious anglers."
-  },
-  {
-    "name": "350",
-    "parent_name": "Sport Cruiser",
-    "description": "A grander, more luxurious vessel. Epitomizes mid-century American yachting style, offering significant space and premium finishes."
-  },
-  {
-    "name": "60",
-    "parent_name": "Sport Yacht",
-    "description": "Early luxury motor yacht. Represents the emerging trend of high-end, powerful motor vessels in the late 1950s, emphasizing style and speed."
-  },
-  {
-    "name": "40",
-    "parent_name": "Sport Yacht",
-    "description": "High-end, powerful motor yacht. Emphasizes luxury and stability, catering to the discerning owner seeking a grand cruising experience."
-  },
-  {
-    "name": "26",
-    "parent_name": "Sport Cruiser",
-    "description": "Stylish and sporty motor yacht. Known for its clean lines and reliable performance, making it a favorite for coastal day trips and entertaining."
-  },
-  {
-    "name": "280",
-    "parent_name": "Sea Regal",
-    "description": "A premium, stable sport fishing and recreational boat. Known for its deep-V hull and ability to handle rough offshore conditions."
-  },
-  {
-    "name": "50",
-    "parent_name": "Sport Cruiser",
-    "description": "An early example of luxury Italian motor yacht design. Known for its aggressive styling and high level of finish."
-  },
-  {
-    "name": "33",
-    "parent_name": "Sport Yacht",
-    "description": "A high-performance, aluminum-hulled vessel known for its speed and rugged construction. Appealing to performance enthusiasts."
-  },
-  {
-    "name": "300",
-    "parent_name": "Sport Boat",
-    "description": "A high-performance, fiberglass sport boat designed for speed and stability. A favorite among serious recreational boaters."
-  },
-  {
-    "name": "60",
-    "parent_name": "Flybridge",
-    "description": "A luxury motor yacht known for its sleek, Italian design and high level of finish, representing the emerging superyacht market of the 70s."
-  },
-  {
-    "name": "50",
-    "parent_name": "Sport Yacht",
-    "description": "A high-end, luxury motor yacht built for comfort and style, appealing to the affluent market segment."
-  },
-  {
-    "name": "240",
-    "parent_name": "Sport Boat",
-    "description": "A high-performance, deep-V hull boat designed for speed and stability, favored by sport fishing and fast cruising enthusiasts."
-  },
-  {
-    "name": "275",
-    "parent_name": "Sport Boat",
-    "description": "A premium, performance-oriented vessel known for its aggressive styling and powerful performance, appealing to the luxury sport market."
-  },
-  {
-    "name": "28",
-    "parent_name": "Sport Boat",
-    "description": "A classic, high-quality wooden boat known for its timeless craftsmanship and enduring appeal in the luxury market."
-  },
-  {
-    "name": "80",
-    "parent_name": "Atlantis",
-    "description": "A luxurious, Italian-designed motor yacht known for its sleek profile and opulent interiors. A prime example of 1980s luxury yachting."
-  },
-  {
-    "name": "45",
-    "parent_name": "Sportliner",
-    "description": "A premium, stable motor yacht built for comfort and luxury. Known for its solid construction and refined amenities."
-  },
-  {
-    "name": "275",
-    "parent_name": "Hunter",
-    "description": "A highly respected offshore fishing and cruising vessel, praised for its rugged build quality and reliable performance in rough waters."
-  },
-  {
-    "name": "28",
-    "parent_name": "Sportboat",
-    "description": "A durable and popular runabout, often used for fishing and recreational activities. Known for its robust build and wide appeal."
-  },
-  {
-    "name": "26",
-    "parent_name": "Sportboat",
-    "description": "A premium, performance-oriented boat known for its aggressive styling and high build quality. Appeals to the luxury sport boat market."
-  },
-  {
-    "name": "275",
-    "parent_name": "SportCraft",
-    "description": "A performance-oriented center console/walkaround boat known for its stability and speed in various conditions. A staple of the sport fishing market."
-  },
-  {
-    "name": "40",
-    "parent_name": "First Nutagua",
-    "description": "A comfortable, traditional cruising yacht, favored for its ease of handling and suitability for extended coastal voyages."
-  },
-  {
-    "name": "38",
-    "parent_name": "Sport Cruiser",
-    "description": "A premium, well-appointed motor yacht offering a blend of luxury and seaworthiness. Represents the high-end American market."
-  },
-  {
-    "name": "25",
-    "parent_name": "Sport Boat",
-    "description": "A high-performance, sporty runabout known for its speed and sleek profile, popular among recreational boaters."
-  },
-  {
-    "name": "50",
-    "parent_name": "Sportboat",
-    "description": "A mid-sized luxury motor yacht, representing the peak of 90s performance and style in the private yacht market."
-  },
-  {
-    "name": "45",
-    "parent_name": "Sport Cruiser",
-    "description": "A substantial and luxurious motor yacht, offering multiple cabins and premium finishes, highly desirable in the luxury segment."
-  },
-  {
-    "name": "80",
-    "parent_name": "Flybridge",
-    "description": "A luxury motor yacht featuring a prominent flybridge for superior views and entertaining. (2000-2009)"
-  },
-  {
-    "name": "65",
-    "parent_name": "Sportliner",
-    "description": "A robust and luxurious motor yacht designed for both cruising and entertaining. (2000-2009)"
-  },
-  {
-    "name": "380",
-    "parent_name": "Sport Cruiser",
-    "description": "A premium sport cruiser offering luxury amenities and high performance in a comfortable package. (2000-2009)"
-  },
-  {
-    "name": "280",
-    "parent_name": "Sport Boat",
-    "description": "A versatile and powerful sport boat ideal for family fun and day trips on the water. (2000-2009)"
-  },
-  {
-    "name": "32",
-    "parent_name": "Sport Boat",
-    "description": "A premium, high-end sport boat known for its exceptional build quality and performance. (2000-2009)"
-  },
-  {
-    "name": "33",
-    "parent_name": "Sport Boat",
-    "description": "A classic, high-quality motor yacht with a timeless design and superior craftsmanship. (2000-2009)"
-  },
-  {
-    "name": "A-Plan",
-    "parent_name": "Sportliner",
-    "description": "Luxury sport yacht built for performance and comfort. Offers customizable layouts for discerning owners."
-  },
-  {
-    "name": "35",
-    "parent_name": "Sportboat",
-    "description": "Mid-sized recreational boat offering a comfortable ride and good value. Popular for family outings and weekend trips."
-  },
-  {
-    "name": "32",
-    "parent_name": "Sportboat",
-    "description": "Known for its sporty design and reliable performance, making it a popular choice for day cruising and watersports."
-  },
-  {
-    "name": "75",
-    "parent_name": "Sportboat",
-    "description": "A mid-sized luxury yacht offering a perfect blend of speed, luxury, and stability for entertaining."
-  },
-  {
-    "name": "S-Plan",
-    "parent_name": "Sportliner",
-    "description": "A versatile luxury yacht designed for both performance and extended comfortable living."
+    "parent_name": "Annapolis"
   },
   {
     "name": "27",
-    "parent_name": "Sportboat",
-    "description": "A high-performance day boat known for its aggressive styling and superior handling in various conditions."
+    "parent_name": "Annapolis"
   },
   {
-    "name": "22",
-    "parent_name": "Sportboat",
-    "description": "The entry-level Cobalt offering, combining premium materials with exceptional performance and durability."
+    "name": "230",
+    "parent_name": "Apex"
+  },
+  {
+    "name": "260",
+    "parent_name": "Apex"
   },
   {
     "name": "12m",
-    "parent_name": "Aston Martin",
-    "description": "An ultra-luxury motor yacht featuring cutting-edge design and premium amenities."
+    "parent_name": "Aston Martin"
   },
   {
     "name": "60",
-    "parent_name": "Emerald",
-    "description": "A sophisticated and spacious motor yacht built for luxury entertaining and extended cruising."
+    "parent_name": "Aston Martin"
   },
   {
-    "name": "300",
-    "parent_name": "Mastercraft",
-    "description": "A premium sport fishing and day boat known for its stability and rugged performance."
-  },
-  {
-    "name": "26",
-    "parent_name": "Sport Boat",
-    "description": "Known for its performance and sleek design, this boat is ideal for fast, fun cruising."
+    "name": "75",
+    "parent_name": "Aston Martin"
   },
   {
     "name": "80",
-    "parent_name": "Sportboat",
-    "description": "A luxurious and powerful motor yacht designed for Mediterranean cruising and high-end entertaining."
+    "parent_name": "Aston Martin"
   },
   {
-    "name": "10m",
-    "parent_name": "Palazzo",
-    "description": "A contemporary superyacht known for its striking architecture and opulent interiors."
+    "name": "90",
+    "parent_name": "Aston Martin"
   },
   {
-    "name": "55",
-    "parent_name": "Emerald",
-    "description": "A mid-sized luxury yacht offering comfort and elegance for extended cruising."
+    "name": "40",
+    "parent_name": "Atlantis"
   },
   {
-    "name": "270",
-    "parent_name": "Mastercraft",
-    "description": "A robust and reliable vessel favored by serious anglers and recreational boaters."
+    "name": "50",
+    "parent_name": "Atlantis"
   },
   {
-    "name": "42",
-    "parent_name": "Sport Yacht",
-    "description": "A powerful and stylish motor yacht, perfect for entertaining and making a statement."
+    "name": "60",
+    "parent_name": "Atlantis"
   },
   {
-    "name": "25",
-    "parent_name": "Sport Cruiser",
-    "description": "A beautifully crafted classic boat, ideal for weekend trips and enjoying traditional boating life."
+    "name": "80",
+    "parent_name": "Atlantis"
+  },
+  {
+    "name": "18'",
+    "parent_name": "Bassmaster CC"
+  },
+  {
+    "name": "22'",
+    "parent_name": "Bassmaster CC"
+  },
+  {
+    "name": "25'",
+    "parent_name": "Bassmaster CC"
+  },
+  {
+    "name": "30'",
+    "parent_name": "Bassmaster Offshore"
+  },
+  {
+    "name": "35'",
+    "parent_name": "Bassmaster Offshore"
+  },
+  {
+    "name": "20'",
+    "parent_name": "Bassmaster Pontoon"
+  },
+  {
+    "name": "24'",
+    "parent_name": "Bassmaster Pontoon"
+  },
+  {
+    "name": "28'",
+    "parent_name": "Bassmaster Pontoon"
+  },
+  {
+    "name": "12'",
+    "parent_name": "Bassmaster Skiff"
+  },
+  {
+    "name": "16'",
+    "parent_name": "Bassmaster Skiff"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Bassmaster Trailered"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Bassmaster Utility"
+  },
+  {
+    "name": "16",
+    "parent_name": "Bassmaster"
+  },
+  {
+    "name": "18",
+    "parent_name": "Bassmaster"
+  },
+  {
+    "name": "20",
+    "parent_name": "Bassmaster"
   },
   {
     "name": "22",
-    "parent_name": "Sport Boat",
-    "description": "A nimble and fun vessel, excellent for day trips and watersports activities."
+    "parent_name": "Bassmaster"
+  },
+  {
+    "name": "240",
+    "parent_name": "Bassmaster"
+  },
+  {
+    "name": "260",
+    "parent_name": "Bassmaster"
+  },
+  {
+    "name": "300",
+    "parent_name": "Bassmaster"
+  },
+  {
+    "name": "320",
+    "parent_name": "Bavaria Cruiser"
+  },
+  {
+    "name": "350",
+    "parent_name": "Bavaria Cruiser"
+  },
+  {
+    "name": "380",
+    "parent_name": "Bavaria Cruiser"
+  },
+  {
+    "name": "320",
+    "parent_name": "Bavaria Sport Cruiser"
+  },
+  {
+    "name": "250",
+    "parent_name": "Bavaria Sport Utility"
+  },
+  {
+    "name": "300",
+    "parent_name": "Bavaria Sport"
+  },
+  {
+    "name": "320",
+    "parent_name": "Bavaria Sport"
+  },
+  {
+    "name": "350",
+    "parent_name": "Bavaria Sport"
+  },
+  {
+    "name": "280",
+    "parent_name": "Bavaria"
+  },
+  {
+    "name": "300",
+    "parent_name": "Bavaria"
+  },
+  {
+    "name": "220",
+    "parent_name": "Bay Boat"
+  },
+  {
+    "name": "250",
+    "parent_name": "Bay Boat"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Bay Boat"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Bayliner Sport"
+  },
+  {
+    "name": "180",
+    "parent_name": "Baymaster"
+  },
+  {
+    "name": "200",
+    "parent_name": "Baymaster"
+  },
+  {
+    "name": "200",
+    "parent_name": "Baymaster"
+  },
+  {
+    "name": "220",
+    "parent_name": "Baymaster"
+  },
+  {
+    "name": "220",
+    "parent_name": "Baymaster"
+  },
+  {
+    "name": "220",
+    "parent_name": "Baymaster"
+  },
+  {
+    "name": "240",
+    "parent_name": "Baymaster"
+  },
+  {
+    "name": "240",
+    "parent_name": "Baymaster"
+  },
+  {
+    "name": "250",
+    "parent_name": "Baymaster"
+  },
+  {
+    "name": "280",
+    "parent_name": "Baymaster"
+  },
+  {
+    "name": "20",
+    "parent_name": "Bowrider"
+  },
+  {
+    "name": "23",
+    "parent_name": "Bowrider"
+  },
+  {
+    "name": "23",
+    "parent_name": "Bowrider"
+  },
+  {
+    "name": "26",
+    "parent_name": "Bowrider"
+  },
+  {
+    "name": "26",
+    "parent_name": "Bowrider"
+  },
+  {
+    "name": "30",
+    "parent_name": "Bowrider"
+  },
+  {
+    "name": "30",
+    "parent_name": "Cap III Sport"
+  },
+  {
+    "name": "35",
+    "parent_name": "Cap III Sport"
+  },
+  {
+    "name": "30",
+    "parent_name": "Cap III"
+  },
+  {
+    "name": "35",
+    "parent_name": "Cap III"
+  },
+  {
+    "name": "40",
+    "parent_name": "Cap III"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Capri"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Capri"
+  },
+  {
+    "name": "305",
+    "parent_name": "Captain"
+  },
+  {
+    "name": "22",
+    "parent_name": "Catalina"
+  },
+  {
+    "name": "25",
+    "parent_name": "Catalina"
+  },
+  {
+    "name": "27",
+    "parent_name": "Catalina"
+  },
+  {
+    "name": "30",
+    "parent_name": "Catalina"
+  },
+  {
+    "name": "35",
+    "parent_name": "Catalina"
+  },
+  {
+    "name": "220",
+    "parent_name": "Cavalier"
+  },
+  {
+    "name": "250",
+    "parent_name": "Cavalier"
+  },
+  {
+    "name": "180",
+    "parent_name": "Center Console"
+  },
+  {
+    "name": "180",
+    "parent_name": "Center Console"
+  },
+  {
+    "name": "180",
+    "parent_name": "Center Console"
+  },
+  {
+    "name": "185",
+    "parent_name": "Center Console"
+  },
+  {
+    "name": "200",
+    "parent_name": "Center Console"
+  },
+  {
+    "name": "205",
+    "parent_name": "Center Console"
+  },
+  {
+    "name": "220",
+    "parent_name": "Center Console"
+  },
+  {
+    "name": "220",
+    "parent_name": "Center Console"
+  },
+  {
+    "name": "220",
+    "parent_name": "Center Console"
+  },
+  {
+    "name": "235",
+    "parent_name": "Center Console"
+  },
+  {
+    "name": "250",
+    "parent_name": "Center Console"
+  },
+  {
+    "name": "250",
+    "parent_name": "Center Console"
+  },
+  {
+    "name": "250",
+    "parent_name": "Center Console"
+  },
+  {
+    "name": "300",
+    "parent_name": "Center Console"
+  },
+  {
+    "name": "28",
+    "parent_name": "Clipper"
+  },
+  {
+    "name": "34",
+    "parent_name": "Clipper"
+  },
+  {
+    "name": "28",
+    "parent_name": "Coastal Cruiser"
+  },
+  {
+    "name": "280",
+    "parent_name": "Coastal Cruiser"
+  },
+  {
+    "name": "30",
+    "parent_name": "Coastal Cruiser"
+  },
+  {
+    "name": "300",
+    "parent_name": "Coastal Cruiser"
+  },
+  {
+    "name": "32",
+    "parent_name": "Coastal Cruiser"
+  },
+  {
+    "name": "32",
+    "parent_name": "Coastal Cruiser"
+  },
+  {
+    "name": "350",
+    "parent_name": "Coastal Cruiser"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Coastal Cruiser"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Coastal Cruiser"
+  },
+  {
+    "name": "30",
+    "parent_name": "Coastal Explorer"
+  },
+  {
+    "name": "35",
+    "parent_name": "Coastal Explorer"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Coastal Explorer"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Coastal Explorer"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Coastal Explorer"
+  },
+  {
+    "name": "18",
+    "parent_name": "Coastal Runner"
+  },
+  {
+    "name": "20",
+    "parent_name": "Coastal Runner"
+  },
+  {
+    "name": "22",
+    "parent_name": "Coastal Runner"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Coastal Yacht"
+  },
+  {
+    "name": "30",
+    "parent_name": "Cruiser"
+  },
+  {
+    "name": "40",
+    "parent_name": "Cruiser"
+  },
+  {
+    "name": "160",
+    "parent_name": "Cuddy Cabin"
+  },
+  {
+    "name": "190",
+    "parent_name": "Cuddy Cabin"
+  },
+  {
+    "name": "200",
+    "parent_name": "Daycruiser"
+  },
+  {
+    "name": "220",
+    "parent_name": "Daycruiser"
+  },
+  {
+    "name": "28",
+    "parent_name": "Deep Sea Runner"
+  },
+  {
+    "name": "32",
+    "parent_name": "Deep Sea Runner"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Deep Sea Runner"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Deep Sea Runner"
+  },
+  {
+    "name": "200",
+    "parent_name": "Deep V"
+  },
+  {
+    "name": "220",
+    "parent_name": "Deep V"
+  },
+  {
+    "name": "250",
+    "parent_name": "Deep V"
+  },
+  {
+    "name": "280",
+    "parent_name": "Deep V"
+  },
+  {
+    "name": "Base",
+    "parent_name": "DeepSea"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Deepwater Hunter"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Defender"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Dinghy"
+  },
+  {
+    "name": "220",
+    "parent_name": "Discovery"
+  },
+  {
+    "name": "250",
+    "parent_name": "Discovery"
+  },
+  {
+    "name": "300",
+    "parent_name": "Discovery"
+  },
+  {
+    "name": "25",
+    "parent_name": "Dreamer"
+  },
+  {
+    "name": "30",
+    "parent_name": "Dreamer"
+  },
+  {
+    "name": "200",
+    "parent_name": "Dual Sport"
+  },
+  {
+    "name": "230",
+    "parent_name": "Dual Sport"
+  },
+  {
+    "name": "45",
+    "parent_name": "Emerald"
+  },
+  {
+    "name": "55",
+    "parent_name": "Emerald"
+  },
+  {
+    "name": "60",
+    "parent_name": "Emerald"
+  },
+  {
+    "name": "65",
+    "parent_name": "Emerald"
+  },
+  {
+    "name": "40",
+    "parent_name": "Explorer Yacht"
+  },
+  {
+    "name": "52",
+    "parent_name": "Explorer Yacht"
+  },
+  {
+    "name": "160",
+    "parent_name": "Explorer"
+  },
+  {
+    "name": "190",
+    "parent_name": "Explorer"
+  },
+  {
+    "name": "205",
+    "parent_name": "Explorer"
+  },
+  {
+    "name": "220",
+    "parent_name": "Explorer"
+  },
+  {
+    "name": "235",
+    "parent_name": "Explorer"
+  },
+  {
+    "name": "25",
+    "parent_name": "Explorer"
+  },
+  {
+    "name": "250",
+    "parent_name": "Explorer"
+  },
+  {
+    "name": "255",
+    "parent_name": "Explorer"
+  },
+  {
+    "name": "300",
+    "parent_name": "Explorer"
+  },
+  {
+    "name": "320",
+    "parent_name": "Explorer"
+  },
+  {
+    "name": "50ft",
+    "parent_name": "Explorer"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Explorer"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Explorer"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Explorer"
+  },
+  {
+    "name": "280",
+    "parent_name": "Express Cruiser"
+  },
+  {
+    "name": "20",
+    "parent_name": "Express"
+  },
+  {
+    "name": "23",
+    "parent_name": "Express"
+  },
+  {
+    "name": "240",
+    "parent_name": "Express"
+  },
+  {
+    "name": "250",
+    "parent_name": "Express"
+  },
+  {
+    "name": "26",
+    "parent_name": "Express"
+  },
+  {
+    "name": "270",
+    "parent_name": "Express"
+  },
+  {
+    "name": "270",
+    "parent_name": "Express"
+  },
+  {
+    "name": "280",
+    "parent_name": "Express"
+  },
+  {
+    "name": "300",
+    "parent_name": "Express"
+  },
+  {
+    "name": "300",
+    "parent_name": "Express"
+  },
+  {
+    "name": "320",
+    "parent_name": "Express"
+  },
+  {
+    "name": "35",
+    "parent_name": "Express"
+  },
+  {
+    "name": "45",
+    "parent_name": "Express"
+  },
+  {
+    "name": "55",
+    "parent_name": "Express"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Express"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Express"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Family Fun XL"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Ferretti Custom"
+  },
+  {
+    "name": "40",
+    "parent_name": "First Nutagua"
+  },
+  {
+    "name": "200",
+    "parent_name": "Fisherman"
+  },
+  {
+    "name": "24",
+    "parent_name": "Fisherman"
+  },
+  {
+    "name": "240",
+    "parent_name": "Fisherman"
+  },
+  {
+    "name": "26",
+    "parent_name": "Fisherman"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Fishing Boat"
+  },
+  {
+    "name": "18",
+    "parent_name": "Fishing Fortress"
+  },
+  {
+    "name": "22",
+    "parent_name": "Fishing Fortress"
+  },
+  {
+    "name": "18",
+    "parent_name": "Fishing Master"
+  },
+  {
+    "name": "22",
+    "parent_name": "Fishing Master"
+  },
+  {
+    "name": "25",
+    "parent_name": "Fishing Master"
+  },
+  {
+    "name": "12",
+    "parent_name": "Fishing Platform"
+  },
+  {
+    "name": "16",
+    "parent_name": "Fishing Platform"
+  },
+  {
+    "name": "20",
+    "parent_name": "Fishing Platform"
+  },
+  {
+    "name": "22",
+    "parent_name": "Fishing Platform"
+  },
+  {
+    "name": "25",
+    "parent_name": "Fishing Platform"
+  },
+  {
+    "name": "24",
+    "parent_name": "Fishing Pontoon"
+  },
+  {
+    "name": "26",
+    "parent_name": "Fishing Pontoon"
+  },
+  {
+    "name": "30",
+    "parent_name": "Fishing Pontoon"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Fishing"
+  },
+  {
+    "name": "16",
+    "parent_name": "Flats"
+  },
+  {
+    "name": "18",
+    "parent_name": "Flats"
+  },
+  {
+    "name": "18",
+    "parent_name": "Flats"
+  },
+  {
+    "name": "18",
+    "parent_name": "Flats"
+  },
+  {
+    "name": "20",
+    "parent_name": "Flats"
+  },
+  {
+    "name": "22",
+    "parent_name": "Flats"
+  },
+  {
+    "name": "22",
+    "parent_name": "Flats"
+  },
+  {
+    "name": "25",
+    "parent_name": "Flats"
+  },
+  {
+    "name": "25",
+    "parent_name": "Flats"
+  },
+  {
+    "name": "60",
+    "parent_name": "Flybridge"
+  },
+  {
+    "name": "60",
+    "parent_name": "Flybridge"
+  },
+  {
+    "name": "70",
+    "parent_name": "Flybridge"
+  },
+  {
+    "name": "80",
+    "parent_name": "Flybridge"
+  },
+  {
+    "name": "150",
+    "parent_name": "GTI"
+  },
+  {
+    "name": "170",
+    "parent_name": "GTI"
+  },
+  {
+    "name": "Base",
+    "parent_name": "GTI"
+  },
+  {
+    "name": "150",
+    "parent_name": "GTX"
+  },
+  {
+    "name": "170",
+    "parent_name": "GTX"
+  },
+  {
+    "name": "Base",
+    "parent_name": "GTX"
+  },
+  {
+    "name": "180",
+    "parent_name": "Galaxy"
+  },
+  {
+    "name": "200",
+    "parent_name": "Galaxy"
+  },
+  {
+    "name": "40",
+    "parent_name": "Grand Cruiser"
+  },
+  {
+    "name": "45",
+    "parent_name": "Grand Cruiser"
+  },
+  {
+    "name": "100",
+    "parent_name": "Grand Yacht"
+  },
+  {
+    "name": "120",
+    "parent_name": "Grand Yacht"
+  },
+  {
+    "name": "150",
+    "parent_name": "Grand Yacht"
+  },
+  {
+    "name": "120",
+    "parent_name": "Grande"
+  },
+  {
+    "name": "150",
+    "parent_name": "Grande"
+  },
+  {
+    "name": "220",
+    "parent_name": "Harbinger"
+  },
+  {
+    "name": "240",
+    "parent_name": "Harbinger"
+  },
+  {
+    "name": "250",
+    "parent_name": "Harbinger"
+  },
+  {
+    "name": "260",
+    "parent_name": "Harbinger"
+  },
+  {
+    "name": "280",
+    "parent_name": "Harbinger"
+  },
+  {
+    "name": "275",
+    "parent_name": "Hunter"
+  },
+  {
+    "name": "18'",
+    "parent_name": "Hurricane"
+  },
+  {
+    "name": "200",
+    "parent_name": "Hurricane"
+  },
+  {
+    "name": "22'",
+    "parent_name": "Hurricane"
+  },
+  {
+    "name": "225",
+    "parent_name": "Hurricane"
+  },
+  {
+    "name": "250",
+    "parent_name": "Hurricane"
+  },
+  {
+    "name": "26'",
+    "parent_name": "Hurricane"
+  },
+  {
+    "name": "24",
+    "parent_name": "Islander"
+  },
+  {
+    "name": "26",
+    "parent_name": "Islander"
+  },
+  {
+    "name": "28",
+    "parent_name": "Islander"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Jet Ski Turbo"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Jet Ski"
+  },
+  {
+    "name": "Limited",
+    "parent_name": "Jet Ski"
+  },
+  {
+    "name": "SX",
+    "parent_name": "Jet Ski"
+  },
+  {
+    "name": "Sky",
+    "parent_name": "Jet Ski"
+  },
+  {
+    "name": "200",
+    "parent_name": "Lagoon"
+  },
+  {
+    "name": "205",
+    "parent_name": "Lagoon"
+  },
+  {
+    "name": "220",
+    "parent_name": "Lagoon"
+  },
+  {
+    "name": "235",
+    "parent_name": "Lagoon"
+  },
+  {
+    "name": "250",
+    "parent_name": "Lagoon"
+  },
+  {
+    "name": "250",
+    "parent_name": "Lagoon"
+  },
+  {
+    "name": "255",
+    "parent_name": "Lagoon"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Lagoon"
+  },
+  {
+    "name": "200",
+    "parent_name": "Luna"
+  },
+  {
+    "name": "230",
+    "parent_name": "Luna"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Luxury Cruiser"
+  },
+  {
+    "name": "70",
+    "parent_name": "Mangusta"
+  },
+  {
+    "name": "80",
+    "parent_name": "Mangusta"
+  },
+  {
+    "name": "90",
+    "parent_name": "Mangusta"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Mariner"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Mariner"
+  },
+  {
+    "name": "270",
+    "parent_name": "Mastercraft"
+  },
+  {
+    "name": "300",
+    "parent_name": "Mastercraft"
+  },
+  {
+    "name": "240",
+    "parent_name": "Meridian"
+  },
+  {
+    "name": "260",
+    "parent_name": "Meridian"
+  },
+  {
+    "name": "280",
+    "parent_name": "Meridian"
+  },
+  {
+    "name": "300",
+    "parent_name": "Meridian"
+  },
+  {
+    "name": "300",
+    "parent_name": "Meridian"
+  },
+  {
+    "name": "27",
+    "parent_name": "Monterey"
+  },
+  {
+    "name": "30",
+    "parent_name": "Monterey"
+  },
+  {
+    "name": "35",
+    "parent_name": "Monterey"
+  },
+  {
+    "name": "60",
+    "parent_name": "Nymph"
+  },
+  {
+    "name": "70",
+    "parent_name": "Nymph"
+  },
+  {
+    "name": "35.1",
+    "parent_name": "Oceanis"
+  },
+  {
+    "name": "35.2",
+    "parent_name": "Oceanis"
+  },
+  {
+    "name": "38.1",
+    "parent_name": "Oceanis"
+  },
+  {
+    "name": "40",
+    "parent_name": "Oceanis"
+  },
+  {
+    "name": "41.1",
+    "parent_name": "Oceanis"
+  },
+  {
+    "name": "46.1",
+    "parent_name": "Oceanis"
+  },
+  {
+    "name": "50",
+    "parent_name": "Oceanis"
+  },
+  {
+    "name": "51.1",
+    "parent_name": "Oceanis"
+  },
+  {
+    "name": "28",
+    "parent_name": "Odyssey"
+  },
+  {
+    "name": "30",
+    "parent_name": "Odyssey"
+  },
+  {
+    "name": "200",
+    "parent_name": "Outboard Sport"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Outboard Utility"
+  },
+  {
+    "name": "190",
+    "parent_name": "Outrage"
+  },
+  {
+    "name": "200",
+    "parent_name": "Outrage"
+  },
+  {
+    "name": "230",
+    "parent_name": "Outrage"
+  },
+  {
+    "name": "270",
+    "parent_name": "Outrage"
+  },
+  {
+    "name": "300",
+    "parent_name": "Outrage"
+  },
+  {
+    "name": "330",
+    "parent_name": "Outrage"
+  },
+  {
+    "name": "350",
+    "parent_name": "Outrage"
+  },
+  {
+    "name": "10m",
+    "parent_name": "Palazzo"
+  },
+  {
+    "name": "320",
+    "parent_name": "Perception 320"
+  },
+  {
+    "name": "270",
+    "parent_name": "Performance"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Performance"
+  },
+  {
+    "name": "300",
+    "parent_name": "Persfeo"
+  },
+  {
+    "name": "350",
+    "parent_name": "Persfeo"
+  },
+  {
+    "name": "400",
+    "parent_name": "Persfeo"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Personal Watercraft"
+  },
+  {
+    "name": "22",
+    "parent_name": "Pontoon"
+  },
+  {
+    "name": "24",
+    "parent_name": "Pontoon"
+  },
+  {
+    "name": "26",
+    "parent_name": "Pontoon"
+  },
+  {
+    "name": "26",
+    "parent_name": "Pontoon"
+  },
+  {
+    "name": "30",
+    "parent_name": "Pontoon"
+  },
+  {
+    "name": "30",
+    "parent_name": "Pontoon"
+  },
+  {
+    "name": "16",
+    "parent_name": "Pontoons"
+  },
+  {
+    "name": "20",
+    "parent_name": "Pontoons"
+  },
+  {
+    "name": "24",
+    "parent_name": "Pontoons"
+  },
+  {
+    "name": "28",
+    "parent_name": "Pontoons"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Princess Sail"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Princess"
+  },
+  {
+    "name": "185",
+    "parent_name": "Profound"
+  },
+  {
+    "name": "205",
+    "parent_name": "Profound"
+  },
+  {
+    "name": "235",
+    "parent_name": "Profound"
+  },
+  {
+    "name": "255",
+    "parent_name": "Profound"
+  },
+  {
+    "name": "16",
+    "parent_name": "Quicksilver Pontoon"
+  },
+  {
+    "name": "20",
+    "parent_name": "Quicksilver Pontoon"
+  },
+  {
+    "name": "24",
+    "parent_name": "Quicksilver Pontoon"
+  },
+  {
+    "name": "150",
+    "parent_name": "RXTX"
+  },
+  {
+    "name": "170",
+    "parent_name": "RXTX"
+  },
+  {
+    "name": "Base",
+    "parent_name": "RXTX"
+  },
+  {
+    "name": "16",
+    "parent_name": "Ranger"
+  },
+  {
+    "name": "18",
+    "parent_name": "Ranger"
+  },
+  {
+    "name": "22",
+    "parent_name": "Ranger"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Ranger"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Rassy Sport"
+  },
+  {
+    "name": "28",
+    "parent_name": "Rassy"
+  },
+  {
+    "name": "30",
+    "parent_name": "Rassy"
+  },
+  {
+    "name": "32",
+    "parent_name": "Rassy"
+  },
+  {
+    "name": "35",
+    "parent_name": "Rassy"
+  },
+  {
+    "name": "38",
+    "parent_name": "Rassy"
+  },
+  {
+    "name": "25",
+    "parent_name": "Regal"
+  },
+  {
+    "name": "30",
+    "parent_name": "Regal"
+  },
+  {
+    "name": "35",
+    "parent_name": "Regal"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Regal"
+  },
+  {
+    "name": "220",
+    "parent_name": "Revolution"
+  },
+  {
+    "name": "250",
+    "parent_name": "Revolution"
+  },
+  {
+    "name": "20x60",
+    "parent_name": "RiverRunner"
+  },
+  {
+    "name": "22x62",
+    "parent_name": "RiverRunner"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Runabout"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Runabout"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Runabout"
+  },
+  {
+    "name": "280",
+    "parent_name": "Sea Regal"
+  },
+  {
+    "name": "285",
+    "parent_name": "Sea Regal"
+  },
+  {
+    "name": "300",
+    "parent_name": "Sea Regal"
+  },
+  {
+    "name": "325",
+    "parent_name": "Sea Regal"
+  },
+  {
+    "name": "350",
+    "parent_name": "Sea Regal"
+  },
+  {
+    "name": "14",
+    "parent_name": "SeaHawk"
+  },
+  {
+    "name": "16",
+    "parent_name": "SeaHawk"
+  },
+  {
+    "name": "220",
+    "parent_name": "Seawall"
+  },
+  {
+    "name": "250",
+    "parent_name": "Seawall"
+  },
+  {
+    "name": "60",
+    "parent_name": "Signature"
+  },
+  {
+    "name": "18",
+    "parent_name": "Silver Arrow"
+  },
+  {
+    "name": "22",
+    "parent_name": "Silver Arrow"
+  },
+  {
+    "name": "25",
+    "parent_name": "Silver Arrow"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Silver Explorer"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Silver Sport"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Skiff"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Skiff"
+  },
+  {
+    "name": "240",
+    "parent_name": "Skyliner"
+  },
+  {
+    "name": "260",
+    "parent_name": "Skyliner"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Speed Demon"
+  },
+  {
+    "name": "20",
+    "parent_name": "Sport Boat"
+  },
+  {
+    "name": "21-foot",
+    "parent_name": "Sport Boat"
+  },
+  {
+    "name": "22",
+    "parent_name": "Sport Boat"
+  },
+  {
+    "name": "230",
+    "parent_name": "Sport Boat"
+  },
+  {
+    "name": "24",
+    "parent_name": "Sport Boat"
+  },
+  {
+    "name": "240",
+    "parent_name": "Sport Boat"
+  },
+  {
+    "name": "24ft",
+    "parent_name": "Sport Boat"
+  },
+  {
+    "name": "25",
+    "parent_name": "Sport Boat"
+  },
+  {
+    "name": "25-30 ft",
+    "parent_name": "Sport Boat"
+  },
+  {
+    "name": "25-foot",
+    "parent_name": "Sport Boat"
+  },
+  {
+    "name": "25ft",
+    "parent_name": "Sport Boat"
+  },
+  {
+    "name": "26",
+    "parent_name": "Sport Boat"
+  },
+  {
+    "name": "260",
+    "parent_name": "Sport Boat"
+  },
+  {
+    "name": "275",
+    "parent_name": "Sport Boat"
+  },
+  {
+    "name": "28",
+    "parent_name": "Sport Boat"
+  },
+  {
+    "name": "280",
+    "parent_name": "Sport Boat"
+  },
+  {
+    "name": "300",
+    "parent_name": "Sport Boat"
+  },
+  {
+    "name": "30ft",
+    "parent_name": "Sport Boat"
+  },
+  {
+    "name": "32",
+    "parent_name": "Sport Boat"
+  },
+  {
+    "name": "32ft",
+    "parent_name": "Sport Boat"
+  },
+  {
+    "name": "33",
+    "parent_name": "Sport Boat"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Sport Boat"
+  },
+  {
+    "name": "230",
+    "parent_name": "Sport Center Console"
+  },
+  {
+    "name": "250",
+    "parent_name": "Sport Center Console"
+  },
+  {
+    "name": "285",
+    "parent_name": "Sport Center Console"
+  },
+  {
+    "name": "320",
+    "parent_name": "Sport Center Console"
+  },
+  {
+    "name": "230",
+    "parent_name": "Sport Coupe"
+  },
+  {
+    "name": "250",
+    "parent_name": "Sport Coupe"
+  },
+  {
+    "name": "260",
+    "parent_name": "Sport Coupe"
+  },
+  {
+    "name": "280",
+    "parent_name": "Sport Coupe"
+  },
+  {
+    "name": "280",
+    "parent_name": "Sport Coupe"
+  },
+  {
+    "name": "300",
+    "parent_name": "Sport Coupe"
+  },
+  {
+    "name": "300",
+    "parent_name": "Sport Coupe"
+  },
+  {
+    "name": "300",
+    "parent_name": "Sport Coupe"
+  },
+  {
+    "name": "24",
+    "parent_name": "Sport Cruiser"
+  },
+  {
+    "name": "24",
+    "parent_name": "Sport Cruiser"
+  },
+  {
+    "name": "24",
+    "parent_name": "Sport Cruiser"
+  },
+  {
+    "name": "240",
+    "parent_name": "Sport Cruiser"
+  },
+  {
+    "name": "240",
+    "parent_name": "Sport Cruiser"
+  },
+  {
+    "name": "25",
+    "parent_name": "Sport Cruiser"
+  },
+  {
+    "name": "25-foot",
+    "parent_name": "Sport Cruiser"
+  },
+  {
+    "name": "250",
+    "parent_name": "Sport Cruiser"
+  },
+  {
+    "name": "250",
+    "parent_name": "Sport Cruiser"
+  },
+  {
+    "name": "26",
+    "parent_name": "Sport Cruiser"
+  },
+  {
+    "name": "26",
+    "parent_name": "Sport Cruiser"
+  },
+  {
+    "name": "26",
+    "parent_name": "Sport Cruiser"
+  },
+  {
+    "name": "26",
+    "parent_name": "Sport Cruiser"
+  },
+  {
+    "name": "260",
+    "parent_name": "Sport Cruiser"
+  },
+  {
+    "name": "270",
+    "parent_name": "Sport Cruiser"
+  },
+  {
+    "name": "28",
+    "parent_name": "Sport Cruiser"
+  },
+  {
+    "name": "28",
+    "parent_name": "Sport Cruiser"
+  },
+  {
+    "name": "28",
+    "parent_name": "Sport Cruiser"
+  },
+  {
+    "name": "28",
+    "parent_name": "Sport Cruiser"
+  },
+  {
+    "name": "28-32 ft",
+    "parent_name": "Sport Cruiser"
+  },
+  {
+    "name": "28-foot",
+    "parent_name": "Sport Cruiser"
+  },
+  {
+    "name": "280",
+    "parent_name": "Sport Cruiser"
+  },
+  {
+    "name": "280",
+    "parent_name": "Sport Cruiser"
+  },
+  {
+    "name": "280",
+    "parent_name": "Sport Cruiser"
+  },
+  {
+    "name": "280",
+    "parent_name": "Sport Cruiser"
+  },
+  {
+    "name": "280",
+    "parent_name": "Sport Cruiser"
+  },
+  {
+    "name": "28ft",
+    "parent_name": "Sport Cruiser"
+  },
+  {
+    "name": "30",
+    "parent_name": "Sport Cruiser"
+  },
+  {
+    "name": "30",
+    "parent_name": "Sport Cruiser"
+  },
+  {
+    "name": "30",
+    "parent_name": "Sport Cruiser"
+  },
+  {
+    "name": "30-35 ft",
+    "parent_name": "Sport Cruiser"
+  },
+  {
+    "name": "30-foot",
+    "parent_name": "Sport Cruiser"
+  },
+  {
+    "name": "300",
+    "parent_name": "Sport Cruiser"
+  },
+  {
+    "name": "300",
+    "parent_name": "Sport Cruiser"
+  },
+  {
+    "name": "305",
+    "parent_name": "Sport Cruiser"
+  },
+  {
+    "name": "320",
+    "parent_name": "Sport Cruiser"
+  },
+  {
+    "name": "33",
+    "parent_name": "Sport Cruiser"
+  },
+  {
+    "name": "330",
+    "parent_name": "Sport Cruiser"
+  },
+  {
+    "name": "35",
+    "parent_name": "Sport Cruiser"
+  },
+  {
+    "name": "350",
+    "parent_name": "Sport Cruiser"
+  },
+  {
+    "name": "350",
+    "parent_name": "Sport Cruiser"
+  },
+  {
+    "name": "38",
+    "parent_name": "Sport Cruiser"
+  },
+  {
+    "name": "380",
+    "parent_name": "Sport Cruiser"
+  },
+  {
+    "name": "45",
+    "parent_name": "Sport Cruiser"
+  },
+  {
+    "name": "45ft",
+    "parent_name": "Sport Cruiser"
+  },
+  {
+    "name": "50",
+    "parent_name": "Sport Cruiser"
+  },
+  {
+    "name": "55",
+    "parent_name": "Sport Cruiser"
+  },
+  {
+    "name": "65",
+    "parent_name": "Sport Cruiser"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Sport Cruiser"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Sport Cruiser"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Sport Cruiser"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Sport Cruiser"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Sport Cruiser"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Sport Cruiser"
+  },
+  {
+    "name": "200",
+    "parent_name": "Sport Fisherman"
+  },
+  {
+    "name": "220",
+    "parent_name": "Sport Fisherman"
+  },
+  {
+    "name": "25",
+    "parent_name": "Sport Fisherman"
+  },
+  {
+    "name": "25-foot",
+    "parent_name": "Sport Fisherman"
+  },
+  {
+    "name": "30",
+    "parent_name": "Sport Fisherman"
+  },
+  {
+    "name": "30-foot",
+    "parent_name": "Sport Fisherman"
+  },
+  {
+    "name": "30ft",
+    "parent_name": "Sport Fisherman"
+  },
+  {
+    "name": "250",
+    "parent_name": "Sport Fishing"
+  },
+  {
+    "name": "300",
+    "parent_name": "Sport Fishing"
+  },
+  {
+    "name": "100",
+    "parent_name": "Sport Grand"
+  },
+  {
+    "name": "85",
+    "parent_name": "Sport Grand"
+  },
+  {
+    "name": "14",
+    "parent_name": "Sport Utility"
+  },
+  {
+    "name": "16",
+    "parent_name": "Sport Utility"
+  },
+  {
+    "name": "18",
+    "parent_name": "Sport Utility"
+  },
+  {
+    "name": "200",
+    "parent_name": "Sport Utility"
+  },
+  {
+    "name": "240",
+    "parent_name": "Sport Utility"
+  },
+  {
+    "name": "260",
+    "parent_name": "Sport Utility"
+  },
+  {
+    "name": "20",
+    "parent_name": "Sport Whall"
+  },
+  {
+    "name": "23",
+    "parent_name": "Sport Whall"
+  },
+  {
+    "name": "27",
+    "parent_name": "Sport Whall"
+  },
+  {
+    "name": "100",
+    "parent_name": "Sport Yacht"
+  },
+  {
+    "name": "24",
+    "parent_name": "Sport Yacht"
+  },
+  {
+    "name": "28",
+    "parent_name": "Sport Yacht"
+  },
+  {
+    "name": "30",
+    "parent_name": "Sport Yacht"
+  },
+  {
+    "name": "30-40 ft",
+    "parent_name": "Sport Yacht"
+  },
+  {
+    "name": "32",
+    "parent_name": "Sport Yacht"
+  },
+  {
+    "name": "33",
+    "parent_name": "Sport Yacht"
+  },
+  {
+    "name": "34",
+    "parent_name": "Sport Yacht"
+  },
+  {
+    "name": "38",
+    "parent_name": "Sport Yacht"
+  },
+  {
+    "name": "40",
+    "parent_name": "Sport Yacht"
+  },
+  {
+    "name": "40",
+    "parent_name": "Sport Yacht"
+  },
+  {
+    "name": "400",
+    "parent_name": "Sport Yacht"
+  },
+  {
+    "name": "40ft",
+    "parent_name": "Sport Yacht"
+  },
+  {
+    "name": "42",
+    "parent_name": "Sport Yacht"
+  },
+  {
+    "name": "50",
+    "parent_name": "Sport Yacht"
+  },
+  {
+    "name": "50",
+    "parent_name": "Sport Yacht"
+  },
+  {
+    "name": "50 ft",
+    "parent_name": "Sport Yacht"
+  },
+  {
+    "name": "50-foot",
+    "parent_name": "Sport Yacht"
+  },
+  {
+    "name": "500",
+    "parent_name": "Sport Yacht"
+  },
+  {
+    "name": "55",
+    "parent_name": "Sport Yacht"
+  },
+  {
+    "name": "55-foot",
+    "parent_name": "Sport Yacht"
+  },
+  {
+    "name": "60",
+    "parent_name": "Sport Yacht"
+  },
+  {
+    "name": "60",
+    "parent_name": "Sport Yacht"
+  },
+  {
+    "name": "60 ft",
+    "parent_name": "Sport Yacht"
+  },
+  {
+    "name": "60-foot",
+    "parent_name": "Sport Yacht"
+  },
+  {
+    "name": "60ft",
+    "parent_name": "Sport Yacht"
+  },
+  {
+    "name": "65",
+    "parent_name": "Sport Yacht"
+  },
+  {
+    "name": "70",
+    "parent_name": "Sport Yacht"
+  },
+  {
+    "name": "70 ft",
+    "parent_name": "Sport Yacht"
+  },
+  {
+    "name": "75",
+    "parent_name": "Sport Yacht"
+  },
+  {
+    "name": "80",
+    "parent_name": "Sport Yacht"
+  },
+  {
+    "name": "80",
+    "parent_name": "Sport Yacht"
+  },
+  {
+    "name": "90",
+    "parent_name": "Sport Yacht"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Sport Yacht"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Sport Yacht"
+  },
+  {
+    "name": "18",
+    "parent_name": "Sport"
+  },
+  {
+    "name": "180",
+    "parent_name": "Sport"
+  },
+  {
+    "name": "20",
+    "parent_name": "Sport"
+  },
+  {
+    "name": "200",
+    "parent_name": "Sport"
+  },
+  {
+    "name": "200",
+    "parent_name": "Sport"
+  },
+  {
+    "name": "200",
+    "parent_name": "Sport"
+  },
+  {
+    "name": "22",
+    "parent_name": "Sport"
+  },
+  {
+    "name": "220",
+    "parent_name": "Sport"
+  },
+  {
+    "name": "230",
+    "parent_name": "Sport"
+  },
+  {
+    "name": "230",
+    "parent_name": "Sport"
+  },
+  {
+    "name": "230",
+    "parent_name": "Sport"
+  },
+  {
+    "name": "230",
+    "parent_name": "Sport"
+  },
+  {
+    "name": "230",
+    "parent_name": "Sport"
+  },
+  {
+    "name": "24",
+    "parent_name": "Sport"
+  },
+  {
+    "name": "24",
+    "parent_name": "Sport"
+  },
+  {
+    "name": "240",
+    "parent_name": "Sport"
+  },
+  {
+    "name": "240",
+    "parent_name": "Sport"
+  },
+  {
+    "name": "240",
+    "parent_name": "Sport"
+  },
+  {
+    "name": "240",
+    "parent_name": "Sport"
+  },
+  {
+    "name": "25",
+    "parent_name": "Sport"
+  },
+  {
+    "name": "250",
+    "parent_name": "Sport"
+  },
+  {
+    "name": "250",
+    "parent_name": "Sport"
+  },
+  {
+    "name": "250",
+    "parent_name": "Sport"
+  },
+  {
+    "name": "250",
+    "parent_name": "Sport"
+  },
+  {
+    "name": "250",
+    "parent_name": "Sport"
+  },
+  {
+    "name": "250",
+    "parent_name": "Sport"
+  },
+  {
+    "name": "26",
+    "parent_name": "Sport"
+  },
+  {
+    "name": "260",
+    "parent_name": "Sport"
+  },
+  {
+    "name": "260",
+    "parent_name": "Sport"
+  },
+  {
+    "name": "260",
+    "parent_name": "Sport"
+  },
+  {
+    "name": "260",
+    "parent_name": "Sport"
+  },
+  {
+    "name": "260",
+    "parent_name": "Sport"
+  },
+  {
+    "name": "260",
+    "parent_name": "Sport"
+  },
+  {
+    "name": "27",
+    "parent_name": "Sport"
+  },
+  {
+    "name": "270",
+    "parent_name": "Sport"
+  },
+  {
+    "name": "270",
+    "parent_name": "Sport"
+  },
+  {
+    "name": "28",
+    "parent_name": "Sport"
+  },
+  {
+    "name": "280",
+    "parent_name": "Sport"
+  },
+  {
+    "name": "280",
+    "parent_name": "Sport"
+  },
+  {
+    "name": "280",
+    "parent_name": "Sport"
+  },
+  {
+    "name": "280",
+    "parent_name": "Sport"
+  },
+  {
+    "name": "30",
+    "parent_name": "Sport"
+  },
+  {
+    "name": "300",
+    "parent_name": "Sport"
+  },
+  {
+    "name": "300",
+    "parent_name": "Sport"
+  },
+  {
+    "name": "300",
+    "parent_name": "Sport"
+  },
+  {
+    "name": "300",
+    "parent_name": "Sport"
+  },
+  {
+    "name": "320",
+    "parent_name": "Sport"
+  },
+  {
+    "name": "35",
+    "parent_name": "Sport"
+  },
+  {
+    "name": "45",
+    "parent_name": "Sport"
+  },
+  {
+    "name": "50",
+    "parent_name": "Sport"
+  },
+  {
+    "name": "60",
+    "parent_name": "Sport"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Sport"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Sport"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Sport"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Sport"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Sport"
+  },
+  {
+    "name": "250",
+    "parent_name": "SportCraft"
+  },
+  {
+    "name": "270",
+    "parent_name": "SportCraft"
+  },
+  {
+    "name": "275",
+    "parent_name": "SportCraft"
+  },
+  {
+    "name": "300",
+    "parent_name": "SportCraft"
+  },
+  {
+    "name": "180",
+    "parent_name": "SportMaster"
+  },
+  {
+    "name": "210",
+    "parent_name": "SportMaster"
+  },
+  {
+    "name": "220",
+    "parent_name": "SportMaster"
+  },
+  {
+    "name": "220",
+    "parent_name": "SportMaster"
+  },
+  {
+    "name": "230",
+    "parent_name": "SportMaster"
+  },
+  {
+    "name": "24",
+    "parent_name": "SportMaster"
+  },
+  {
+    "name": "250",
+    "parent_name": "SportMaster"
+  },
+  {
+    "name": "250",
+    "parent_name": "SportMaster"
+  },
+  {
+    "name": "26",
+    "parent_name": "SportMaster"
+  },
+  {
+    "name": "30",
+    "parent_name": "SportMaster"
+  },
+  {
+    "name": "100",
+    "parent_name": "Sportboat"
+  },
+  {
+    "name": "22",
+    "parent_name": "Sportboat"
+  },
+  {
+    "name": "230",
+    "parent_name": "Sportboat"
+  },
+  {
+    "name": "25",
+    "parent_name": "Sportboat"
+  },
+  {
+    "name": "26",
+    "parent_name": "Sportboat"
+  },
+  {
+    "name": "260",
+    "parent_name": "Sportboat"
+  },
+  {
+    "name": "27",
+    "parent_name": "Sportboat"
+  },
+  {
+    "name": "28",
+    "parent_name": "Sportboat"
+  },
+  {
+    "name": "30",
+    "parent_name": "Sportboat"
+  },
+  {
+    "name": "32",
+    "parent_name": "Sportboat"
+  },
+  {
+    "name": "35",
+    "parent_name": "Sportboat"
+  },
+  {
+    "name": "50",
+    "parent_name": "Sportboat"
+  },
+  {
+    "name": "55",
+    "parent_name": "Sportboat"
+  },
+  {
+    "name": "60",
+    "parent_name": "Sportboat"
+  },
+  {
+    "name": "75",
+    "parent_name": "Sportboat"
+  },
+  {
+    "name": "80",
+    "parent_name": "Sportboat"
+  },
+  {
+    "name": "85",
+    "parent_name": "Sportboat"
+  },
+  {
+    "name": "185",
+    "parent_name": "Sportcraft"
+  },
+  {
+    "name": "205",
+    "parent_name": "Sportcraft"
+  },
+  {
+    "name": "235",
+    "parent_name": "Sportcraft"
+  },
+  {
+    "name": "240",
+    "parent_name": "Sportcraft"
+  },
+  {
+    "name": "255",
+    "parent_name": "Sportcraft"
+  },
+  {
+    "name": "260",
+    "parent_name": "Sportcraft"
+  },
+  {
+    "name": "280",
+    "parent_name": "Sportcraft"
+  },
+  {
+    "name": "180",
+    "parent_name": "Sportfish"
+  },
+  {
+    "name": "200",
+    "parent_name": "Sportfish"
+  },
+  {
+    "name": "220",
+    "parent_name": "Sportfish"
+  },
+  {
+    "name": "220",
+    "parent_name": "Sportfish"
+  },
+  {
+    "name": "220",
+    "parent_name": "Sportfish"
+  },
+  {
+    "name": "225",
+    "parent_name": "Sportfish"
+  },
+  {
+    "name": "230",
+    "parent_name": "Sportfish"
+  },
+  {
+    "name": "24",
+    "parent_name": "Sportfish"
+  },
+  {
+    "name": "240",
+    "parent_name": "Sportfish"
+  },
+  {
+    "name": "250",
+    "parent_name": "Sportfish"
+  },
+  {
+    "name": "250",
+    "parent_name": "Sportfish"
+  },
+  {
+    "name": "250",
+    "parent_name": "Sportfish"
+  },
+  {
+    "name": "250",
+    "parent_name": "Sportfish"
+  },
+  {
+    "name": "26",
+    "parent_name": "Sportfish"
+  },
+  {
+    "name": "260",
+    "parent_name": "Sportfish"
+  },
+  {
+    "name": "28",
+    "parent_name": "Sportfish"
+  },
+  {
+    "name": "28-32 ft",
+    "parent_name": "Sportfish"
+  },
+  {
+    "name": "280",
+    "parent_name": "Sportfish"
+  },
+  {
+    "name": "280",
+    "parent_name": "Sportfish"
+  },
+  {
+    "name": "300",
+    "parent_name": "Sportfish"
+  },
+  {
+    "name": "300",
+    "parent_name": "Sportfish"
+  },
+  {
+    "name": "325",
+    "parent_name": "Sportfish"
+  },
+  {
+    "name": "240",
+    "parent_name": "Sportliner"
+  },
+  {
+    "name": "260",
+    "parent_name": "Sportliner"
+  },
+  {
+    "name": "280",
+    "parent_name": "Sportliner"
+  },
+  {
+    "name": "34",
+    "parent_name": "Sportliner"
+  },
+  {
+    "name": "38",
+    "parent_name": "Sportliner"
+  },
+  {
+    "name": "45",
+    "parent_name": "Sportliner"
+  },
+  {
+    "name": "65",
+    "parent_name": "Sportliner"
+  },
+  {
+    "name": "A-Plan",
+    "parent_name": "Sportliner"
+  },
+  {
+    "name": "S-Plan",
+    "parent_name": "Sportliner"
+  },
+  {
+    "name": "200",
+    "parent_name": "Sportmaster"
+  },
+  {
+    "name": "220",
+    "parent_name": "Sportmaster"
+  },
+  {
+    "name": "230",
+    "parent_name": "Sportmaster"
+  },
+  {
+    "name": "250",
+    "parent_name": "Sportmaster"
+  },
+  {
+    "name": "250",
+    "parent_name": "Sportmaster"
+  },
+  {
+    "name": "22",
+    "parent_name": "Sportster"
+  },
+  {
+    "name": "25",
+    "parent_name": "Sportster"
+  },
+  {
+    "name": "100",
+    "parent_name": "Sportstone"
+  },
+  {
+    "name": "85",
+    "parent_name": "Sportstone"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Stella"
+  },
+  {
+    "name": "32",
+    "parent_name": "Sun Odyssey 3"
+  },
+  {
+    "name": "35",
+    "parent_name": "Sun Odyssey 3"
+  },
+  {
+    "name": "319",
+    "parent_name": "Sun Odyssey"
+  },
+  {
+    "name": "340",
+    "parent_name": "Sun Odyssey"
+  },
+  {
+    "name": "349",
+    "parent_name": "Sun Odyssey"
+  },
+  {
+    "name": "370",
+    "parent_name": "Sun Odyssey"
+  },
+  {
+    "name": "380",
+    "parent_name": "Sun Odyssey"
+  },
+  {
+    "name": "382",
+    "parent_name": "Sun Odyssey"
+  },
+  {
+    "name": "400",
+    "parent_name": "Sun Odyssey"
+  },
+  {
+    "name": "410",
+    "parent_name": "Sun Odyssey"
+  },
+  {
+    "name": "430",
+    "parent_name": "Sun Odyssey"
+  },
+  {
+    "name": "28",
+    "parent_name": "Sun Sport"
+  },
+  {
+    "name": "32",
+    "parent_name": "Sun Sport"
+  },
+  {
+    "name": "220",
+    "parent_name": "Sundancer Fishing"
+  },
+  {
+    "name": "250",
+    "parent_name": "Sundancer Fishing"
+  },
+  {
+    "name": "300",
+    "parent_name": "Sundancer Sport XL"
+  },
+  {
+    "name": "200",
+    "parent_name": "Sundancer Sport"
+  },
+  {
+    "name": "200",
+    "parent_name": "Sundancer Sport"
+  },
+  {
+    "name": "220",
+    "parent_name": "Sundancer Sport"
+  },
+  {
+    "name": "250",
+    "parent_name": "Sundancer Sport"
+  },
+  {
+    "name": "250",
+    "parent_name": "Sundancer Sport"
+  },
+  {
+    "name": "250",
+    "parent_name": "Sundancer Sport"
+  },
+  {
+    "name": "280",
+    "parent_name": "Sundancer Sport"
+  },
+  {
+    "name": "280",
+    "parent_name": "Sundancer Sport"
+  },
+  {
+    "name": "280",
+    "parent_name": "Sundancer Sport"
+  },
+  {
+    "name": "280",
+    "parent_name": "Sundancer Sport"
+  },
+  {
+    "name": "300",
+    "parent_name": "Sundancer Sport"
+  },
+  {
+    "name": "300",
+    "parent_name": "Sundancer Sport"
+  },
+  {
+    "name": "320",
+    "parent_name": "Sundancer Sport"
+  },
+  {
+    "name": "320",
+    "parent_name": "Sundancer Sport"
+  },
+  {
+    "name": "350",
+    "parent_name": "Sundancer Sport"
+  },
+  {
+    "name": "250",
+    "parent_name": "Sundancer XL"
+  },
+  {
+    "name": "300",
+    "parent_name": "Sundancer XL"
+  },
+  {
+    "name": "300",
+    "parent_name": "Sundancer XL"
+  },
+  {
+    "name": "320",
+    "parent_name": "Sundancer XL"
+  },
+  {
+    "name": "320",
+    "parent_name": "Sundancer XL"
+  },
+  {
+    "name": "350",
+    "parent_name": "Sundancer XL"
+  },
+  {
+    "name": "350",
+    "parent_name": "Sundancer XL"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Sundancer XL"
+  },
+  {
+    "name": "200",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "200",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "200",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "220",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "220",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "230",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "240",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "240",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "240",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "240",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "240",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "250",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "250",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "250",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "250",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "250",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "250",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "250",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "250",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "260",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "260",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "260",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "260",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "260",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "260",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "28",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "28",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "28",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "28",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "28",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "280",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "280",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "280",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "280",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "280",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "280",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "280",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "280",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "280",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "280",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "280",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "280",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "280",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "280",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "280",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "280",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "280",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "280",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "280",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "280",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "280",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "280",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "280",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "280",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "280",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "280",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "280",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "290",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "30",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "30",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "300",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "300",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "300",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "300",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "300",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "300",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "300",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "300",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "300",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "300",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "300",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "300",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "300",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "300",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "32",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "32",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "32",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "32",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "32",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "320",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "320",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "320",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "320",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "320",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "320",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "320",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "320",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "320",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "320",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "320",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "320",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "320",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "320",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "320",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "320",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "320",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "320",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "320",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "320",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "320",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "320",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "320",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "320",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "320",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "320",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "320",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "320",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "320",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "320",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "320",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "320",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "320",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "320",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "320",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "320",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "320",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "320",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "320",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "320",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "320",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "320",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "320",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "320",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "320",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "320",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "320",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "320",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "320",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "320",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "320",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "320",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "320",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "320",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "320",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "320",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "320",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "320",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "320",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "320",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "320",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "320",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "320",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "320",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "320",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "35",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "35",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "35",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "35",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "35",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "350",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "350",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "350",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "350",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "350",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "350",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "350",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "350",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "350",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "350",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "350",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "350",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "350",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "350",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "350",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "350",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "350",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "350",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "350",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "350",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "350",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "350",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "350",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "350",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "350",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "350",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "350",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "350",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "350",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "350",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "350",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "350",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "350",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "350",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "350",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "350",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "350",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "350",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "350",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "350",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "350",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "350",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "350",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "350",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "350",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "350",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "350",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "350",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "350",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "350",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "350",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "350",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "350",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "350",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "350",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "350",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "350",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "350",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "350",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "350",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "350",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "350",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "350",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "350",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "350",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "370",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "38",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "38",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "380",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "380",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "380",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "380",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "380",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "380",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "380",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "380",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "380",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "380",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "380",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "380",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "380",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "380",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "380",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "380",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "380",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "380",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "380",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "380",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "380",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "380",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "380",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "380",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "380",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "380",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "380",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "380",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "380",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "380",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "380",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "380",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "380",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "380",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "380",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "380",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "380",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "380",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "380",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "380",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "380",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "380",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "380",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "380",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "380",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "380",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "380",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "380",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "380",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "380",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "380",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "380",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "380",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "380",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "380",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "380",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "380",
+    "parent_name": "Sundancer"
+  },
+  {
+    "name": "200",
+    "parent_name": "Sunset"
+  },
+  {
+    "name": "235",
+    "parent_name": "Sunset"
+  },
+  {
+    "name": "250",
+    "parent_name": "Sunset"
+  },
+  {
+    "name": "300",
+    "parent_name": "Sunset"
+  },
+  {
+    "name": "350",
+    "parent_name": "Sunset"
+  },
+  {
+    "name": "380",
+    "parent_name": "Sunset"
+  },
+  {
+    "name": "40",
+    "parent_name": "Swan"
+  },
+  {
+    "name": "50",
+    "parent_name": "Swan"
+  },
+  {
+    "name": "66",
+    "parent_name": "Swan"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Tender Utility"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Tracker"
+  },
+  {
+    "name": "250",
+    "parent_name": "Trailblazer"
+  },
+  {
+    "name": "28",
+    "parent_name": "Trans Dream"
+  },
+  {
+    "name": "30",
+    "parent_name": "Trans Dream"
+  },
+  {
+    "name": "200",
+    "parent_name": "Triton"
+  },
+  {
+    "name": "200",
+    "parent_name": "Triton"
+  },
+  {
+    "name": "230",
+    "parent_name": "Triton"
+  },
+  {
+    "name": "230",
+    "parent_name": "Triton"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Triton"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Triton"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Triton"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Triton"
+  },
+  {
+    "name": "16",
+    "parent_name": "Utility Runner"
+  },
+  {
+    "name": "20",
+    "parent_name": "Utility Runner"
+  },
+  {
+    "name": "150",
+    "parent_name": "Utility"
+  },
+  {
+    "name": "180",
+    "parent_name": "Utility"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Utility"
+  },
+  {
+    "name": "Base",
+    "parent_name": "V-Series"
+  },
+  {
+    "name": "28",
+    "parent_name": "Voyager"
+  },
+  {
+    "name": "30",
+    "parent_name": "Voyager"
+  },
+  {
+    "name": "200",
+    "parent_name": "Walkaround"
+  },
+  {
+    "name": "220",
+    "parent_name": "Walkaround"
+  },
+  {
+    "name": "150",
+    "parent_name": "WaveRunner"
+  },
+  {
+    "name": "200",
+    "parent_name": "WaveRunner"
+  },
+  {
+    "name": "Base",
+    "parent_name": "WaveRunner"
+  },
+  {
+    "name": "Base",
+    "parent_name": "WaveRunner"
+  },
+  {
+    "name": "Base",
+    "parent_name": "WaveRunner"
+  },
+  {
+    "name": "SST",
+    "parent_name": "WaveRunner"
+  },
+  {
+    "name": "Vector",
+    "parent_name": "WaveRunner"
+  },
+  {
+    "name": "320",
+    "parent_name": "Yacht"
+  },
+  {
+    "name": "350",
+    "parent_name": "Yacht"
+  },
+  {
+    "name": "380",
+    "parent_name": "Yacht"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Yacht"
   }
 ]

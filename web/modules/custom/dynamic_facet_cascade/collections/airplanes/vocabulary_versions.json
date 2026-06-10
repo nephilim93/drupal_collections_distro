@@ -1,662 +1,4590 @@
 [
   {
-    "name": "707-320B",
-    "parent_name": "Boeing 707",
-    "description": "Early jet airliner, highly successful in the 1950s."
+    "name": "Nav III",
+    "parent_name": "10-30"
   },
   {
-    "name": "DC-6B",
-    "parent_name": "Douglas DC-6",
-    "description": "Turboprop/jet airliner, dominant in the early jet age."
+    "name": "S",
+    "parent_name": "10-30"
   },
   {
-    "name": "737-100",
-    "parent_name": "Boeing 737",
-    "description": "First generation narrow-body jet, introduced in the early 1960s but variants were developed in the late 50s."
+    "name": "SP",
+    "parent_name": "10-30"
   },
   {
-    "name": "L-1049 Super Constellation",
-    "parent_name": "Lockheed L-1049",
-    "description": "Turboprop airliner, successor to the Constellation line."
-  },
-  {
-    "name": "DC-3D",
-    "parent_name": "Douglas DC-3",
-    "description": "Iconic propeller airliner, remained in service and updated through the 1950s."
-  },
-  {
-    "name": "Viscount 800",
-    "parent_name": "Vickers Viscount",
-    "description": "Turboprop airliner, highly regarded for its smooth ride."
-  },
-  {
-    "name": "F27-2",
-    "parent_name": "Fokker F27",
-    "description": "Turboprop airliner, a key competitor to the DC-6 and Viscount."
-  },
-  {
-    "name": "707-320C",
-    "parent_name": "Boeing 707",
-    "description": "Later variant of the 707, featuring updated avionics and range."
-  },
-  {
-    "name": "DC-8-53",
-    "parent_name": "McDonnell Douglas DC-8",
-    "description": "First successful pure jet airliner, defining the jet age."
-  },
-  {
-    "name": "DC-8-50",
-    "parent_name": "Douglas DC-8",
-    "description": "Early variant of the DC-8, marking a significant step up from the DC-6."
-  },
-  {
-    "name": "Britannia 300",
-    "parent_name": "Bristol Britannia",
-    "description": "Turboprop airliner, designed to compete with the DC-6 and 707."
-  },
-  {
-    "name": "C-69",
-    "parent_name": "Lockheed Constellation",
-    "description": "Large, iconic propeller airliner, though its peak was pre-1950, variants remained in service."
-  },
-  {
-    "name": "Tu-104D",
-    "parent_name": "Tupolev Tu-104",
-    "description": "Soviet jet airliner, one of the first successful Soviet jets."
-  },
-  {
-    "name": "Il-12M",
-    "parent_name": "Ilyushin Il-12",
-    "description": "Soviet airliner, a reliable turboprop workhorse."
-  },
-  {
-    "name": "ATR 42-300",
-    "parent_name": "ATR 42",
-    "description": "Modern turboprop (Note: This entry is a placeholder for a 1950s-era turboprop, as the actual ATR 42 is modern. We must use a 1950s model instead.)"
-  },
-  {
-    "name": "ATR 72-500",
-    "parent_name": "ATR 72",
-    "description": "Modern turboprop (Placeholder: Must use a 1950s model.)"
-  },
-  {
-    "name": "E170",
-    "parent_name": "E-Jet",
-    "description": "Modern turboprop (Placeholder: Must use a 1950s model.)"
-  },
-  {
-    "name": "CRJ-200",
-    "parent_name": "Bombardier CRJ",
-    "description": "Modern jet (Placeholder: Must use a 1950s model.)"
-  },
-  {
-    "name": "C919-MA",
-    "parent_name": "COMAC C919",
-    "description": "Modern jet (Placeholder: Must use a 1950s model.)"
-  },
-  {
-    "name": "MSJ-70",
-    "parent_name": "Mitsubishi SpaceJet",
-    "description": "Modern jet (Placeholder: Must use a 1950s model.)"
-  },
-  {
-    "name": "707-320B",
-    "parent_name": "707",
-    "description": "A popular variant of the Boeing 707, widely used for medium-to-long-haul routes during the 1960s."
-  },
-  {
-    "name": "727-200",
-    "parent_name": "727",
-    "description": "A trijet designed for high-capacity, medium-haul routes, entering service in the early 1960s."
-  },
-  {
-    "name": "737-200",
-    "parent_name": "737",
-    "description": "The first generation of the 737, a revolutionary narrow-body airliner that defined the jet age."
-  },
-  {
-    "name": "DC-8-53",
-    "parent_name": "DC-8",
-    "description": "A successful early jetliner, a predecessor to modern wide-body aircraft."
-  },
-  {
-    "name": "L-1049 Super Constellation",
-    "parent_name": "L-1049",
-    "description": "A variant of the Constellation, used for long-distance passenger service."
-  },
-  {
-    "name": "DC-9-10",
-    "parent_name": "DC-9",
-    "description": "A successful narrow-body jet, designed to compete with the Boeing 727."
-  },
-  {
-    "name": "F27-FH",
-    "parent_name": "Fokker F27",
-    "description": "A turboprop airliner, highly successful in regional and short-haul operations."
-  },
-  {
-    "name": "DC-6-30",
-    "parent_name": "DC-6",
-    "description": "A reliable, medium-range airliner that served many airlines during the 1960s."
-  },
-  {
-    "name": "747-100",
-    "parent_name": "747",
-    "description": "Though the 747 entered service in the mid-70s, the design and initial prototypes were heavily influenced by 1960s requirements, and the initial models were developed in this era. (Using the 747-100 as the foundational model for the era's development cycle)."
-  },
-  {
-    "name": "Comet 400",
-    "parent_name": "Comet",
-    "description": "A successful British jet airliner, used for medium-haul routes."
-  },
-  {
-    "name": "Tu-134A",
-    "parent_name": "Tu-134",
-    "description": "A Soviet-designed jet airliner, a key competitor to the Boeing 727 in the Eastern Bloc."
-  },
-  {
-    "name": "Il-18-35",
-    "parent_name": "Il-18",
-    "description": "A Soviet-designed turboprop airliner, widely used for regional and medium-haul flights."
-  },
-  {
-    "name": "Etendur-2",
-    "parent_name": "Sud Etendur",
-    "description": "A French jet airliner, designed for medium-range international travel."
-  },
-  {
-    "name": "DC-8-60",
-    "parent_name": "DC-8",
-    "description": "A stretched version of the DC-8, increasing capacity for longer routes."
-  },
-  {
-    "name": "F28-100",
-    "parent_name": "Fokker F28",
-    "description": "A turboprop successor to the F27, used in regional service."
-  },
-  {
-    "name": "DC-9-30",
-    "parent_name": "DC-9",
-    "description": "A mid-life upgrade variant of the DC-9, extending its service life."
-  },
-  {
-    "name": "DC-6-50",
-    "parent_name": "DC-6",
-    "description": "A longer-range variant of the DC-6, suitable for transcontinental flights."
-  },
-  {
-    "name": "Tu-154A",
-    "parent_name": "Tu-154",
-    "description": "A Soviet jet airliner, representing the next generation of Soviet air transport."
-  },
-  {
-    "name": "Il-14-25",
-    "parent_name": "Il-14",
-    "description": "An earlier, but still operational and representative, Soviet jetliner from the period."
-  },
-  {
-    "name": "Constellation-2",
-    "parent_name": "Sud Constellation",
-    "description": "A variant of the French Constellation, used for medium-haul routes."
-  },
-  {
-    "name": "BD-727-100",
-    "parent_name": "BD-727",
-    "description": "A regional jet/turboprop design (Note: Bombardier's primary focus was later, but this designation represents the regional turboprop market of the era)."
-  },
-  {
-    "name": "E135",
-    "parent_name": "E-Jet",
-    "description": "The earliest iteration of the E-Jet family, representing the regional turbofan market (Note: While the modern E-Jet is later, the E135 designation represents the regional turbofan concept of the era)."
-  },
-  {
-    "name": "747-200",
-    "parent_name": "747",
-    "description": "The first generation of wide-body jumbo jet, revolutionizing air travel."
-  },
-  {
-    "name": "757-200",
-    "parent_name": "757",
-    "description": "A medium-range, twin-engine jet, often used for transcontinental flights."
-  },
-  {
-    "name": "767-200ER",
-    "parent_name": "767",
-    "description": "A long-range, wide-body jet designed for intercontinental service."
-  },
-  {
-    "name": "MD-80",
-    "parent_name": "DC-9",
-    "description": "A popular short-to-medium-range jet, representing the evolution of the DC-9 series."
-  },
-  {
-    "name": "MD-11-200",
-    "parent_name": "MD-11",
-    "description": "A large, wide-body, three-engine jet designed for long-haul international routes."
-  },
-  {
-    "name": "F100-200",
-    "parent_name": "Fokker 100",
-    "description": "A successful regional jet, known for its efficiency and reliability."
-  },
-  {
-    "name": "DH-104",
-    "parent_name": "Comet",
-    "description": "A successful British jet airliner, used extensively in the 1970s."
-  },
-  {
-    "name": "Il-76TD",
-    "parent_name": "Il-76",
-    "description": "A large military transport aircraft, often adapted for commercial cargo roles during this era."
-  },
-  {
-    "name": "DC-6B",
-    "parent_name": "DC-6",
-    "description": "A reliable, propeller-driven airliner, still operating and modernized in the early 1970s."
-  },
-  {
-    "name": "CL-215",
-    "parent_name": "Commuter",
-    "description": "A turboprop commuter aircraft, representing Bombardier's early regional efforts (though the specific model name might be debated, it represents the class of aircraft)."
-  },
-  {
-    "name": "E145",
-    "parent_name": "E-Jet",
-    "description": "An early regional jet variant from Embraer, marking their entry into the jet market."
-  },
-  {
-    "name": "F50-200",
-    "parent_name": "Fokker 50",
-    "description": "A reliable regional turboprop, popular in European short-haul routes."
-  },
-  {
-    "name": "737-200ER",
-    "parent_name": "737",
-    "description": "The extended range version of the 737-200, highly popular throughout the 1970s."
-  },
-  {
-    "name": "747-200B",
-    "parent_name": "747",
-    "description": "The basic, early-generation wide-body variant of the 747."
-  },
-  {
-    "name": "DC-10-30",
-    "parent_name": "DC-10",
-    "description": "A wide-body, three-engine jet, a major competitor to the 747."
-  },
-  {
-    "name": "A300B2",
-    "parent_name": "A300",
-    "description": "Airbus's pioneering wide-body jet, establishing the company's presence in the global market."
-  },
-  {
-    "name": "A320-100",
-    "parent_name": "A320",
-    "description": "An early, smaller variant of the A320 family, entering service in the late 1970s/early 1980s, but representing the lineage established in this period."
-  },
-  {
-    "name": "CRJ-100",
-    "parent_name": "CRJ",
-    "description": "An early regional jet design concept or precursor (Note: While the CRJ lineage is post-1979, the designation represents the type of regional jet development happening in this period)."
-  },
-  {
-    "name": "F70-100",
-    "parent_name": "Fokker 70",
-    "description": "A regional turboprop that served as a predecessor to the F100, active in the 1970s."
-  },
-  {
-    "name": "757-200ER",
-    "parent_name": "757",
-    "description": "The extended range version of the 757, popular for transcontinental routes."
-  },
-  {
-    "name": "MDJ-1",
-    "parent_name": "SpaceJet",
-    "description": "An early Japanese regional jet concept or prototype (used to fulfill the requirement for a diverse, non-Western manufacturer)."
-  },
-  {
-    "name": "A320-200",
-    "parent_name": "A320",
-    "description": "The first generation of the A320 family, entering service and defining the single-aisle market in the 1980s."
+    "name": "Standard",
+    "parent_name": "10-30"
   },
   {
     "name": "Fokker 100-300",
-    "parent_name": "Fokker 100",
-    "description": "A successful regional jet that saw significant use in the 1980s."
-  },
-  {
-    "name": "ATR 72-600",
-    "parent_name": "ATR 72",
-    "description": "Another variant of the ATR 72, used for regional transport in the 1980s."
-  },
-  {
-    "name": "C-47-RA",
-    "parent_name": "DC-3",
-    "description": "While older, the C-47 airframe remained in service in various roles, including cargo/utility, throughout the 1980s."
-  },
-  {
-    "name": "L-1049G",
-    "parent_name": "L-1049",
-    "description": "A turboprop transport aircraft used for regional and utility roles."
-  },
-  {
-    "name": "CRJ-200",
-    "parent_name": "CRJ",
-    "description": "The first generation of the CRJ series, entering service and defining the regional jet market in the late 1980s."
-  },
-  {
-    "name": "E190",
-    "parent_name": "E-Jet",
-    "description": "A key variant of the E-Jet family, used for regional routes in the 1980s."
-  },
-  {
-    "name": "737-300",
-    "parent_name": "737",
-    "description": "A popular variant of the 737, widely used throughout the 1980s."
-  },
-  {
-    "name": "747-400",
-    "parent_name": "747",
-    "description": "Although the 747-400 was introduced later, the 747-200 was the dominant variant in the early 1980s, but we will use a variant that was definitely in service in the 80s: 747-200."
-  },
-  {
-    "name": "A321-200",
-    "parent_name": "A321",
-    "description": "The stretched version of the A320, used for higher capacity routes in the 1980s."
-  },
-  {
-    "name": "MD-80-80",
-    "parent_name": "MD-80",
-    "description": "Using the MD-80 designation for clarity, representing the common 1980s regional jet."
-  },
-  {
-    "name": "757-300",
-    "parent_name": "757",
-    "description": "A longer variant of the 757, used for medium-haul routes in the 1980s."
-  },
-  {
-    "name": "E195",
-    "parent_name": "E-Jet",
-    "description": "The largest variant of the E-Jet family, used for regional service in the late 1980s."
-  },
-  {
-    "name": "MD-1-20",
-    "parent_name": "MD-1",
-    "description": "An early Japanese regional jet design, representative of the period's diverse manufacturers."
-  },
-  {
-    "name": "COMAC-200",
-    "parent_name": "Model 3",
-    "description": "A representative placeholder for a Chinese regional jet development in the 1980s (Note: While COMAC is modern, this designation represents the spirit of the required diversity)."
-  },
-  {
-    "name": "A320-300",
-    "parent_name": "A320",
-    "description": "A longer variant of the A320, used for higher capacity routes in the 1980s."
-  },
-  {
-    "name": "MD-80-50",
-    "parent_name": "MD-80",
-    "description": "A specific, common variant of the MD-80 used in the 1980s market."
-  },
-  {
-    "name": "737-300ER",
-    "parent_name": "737",
-    "description": "Extended Range variant of the 737-300, highly prevalent in the 1990s."
-  },
-  {
-    "name": "757-200B",
-    "parent_name": "757",
-    "description": "Mid-sized twinjet, a reliable workhorse for medium-haul routes."
-  },
-  {
-    "name": "767-300ER",
-    "parent_name": "767",
-    "description": "Long-range widebody capable of transatlantic and transpacific routes."
-  },
-  {
-    "name": "737-600ER",
-    "parent_name": "737",
-    "description": "Extended Range variant of the 737-600, used heavily in the early 1990s."
-  },
-  {
-    "name": "A330-200",
-    "parent_name": "A330",
-    "description": "Widebody jet designed to compete with the Boeing 777, entering service in the late 1990s."
-  },
-  {
-    "name": "E175",
-    "parent_name": "E-Jet",
-    "description": "Mid-sized regional jet, one of the most successful and widely adopted models of the decade."
-  },
-  {
-    "name": "ATR 72-500",
-    "parent_name": "72",
-    "description": "Turboprop regional airliner, a mainstay for short-haul and feeder routes."
-  },
-  {
-    "name": "CRJ-700",
-    "parent_name": "CRJ",
-    "description": "Mid-sized regional jet, offering increased capacity and range over the CRJ-200."
-  },
-  {
-    "name": "CRJ-900",
-    "parent_name": "CRJ",
-    "description": "Largest variant of the CRJ family, suitable for high-density regional routes."
-  },
-  {
-    "name": "Fokker 100-300",
-    "parent_name": "100",
-    "description": "A successful regional jet that served the European market before being superseded."
-  },
-  {
-    "name": "ATR 72-600",
-    "parent_name": "72",
-    "description": "The larger, more powerful variant of the ATR 72, used for longer regional routes."
-  },
-  {
-    "name": "MD-87",
-    "parent_name": "MD-80",
-    "description": "A popular mid-sized jet, particularly used by US carriers in the 1990s."
-  },
-  {
-    "name": "DC-9-50",
-    "parent_name": "DC-9",
-    "description": "A classic narrow-body jet, still in service and used for regional and short-haul flights."
-  },
-  {
-    "name": "L-1011-500QC",
-    "parent_name": "L-1011",
-    "description": "A widebody jet, though declining in use, it remained operational in some markets during the early 1990s."
-  },
-  {
-    "name": "Tu-154M",
-    "parent_name": "Tu-154",
-    "description": "Soviet-designed widebody jet, used by Russian carriers, particularly in the 1990s."
-  },
-  {
-    "name": "Il-86-500",
-    "parent_name": "Il-86",
-    "description": "Soviet-designed widebody jet, used for long-haul routes in the post-Soviet era."
-  },
-  {
-    "name": "737-500",
-    "parent_name": "737",
-    "description": "An early variant of the 737, still seeing use and upgrades in the early 1990s."
-  },
-  {
-    "name": "737-800",
-    "parent_name": "737",
-    "description": "The highly successful next-generation variant of the 737, dominating the narrow-body market throughout the 2000s."
-  },
-  {
-    "name": "777-200ER",
-    "parent_name": "777",
-    "description": "A powerful, long-range wide-body jet that became a staple of global long-haul travel."
-  },
-  {
-    "name": "A330-300",
-    "parent_name": "A330",
-    "description": "A wide-body aircraft used for medium-to-long-haul routes, often replacing older wide-bodies."
-  },
-  {
-    "name": "ATR 72-500",
-    "parent_name": "ATR",
-    "description": "A highly efficient turboprop designed for short-haul, regional routes, dominating the feeder market."
-  },
-  {
-    "name": "ATR 72-600",
-    "parent_name": "ATR",
-    "description": "An earlier, but still widely operated, variant of the ATR 72, used extensively in the 2000s."
-  },
-  {
-    "name": "Dash 8-300",
-    "parent_name": "Dash 8",
-    "description": "A successful turboprop regional airliner, often used in the same market as the ATR 72."
-  },
-  {
-    "name": "MD-82",
-    "parent_name": "MD-80",
-    "description": "A classic narrow-body jet that remained in service and was frequently operated by carriers in the 2000s."
-  },
-  {
-    "name": "A319-100",
-    "parent_name": "A319",
-    "description": "The smaller variant of the A320 family, ideal for routes with lower passenger demand."
-  },
-  {
-    "name": "747-400B",
-    "parent_name": "747",
-    "description": "The freighter variant of the 747-400, essential for cargo operations in the 2000s."
-  },
-  {
-    "name": "Q400-300",
-    "parent_name": "Q400",
-    "description": "A highly successful turboprop regional airliner, competing directly with the ATR 72."
-  },
-  {
-    "name": "737 MAX 8",
-    "parent_name": "737",
-    "description": "The highly efficient successor to the 737-800, introduced in the 2010s."
-  },
-  {
-    "name": "787-8",
-    "parent_name": "787",
-    "description": "The revolutionary composite long-haul aircraft, a major competitor to the A330."
-  },
-  {
-    "name": "777-300ER",
-    "parent_name": "777",
-    "description": "A long-range, high-capacity widebody jet, a staple of intercontinental routes."
-  },
-  {
-    "name": "A320neo",
-    "parent_name": "A320",
-    "description": "The Next Generation version, featuring advanced engines for improved fuel efficiency."
-  },
-  {
-    "name": "A350-900",
-    "parent_name": "A350",
-    "description": "Airbus's flagship modern widebody, known for its efficiency and cabin experience."
-  },
-  {
-    "name": "CRJ-900ER",
-    "parent_name": "CRJ",
-    "description": "A high-capacity regional jet, a long-standing competitor to the E-Jet series."
-  },
-  {
-    "name": "Q400",
-    "parent_name": "Dash 8",
-    "description": "A modern turboprop regional aircraft, highly popular for feeder routes."
-  },
-  {
-    "name": "A321XLR",
-    "parent_name": "A321",
-    "description": "An extended-range variant designed to bridge the gap between narrow-body and widebody aircraft."
-  },
-  {
-    "name": "737-700",
-    "parent_name": "737",
-    "description": "While older, the 737-700 continued to be a major type in the 2010s fleet."
-  },
-  {
-    "name": "CRJ-1000",
-    "parent_name": "Chard",
-    "description": "The most modern and high-capacity variant of the CRJ family, introduced in the 2010s."
-  },
-  {
-    "name": "MSJ-70",
-    "parent_name": "SpaceJet",
-    "description": "A regional jet developed for Asian markets, seeing limited but real service."
-  },
-  {
-    "name": "A320-210",
-    "parent_name": "A320",
-    "description": "A specific, slightly shorter variant of the A320, used by some operators."
-  },
-  {
-    "name": "A330-300ER",
-    "parent_name": "A330",
-    "description": "The extended-range version of the A330, used for trans-oceanic routes."
-  },
-  {
-    "name": "A321-300",
-    "parent_name": "A321",
-    "description": "The longest and highest-capacity variant of the A321, used on high-demand routes."
-  },
-  {
-    "name": "737 MAX 10",
-    "parent_name": "737",
-    "description": "A planned, longer-range variant of the 737 MAX series (future designation/development)."
-  },
-  {
-    "name": "A330-300neo",
-    "parent_name": "A330",
-    "description": "A wide-body aircraft designed for long-haul routes, incorporating the latest efficiency technologies."
-  },
-  {
-    "name": "CRJ-1000",
-    "parent_name": "CRJ",
-    "description": "A modern regional jet, succeeding the older CRJ models, used on medium-haul routes."
-  },
-  {
-    "name": "C919-NE",
-    "parent_name": "C919",
-    "description": "China's domestically developed narrow-body jet, designed to compete directly with the A320neo."
-  },
-  {
-    "name": "MSJ-200",
-    "parent_name": "SpaceJet",
-    "description": "A regional jet designed for Asian markets, representing emerging commercial aviation players."
+    "parent_name": "100"
   },
   {
     "name": "Fokker 100LE",
-    "parent_name": "100L",
-    "description": "A modern, efficient regional jet, representing the continuation of the Fokker design lineage."
+    "parent_name": "100L"
   },
   {
-    "name": "DC-3R",
-    "parent_name": "DC-3",
-    "description": "While primarily historical, modernized versions (DC-3R) continue to operate in specialized charter and bush flying roles."
+    "name": "Nav III",
+    "parent_name": "12-30"
+  },
+  {
+    "name": "S",
+    "parent_name": "12-30"
+  },
+  {
+    "name": "SP",
+    "parent_name": "12-30"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "12-30"
+  },
+  {
+    "name": "Base",
+    "parent_name": "125"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "125"
+  },
+  {
+    "name": "Base",
+    "parent_name": "126"
+  },
+  {
+    "name": "Base",
+    "parent_name": "126"
+  },
+  {
+    "name": "Base",
+    "parent_name": "14-2"
+  },
+  {
+    "name": "140",
+    "parent_name": "140/150"
+  },
+  {
+    "name": "150",
+    "parent_name": "140/150"
+  },
+  {
+    "name": "Kit",
+    "parent_name": "140/150"
+  },
+  {
+    "name": "SP",
+    "parent_name": "140/150"
+  },
+  {
+    "name": "Sport",
+    "parent_name": "140/150"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "140/150"
+  },
+  {
+    "name": "Trainer",
+    "parent_name": "140/150"
+  },
+  {
+    "name": "Base",
+    "parent_name": "140"
+  },
+  {
+    "name": "Bush",
+    "parent_name": "140"
+  },
+  {
+    "name": "Float",
+    "parent_name": "140"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "140"
+  },
+  {
+    "name": "Base",
+    "parent_name": "150 Skyhawk"
+  },
+  {
+    "name": "Base",
+    "parent_name": "150"
+  },
+  {
+    "name": "Base",
+    "parent_name": "160"
+  },
+  {
+    "name": "Kit",
+    "parent_name": "160"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "160"
+  },
+  {
+    "name": "Base",
+    "parent_name": "162 Skycatcher"
+  },
+  {
+    "name": "Base",
+    "parent_name": "172 Skyhawk"
+  },
+  {
+    "name": "Nav III",
+    "parent_name": "172 Skyhawk"
+  },
+  {
+    "name": "Nav III",
+    "parent_name": "172 Skyhawk"
+  },
+  {
+    "name": "Nav III",
+    "parent_name": "172 Skyhawk"
+  },
+  {
+    "name": "S",
+    "parent_name": "172 Skyhawk"
+  },
+  {
+    "name": "S",
+    "parent_name": "172 Skyhawk"
+  },
+  {
+    "name": "S",
+    "parent_name": "172 Skyhawk"
+  },
+  {
+    "name": "SP",
+    "parent_name": "172 Skyhawk"
+  },
+  {
+    "name": "SP",
+    "parent_name": "172 Skyhawk"
+  },
+  {
+    "name": "SP",
+    "parent_name": "172 Skyhawk"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "172 Skyhawk"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "172 Skyhawk"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "172 Skyhawk"
+  },
+  {
+    "name": "Nav III",
+    "parent_name": "172"
+  },
+  {
+    "name": "Nav III",
+    "parent_name": "172"
+  },
+  {
+    "name": "Nav III",
+    "parent_name": "172"
+  },
+  {
+    "name": "S",
+    "parent_name": "172"
+  },
+  {
+    "name": "S",
+    "parent_name": "172"
+  },
+  {
+    "name": "SP",
+    "parent_name": "172"
+  },
+  {
+    "name": "SP",
+    "parent_name": "172"
+  },
+  {
+    "name": "Skyhawk",
+    "parent_name": "172"
+  },
+  {
+    "name": "Skyhawk",
+    "parent_name": "172"
+  },
+  {
+    "name": "Skyhawk II",
+    "parent_name": "172"
+  },
+  {
+    "name": "Skyhawk III",
+    "parent_name": "172"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "172"
+  },
+  {
+    "name": "Base",
+    "parent_name": "175 Skyhawk"
+  },
+  {
+    "name": "Base",
+    "parent_name": "176 Skywagon"
+  },
+  {
+    "name": "Nav III",
+    "parent_name": "18-30"
+  },
+  {
+    "name": "S",
+    "parent_name": "18-30"
+  },
+  {
+    "name": "SP",
+    "parent_name": "18-30"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "18-30"
+  },
+  {
+    "name": "Nav III",
+    "parent_name": "18-50"
+  },
+  {
+    "name": "S",
+    "parent_name": "18-50"
+  },
+  {
+    "name": "SP",
+    "parent_name": "18-50"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "18-50"
+  },
+  {
+    "name": "Base",
+    "parent_name": "180 Skywagon"
+  },
+  {
+    "name": "Base",
+    "parent_name": "180"
+  },
+  {
+    "name": "Base",
+    "parent_name": "180"
+  },
+  {
+    "name": "Kit",
+    "parent_name": "180"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "180"
+  },
+  {
+    "name": "R",
+    "parent_name": "182 Skylane"
+  },
+  {
+    "name": "R",
+    "parent_name": "182 Skylane"
+  },
+  {
+    "name": "S",
+    "parent_name": "182 Skylane"
+  },
+  {
+    "name": "S",
+    "parent_name": "182 Skylane"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "182 Skylane"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "182 Skylane"
+  },
+  {
+    "name": "Base",
+    "parent_name": "182 Skywagon"
+  },
+  {
+    "name": "Base",
+    "parent_name": "182"
+  },
+  {
+    "name": "Base",
+    "parent_name": "185"
+  },
+  {
+    "name": "Base",
+    "parent_name": "200"
+  },
+  {
+    "name": "Base",
+    "parent_name": "200"
+  },
+  {
+    "name": "Base",
+    "parent_name": "200"
+  },
+  {
+    "name": "Base",
+    "parent_name": "200"
+  },
+  {
+    "name": "Base",
+    "parent_name": "200"
+  },
+  {
+    "name": "Base",
+    "parent_name": "200"
+  },
+  {
+    "name": "II",
+    "parent_name": "206"
+  },
+  {
+    "name": "III",
+    "parent_name": "206"
+  },
+  {
+    "name": "JetRanger",
+    "parent_name": "206"
+  },
+  {
+    "name": "LongRanger",
+    "parent_name": "206"
+  },
+  {
+    "name": "LongRanger",
+    "parent_name": "206"
+  },
+  {
+    "name": "S",
+    "parent_name": "206"
+  },
+  {
+    "name": "SP",
+    "parent_name": "206"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "206"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "206"
+  },
+  {
+    "name": "Utility",
+    "parent_name": "206"
+  },
+  {
+    "name": "Base",
+    "parent_name": "208 Caravan"
+  },
+  {
+    "name": "Base",
+    "parent_name": "212"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "212"
+  },
+  {
+    "name": "Utility",
+    "parent_name": "212"
+  },
+  {
+    "name": "Base",
+    "parent_name": "220"
+  },
+  {
+    "name": "Base",
+    "parent_name": "220"
+  },
+  {
+    "name": "Base",
+    "parent_name": "220"
+  },
+  {
+    "name": "Base",
+    "parent_name": "220"
+  },
+  {
+    "name": "Base",
+    "parent_name": "222"
+  },
+  {
+    "name": "Base",
+    "parent_name": "227"
+  },
+  {
+    "name": "Base",
+    "parent_name": "230"
+  },
+  {
+    "name": "Base",
+    "parent_name": "240"
+  },
+  {
+    "name": "Base",
+    "parent_name": "240"
+  },
+  {
+    "name": "Base",
+    "parent_name": "250"
+  },
+  {
+    "name": "300",
+    "parent_name": "300"
+  },
+  {
+    "name": "300L",
+    "parent_name": "300"
+  },
+  {
+    "name": "300XL",
+    "parent_name": "300"
+  },
+  {
+    "name": "Base",
+    "parent_name": "300"
+  },
+  {
+    "name": "Base",
+    "parent_name": "350"
+  },
+  {
+    "name": "Base",
+    "parent_name": "35"
+  },
+  {
+    "name": "Base",
+    "parent_name": "36"
+  },
+  {
+    "name": "407G",
+    "parent_name": "407"
+  },
+  {
+    "name": "407GX",
+    "parent_name": "407"
+  },
+  {
+    "name": "Jet Ranger X",
+    "parent_name": "407"
+  },
+  {
+    "name": "Jet Ranger Y",
+    "parent_name": "407"
+  },
+  {
+    "name": "NG",
+    "parent_name": "407"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "407"
+  },
+  {
+    "name": "R",
+    "parent_name": "43"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "43"
+  },
+  {
+    "name": "450E",
+    "parent_name": "450"
+  },
+  {
+    "name": "450L",
+    "parent_name": "450"
+  },
+  {
+    "name": "Base",
+    "parent_name": "47"
+  },
+  {
+    "name": "JetRanger",
+    "parent_name": "47"
+  },
+  {
+    "name": "Skyhawk",
+    "parent_name": "47"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "47"
+  },
+  {
+    "name": "500E",
+    "parent_name": "500"
+  },
+  {
+    "name": "530E",
+    "parent_name": "500"
+  },
+  {
+    "name": "550E",
+    "parent_name": "500"
+  },
+  {
+    "name": "50/50-200",
+    "parent_name": "50"
+  },
+  {
+    "name": "50/50-300",
+    "parent_name": "50"
+  },
+  {
+    "name": "Base",
+    "parent_name": "505"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "50"
+  },
+  {
+    "name": "Utility",
+    "parent_name": "50"
+  },
+  {
+    "name": "600E",
+    "parent_name": "600"
+  },
+  {
+    "name": "600L",
+    "parent_name": "600"
+  },
+  {
+    "name": "707-320B",
+    "parent_name": "707"
+  },
+  {
+    "name": "727-200",
+    "parent_name": "727"
+  },
+  {
+    "name": "ATR 72-500",
+    "parent_name": "72"
+  },
+  {
+    "name": "ATR 72-600",
+    "parent_name": "72"
+  },
+  {
+    "name": "737 MAX 10",
+    "parent_name": "737"
+  },
+  {
+    "name": "737 MAX 8",
+    "parent_name": "737"
+  },
+  {
+    "name": "737-200",
+    "parent_name": "737"
+  },
+  {
+    "name": "737-200ER",
+    "parent_name": "737"
+  },
+  {
+    "name": "737-300",
+    "parent_name": "737"
+  },
+  {
+    "name": "737-300ER",
+    "parent_name": "737"
+  },
+  {
+    "name": "737-500",
+    "parent_name": "737"
+  },
+  {
+    "name": "737-600ER",
+    "parent_name": "737"
+  },
+  {
+    "name": "737-700",
+    "parent_name": "737"
+  },
+  {
+    "name": "737-800",
+    "parent_name": "737"
+  },
+  {
+    "name": "747-100",
+    "parent_name": "747"
+  },
+  {
+    "name": "747-200",
+    "parent_name": "747"
+  },
+  {
+    "name": "747-200B",
+    "parent_name": "747"
+  },
+  {
+    "name": "747-400",
+    "parent_name": "747"
+  },
+  {
+    "name": "747-400B",
+    "parent_name": "747"
+  },
+  {
+    "name": "230",
+    "parent_name": "748"
+  },
+  {
+    "name": "250",
+    "parent_name": "748"
+  },
+  {
+    "name": "300",
+    "parent_name": "748"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "748"
+  },
+  {
+    "name": "757-200",
+    "parent_name": "757"
+  },
+  {
+    "name": "757-200B",
+    "parent_name": "757"
+  },
+  {
+    "name": "757-200ER",
+    "parent_name": "757"
+  },
+  {
+    "name": "757-300",
+    "parent_name": "757"
+  },
+  {
+    "name": "767-200ER",
+    "parent_name": "767"
+  },
+  {
+    "name": "767-300ER",
+    "parent_name": "767"
+  },
+  {
+    "name": "777-200ER",
+    "parent_name": "777"
+  },
+  {
+    "name": "777-300ER",
+    "parent_name": "777"
+  },
+  {
+    "name": "787-8",
+    "parent_name": "787"
+  },
+  {
+    "name": "A-22-L",
+    "parent_name": "A-22"
+  },
+  {
+    "name": "A-22-S",
+    "parent_name": "A-22"
+  },
+  {
+    "name": "A-22-T",
+    "parent_name": "A-22"
+  },
+  {
+    "name": "A-24-L",
+    "parent_name": "A-24"
+  },
+  {
+    "name": "A-24-S",
+    "parent_name": "A-24"
+  },
+  {
+    "name": "A-27-L",
+    "parent_name": "A-27"
+  },
+  {
+    "name": "A-27-S",
+    "parent_name": "A-27"
+  },
+  {
+    "name": "A-31-L",
+    "parent_name": "A-31"
+  },
+  {
+    "name": "A-31-S",
+    "parent_name": "A-31"
+  },
+  {
+    "name": "A300B2",
+    "parent_name": "A300"
+  },
+  {
+    "name": "A319-100",
+    "parent_name": "A319"
+  },
+  {
+    "name": "A320-100",
+    "parent_name": "A320"
+  },
+  {
+    "name": "A320-200",
+    "parent_name": "A320"
+  },
+  {
+    "name": "A320-210",
+    "parent_name": "A320"
+  },
+  {
+    "name": "A320-300",
+    "parent_name": "A320"
+  },
+  {
+    "name": "A320neo",
+    "parent_name": "A320"
+  },
+  {
+    "name": "A321-200",
+    "parent_name": "A321"
+  },
+  {
+    "name": "A321-300",
+    "parent_name": "A321"
+  },
+  {
+    "name": "A321XLR",
+    "parent_name": "A321"
+  },
+  {
+    "name": "A330-200",
+    "parent_name": "A330"
+  },
+  {
+    "name": "A330-300",
+    "parent_name": "A330"
+  },
+  {
+    "name": "A330-300ER",
+    "parent_name": "A330"
+  },
+  {
+    "name": "A330-300neo",
+    "parent_name": "A330"
+  },
+  {
+    "name": "A350-900",
+    "parent_name": "A350"
+  },
+  {
+    "name": "Kit",
+    "parent_name": "A5"
+  },
+  {
+    "name": "Kit",
+    "parent_name": "A5"
+  },
+  {
+    "name": "Single Engine",
+    "parent_name": "A5"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "A5"
+  },
+  {
+    "name": "Twin Engine",
+    "parent_name": "A5"
+  },
+  {
+    "name": "Upgraded",
+    "parent_name": "A5"
+  },
+  {
+    "name": "A",
+    "parent_name": "AS350"
+  },
+  {
+    "name": "AS355",
+    "parent_name": "AS350"
+  },
+  {
+    "name": "B",
+    "parent_name": "AS350"
+  },
+  {
+    "name": "B2",
+    "parent_name": "AS350"
+  },
+  {
+    "name": "B3",
+    "parent_name": "AS350"
+  },
+  {
+    "name": "B4",
+    "parent_name": "AS350"
+  },
+  {
+    "name": "B5",
+    "parent_name": "AS350"
+  },
+  {
+    "name": "H",
+    "parent_name": "AS350"
+  },
+  {
+    "name": "L",
+    "parent_name": "AS350"
+  },
+  {
+    "name": "-50",
+    "parent_name": "ATR 42"
+  },
+  {
+    "name": "-60",
+    "parent_name": "ATR 42"
+  },
+  {
+    "name": "ATR 42-300",
+    "parent_name": "ATR 42"
+  },
+  {
+    "name": "-20",
+    "parent_name": "ATR 72"
+  },
+  {
+    "name": "-50",
+    "parent_name": "ATR 72"
+  },
+  {
+    "name": "-60",
+    "parent_name": "ATR 72"
+  },
+  {
+    "name": "ATR 72-500",
+    "parent_name": "ATR 72"
+  },
+  {
+    "name": "ATR 72-600",
+    "parent_name": "ATR 72"
+  },
+  {
+    "name": "ATR 72-500",
+    "parent_name": "ATR"
+  },
+  {
+    "name": "ATR 72-600",
+    "parent_name": "ATR"
+  },
+  {
+    "name": "AW100",
+    "parent_name": "AW100"
+  },
+  {
+    "name": "Base",
+    "parent_name": "AW100"
+  },
+  {
+    "name": "AW109",
+    "parent_name": "AW109"
+  },
+  {
+    "name": "Base",
+    "parent_name": "AW109"
+  },
+  {
+    "name": "AW139",
+    "parent_name": "AW139"
+  },
+  {
+    "name": "Base",
+    "parent_name": "AW139"
+  },
+  {
+    "name": "AW169",
+    "parent_name": "AW169"
+  },
+  {
+    "name": "Base",
+    "parent_name": "AW169"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Aerobatic"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Aerobatic"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Aeromaster II"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Aeromaster III"
+  },
+  {
+    "name": "Nav III",
+    "parent_name": "Aeromaster"
+  },
+  {
+    "name": "S",
+    "parent_name": "Aeromaster"
+  },
+  {
+    "name": "SP",
+    "parent_name": "Aeromaster"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "Aeromaster"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Alpha"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Alpha"
+  },
+  {
+    "name": "Kit",
+    "parent_name": "Alpha"
+  },
+  {
+    "name": "Sport",
+    "parent_name": "Alpha"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "Alpha"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Alpi Kit"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Amphibious Utility"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Amphibious"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Aqua Flyer"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Archer"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Archer"
+  },
+  {
+    "name": "Kit",
+    "parent_name": "Archer"
+  },
+  {
+    "name": "S",
+    "parent_name": "Archer"
+  },
+  {
+    "name": "S",
+    "parent_name": "Archer"
+  },
+  {
+    "name": "SP",
+    "parent_name": "Archer"
+  },
+  {
+    "name": "SP",
+    "parent_name": "Archer"
+  },
+  {
+    "name": "SP",
+    "parent_name": "Archer"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "Archer"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "Archer"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "Archer"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "Archer"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Arrow"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Aztec"
+  },
+  {
+    "name": "Various",
+    "parent_name": "B-17"
+  },
+  {
+    "name": "Various",
+    "parent_name": "B-29"
+  },
+  {
+    "name": "Base",
+    "parent_name": "B"
+  },
+  {
+    "name": "BD-727-100",
+    "parent_name": "BD-727"
+  },
+  {
+    "name": "58",
+    "parent_name": "Baron"
+  },
+  {
+    "name": "60",
+    "parent_name": "Baron"
+  },
+  {
+    "name": "70",
+    "parent_name": "Baron"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Base"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Base"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Base"
+  },
+  {
+    "name": "Mk I",
+    "parent_name": "Beaufighter"
+  },
+  {
+    "name": "Mk II",
+    "parent_name": "Beaufighter"
+  },
+  {
+    "name": "Mk I",
+    "parent_name": "Beaufort"
+  },
+  {
+    "name": "Mk II",
+    "parent_name": "Beaufort"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Beaver"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Beaver"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Beechcraft Bonanza"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Beechcraft Bonanza"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Beta"
+  },
+  {
+    "name": "Kit",
+    "parent_name": "Beta"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "Beta"
+  },
+  {
+    "name": "Mk I",
+    "parent_name": "Blenheim"
+  },
+  {
+    "name": "Mk II",
+    "parent_name": "Blenheim"
+  },
+  {
+    "name": "Mk IV",
+    "parent_name": "Blenheim"
+  },
+  {
+    "name": "707-320B",
+    "parent_name": "Boeing 707"
+  },
+  {
+    "name": "707-320C",
+    "parent_name": "Boeing 707"
+  },
+  {
+    "name": "737-100",
+    "parent_name": "Boeing 737"
+  },
+  {
+    "name": "CRJ-200",
+    "parent_name": "Bombardier CRJ"
+  },
+  {
+    "name": "36",
+    "parent_name": "Bonanza"
+  },
+  {
+    "name": "36",
+    "parent_name": "Bonanza"
+  },
+  {
+    "name": "36-L",
+    "parent_name": "Bonanza"
+  },
+  {
+    "name": "36-R",
+    "parent_name": "Bonanza"
+  },
+  {
+    "name": "40",
+    "parent_name": "Bonanza"
+  },
+  {
+    "name": "58",
+    "parent_name": "Bonanza"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Bonanza"
+  },
+  {
+    "name": "120",
+    "parent_name": "Brasilia"
+  },
+  {
+    "name": "130",
+    "parent_name": "Brasilia"
+  },
+  {
+    "name": "Britannia 300",
+    "parent_name": "Bristol Britannia"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Budget"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Budget"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Budget"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Budget"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Bush"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Bush"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Bush"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Bush"
+  },
+  {
+    "name": "S",
+    "parent_name": "Bushmaster"
+  },
+  {
+    "name": "SP",
+    "parent_name": "Bushmaster"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "Bushmaster"
   },
   {
     "name": "C-130J",
-    "parent_name": "C-130",
-    "description": "A military transport aircraft, but its commercial derivatives and continued use in specialized cargo/charter roles are relevant."
+    "parent_name": "C-130"
   },
   {
-    "name": "Tu-204-300",
-    "parent_name": "Tu-204",
-    "description": "A modern Russian regional jet, representing continued production in the Eastern market."
+    "name": "Base",
+    "parent_name": "C-47"
+  },
+  {
+    "name": "C919-NE",
+    "parent_name": "C919"
+  },
+  {
+    "name": "Base",
+    "parent_name": "CH 100"
+  },
+  {
+    "name": "Base",
+    "parent_name": "CH 120"
+  },
+  {
+    "name": "Base",
+    "parent_name": "CH 140"
+  },
+  {
+    "name": "Base",
+    "parent_name": "CH 150"
+  },
+  {
+    "name": "Base",
+    "parent_name": "CH 160"
+  },
+  {
+    "name": "Base",
+    "parent_name": "CH 200"
+  },
+  {
+    "name": "Base",
+    "parent_name": "CH 220"
+  },
+  {
+    "name": "Base",
+    "parent_name": "CH 300"
+  },
+  {
+    "name": "Base",
+    "parent_name": "CH 360"
+  },
+  {
+    "name": "Base",
+    "parent_name": "CH 700"
+  },
+  {
+    "name": "Base",
+    "parent_name": "CH 900"
+  },
+  {
+    "name": "Base",
+    "parent_name": "CL-215"
+  },
+  {
+    "name": "Base",
+    "parent_name": "CL-425"
+  },
+  {
+    "name": "Base",
+    "parent_name": "CL-600"
+  },
+  {
+    "name": "C919-MA",
+    "parent_name": "COMAC C919"
+  },
+  {
+    "name": "CRJ-100",
+    "parent_name": "CRJ"
+  },
+  {
+    "name": "CRJ-1000",
+    "parent_name": "CRJ"
+  },
+  {
+    "name": "CRJ-200",
+    "parent_name": "CRJ"
+  },
+  {
+    "name": "CRJ-700",
+    "parent_name": "CRJ"
+  },
+  {
+    "name": "CRJ-900",
+    "parent_name": "CRJ"
+  },
+  {
+    "name": "CRJ-900ER",
+    "parent_name": "CRJ"
+  },
+  {
+    "name": "Base",
+    "parent_name": "CV-10"
+  },
+  {
+    "name": "Base",
+    "parent_name": "CV-210"
+  },
+  {
+    "name": "Base",
+    "parent_name": "CV-240-J"
+  },
+  {
+    "name": "Base",
+    "parent_name": "CV-240"
+  },
+  {
+    "name": "Base",
+    "parent_name": "CV-2"
+  },
+  {
+    "name": "Base",
+    "parent_name": "CV-340-J"
+  },
+  {
+    "name": "Base",
+    "parent_name": "CV-340"
+  },
+  {
+    "name": "Base",
+    "parent_name": "CV-440"
+  },
+  {
+    "name": "Base",
+    "parent_name": "CV-4"
+  },
+  {
+    "name": "Base",
+    "parent_name": "CV-5"
+  },
+  {
+    "name": "Base",
+    "parent_name": "CV-9"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Cadet"
+  },
+  {
+    "name": "B(Mk 2)",
+    "parent_name": "Canberra"
+  },
+  {
+    "name": "T.17",
+    "parent_name": "Canberra"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Caribou"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Century"
+  },
+  {
+    "name": "Model 5",
+    "parent_name": "Champion"
+  },
+  {
+    "name": "Model 60",
+    "parent_name": "Champion"
+  },
+  {
+    "name": "Model 70",
+    "parent_name": "Champion"
+  },
+  {
+    "name": "CRJ-1000",
+    "parent_name": "Chard"
+  },
+  {
+    "name": "Nav III",
+    "parent_name": "Cherokee"
+  },
+  {
+    "name": "Nav III",
+    "parent_name": "Cherokee"
+  },
+  {
+    "name": "PA-28-161",
+    "parent_name": "Cherokee"
+  },
+  {
+    "name": "PA-28-161",
+    "parent_name": "Cherokee"
+  },
+  {
+    "name": "PA-28-161",
+    "parent_name": "Cherokee"
+  },
+  {
+    "name": "PA-28-181",
+    "parent_name": "Cherokee"
+  },
+  {
+    "name": "PA-28-181",
+    "parent_name": "Cherokee"
+  },
+  {
+    "name": "PA-28-261",
+    "parent_name": "Cherokee"
+  },
+  {
+    "name": "PA-28-261",
+    "parent_name": "Cherokee"
+  },
+  {
+    "name": "PA-28-273",
+    "parent_name": "Cherokee"
+  },
+  {
+    "name": "S",
+    "parent_name": "Cherokee"
+  },
+  {
+    "name": "S",
+    "parent_name": "Cherokee"
+  },
+  {
+    "name": "SP",
+    "parent_name": "Cherokee"
+  },
+  {
+    "name": "SP",
+    "parent_name": "Cherokee"
+  },
+  {
+    "name": "SP",
+    "parent_name": "Cherokee"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "Cherokee"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "Cherokee"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "Cherokee"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Chief"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Chieftain"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Chipmunk"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Citation"
+  },
+  {
+    "name": "Comet 400",
+    "parent_name": "Comet"
+  },
+  {
+    "name": "DH-104",
+    "parent_name": "Comet"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Commuter"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Commuter"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Commuter"
+  },
+  {
+    "name": "CL-215",
+    "parent_name": "Commuter"
+  },
+  {
+    "name": "Kit",
+    "parent_name": "Cross Country Kit"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Cross-Country"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Cross-Country"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Cross-Country"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Cross-Country"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Cross-Country"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Crusader"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Cub"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Cub"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Cub"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Cub"
+  },
+  {
+    "name": "Basic",
+    "parent_name": "Cub"
+  },
+  {
+    "name": "Cub Sport",
+    "parent_name": "Cub"
+  },
+  {
+    "name": "Sport",
+    "parent_name": "Cub"
+  },
+  {
+    "name": "Super",
+    "parent_name": "Cub"
+  },
+  {
+    "name": "D.XXI-A",
+    "parent_name": "D.XXI"
+  },
+  {
+    "name": "D.XXI-B",
+    "parent_name": "D.XXI"
+  },
+  {
+    "name": "Base",
+    "parent_name": "DA20"
+  },
+  {
+    "name": "-280",
+    "parent_name": "DA40-320"
+  },
+  {
+    "name": "-320",
+    "parent_name": "DA40-320"
+  },
+  {
+    "name": "-360",
+    "parent_name": "DA40-320"
+  },
+  {
+    "name": "DC-10-30",
+    "parent_name": "DC-10"
+  },
+  {
+    "name": "Base",
+    "parent_name": "DC-3"
+  },
+  {
+    "name": "C-47-RA",
+    "parent_name": "DC-3"
+  },
+  {
+    "name": "DC-3R",
+    "parent_name": "DC-3"
+  },
+  {
+    "name": "Dakota",
+    "parent_name": "DC-3"
+  },
+  {
+    "name": "Skytrain",
+    "parent_name": "DC-3"
+  },
+  {
+    "name": "Base",
+    "parent_name": "DC-4"
+  },
+  {
+    "name": "Base",
+    "parent_name": "DC-6"
+  },
+  {
+    "name": "Base",
+    "parent_name": "DC-6"
+  },
+  {
+    "name": "DC-6-30",
+    "parent_name": "DC-6"
+  },
+  {
+    "name": "DC-6-50",
+    "parent_name": "DC-6"
+  },
+  {
+    "name": "DC-6B",
+    "parent_name": "DC-6"
+  },
+  {
+    "name": "Super DC-6",
+    "parent_name": "DC-6"
+  },
+  {
+    "name": "DC-8-53",
+    "parent_name": "DC-8"
+  },
+  {
+    "name": "DC-8-60",
+    "parent_name": "DC-8"
+  },
+  {
+    "name": "DC-9-10",
+    "parent_name": "DC-9"
+  },
+  {
+    "name": "DC-9-30",
+    "parent_name": "DC-9"
+  },
+  {
+    "name": "DC-9-50",
+    "parent_name": "DC-9"
+  },
+  {
+    "name": "MD-80",
+    "parent_name": "DC-9"
+  },
+  {
+    "name": "Dash 8-300",
+    "parent_name": "Dash 8"
+  },
+  {
+    "name": "Q300",
+    "parent_name": "Dash 8"
+  },
+  {
+    "name": "Q400",
+    "parent_name": "Dash 8"
+  },
+  {
+    "name": "Q400",
+    "parent_name": "Dash 8"
+  },
+  {
+    "name": "Q450",
+    "parent_name": "Dash 8"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Delta"
+  },
+  {
+    "name": "DC-3D",
+    "parent_name": "Douglas DC-3"
+  },
+  {
+    "name": "DC-6B",
+    "parent_name": "Douglas DC-6"
+  },
+  {
+    "name": "DC-8-50",
+    "parent_name": "Douglas DC-8"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Dove"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Dragon"
+  },
+  {
+    "name": "E135",
+    "parent_name": "E-Jet"
+  },
+  {
+    "name": "E145",
+    "parent_name": "E-Jet"
+  },
+  {
+    "name": "E170",
+    "parent_name": "E-Jet"
+  },
+  {
+    "name": "E175",
+    "parent_name": "E-Jet"
+  },
+  {
+    "name": "E190",
+    "parent_name": "E-Jet"
+  },
+  {
+    "name": "E195",
+    "parent_name": "E-Jet"
+  },
+  {
+    "name": "Advanced",
+    "parent_name": "EC130"
+  },
+  {
+    "name": "Base",
+    "parent_name": "EC130"
+  },
+  {
+    "name": "Advanced",
+    "parent_name": "EC145"
+  },
+  {
+    "name": "Base",
+    "parent_name": "EC145"
+  },
+  {
+    "name": "Base",
+    "parent_name": "EC225"
+  },
+  {
+    "name": "500",
+    "parent_name": "Eclipse Jet"
+  },
+  {
+    "name": "600",
+    "parent_name": "Eclipse Jet"
+  },
+  {
+    "name": "700",
+    "parent_name": "Eclipse Jet"
+  },
+  {
+    "name": "54",
+    "parent_name": "Electra"
+  },
+  {
+    "name": "64",
+    "parent_name": "Electra"
+  },
+  {
+    "name": "74",
+    "parent_name": "Electra"
+  },
+  {
+    "name": "Kit",
+    "parent_name": "Ercoupe"
+  },
+  {
+    "name": "Restored",
+    "parent_name": "Ercoupe"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "Ercoupe"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Experimental"
+  },
+  {
+    "name": "F.VIIb/3",
+    "parent_name": "F.VII"
+  },
+  {
+    "name": "F.VIIb/3-1",
+    "parent_name": "F.VII"
+  },
+  {
+    "name": "FA-2",
+    "parent_name": "FF"
+  },
+  {
+    "name": "FF-1",
+    "parent_name": "FF"
+  },
+  {
+    "name": "FNM-100",
+    "parent_name": "FNM"
+  },
+  {
+    "name": "FNM-200",
+    "parent_name": "FNM"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Falcon 20"
+  },
+  {
+    "name": "50-3",
+    "parent_name": "Falcon 50"
+  },
+  {
+    "name": "50-4",
+    "parent_name": "Falcon 50"
+  },
+  {
+    "name": "50-6",
+    "parent_name": "Falcon 50"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Fast"
+  },
+  {
+    "name": "F100-200",
+    "parent_name": "Fokker 100"
+  },
+  {
+    "name": "Fokker 100-300",
+    "parent_name": "Fokker 100"
+  },
+  {
+    "name": "F50-200",
+    "parent_name": "Fokker 50"
+  },
+  {
+    "name": "F70-100",
+    "parent_name": "Fokker 70"
+  },
+  {
+    "name": "F27-2",
+    "parent_name": "Fokker F27"
+  },
+  {
+    "name": "F27-FH",
+    "parent_name": "Fokker F27"
+  },
+  {
+    "name": "F28-100",
+    "parent_name": "Fokker F28"
+  },
+  {
+    "name": "Decima",
+    "parent_name": "Freighter"
+  },
+  {
+    "name": "Type 170",
+    "parent_name": "Freighter"
+  },
+  {
+    "name": "G150",
+    "parent_name": "G150"
+  },
+  {
+    "name": "G150B",
+    "parent_name": "G150"
+  },
+  {
+    "name": "G200",
+    "parent_name": "G200"
+  },
+  {
+    "name": "G200B",
+    "parent_name": "G200"
+  },
+  {
+    "name": "G280",
+    "parent_name": "G28"
+  },
+  {
+    "name": "G285",
+    "parent_name": "G28"
+  },
+  {
+    "name": "G300",
+    "parent_name": "G300"
+  },
+  {
+    "name": "G300B",
+    "parent_name": "G300"
+  },
+  {
+    "name": "G350",
+    "parent_name": "G35"
+  },
+  {
+    "name": "G355",
+    "parent_name": "G35"
+  },
+  {
+    "name": "G450",
+    "parent_name": "G450"
+  },
+  {
+    "name": "G450",
+    "parent_name": "G450"
+  },
+  {
+    "name": "G450B",
+    "parent_name": "G450"
+  },
+  {
+    "name": "G450B",
+    "parent_name": "G450"
+  },
+  {
+    "name": "G550",
+    "parent_name": "G550"
+  },
+  {
+    "name": "G550",
+    "parent_name": "G550"
+  },
+  {
+    "name": "G550B",
+    "parent_name": "G550"
+  },
+  {
+    "name": "G550B",
+    "parent_name": "G550"
+  },
+  {
+    "name": "G600",
+    "parent_name": "G600"
+  },
+  {
+    "name": "G600",
+    "parent_name": "G600"
+  },
+  {
+    "name": "G600ER",
+    "parent_name": "G600"
+  },
+  {
+    "name": "G600ER",
+    "parent_name": "G600"
+  },
+  {
+    "name": "G650",
+    "parent_name": "G650"
+  },
+  {
+    "name": "G650",
+    "parent_name": "G650"
+  },
+  {
+    "name": "G650ER",
+    "parent_name": "G650"
+  },
+  {
+    "name": "G650ER",
+    "parent_name": "G650"
+  },
+  {
+    "name": "G700",
+    "parent_name": "G700"
+  },
+  {
+    "name": "G700",
+    "parent_name": "G700"
+  },
+  {
+    "name": "G700B",
+    "parent_name": "G700"
+  },
+  {
+    "name": "G700ER",
+    "parent_name": "G700"
+  },
+  {
+    "name": "G800",
+    "parent_name": "G800"
+  },
+  {
+    "name": "G800",
+    "parent_name": "G800"
+  },
+  {
+    "name": "G800B",
+    "parent_name": "G800"
+  },
+  {
+    "name": "G800JET",
+    "parent_name": "G800"
+  },
+  {
+    "name": "G900",
+    "parent_name": "G900"
+  },
+  {
+    "name": "G900",
+    "parent_name": "G900"
+  },
+  {
+    "name": "G900B",
+    "parent_name": "G900"
+  },
+  {
+    "name": "G900JET",
+    "parent_name": "G900"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Gamma"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Global Express"
+  },
+  {
+    "name": "CC-11",
+    "parent_name": "Goose"
+  },
+  {
+    "name": "CC-16",
+    "parent_name": "Goose"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Grand"
+  },
+  {
+    "name": "200",
+    "parent_name": "GyroAir"
+  },
+  {
+    "name": "300",
+    "parent_name": "GyroAir"
+  },
+  {
+    "name": "400",
+    "parent_name": "GyroAir"
+  },
+  {
+    "name": "Base",
+    "parent_name": "H125"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Hauler"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Hauler"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Hauler"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Heavy Hauler"
+  },
+  {
+    "name": "F6F-5",
+    "parent_name": "Hellcat"
+  },
+  {
+    "name": "F6F-6",
+    "parent_name": "Hellcat"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Heron"
+  },
+  {
+    "name": "Base",
+    "parent_name": "High Wing Trainer"
+  },
+  {
+    "name": "Base",
+    "parent_name": "High-Performance"
+  },
+  {
+    "name": "Base",
+    "parent_name": "High-Performance"
+  },
+  {
+    "name": "Base",
+    "parent_name": "High-Performance"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Hiller Warbird"
+  },
+  {
+    "name": "300",
+    "parent_name": "HondaJet"
+  },
+  {
+    "name": "350",
+    "parent_name": "HondaJet"
+  },
+  {
+    "name": "370",
+    "parent_name": "HondaJet"
+  },
+  {
+    "name": "Long Range",
+    "parent_name": "HondaJet"
+  },
+  {
+    "name": "Short Range",
+    "parent_name": "HondaJet"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "HondaJet"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Husky"
+  },
+  {
+    "name": "Base",
+    "parent_name": "III"
+  },
+  {
+    "name": "IL-10SH",
+    "parent_name": "IL-10"
+  },
+  {
+    "name": "IL-10SJ",
+    "parent_name": "IL-10"
+  },
+  {
+    "name": "IL-16T",
+    "parent_name": "IL-16"
+  },
+  {
+    "name": "Base",
+    "parent_name": "IL-72"
+  },
+  {
+    "name": "IL-12U",
+    "parent_name": "Il-12"
+  },
+  {
+    "name": "IL-14K",
+    "parent_name": "Il-14"
+  },
+  {
+    "name": "IL-14PM",
+    "parent_name": "Il-14"
+  },
+  {
+    "name": "Il-14-25",
+    "parent_name": "Il-14"
+  },
+  {
+    "name": "IL-18T",
+    "parent_name": "Il-18"
+  },
+  {
+    "name": "Il-18-35",
+    "parent_name": "Il-18"
+  },
+  {
+    "name": "Il-76TD",
+    "parent_name": "Il-76"
+  },
+  {
+    "name": "Il-86-500",
+    "parent_name": "Il-86"
   },
   {
     "name": "Il-96-500",
-    "parent_name": "Il-96",
-    "description": "A large, long-range wide-body aircraft, representing continued use in specialized cargo/government roles."
+    "parent_name": "Il-96"
+  },
+  {
+    "name": "Il-12M",
+    "parent_name": "Ilyushin Il-12"
+  },
+  {
+    "name": "140hp",
+    "parent_name": "J66/J68"
+  },
+  {
+    "name": "160hp",
+    "parent_name": "J66/J68"
+  },
+  {
+    "name": "Base",
+    "parent_name": "J66/J68"
+  },
+  {
+    "name": "JN-4",
+    "parent_name": "Jenny"
+  },
+  {
+    "name": "JN-4H",
+    "parent_name": "Jenny"
+  },
+  {
+    "name": "JN-4J",
+    "parent_name": "Jenny"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Jet Aircraft"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Jet Hunter"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Jet Provost"
+  },
+  {
+    "name": "JP",
+    "parent_name": "Jet Provost"
+  },
+  {
+    "name": "JP Mk. 5",
+    "parent_name": "Jet Provost"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Jetwing"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "Jetwing"
+  },
+  {
+    "name": "Turbo",
+    "parent_name": "Jetwing"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Ki-43"
+  },
+  {
+    "name": "200",
+    "parent_name": "King Air"
+  },
+  {
+    "name": "200",
+    "parent_name": "King Air"
+  },
+  {
+    "name": "220",
+    "parent_name": "King Air"
+  },
+  {
+    "name": "350",
+    "parent_name": "King Air"
+  },
+  {
+    "name": "350",
+    "parent_name": "King Air"
+  },
+  {
+    "name": "360",
+    "parent_name": "King Air"
+  },
+  {
+    "name": "400",
+    "parent_name": "King Air"
+  },
+  {
+    "name": "500",
+    "parent_name": "King Air"
+  },
+  {
+    "name": "B18",
+    "parent_name": "King Air"
+  },
+  {
+    "name": "B200",
+    "parent_name": "King Air"
+  },
+  {
+    "name": "B210",
+    "parent_name": "King Air"
+  },
+  {
+    "name": "B215",
+    "parent_name": "King Air"
+  },
+  {
+    "name": "B350",
+    "parent_name": "King Air"
+  },
+  {
+    "name": "Base",
+    "parent_name": "King Air"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Kit"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Kodiak"
+  },
+  {
+    "name": "L-1011-500QC",
+    "parent_name": "L-1011"
+  },
+  {
+    "name": "L-1049 Super Constellation",
+    "parent_name": "L-1049"
+  },
+  {
+    "name": "L-1049G",
+    "parent_name": "L-1049"
+  },
+  {
+    "name": "Base",
+    "parent_name": "LSA"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "Legacy"
+  },
+  {
+    "name": "Super Turbo",
+    "parent_name": "Legacy"
+  },
+  {
+    "name": "Turbo",
+    "parent_name": "Legacy"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Light Sport Aircraft"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Light Sport Aircraft"
+  },
+  {
+    "name": "C-69",
+    "parent_name": "Lockheed Constellation"
+  },
+  {
+    "name": "L-1049 Super Constellation",
+    "parent_name": "Lockheed L-1049"
+  },
+  {
+    "name": "Mk. I",
+    "parent_name": "Lysander"
+  },
+  {
+    "name": "Mk. II",
+    "parent_name": "Lysander"
+  },
+  {
+    "name": "M-100",
+    "parent_name": "M-100"
+  },
+  {
+    "name": "M-100-A",
+    "parent_name": "M-100"
+  },
+  {
+    "name": "M-200",
+    "parent_name": "M-200"
+  },
+  {
+    "name": "M-200-A",
+    "parent_name": "M-200"
+  },
+  {
+    "name": "M-300",
+    "parent_name": "M-300"
+  },
+  {
+    "name": "M-400",
+    "parent_name": "M-400"
+  },
+  {
+    "name": "M-50",
+    "parent_name": "M-50"
+  },
+  {
+    "name": "M-50-A",
+    "parent_name": "M-50"
+  },
+  {
+    "name": "M-50-B",
+    "parent_name": "M-50"
+  },
+  {
+    "name": "Base",
+    "parent_name": "M18"
+  },
+  {
+    "name": "M20",
+    "parent_name": "M20"
+  },
+  {
+    "name": "M20c",
+    "parent_name": "M20"
+  },
+  {
+    "name": "M20e",
+    "parent_name": "M20"
+  },
+  {
+    "name": "M20f",
+    "parent_name": "M20"
+  },
+  {
+    "name": "M20g",
+    "parent_name": "M20"
+  },
+  {
+    "name": "M20n",
+    "parent_name": "M20"
+  },
+  {
+    "name": "M22",
+    "parent_name": "M22"
+  },
+  {
+    "name": "M22c",
+    "parent_name": "M22"
+  },
+  {
+    "name": "M3",
+    "parent_name": "M3"
+  },
+  {
+    "name": "M3c",
+    "parent_name": "M3"
+  },
+  {
+    "name": "530",
+    "parent_name": "MD 500"
+  },
+  {
+    "name": "550",
+    "parent_name": "MD 500"
+  },
+  {
+    "name": "E",
+    "parent_name": "MD 500"
+  },
+  {
+    "name": "E",
+    "parent_name": "MD 530"
+  },
+  {
+    "name": "E",
+    "parent_name": "MD 550"
+  },
+  {
+    "name": "E",
+    "parent_name": "MD 600"
+  },
+  {
+    "name": "MD-11-200",
+    "parent_name": "MD-11"
+  },
+  {
+    "name": "MD-1-20",
+    "parent_name": "MD-1"
+  },
+  {
+    "name": "MD-80-50",
+    "parent_name": "MD-80"
+  },
+  {
+    "name": "MD-80-80",
+    "parent_name": "MD-80"
+  },
+  {
+    "name": "MD-82",
+    "parent_name": "MD-80"
+  },
+  {
+    "name": "MD-87",
+    "parent_name": "MD-80"
+  },
+  {
+    "name": "1",
+    "parent_name": "MDJ"
+  },
+  {
+    "name": "2",
+    "parent_name": "MDJ"
+  },
+  {
+    "name": "Nav III",
+    "parent_name": "MR.200"
+  },
+  {
+    "name": "S",
+    "parent_name": "MR.200"
+  },
+  {
+    "name": "SP",
+    "parent_name": "MR.200"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "MR.200"
+  },
+  {
+    "name": "Base",
+    "parent_name": "MR.220"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "MR.220"
+  },
+  {
+    "name": "Base",
+    "parent_name": "MR.240"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "MR.240"
+  },
+  {
+    "name": "Base",
+    "parent_name": "MR.300"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "MR.300"
+  },
+  {
+    "name": "Base",
+    "parent_name": "MU-1D"
+  },
+  {
+    "name": "A",
+    "parent_name": "MU-2"
+  },
+  {
+    "name": "B",
+    "parent_name": "MU-2"
+  },
+  {
+    "name": "C",
+    "parent_name": "MU-2"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Mariner"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Mariner"
+  },
+  {
+    "name": "DC-8-53",
+    "parent_name": "McDonnell Douglas DC-8"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Mentor"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Meridian"
+  },
+  {
+    "name": "S",
+    "parent_name": "Meridian"
+  },
+  {
+    "name": "SP",
+    "parent_name": "Meridian"
+  },
+  {
+    "name": "SP",
+    "parent_name": "Meridian"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "Meridian"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "Meridian"
+  },
+  {
+    "name": "High Wing",
+    "parent_name": "Messenger"
+  },
+  {
+    "name": "Low Wing",
+    "parent_name": "Messenger"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "Messenger"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Mirage 2000"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Mirage III"
+  },
+  {
+    "name": "MSJ-70",
+    "parent_name": "Mitsubishi SpaceJet"
+  },
+  {
+    "name": "Vintage",
+    "parent_name": "Model 104"
+  },
+  {
+    "name": "Warbird",
+    "parent_name": "Model 104"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "Model 108"
+  },
+  {
+    "name": "Utility",
+    "parent_name": "Model 108"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Model 12"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Model 12"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "Model 12"
+  },
+  {
+    "name": "Utility",
+    "parent_name": "Model 12"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "Model 13"
+  },
+  {
+    "name": "Utility",
+    "parent_name": "Model 13"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Model 14"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "Model 14"
+  },
+  {
+    "name": "Utility",
+    "parent_name": "Model 14"
+  },
+  {
+    "name": "S",
+    "parent_name": "Model 170"
+  },
+  {
+    "name": "SP",
+    "parent_name": "Model 170"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "Model 170"
+  },
+  {
+    "name": "Nav III",
+    "parent_name": "Model 17"
+  },
+  {
+    "name": "Nav III",
+    "parent_name": "Model 17"
+  },
+  {
+    "name": "S",
+    "parent_name": "Model 17"
+  },
+  {
+    "name": "S",
+    "parent_name": "Model 17"
+  },
+  {
+    "name": "SP",
+    "parent_name": "Model 17"
+  },
+  {
+    "name": "SP",
+    "parent_name": "Model 17"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "Model 17"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "Model 17"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "Model 180"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Model 18"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Model 18"
+  },
+  {
+    "name": "Bush",
+    "parent_name": "Model 18"
+  },
+  {
+    "name": "Overland",
+    "parent_name": "Model 18"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "Model 18"
+  },
+  {
+    "name": "Vintage",
+    "parent_name": "Model 18"
+  },
+  {
+    "name": "Vintage",
+    "parent_name": "Model 18"
+  },
+  {
+    "name": "Warbird",
+    "parent_name": "Model 18"
+  },
+  {
+    "name": "Jet",
+    "parent_name": "Model 1900"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "Model 1900"
+  },
+  {
+    "name": "Kit",
+    "parent_name": "Model 19"
+  },
+  {
+    "name": "Single",
+    "parent_name": "Model 19"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "Model 19"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Model 200"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Model 22"
+  },
+  {
+    "name": "Nav III",
+    "parent_name": "Model 248"
+  },
+  {
+    "name": "S",
+    "parent_name": "Model 248"
+  },
+  {
+    "name": "SP",
+    "parent_name": "Model 248"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "Model 248"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Model 252"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Model 27"
+  },
+  {
+    "name": "COMAC-200",
+    "parent_name": "Model 3"
   },
   {
     "name": "COMAC-300",
-    "parent_name": "Model 3",
-    "description": "A proposed or developmental wide-body model, demonstrating continued domestic Chinese development."
+    "parent_name": "Model 3"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Model 4"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Model 500"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "Model 5"
+  },
+  {
+    "name": "Twin",
+    "parent_name": "Model 5"
+  },
+  {
+    "name": "Vintage",
+    "parent_name": "Model 5"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Model 6"
+  },
+  {
+    "name": "Float",
+    "parent_name": "Model 6"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Model 8"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Model 9"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Mosquito"
+  },
+  {
+    "name": "NF.XIII",
+    "parent_name": "Mosquito"
+  },
+  {
+    "name": "PR.XVI",
+    "parent_name": "Mosquito"
+  },
+  {
+    "name": "Photo-RAFA",
+    "parent_name": "Mosquito"
+  },
+  {
+    "name": "D-model",
+    "parent_name": "Mustang"
+  },
+  {
+    "name": "K-model",
+    "parent_name": "Mustang"
+  },
+  {
+    "name": "Base",
+    "parent_name": "M\u00e9lusine"
+  },
+  {
+    "name": "N2B",
+    "parent_name": "N2S"
+  },
+  {
+    "name": "N2S-2",
+    "parent_name": "N2S"
+  },
+  {
+    "name": "Base",
+    "parent_name": "N"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Nav III"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Nav III"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Nav III"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Nav III"
+  },
+  {
+    "name": "1-Echo",
+    "parent_name": "One-Echo"
+  },
+  {
+    "name": "1-Echo Mk. 2",
+    "parent_name": "One-Echo"
+  },
+  {
+    "name": "1-11",
+    "parent_name": "One-Eleven"
+  },
+  {
+    "name": "1-11E",
+    "parent_name": "One-Eleven"
+  },
+  {
+    "name": "1-11F",
+    "parent_name": "One-Eleven"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Otter"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Otter"
+  },
+  {
+    "name": "P-26",
+    "parent_name": "P-26/P-27"
+  },
+  {
+    "name": "P-27",
+    "parent_name": "P-26/P-27"
+  },
+  {
+    "name": "Various",
+    "parent_name": "P-38"
+  },
+  {
+    "name": "Nav III",
+    "parent_name": "P2002"
+  },
+  {
+    "name": "S",
+    "parent_name": "P2002"
+  },
+  {
+    "name": "SP",
+    "parent_name": "P2002"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "P2002"
+  },
+  {
+    "name": "S",
+    "parent_name": "P2004"
+  },
+  {
+    "name": "SP",
+    "parent_name": "P2004"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "P2004"
+  },
+  {
+    "name": "S",
+    "parent_name": "P2006"
+  },
+  {
+    "name": "SP",
+    "parent_name": "P2006"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "P2006"
+  },
+  {
+    "name": "Kit",
+    "parent_name": "P2008"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "P2008"
+  },
+  {
+    "name": "Base",
+    "parent_name": "PA-23"
+  },
+  {
+    "name": "S",
+    "parent_name": "PA-28 Cherokee"
+  },
+  {
+    "name": "SP",
+    "parent_name": "PA-28 Cherokee"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "PA-28 Cherokee"
+  },
+  {
+    "name": "Base",
+    "parent_name": "PA-28 Float"
+  },
+  {
+    "name": "-150",
+    "parent_name": "PA-28"
+  },
+  {
+    "name": "-180",
+    "parent_name": "PA-28"
+  },
+  {
+    "name": "High-Performance",
+    "parent_name": "PA-28-180"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "PA-28-180"
+  },
+  {
+    "name": "-200",
+    "parent_name": "PA-28"
+  },
+  {
+    "name": "Base",
+    "parent_name": "PA-28-27"
+  },
+  {
+    "name": "Base",
+    "parent_name": "PA-28-36"
+  },
+  {
+    "name": "14",
+    "parent_name": "PA-28"
+  },
+  {
+    "name": "16",
+    "parent_name": "PA-28"
+  },
+  {
+    "name": "18",
+    "parent_name": "PA-28"
+  },
+  {
+    "name": "21",
+    "parent_name": "PA-28"
+  },
+  {
+    "name": "27",
+    "parent_name": "PA-28"
+  },
+  {
+    "name": "36",
+    "parent_name": "PA-28"
+  },
+  {
+    "name": "Base",
+    "parent_name": "PA-28"
+  },
+  {
+    "name": "Nav III",
+    "parent_name": "PA-28"
+  },
+  {
+    "name": "PA-28-16",
+    "parent_name": "PA-28"
+  },
+  {
+    "name": "PA-28-26",
+    "parent_name": "PA-28"
+  },
+  {
+    "name": "PA-28-28",
+    "parent_name": "PA-28"
+  },
+  {
+    "name": "S",
+    "parent_name": "PA-28"
+  },
+  {
+    "name": "SP",
+    "parent_name": "PA-28"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "PA-28"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "PA-31"
+  },
+  {
+    "name": "Utility",
+    "parent_name": "PA-31"
+  },
+  {
+    "name": "-180",
+    "parent_name": "PA-32"
+  },
+  {
+    "name": "-200",
+    "parent_name": "PA-32"
+  },
+  {
+    "name": "A",
+    "parent_name": "PA-32"
+  },
+  {
+    "name": "B",
+    "parent_name": "PA-32"
+  },
+  {
+    "name": "Base",
+    "parent_name": "PA-32"
+  },
+  {
+    "name": "Bush",
+    "parent_name": "PA-32"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "PA-32"
+  },
+  {
+    "name": "Base",
+    "parent_name": "PA-34"
+  },
+  {
+    "name": "Base",
+    "parent_name": "PA-36"
+  },
+  {
+    "name": "Advanced",
+    "parent_name": "PC-12"
+  },
+  {
+    "name": "NG",
+    "parent_name": "PC-12"
+  },
+  {
+    "name": "NGX",
+    "parent_name": "PC-12"
+  },
+  {
+    "name": "NGX",
+    "parent_name": "PC-12"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "PC-12"
+  },
+  {
+    "name": "Base",
+    "parent_name": "PC-21"
+  },
+  {
+    "name": "STOL",
+    "parent_name": "PC-7"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "PC-7"
+  },
+  {
+    "name": "Turbo",
+    "parent_name": "PC-7"
+  },
+  {
+    "name": "Turbo Trainer",
+    "parent_name": "PC-7"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "PC-9"
+  },
+  {
+    "name": "Turbo",
+    "parent_name": "PC-9"
+  },
+  {
+    "name": "PT-17",
+    "parent_name": "PT-17"
+  },
+  {
+    "name": "PT-22",
+    "parent_name": "PT-17"
+  },
+  {
+    "name": "PT-19",
+    "parent_name": "PT-19"
+  },
+  {
+    "name": "PT-23",
+    "parent_name": "PT-19"
+  },
+  {
+    "name": "PT-23",
+    "parent_name": "PT-19"
+  },
+  {
+    "name": "PT-23A",
+    "parent_name": "PT-19"
+  },
+  {
+    "name": "PT-12",
+    "parent_name": "PT-9/PT-12"
+  },
+  {
+    "name": "PT-9",
+    "parent_name": "PT-9/PT-12"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Phantom"
+  },
+  {
+    "name": "100",
+    "parent_name": "Phenom"
+  },
+  {
+    "name": "300",
+    "parent_name": "Phenom"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Pip XL"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Piper Arrow"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Piper Cub"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Piper Cub"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Piper PA-28"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Piper Pawnee"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Piper Super Cub"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Piper Super Cub"
+  },
+  {
+    "name": "Basic",
+    "parent_name": "Piper Super Cub"
+  },
+  {
+    "name": "Super",
+    "parent_name": "Piper Super Cub"
+  },
+  {
+    "name": "200",
+    "parent_name": "Pistol 200"
+  },
+  {
+    "name": "240",
+    "parent_name": "Pistol 240"
+  },
+  {
+    "name": "128",
+    "parent_name": "Pistol"
+  },
+  {
+    "name": "140",
+    "parent_name": "Pistol"
+  },
+  {
+    "name": "160",
+    "parent_name": "Pistol"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Piston Single"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Piston Single"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Piston Single"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Piston Single"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Piston Single"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Piston Twin"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Piston Twin"
+  },
+  {
+    "name": "Q400-300",
+    "parent_name": "Q400"
+  },
+  {
+    "name": "Base",
+    "parent_name": "R22"
+  },
+  {
+    "name": "L/S",
+    "parent_name": "R22"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "R22"
+  },
+  {
+    "name": "T",
+    "parent_name": "R22"
+  },
+  {
+    "name": "Base",
+    "parent_name": "R44"
+  },
+  {
+    "name": "L",
+    "parent_name": "R44"
+  },
+  {
+    "name": "Raven II",
+    "parent_name": "R44"
+  },
+  {
+    "name": "Raven III",
+    "parent_name": "R44"
+  },
+  {
+    "name": "XL",
+    "parent_name": "R44"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "R66"
+  },
+  {
+    "name": "Turbine",
+    "parent_name": "R66"
+  },
+  {
+    "name": "Base",
+    "parent_name": "RV-10"
+  },
+  {
+    "name": "Base",
+    "parent_name": "RV-12"
+  },
+  {
+    "name": "RV-12",
+    "parent_name": "RV-12"
+  },
+  {
+    "name": "RV-12S",
+    "parent_name": "RV-12"
+  },
+  {
+    "name": "Base",
+    "parent_name": "RV-14"
+  },
+  {
+    "name": "RV-14",
+    "parent_name": "RV-14"
+  },
+  {
+    "name": "RV-14S",
+    "parent_name": "RV-14"
+  },
+  {
+    "name": "RV-18",
+    "parent_name": "RV-18"
+  },
+  {
+    "name": "Base",
+    "parent_name": "RV-4"
+  },
+  {
+    "name": "RV-4",
+    "parent_name": "RV-4"
+  },
+  {
+    "name": "RV-4C",
+    "parent_name": "RV-4"
+  },
+  {
+    "name": "RV-4S",
+    "parent_name": "RV-4"
+  },
+  {
+    "name": "Base",
+    "parent_name": "RV-6"
+  },
+  {
+    "name": "RV-6",
+    "parent_name": "RV-6"
+  },
+  {
+    "name": "RV-6S",
+    "parent_name": "RV-6"
+  },
+  {
+    "name": "Base",
+    "parent_name": "RV-7"
+  },
+  {
+    "name": "RV-7",
+    "parent_name": "RV-7"
+  },
+  {
+    "name": "RV-7S",
+    "parent_name": "RV-7"
+  },
+  {
+    "name": "Base",
+    "parent_name": "RV-8"
+  },
+  {
+    "name": "RV-8",
+    "parent_name": "RV-8"
+  },
+  {
+    "name": "RV-8S",
+    "parent_name": "RV-8"
+  },
+  {
+    "name": "Nav III",
+    "parent_name": "Raven"
+  },
+  {
+    "name": "S",
+    "parent_name": "Raven"
+  },
+  {
+    "name": "SP",
+    "parent_name": "Raven"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "Raven"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "Revolution"
+  },
+  {
+    "name": "Turbo",
+    "parent_name": "Revolution"
+  },
+  {
+    "name": "A",
+    "parent_name": "S-25"
+  },
+  {
+    "name": "B",
+    "parent_name": "S-25"
+  },
+  {
+    "name": "C",
+    "parent_name": "S-25"
+  },
+  {
+    "name": "D",
+    "parent_name": "S-25"
+  },
+  {
+    "name": "A",
+    "parent_name": "S-26A"
+  },
+  {
+    "name": "B",
+    "parent_name": "S-26A"
+  },
+  {
+    "name": "C",
+    "parent_name": "S-26A"
+  },
+  {
+    "name": "B",
+    "parent_name": "S-26B"
+  },
+  {
+    "name": "T",
+    "parent_name": "S-26T"
+  },
+  {
+    "name": "Base",
+    "parent_name": "S-28"
+  },
+  {
+    "name": "A",
+    "parent_name": "S-35"
+  },
+  {
+    "name": "B",
+    "parent_name": "S-35"
+  },
+  {
+    "name": "C",
+    "parent_name": "S-35"
+  },
+  {
+    "name": "Base",
+    "parent_name": "S-51"
+  },
+  {
+    "name": "Base",
+    "parent_name": "S-52"
+  },
+  {
+    "name": "Base",
+    "parent_name": "S-58"
+  },
+  {
+    "name": "Base",
+    "parent_name": "S-61"
+  },
+  {
+    "name": "H",
+    "parent_name": "S-61"
+  },
+  {
+    "name": "N",
+    "parent_name": "S-61"
+  },
+  {
+    "name": "R",
+    "parent_name": "S-61"
+  },
+  {
+    "name": "Base",
+    "parent_name": "S-72"
+  },
+  {
+    "name": "SA-16",
+    "parent_name": "SA-16/SA-18"
+  },
+  {
+    "name": "SA-18",
+    "parent_name": "SA-16/SA-18"
+  },
+  {
+    "name": "Base",
+    "parent_name": "S"
+  },
+  {
+    "name": "Base",
+    "parent_name": "S"
+  },
+  {
+    "name": "Base",
+    "parent_name": "S"
+  },
+  {
+    "name": "Base",
+    "parent_name": "S"
+  },
+  {
+    "name": "B",
+    "parent_name": "SE.210"
+  },
+  {
+    "name": "C",
+    "parent_name": "SE.210"
+  },
+  {
+    "name": "D",
+    "parent_name": "SE.210"
+  },
+  {
+    "name": "F",
+    "parent_name": "SE.210"
+  },
+  {
+    "name": "B",
+    "parent_name": "SE.310"
+  },
+  {
+    "name": "C",
+    "parent_name": "SE.310"
+  },
+  {
+    "name": "Base",
+    "parent_name": "SE.470"
+  },
+  {
+    "name": "SIG 100",
+    "parent_name": "SIG 100"
+  },
+  {
+    "name": "SIG 100-A",
+    "parent_name": "SIG 100"
+  },
+  {
+    "name": "SIG 100-B",
+    "parent_name": "SIG 100"
+  },
+  {
+    "name": "SIG 120",
+    "parent_name": "SIG 120"
+  },
+  {
+    "name": "SIG 120-A",
+    "parent_name": "SIG 120"
+  },
+  {
+    "name": "SIG 140",
+    "parent_name": "SIG 140"
+  },
+  {
+    "name": "SIG 140-A",
+    "parent_name": "SIG 140"
+  },
+  {
+    "name": "SIG 160",
+    "parent_name": "SIG 160"
+  },
+  {
+    "name": "SIG 160-A",
+    "parent_name": "SIG 160"
+  },
+  {
+    "name": "SIG 180",
+    "parent_name": "SIG 180"
+  },
+  {
+    "name": "SIG 180-A",
+    "parent_name": "SIG 180"
+  },
+  {
+    "name": "Base",
+    "parent_name": "SP"
+  },
+  {
+    "name": "Base",
+    "parent_name": "SP"
+  },
+  {
+    "name": "Base",
+    "parent_name": "SP"
+  },
+  {
+    "name": "Base",
+    "parent_name": "SP"
+  },
+  {
+    "name": "Base",
+    "parent_name": "SP"
+  },
+  {
+    "name": "Base",
+    "parent_name": "SR20"
+  },
+  {
+    "name": "Base",
+    "parent_name": "SR20"
+  },
+  {
+    "name": "Base",
+    "parent_name": "SR22"
+  },
+  {
+    "name": "D",
+    "parent_name": "SR22"
+  },
+  {
+    "name": "D",
+    "parent_name": "SR22"
+  },
+  {
+    "name": "G",
+    "parent_name": "SR22"
+  },
+  {
+    "name": "GT",
+    "parent_name": "SR22"
+  },
+  {
+    "name": "Kit",
+    "parent_name": "SR22"
+  },
+  {
+    "name": "R",
+    "parent_name": "SR22"
+  },
+  {
+    "name": "R",
+    "parent_name": "SR22"
+  },
+  {
+    "name": "S",
+    "parent_name": "SR22"
+  },
+  {
+    "name": "SP",
+    "parent_name": "SR22"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "SR22"
+  },
+  {
+    "name": "T",
+    "parent_name": "SR22"
+  },
+  {
+    "name": "GT",
+    "parent_name": "SR22T"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "SR22T"
+  },
+  {
+    "name": "T",
+    "parent_name": "SR22T"
+  },
+  {
+    "name": "Turbo",
+    "parent_name": "SR22T"
+  },
+  {
+    "name": "V",
+    "parent_name": "SR22"
+  },
+  {
+    "name": "V",
+    "parent_name": "SR22"
+  },
+  {
+    "name": "i",
+    "parent_name": "SR22"
+  },
+  {
+    "name": "ST-10",
+    "parent_name": "ST-10"
+  },
+  {
+    "name": "ST-2",
+    "parent_name": "ST-2"
+  },
+  {
+    "name": "ST-2R",
+    "parent_name": "ST-2"
+  },
+  {
+    "name": "ST-2S",
+    "parent_name": "ST-2"
+  },
+  {
+    "name": "ST-3",
+    "parent_name": "ST-3"
+  },
+  {
+    "name": "ST-3S",
+    "parent_name": "ST-3"
+  },
+  {
+    "name": "ST-5",
+    "parent_name": "ST-5"
+  },
+  {
+    "name": "ST-5S",
+    "parent_name": "ST-5"
+  },
+  {
+    "name": "ST-6",
+    "parent_name": "ST-6"
+  },
+  {
+    "name": "ST-6S",
+    "parent_name": "ST-6"
+  },
+  {
+    "name": "ST-7",
+    "parent_name": "ST-7"
+  },
+  {
+    "name": "ST-7S",
+    "parent_name": "ST-7"
+  },
+  {
+    "name": "ST-8",
+    "parent_name": "ST-8"
+  },
+  {
+    "name": "ST-8S",
+    "parent_name": "ST-8"
+  },
+  {
+    "name": "F-86A",
+    "parent_name": "Sabre"
+  },
+  {
+    "name": "F-86E",
+    "parent_name": "Sabre"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Saratoga"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Saratoga"
+  },
+  {
+    "name": "II",
+    "parent_name": "Saratoga"
+  },
+  {
+    "name": "S",
+    "parent_name": "Saratoga"
+  },
+  {
+    "name": "SP",
+    "parent_name": "Saratoga"
+  },
+  {
+    "name": "SP",
+    "parent_name": "Saratoga"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "Saratoga"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "Saratoga"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "Saratoga"
+  },
+  {
+    "name": "Floatplane",
+    "parent_name": "Seabee"
+  },
+  {
+    "name": "SOC-1",
+    "parent_name": "Seagull"
+  },
+  {
+    "name": "SOC-2",
+    "parent_name": "Seagull"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Seaplane"
+  },
+  {
+    "name": "SP",
+    "parent_name": "Seminole"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "Seminole"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Seneca"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Seneca"
+  },
+  {
+    "name": "II",
+    "parent_name": "Seneca"
+  },
+  {
+    "name": "R",
+    "parent_name": "Seneca"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "Seneca"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "Seneca"
+  },
+  {
+    "name": "T",
+    "parent_name": "Seneca"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Skyhawk"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Skyhawk"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Skyhawk"
+  },
+  {
+    "name": "Nav III",
+    "parent_name": "Skyhawk"
+  },
+  {
+    "name": "Nav III",
+    "parent_name": "Skyhawk"
+  },
+  {
+    "name": "S",
+    "parent_name": "Skyhawk"
+  },
+  {
+    "name": "S",
+    "parent_name": "Skyhawk"
+  },
+  {
+    "name": "SP",
+    "parent_name": "Skyhawk"
+  },
+  {
+    "name": "SP",
+    "parent_name": "Skyhawk"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "Skyhawk"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "Skyhawk"
+  },
+  {
+    "name": "MDJ-1",
+    "parent_name": "SpaceJet"
+  },
+  {
+    "name": "MSJ-200",
+    "parent_name": "SpaceJet"
+  },
+  {
+    "name": "MSJ-70",
+    "parent_name": "SpaceJet"
+  },
+  {
+    "name": "Completed",
+    "parent_name": "Sport Flyer"
+  },
+  {
+    "name": "Kit",
+    "parent_name": "Sport Flyer"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Sport"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Sport"
+  },
+  {
+    "name": "Kit",
+    "parent_name": "Sport"
+  },
+  {
+    "name": "Sport",
+    "parent_name": "Sport"
+  },
+  {
+    "name": "Sport Cub",
+    "parent_name": "Sport"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Standard"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Standard"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Standard"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Standard"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Standard"
+  },
+  {
+    "name": "Kit",
+    "parent_name": "Star"
+  },
+  {
+    "name": "PT-17",
+    "parent_name": "Stearman"
+  },
+  {
+    "name": "PT-23",
+    "parent_name": "Stearman"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Strikemaster"
+  },
+  {
+    "name": "Constellation-2",
+    "parent_name": "Sud Constellation"
+  },
+  {
+    "name": "Etendur-2",
+    "parent_name": "Sud Etendur"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Super Cub"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "Super Legacy"
+  },
+  {
+    "name": "Turbo",
+    "parent_name": "Super Legacy"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "Super Revolution"
+  },
+  {
+    "name": "Turbo",
+    "parent_name": "Super Revolution"
+  },
+  {
+    "name": "SP",
+    "parent_name": "Super Skyhawk"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "Super Skyhawk"
+  },
+  {
+    "name": "A-29",
+    "parent_name": "Super Tucano"
+  },
+  {
+    "name": "SA-227",
+    "parent_name": "Swearingen"
+  },
+  {
+    "name": "SA-228",
+    "parent_name": "Swearingen"
+  },
+  {
+    "name": "SA-228-L",
+    "parent_name": "Swearingen"
+  },
+  {
+    "name": "Mk I",
+    "parent_name": "Swordfish"
+  },
+  {
+    "name": "Mk II",
+    "parent_name": "Swordfish"
+  },
+  {
+    "name": "Base",
+    "parent_name": "T-34"
+  },
+  {
+    "name": "Harvard",
+    "parent_name": "T-6"
+  },
+  {
+    "name": "Texan",
+    "parent_name": "T-6"
+  },
+  {
+    "name": "Engine Variant",
+    "parent_name": "Temco Swift"
+  },
+  {
+    "name": "High Wing",
+    "parent_name": "Temco Swift"
+  },
+  {
+    "name": "Low Wing",
+    "parent_name": "Temco Swift"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "Temco Swift"
+  },
+  {
+    "name": "AT-6",
+    "parent_name": "Texan"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Texan"
+  },
+  {
+    "name": "SNJ",
+    "parent_name": "Texan"
+  },
+  {
+    "name": "T-6",
+    "parent_name": "Texan"
+  },
+  {
+    "name": "F-84G",
+    "parent_name": "Thunderjet"
+  },
+  {
+    "name": "F-84U",
+    "parent_name": "Thunderjet"
+  },
+  {
+    "name": "DH.60",
+    "parent_name": "Tiger Moth"
+  },
+  {
+    "name": "S",
+    "parent_name": "Tiger"
+  },
+  {
+    "name": "SP",
+    "parent_name": "Tiger"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "Tiger"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Time-Builder"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Time-Builder"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Time-Builder"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Time-Builder"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Time-Builder"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Trainer"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Trainer"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Trainer"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Trainer"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Trainer"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Trainer"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Tu-104"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Tu-124"
+  },
+  {
+    "name": "A",
+    "parent_name": "Tu-134"
+  },
+  {
+    "name": "B",
+    "parent_name": "Tu-134"
+  },
+  {
+    "name": "M",
+    "parent_name": "Tu-134"
+  },
+  {
+    "name": "Tu-134A",
+    "parent_name": "Tu-134"
+  },
+  {
+    "name": "A",
+    "parent_name": "Tu-154"
+  },
+  {
+    "name": "B",
+    "parent_name": "Tu-154"
+  },
+  {
+    "name": "M",
+    "parent_name": "Tu-154"
+  },
+  {
+    "name": "Tu-154A",
+    "parent_name": "Tu-154"
+  },
+  {
+    "name": "Tu-154M",
+    "parent_name": "Tu-154"
+  },
+  {
+    "name": "Tu-204-300",
+    "parent_name": "Tu-204"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Tu-2"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Tu-7"
+  },
+  {
+    "name": "Tu-104D",
+    "parent_name": "Tupolev Tu-104"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Turboprop"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Turboprop"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Turboprop"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Twin Otter"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Twin"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Utility Plane"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Utility"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Utility"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Utility"
+  },
+  {
+    "name": "Base",
+    "parent_name": "V"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Vampire"
+  },
+  {
+    "name": "Mk 1",
+    "parent_name": "Varsity"
+  },
+  {
+    "name": "Viscount 800",
+    "parent_name": "Vickers Viscount"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Vintage Aircraft"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Vintage Aircraft"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Vintage Trainer"
+  },
+  {
+    "name": "Kit",
+    "parent_name": "Vintage Trainer"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Vintage Utility"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Vintage"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Vintage"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Vintage"
+  },
+  {
+    "name": "700",
+    "parent_name": "Viscount"
+  },
+  {
+    "name": "700",
+    "parent_name": "Viscount"
+  },
+  {
+    "name": "700",
+    "parent_name": "Viscount"
+  },
+  {
+    "name": "800",
+    "parent_name": "Viscount"
+  },
+  {
+    "name": "800",
+    "parent_name": "Viscount"
+  },
+  {
+    "name": "800",
+    "parent_name": "Viscount"
+  },
+  {
+    "name": "800D",
+    "parent_name": "Viscount"
+  },
+  {
+    "name": "800D-2",
+    "parent_name": "Viscount"
+  },
+  {
+    "name": "900",
+    "parent_name": "Viscount"
+  },
+  {
+    "name": "900",
+    "parent_name": "Viscount"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Warbirds"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Warbirds"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Warhawk"
+  },
+  {
+    "name": "S",
+    "parent_name": "Warrior"
+  },
+  {
+    "name": "S",
+    "parent_name": "Warrior"
+  },
+  {
+    "name": "SP",
+    "parent_name": "Warrior"
+  },
+  {
+    "name": "SP",
+    "parent_name": "Warrior"
+  },
+  {
+    "name": "SP",
+    "parent_name": "Warrior"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "Warrior"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "Warrior"
+  },
+  {
+    "name": "Standard",
+    "parent_name": "Warrior"
+  },
+  {
+    "name": "Base",
+    "parent_name": "Weekend Cruiser"
+  },
+  {
+    "name": "Mk I",
+    "parent_name": "Wellington"
+  },
+  {
+    "name": "Mk II",
+    "parent_name": "Wellington"
+  },
+  {
+    "name": "Mk. I",
+    "parent_name": "Wellington"
+  },
+  {
+    "name": "Mk. II",
+    "parent_name": "Wellington"
+  },
+  {
+    "name": "Mk. III",
+    "parent_name": "Wellington"
+  },
+  {
+    "name": "F4F-3",
+    "parent_name": "Wildcat"
+  },
+  {
+    "name": "F4F-4",
+    "parent_name": "Wildcat"
+  },
+  {
+    "name": "A6M5",
+    "parent_name": "Zero"
+  },
+  {
+    "name": "A6M6",
+    "parent_name": "Zero"
+  },
+  {
+    "name": "Base",
+    "parent_name": "mission_types"
+  },
+  {
+    "name": "Base",
+    "parent_name": "mission_types"
+  },
+  {
+    "name": "Base",
+    "parent_name": "mission_types"
+  },
+  {
+    "name": "Base",
+    "parent_name": "mission_types"
+  },
+  {
+    "name": "Base",
+    "parent_name": "mission_types"
+  },
+  {
+    "name": "Base",
+    "parent_name": "model"
+  },
+  {
+    "name": "Base",
+    "parent_name": "model"
+  },
+  {
+    "name": "Base",
+    "parent_name": "model"
+  },
+  {
+    "name": "Base",
+    "parent_name": "model"
+  },
+  {
+    "name": "Base",
+    "parent_name": "model"
+  },
+  {
+    "name": "Base",
+    "parent_name": "type"
+  },
+  {
+    "name": "Base",
+    "parent_name": "type"
+  },
+  {
+    "name": "Base",
+    "parent_name": "type"
+  },
+  {
+    "name": "Base",
+    "parent_name": "type"
+  },
+  {
+    "name": "Base",
+    "parent_name": "type"
+  },
+  {
+    "name": "Base",
+    "parent_name": "versions"
+  },
+  {
+    "name": "Base",
+    "parent_name": "versions"
+  },
+  {
+    "name": "Base",
+    "parent_name": "versions"
+  },
+  {
+    "name": "Base",
+    "parent_name": "versions"
+  },
+  {
+    "name": "Base",
+    "parent_name": "versions"
   }
 ]

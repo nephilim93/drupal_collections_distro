@@ -1,0 +1,59 @@
+[
+  {
+    "name": "Backcountry"
+  },
+  {
+    "name": "Bush"
+  },
+  {
+    "name": "Cross-Country"
+  },
+  {
+    "name": "High-Performance"
+  },
+  {
+    "name": "Fast"
+  },
+  {
+    "name": "Trainer"
+  },
+  {
+    "name": "Budget"
+  },
+  {
+    "name": "Time-Builder"
+  },
+  {
+    "name": "Weekend Cruiser"
+  },
+  {
+    "name": "Heavy Hauler"
+  },
+  {
+    "name": "Hauler"
+  },
+  {
+    "name": "Commuter"
+  },
+  {
+    "name": "Amphibious"
+  },
+  {
+    "name": "Seaplane"
+  },
+  {
+    "name": "STOL"
+  },
+  {
+    "name": "Vintage"
+  },
+  {
+    "name": "Classic"
+  },
+  {
+    "name": "Aerobatic"
+  },
+  {
+    "name": "Aerobatics"
+  }
+]

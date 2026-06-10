@@ -1,92 +1,554 @@
 [
   {
-    "name": "Boeing",
-    "parent_name": "",
-    "description": "Boeing Commercial Aircraft Manufacturer"
-  },
-  {
-    "name": "Douglas",
-    "parent_name": "",
-    "description": "Douglas Commercial Aircraft Manufacturer"
-  },
-  {
-    "name": "Lockheed",
-    "parent_name": "",
-    "description": "Lockheed Commercial Aircraft Manufacturer"
-  },
-  {
-    "name": "Vickers-Armstrongs",
-    "parent_name": "",
-    "description": "Vickers-Armstrongs Commercial Aircraft Manufacturer"
-  },
-  {
-    "name": "Fokker",
-    "parent_name": "",
-    "description": "Fokker Commercial Aircraft Manufacturer"
-  },
-  {
-    "name": "McDonnell Douglas",
-    "parent_name": "",
-    "description": "McDonnell Douglas Commercial Aircraft Manufacturer"
-  },
-  {
-    "name": "Bristol",
-    "parent_name": "",
-    "description": "Bristol Commercial Aircraft Manufacturer"
-  },
-  {
-    "name": "Tupolev",
-    "parent_name": "",
-    "description": "Tupolev Commercial Aircraft Manufacturer"
-  },
-  {
-    "name": "Ilyushin",
-    "parent_name": "",
-    "description": "Ilyushin Commercial Aircraft Manufacturer"
-  },
-  {
     "name": "ATR",
-    "parent_name": "",
-    "description": "ATR Commercial Aircraft Manufacturer"
+    "description": "ATR Aircraft"
   },
   {
-    "name": "Embraer",
-    "parent_name": "",
-    "description": "Embraer Commercial Aircraft Manufacturer"
+    "name": "Adam Aircraft",
+    "description": "Adam Aircraft Aircraft"
   },
   {
-    "name": "Bombardier",
-    "parent_name": "",
-    "description": "Bombardier Commercial Aircraft Manufacturer"
+    "name": "Aeronca",
+    "description": "Aeronca Aircraft"
   },
   {
-    "name": "COMAC",
-    "parent_name": "",
-    "description": "COMAC Commercial Aircraft Manufacturer"
+    "name": "Aeroprakt",
+    "description": "Aeroprakt Aircraft"
   },
   {
-    "name": "Mitsubishi",
-    "parent_name": "",
-    "description": "Mitsubishi Commercial Aircraft Manufacturer"
+    "name": "Affordaplane",
+    "description": "Affordaplane Aircraft"
   },
   {
-    "name": "De Havilland",
-    "parent_name": "",
-    "description": "De Havilland Commercial Aircraft Manufacturer"
-  },
-  {
-    "name": "Sud Aviation",
-    "parent_name": "",
-    "description": "Sud Aviation Commercial Aircraft Manufacturer"
-  },
-  {
-    "name": "Vickers",
-    "parent_name": "",
-    "description": "Vickers Commercial Aircraft Manufacturer"
+    "name": "AgustaWestland",
+    "description": "AgustaWestland Aircraft"
   },
   {
     "name": "Airbus",
-    "parent_name": "",
-    "description": "Airbus Commercial Aircraft Manufacturer"
+    "description": "Airbus Aircraft"
+  },
+  {
+    "name": "Airbus Helicopters (formerly Eurocopter)",
+    "description": "Airbus Helicopters (formerly Eurocopter) Aircraft"
+  },
+  {
+    "name": "Alpi Aviation",
+    "description": "Alpi Aviation Aircraft"
+  },
+  {
+    "name": "American Champion",
+    "description": "American Champion Aircraft"
+  },
+  {
+    "name": "American Legend",
+    "description": "American Legend Aircraft"
+  },
+  {
+    "name": "Aqua Air",
+    "description": "Aqua Air Aircraft"
+  },
+  {
+    "name": "AutoGyro",
+    "description": "AutoGyro Aircraft"
+  },
+  {
+    "name": "Aventura",
+    "description": "Aventura Aircraft"
+  },
+  {
+    "name": "BAC",
+    "description": "BAC Aircraft"
+  },
+  {
+    "name": "BAC (British Aircraft Corporation)",
+    "description": "BAC (British Aircraft Corporation) Aircraft"
+  },
+  {
+    "name": "BRM Aero",
+    "description": "BRM Aero Aircraft"
+  },
+  {
+    "name": "Beechcraft",
+    "description": "Beechcraft Aircraft"
+  },
+  {
+    "name": "Bell",
+    "description": "Bell Aircraft"
+  },
+  {
+    "name": "Bell Helicopter",
+    "description": "Bell Helicopter Aircraft"
+  },
+  {
+    "name": "Bellanca",
+    "description": "Bellanca Aircraft"
+  },
+  {
+    "name": "Blackshape",
+    "description": "Blackshape Aircraft"
+  },
+  {
+    "name": "Boeing",
+    "description": "Boeing Aircraft"
+  },
+  {
+    "name": "Bombardier",
+    "description": "Bombardier Aircraft"
+  },
+  {
+    "name": "Bristol",
+    "description": "Bristol Aircraft"
+  },
+  {
+    "name": "CGS Aviation",
+    "description": "CGS Aviation Aircraft"
+  },
+  {
+    "name": "COMAC",
+    "description": "COMAC Aircraft"
+  },
+  {
+    "name": "Cabri",
+    "description": "Cabri Aircraft"
+  },
+  {
+    "name": "Calidus",
+    "description": "Calidus Aircraft"
+  },
+  {
+    "name": "Cessna",
+    "description": "Cessna Aircraft"
+  },
+  {
+    "name": "Cirrus",
+    "description": "Cirrus Aircraft"
+  },
+  {
+    "name": "Cirrus Aircraft",
+    "description": "Cirrus Aircraft Aircraft"
+  },
+  {
+    "name": "Convair",
+    "description": "Convair Aircraft"
+  },
+  {
+    "name": "Culver",
+    "description": "Culver Aircraft"
+  },
+  {
+    "name": "Curtiss",
+    "description": "Curtiss Aircraft"
+  },
+  {
+    "name": "Daher",
+    "description": "Daher Aircraft"
+  },
+  {
+    "name": "Dassault Aviation",
+    "description": "Dassault Aviation Aircraft"
+  },
+  {
+    "name": "De Havilland",
+    "description": "De Havilland Aircraft"
+  },
+  {
+    "name": "Diamond Aircraft",
+    "description": "Diamond Aircraft Aircraft"
+  },
+  {
+    "name": "Douglas",
+    "description": "Douglas Aircraft"
+  },
+  {
+    "name": "Eclipse Aviation",
+    "description": "Eclipse Aviation Aircraft"
+  },
+  {
+    "name": "Edo Aircraft",
+    "description": "Edo Aircraft Aircraft"
+  },
+  {
+    "name": "Embraer",
+    "description": "Embraer Aircraft"
+  },
+  {
+    "name": "Enstrom",
+    "description": "Enstrom Aircraft"
+  },
+  {
+    "name": "Enstrom Helicopters",
+    "description": "Enstrom Helicopters Aircraft"
+  },
+  {
+    "name": "Ercoupe",
+    "description": "Ercoupe Aircraft"
+  },
+  {
+    "name": "Evektor",
+    "description": "Evektor Aircraft"
+  },
+  {
+    "name": "Fairchild",
+    "description": "Fairchild Aircraft"
+  },
+  {
+    "name": "Fairchild Aircraft",
+    "description": "Fairchild Aircraft Aircraft"
+  },
+  {
+    "name": "Fisher",
+    "description": "Fisher Aircraft"
+  },
+  {
+    "name": "Flight Design",
+    "description": "Flight Design Aircraft"
+  },
+  {
+    "name": "Fokker",
+    "description": "Fokker Aircraft"
+  },
+  {
+    "name": "Found Aircraft",
+    "description": "Found Aircraft Aircraft"
+  },
+  {
+    "name": "General Electric",
+    "description": "General Electric Aircraft"
+  },
+  {
+    "name": "Glasair",
+    "description": "Glasair Aircraft"
+  },
+  {
+    "name": "Globe/Temco Swift",
+    "description": "Globe/Temco Swift Aircraft"
+  },
+  {
+    "name": "Grumman",
+    "description": "Grumman Aircraft"
+  },
+  {
+    "name": "Guimbal",
+    "description": "Guimbal Aircraft"
+  },
+  {
+    "name": "Gulfstream",
+    "description": "Gulfstream Aircraft"
+  },
+  {
+    "name": "Gulfstream Aerospace",
+    "description": "Gulfstream Aerospace Aircraft"
+  },
+  {
+    "name": "Hawker Beechcraft",
+    "description": "Hawker Beechcraft Aircraft"
+  },
+  {
+    "name": "Hawker Siddeley",
+    "description": "Hawker Siddeley Aircraft"
+  },
+  {
+    "name": "Hiller",
+    "description": "Hiller Aircraft"
+  },
+  {
+    "name": "Hiller Aircraft",
+    "description": "Hiller Aircraft Aircraft"
+  },
+  {
+    "name": "Honda Aircraft",
+    "description": "Honda Aircraft Aircraft"
+  },
+  {
+    "name": "HondaJet",
+    "description": "HondaJet Aircraft"
+  },
+  {
+    "name": "Hughes",
+    "description": "Hughes Aircraft"
+  },
+  {
+    "name": "Hughes Helicopters",
+    "description": "Hughes Helicopters Aircraft"
+  },
+  {
+    "name": "Icon Aircraft",
+    "description": "Icon Aircraft Aircraft"
+  },
+  {
+    "name": "Icon Aviation",
+    "description": "Icon Aviation Aircraft"
+  },
+  {
+    "name": "Ilyushin",
+    "description": "Ilyushin Aircraft"
+  },
+  {
+    "name": "Interstate",
+    "description": "Interstate Aircraft"
+  },
+  {
+    "name": "Jabiru",
+    "description": "Jabiru Aircraft"
+  },
+  {
+    "name": "Kitfox",
+    "description": "Kitfox Aircraft"
+  },
+  {
+    "name": "Kolb",
+    "description": "Kolb Aircraft"
+  },
+  {
+    "name": "Lake Aircraft",
+    "description": "Lake Aircraft Aircraft"
+  },
+  {
+    "name": "Lancair",
+    "description": "Lancair Aircraft"
+  },
+  {
+    "name": "Legal Eagle",
+    "description": "Legal Eagle Aircraft"
+  },
+  {
+    "name": "Lockheed",
+    "description": "Lockheed Aircraft"
+  },
+  {
+    "name": "Luscombe",
+    "description": "Luscombe Aircraft"
+  },
+  {
+    "name": "MD Helicopters",
+    "description": "MD Helicopters Aircraft"
+  },
+  {
+    "name": "Magni Gyro",
+    "description": "Magni Gyro Aircraft"
+  },
+  {
+    "name": "Maule",
+    "description": "Maule Aircraft"
+  },
+  {
+    "name": "McDonnell Douglas",
+    "description": "McDonnell Douglas Aircraft"
+  },
+  {
+    "name": "Meyers",
+    "description": "Meyers Aircraft"
+  },
+  {
+    "name": "Mitsubishi",
+    "description": "Mitsubishi Aircraft"
+  },
+  {
+    "name": "Mooney Aircraft",
+    "description": "Mooney Aircraft Aircraft"
+  },
+  {
+    "name": "Mosquito",
+    "description": "Mosquito Aircraft"
+  },
+  {
+    "name": "Murphy",
+    "description": "Murphy Aircraft"
+  },
+  {
+    "name": "Navion",
+    "description": "Navion Aircraft"
+  },
+  {
+    "name": "North American Aviation",
+    "description": "North American Aviation Aircraft"
+  },
+  {
+    "name": "P2008",
+    "description": "P2008 Aircraft"
+  },
+  {
+    "name": "Pilatus",
+    "description": "Pilatus Aircraft"
+  },
+  {
+    "name": "Pilatus Aircraft",
+    "description": "Pilatus Aircraft Aircraft"
+  },
+  {
+    "name": "Piper",
+    "description": "Piper Aircraft"
+  },
+  {
+    "name": "Piper Aircraft",
+    "description": "Piper Aircraft Aircraft"
+  },
+  {
+    "name": "Pipistrel",
+    "description": "Pipistrel Aircraft"
+  },
+  {
+    "name": "Porterfield",
+    "description": "Porterfield Aircraft"
+  },
+  {
+    "name": "Progressive Aerodyne",
+    "description": "Progressive Aerodyne Aircraft"
+  },
+  {
+    "name": "Quad City",
+    "description": "Quad City Aircraft"
+  },
+  {
+    "name": "RAF 2000",
+    "description": "RAF 2000 Aircraft"
+  },
+  {
+    "name": "Rans",
+    "description": "Rans Aircraft"
+  },
+  {
+    "name": "Reims Aviation",
+    "description": "Reims Aviation Aircraft"
+  },
+  {
+    "name": "Robin",
+    "description": "Robin Aircraft"
+  },
+  {
+    "name": "Robin Aircraft",
+    "description": "Robin Aircraft Aircraft"
+  },
+  {
+    "name": "Robinson",
+    "description": "Robinson Aircraft"
+  },
+  {
+    "name": "Robinson Helicopter Company",
+    "description": "Robinson Helicopter Company Aircraft"
+  },
+  {
+    "name": "Ryan",
+    "description": "Ryan Aircraft"
+  },
+  {
+    "name": "Safari",
+    "description": "Safari Aircraft"
+  },
+  {
+    "name": "Savannah",
+    "description": "Savannah Aircraft"
+  },
+  {
+    "name": "Schweizer",
+    "description": "Schweizer Aircraft"
+  },
+  {
+    "name": "Schweizer Helicopter",
+    "description": "Schweizer Helicopter Aircraft"
+  },
+  {
+    "name": "Sikorsky (civilian)",
+    "description": "Sikorsky (civilian) Aircraft"
+  },
+  {
+    "name": "Sling Aircraft",
+    "description": "Sling Aircraft Aircraft"
+  },
+  {
+    "name": "Socata",
+    "description": "Socata Aircraft"
+  },
+  {
+    "name": "Sonex",
+    "description": "Sonex Aircraft"
+  },
+  {
+    "name": "SportStar",
+    "description": "SportStar Aircraft"
+  },
+  {
+    "name": "Stearman/Boeing",
+    "description": "Stearman/Boeing Aircraft"
+  },
+  {
+    "name": "Sud Aviation",
+    "description": "Sud Aviation Aircraft"
+  },
+  {
+    "name": "TL Ultralight",
+    "description": "TL Ultralight Aircraft"
+  },
+  {
+    "name": "Taylorcraft",
+    "description": "Taylorcraft Aircraft"
+  },
+  {
+    "name": "Tecnam",
+    "description": "Tecnam Aircraft"
+  },
+  {
+    "name": "Thurston",
+    "description": "Thurston Aircraft"
+  },
+  {
+    "name": "Trans-Canada Air Lines (TCA) / Canadair",
+    "description": "Trans-Canada Air Lines (TCA) / Canadair Aircraft"
+  },
+  {
+    "name": "Tupolev",
+    "description": "Tupolev Aircraft"
+  },
+  {
+    "name": "Turboprop",
+    "description": "Turboprop Aircraft"
+  },
+  {
+    "name": "Van's Aircraft",
+    "description": "Van's Aircraft Aircraft"
+  },
+  {
+    "name": "Vans",
+    "description": "Vans Aircraft"
+  },
+  {
+    "name": "Vickers",
+    "description": "Vickers Aircraft"
+  },
+  {
+    "name": "Vickers Viscount",
+    "description": "Vickers Viscount Aircraft"
+  },
+  {
+    "name": "Vickers-Armstrongs",
+    "description": "Vickers-Armstrongs Aircraft"
+  },
+  {
+    "name": "Wipaire",
+    "description": "Wipaire Aircraft"
+  },
+  {
+    "name": "Zenair",
+    "description": "Zenair Aircraft"
+  },
+  {
+    "name": "Zenith",
+    "description": "Zenith Aircraft"
+  },
+  {
+    "name": "Zenith Aircraft",
+    "description": "Zenith Aircraft Aircraft"
+  },
+  {
+    "name": "Zlin",
+    "description": "Zlin Aircraft"
+  },
+  {
+    "name": "Zlin Aircraft",
+    "description": "Zlin Aircraft Aircraft"
+  },
+  {
+    "name": "de Havilland Canada",
+    "description": "de Havilland Canada Aircraft"
   }
 ]

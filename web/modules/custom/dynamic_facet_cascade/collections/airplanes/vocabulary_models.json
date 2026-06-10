@@ -1,322 +1,5747 @@
 [
   {
-    "name": "707",
-    "parent_name": "Boeing",
-    "description": "Boeing Boeing 707 Aircraft Family"
+    "name": "ATR 42",
+    "parent_name": "",
+    "type": "",
+    "mission_types": []
   },
   {
-    "name": "DC-6",
-    "parent_name": "Douglas",
-    "description": "Douglas Douglas DC-6 Aircraft Family"
-  },
-  {
-    "name": "737",
-    "parent_name": "Boeing",
-    "description": "Boeing Boeing 737 Aircraft Family"
-  },
-  {
-    "name": "L-1049",
-    "parent_name": "Lockheed",
-    "description": "Lockheed Lockheed L-1049 Aircraft Family"
-  },
-  {
-    "name": "DC-3",
-    "parent_name": "Douglas",
-    "description": "Douglas Douglas DC-3 Aircraft Family"
-  },
-  {
-    "name": "Vickers Viscount",
-    "parent_name": "Vickers-Armstrongs",
-    "description": "Vickers-Armstrongs Vickers Viscount Aircraft Family"
-  },
-  {
-    "name": "F27",
-    "parent_name": "Fokker",
-    "description": "Fokker Fokker F27 Aircraft Family"
-  },
-  {
-    "name": "DC-8",
-    "parent_name": "McDonnell Douglas",
-    "description": "McDonnell Douglas McDonnell Douglas DC-8 Aircraft Family"
-  },
-  {
-    "name": "DC-8",
-    "parent_name": "Douglas",
-    "description": "Douglas Douglas DC-8 Aircraft Family"
-  },
-  {
-    "name": "Britannia",
-    "parent_name": "Bristol",
-    "description": "Bristol Bristol Britannia Aircraft Family"
-  },
-  {
-    "name": "Constellation",
-    "parent_name": "Lockheed",
-    "description": "Lockheed Lockheed Constellation Aircraft Family"
-  },
-  {
-    "name": "Tu-104",
-    "parent_name": "Tupolev",
-    "description": "Tupolev Tupolev Tu-104 Aircraft Family"
-  },
-  {
-    "name": "Il-12",
-    "parent_name": "Ilyushin",
-    "description": "Ilyushin Ilyushin Il-12 Aircraft Family"
+    "name": "ATR 72",
+    "parent_name": "",
+    "type": "",
+    "mission_types": []
   },
   {
     "name": "42",
     "parent_name": "ATR",
-    "description": "ATR ATR 42 Aircraft Family"
+    "type": "",
+    "mission_types": []
   },
   {
     "name": "72",
     "parent_name": "ATR",
-    "description": "ATR ATR 72 Aircraft Family"
-  },
-  {
-    "name": "E-Jet",
-    "parent_name": "Embraer",
-    "description": "Embraer E-Jet Aircraft Family"
-  },
-  {
-    "name": "CRJ",
-    "parent_name": "Bombardier",
-    "description": "Bombardier Bombardier CRJ Aircraft Family"
-  },
-  {
-    "name": "C919",
-    "parent_name": "COMAC",
-    "description": "COMAC COMAC C919 Aircraft Family"
-  },
-  {
-    "name": "SpaceJet",
-    "parent_name": "Mitsubishi",
-    "description": "Mitsubishi Mitsubishi SpaceJet Aircraft Family"
-  },
-  {
-    "name": "727",
-    "parent_name": "Boeing",
-    "description": "Boeing 727 Aircraft Family"
-  },
-  {
-    "name": "DC-9",
-    "parent_name": "McDonnell Douglas",
-    "description": "McDonnell Douglas DC-9 Aircraft Family"
-  },
-  {
-    "name": "747",
-    "parent_name": "Boeing",
-    "description": "Boeing 747 Aircraft Family"
-  },
-  {
-    "name": "Comet",
-    "parent_name": "De Havilland",
-    "description": "De Havilland Comet Aircraft Family"
-  },
-  {
-    "name": "Tu-134",
-    "parent_name": "Tupolev",
-    "description": "Tupolev Tu-134 Aircraft Family"
-  },
-  {
-    "name": "Il-18",
-    "parent_name": "Ilyushin",
-    "description": "Ilyushin Il-18 Aircraft Family"
-  },
-  {
-    "name": "Sud Etendur",
-    "parent_name": "Sud Aviation",
-    "description": "Sud Aviation Sud Etendur Aircraft Family"
-  },
-  {
-    "name": "Viscount",
-    "parent_name": "Vickers",
-    "description": "Vickers Vickers Viscount Aircraft Family"
-  },
-  {
-    "name": "F28",
-    "parent_name": "Fokker",
-    "description": "Fokker Fokker F28 Aircraft Family"
-  },
-  {
-    "name": "Tu-154",
-    "parent_name": "Tupolev",
-    "description": "Tupolev Tu-154 Aircraft Family"
-  },
-  {
-    "name": "Il-14",
-    "parent_name": "Ilyushin",
-    "description": "Ilyushin Il-14 Aircraft Family"
-  },
-  {
-    "name": "Sud Constellation",
-    "parent_name": "Sud Aviation",
-    "description": "Sud Aviation Sud Constellation Aircraft Family"
-  },
-  {
-    "name": "BD-727",
-    "parent_name": "Bombardier",
-    "description": "Bombardier BD-727 Aircraft Family"
-  },
-  {
-    "name": "757",
-    "parent_name": "Boeing",
-    "description": "Boeing 757 Aircraft Family"
-  },
-  {
-    "name": "767",
-    "parent_name": "Boeing",
-    "description": "Boeing 767 Aircraft Family"
-  },
-  {
-    "name": "DC-9",
-    "parent_name": "Douglas",
-    "description": "Douglas DC-9 Aircraft Family"
-  },
-  {
-    "name": "MD-11",
-    "parent_name": "McDonnell Douglas",
-    "description": "McDonnell Douglas MD-11 Aircraft Family"
-  },
-  {
-    "name": "100",
-    "parent_name": "Fokker",
-    "description": "Fokker Fokker 100 Aircraft Family"
-  },
-  {
-    "name": "Il-76",
-    "parent_name": "Ilyushin",
-    "description": "Ilyushin Il-76 Aircraft Family"
-  },
-  {
-    "name": "Commuter",
-    "parent_name": "Bombardier",
-    "description": "Bombardier Commuter Aircraft Family"
-  },
-  {
-    "name": "50",
-    "parent_name": "Fokker",
-    "description": "Fokker Fokker 50 Aircraft Family"
-  },
-  {
-    "name": "DC-10",
-    "parent_name": "McDonnell Douglas",
-    "description": "McDonnell Douglas DC-10 Aircraft Family"
-  },
-  {
-    "name": "A300",
-    "parent_name": "Airbus",
-    "description": "Airbus A300 Aircraft Family"
-  },
-  {
-    "name": "A320",
-    "parent_name": "Airbus",
-    "description": "Airbus A320 Aircraft Family"
-  },
-  {
-    "name": "70",
-    "parent_name": "Fokker",
-    "description": "Fokker Fokker 70 Aircraft Family"
-  },
-  {
-    "name": "A321",
-    "parent_name": "Airbus",
-    "description": "Airbus A321 Aircraft Family"
-  },
-  {
-    "name": "MD-80",
-    "parent_name": "Bombardier",
-    "description": "Bombardier MD-80 Aircraft Family"
-  },
-  {
-    "name": "MD-1",
-    "parent_name": "Mitsubishi",
-    "description": "Mitsubishi MD-1 Aircraft Family"
-  },
-  {
-    "name": "Model 3",
-    "parent_name": "COMAC",
-    "description": "COMAC Model 3 Aircraft Family"
-  },
-  {
-    "name": "MD-80",
-    "parent_name": "McDonnell Douglas",
-    "description": "McDonnell Douglas MD-80 Aircraft Family"
-  },
-  {
-    "name": "A330",
-    "parent_name": "Airbus",
-    "description": "Airbus A330 Aircraft Family"
-  },
-  {
-    "name": "L-1011",
-    "parent_name": "Lockheed",
-    "description": "Lockheed L-1011 Aircraft Family"
-  },
-  {
-    "name": "Il-86",
-    "parent_name": "Ilyushin",
-    "description": "Ilyushin Il-86 Aircraft Family"
-  },
-  {
-    "name": "777",
-    "parent_name": "Boeing",
-    "description": "Boeing 777 Aircraft Family"
+    "type": "",
+    "mission_types": []
   },
   {
     "name": "ATR",
     "parent_name": "ATR",
-    "description": "ATR ATR Aircraft Family"
+    "type": "",
+    "mission_types": []
   },
   {
-    "name": "Dash 8",
-    "parent_name": "de Havilland",
-    "description": "de Havilland Dash 8 Aircraft Family"
+    "name": "ATR 42",
+    "parent_name": "ATR",
+    "type": "Turboprop",
+    "mission_types": [
+      "Commuter",
+      "Hauler",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "ATR 72",
+    "parent_name": "ATR",
+    "type": "Turboprop",
+    "mission_types": [
+      "Commuter",
+      "Hauler",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "172",
+    "parent_name": "Adam Aircraft",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Trainer",
+      "Time-Builder",
+      "Budget"
+    ]
+  },
+  {
+    "name": "206",
+    "parent_name": "Adam Aircraft",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Bush",
+      "Hauler",
+      "Time-Builder"
+    ]
+  },
+  {
+    "name": "220",
+    "parent_name": "Adam Aircraft",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Trainer",
+      "Budget"
+    ]
+  },
+  {
+    "name": "Champion",
+    "parent_name": "Aeronca",
+    "type": "Piston Single",
+    "mission_types": [
+      "Trainer",
+      "Cross-Country",
+      "Time-Builder",
+      "Budget"
+    ]
+  },
+  {
+    "name": "Model 12",
+    "parent_name": "Aeronca",
+    "type": "Piston Single",
+    "mission_types": [
+      "Vintage",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "Model 18",
+    "parent_name": "Aeronca",
+    "type": "Piston Single",
+    "mission_types": [
+      "Vintage",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "Model 22",
+    "parent_name": "Aeronca",
+    "type": "Piston Single",
+    "mission_types": [
+      "Vintage",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "A-22",
+    "parent_name": "Aeroprakt",
+    "type": "Piston Single",
+    "mission_types": [
+      "Bush",
+      "Backcountry",
+      "STOL",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "A-24",
+    "parent_name": "Aeroprakt",
+    "type": "Piston Single",
+    "mission_types": [
+      "Bush",
+      "Backcountry",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "A-27",
+    "parent_name": "Aeroprakt",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Time-Builder",
+      "Commuter"
+    ]
+  },
+  {
+    "name": "A-31",
+    "parent_name": "Aeroprakt",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Hauler",
+      "Commuter"
+    ]
+  },
+  {
+    "name": "AW100",
+    "parent_name": "AgustaWestland",
+    "type": "Helicopters",
+    "mission_types": [
+      "Commuter",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "AW109",
+    "parent_name": "AgustaWestland",
+    "type": "Helicopters",
+    "mission_types": [
+      "Commuter",
+      "Heavy Hauler",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "AW139",
+    "parent_name": "AgustaWestland",
+    "type": "Helicopters",
+    "mission_types": [
+      "Commuter",
+      "Heavy Hauler",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "AW169",
+    "parent_name": "AgustaWestland",
+    "type": "Helicopters",
+    "mission_types": [
+      "Commuter",
+      "High-Performance",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "AS350",
+    "parent_name": "Airbus Helicopters (formerly Eurocopter)",
+    "type": "Helicopters",
+    "mission_types": [
+      "Commuter",
+      "Cross-Country",
+      "Trainer",
+      "Time-Builder",
+      "Bush"
+    ]
+  },
+  {
+    "name": "EC130",
+    "parent_name": "Airbus Helicopters (formerly Eurocopter)",
+    "type": "Helicopters",
+    "mission_types": [
+      "Commuter",
+      "Cross-Country",
+      "Trainer",
+      "Time-Builder"
+    ]
+  },
+  {
+    "name": "EC145",
+    "parent_name": "Airbus Helicopters (formerly Eurocopter)",
+    "type": "Helicopters",
+    "mission_types": [
+      "Commuter",
+      "Cross-Country",
+      "Trainer",
+      "Time-Builder"
+    ]
+  },
+  {
+    "name": "EC225",
+    "parent_name": "Airbus Helicopters (formerly Eurocopter)",
+    "type": "Helicopters",
+    "mission_types": [
+      "Hauler",
+      "Commuter",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "H125",
+    "parent_name": "Airbus Helicopters (formerly Eurocopter)",
+    "type": "Helicopters",
+    "mission_types": [
+      "Commuter",
+      "Cross-Country",
+      "Trainer"
+    ]
+  },
+  {
+    "name": "A300",
+    "parent_name": "Airbus",
+    "type": "",
+    "mission_types": []
   },
   {
     "name": "A319",
     "parent_name": "Airbus",
-    "description": "Airbus A319 Aircraft Family"
+    "type": "",
+    "mission_types": []
   },
   {
-    "name": "Q400",
-    "parent_name": "Bombardier",
-    "description": "Bombardier Q400 Aircraft Family"
+    "name": "A320",
+    "parent_name": "Airbus",
+    "type": "",
+    "mission_types": []
   },
   {
-    "name": "787",
-    "parent_name": "Boeing",
-    "description": "Boeing 787 Aircraft Family"
+    "name": "A321",
+    "parent_name": "Airbus",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "A330",
+    "parent_name": "Airbus",
+    "type": "",
+    "mission_types": []
   },
   {
     "name": "A350",
     "parent_name": "Airbus",
-    "description": "Airbus A350 Aircraft Family"
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "AS350",
+    "parent_name": "Airbus",
+    "type": "Helicopters",
+    "mission_types": [
+      "Commuter",
+      "Cross-Country",
+      "Hauler"
+    ]
+  },
+  {
+    "name": "Alpha",
+    "parent_name": "Alpi Aviation",
+    "type": "Piston Single",
+    "mission_types": [
+      "Trainer",
+      "Cross-Country",
+      "Budget"
+    ]
+  },
+  {
+    "name": "Alpi Kit",
+    "parent_name": "Alpi Aviation",
+    "type": "Experimental",
+    "mission_types": [
+      "Time-Builder",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "Beta",
+    "parent_name": "Alpi Aviation",
+    "type": "Piston Single",
+    "mission_types": [
+      "Bush",
+      "Cross-Country",
+      "Hauler"
+    ]
+  },
+  {
+    "name": "Vintage Trainer",
+    "parent_name": "Alpi Aviation",
+    "type": "Warbirds",
+    "mission_types": [
+      "Vintage",
+      "Trainer",
+      "Classic"
+    ]
+  },
+  {
+    "name": "Archer",
+    "parent_name": "American Champion",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Trainer",
+      "Time-Builder",
+      "Commuter"
+    ]
+  },
+  {
+    "name": "Chief",
+    "parent_name": "American Champion",
+    "type": "Piston Single",
+    "mission_types": [
+      "Bush",
+      "Cross-Country",
+      "Hauler"
+    ]
+  },
+  {
+    "name": "Meridian",
+    "parent_name": "American Champion",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Commuter",
+      "High-Performance"
+    ]
+  },
+  {
+    "name": "Saratoga",
+    "parent_name": "American Champion",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Commuter",
+      "Time-Builder"
+    ]
+  },
+  {
+    "name": "Skyhawk",
+    "parent_name": "American Champion",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Trainer",
+      "Time-Builder",
+      "Budget"
+    ]
+  },
+  {
+    "name": "Warrior",
+    "parent_name": "American Champion",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Trainer",
+      "Time-Builder",
+      "Budget"
+    ]
+  },
+  {
+    "name": "GyroAir",
+    "parent_name": "AutoGyro",
+    "type": "Helicopters",
+    "mission_types": [
+      "High-Performance",
+      "Commuter",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "Jet Hunter",
+    "parent_name": "BAC (British Aircraft Corporation)",
+    "type": "Warbirds",
+    "mission_types": [
+      "High-Performance",
+      "Vintage",
+      "Classic"
+    ]
+  },
+  {
+    "name": "Jet Provost",
+    "parent_name": "BAC (British Aircraft Corporation)",
+    "type": "Warbirds",
+    "mission_types": [
+      "Trainer",
+      "Vintage",
+      "Classic"
+    ]
+  },
+  {
+    "name": "Jetwing",
+    "parent_name": "BAC (British Aircraft Corporation)",
+    "type": "Jet Aircraft",
+    "mission_types": [
+      "High-Performance",
+      "Cross-Country",
+      "Commuter"
+    ]
+  },
+  {
+    "name": "Mariner",
+    "parent_name": "BAC (British Aircraft Corporation)",
+    "type": "Floatplanes",
+    "mission_types": [
+      "Amphibious",
+      "Seaplane",
+      "Bush"
+    ]
+  },
+  {
+    "name": "Jet Provost",
+    "parent_name": "BAC",
+    "type": "Warbirds",
+    "mission_types": [
+      "Trainer",
+      "Vintage"
+    ]
+  },
+  {
+    "name": "Jetwing",
+    "parent_name": "BAC",
+    "type": "Experimental",
+    "mission_types": [
+      "High-Performance",
+      "Aerobatic",
+      "Trainer"
+    ]
+  },
+  {
+    "name": "Mariner",
+    "parent_name": "BAC",
+    "type": "Floatplanes",
+    "mission_types": [
+      "Amphibious",
+      "Seaplane",
+      "Bush"
+    ]
+  },
+  {
+    "name": "One-Echo",
+    "parent_name": "BAC",
+    "type": "Jet Aircraft",
+    "mission_types": [
+      "Commuter",
+      "Trainer",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "One-Eleven",
+    "parent_name": "BAC",
+    "type": "Jet Aircraft",
+    "mission_types": [
+      "Commuter",
+      "Trainer",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "Strikemaster",
+    "parent_name": "BAC",
+    "type": "Warbirds",
+    "mission_types": [
+      "Trainer",
+      "Vintage"
+    ]
+  },
+  {
+    "name": "King Air",
+    "parent_name": "Beechcraft",
+    "type": "Turboprop",
+    "mission_types": [
+      "Commuter",
+      "Cross-Country",
+      "Hauler",
+      "Bush"
+    ]
+  },
+  {
+    "name": "Model 17",
+    "parent_name": "Beechcraft",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Trainer",
+      "Time-Builder",
+      "Budget"
+    ]
+  },
+  {
+    "name": "Model 18",
+    "parent_name": "Beechcraft",
+    "type": "Piston Single",
+    "mission_types": [
+      "Bush",
+      "Backcountry",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "Model 19",
+    "parent_name": "Beechcraft",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Trainer",
+      "Time-Builder"
+    ]
+  },
+  {
+    "name": "Model 1900",
+    "parent_name": "Beechcraft",
+    "type": "Jet Aircraft",
+    "mission_types": [
+      "Cross-Country",
+      "High-Performance",
+      "Commuter"
+    ]
+  },
+  {
+    "name": "Model 5",
+    "parent_name": "Beechcraft",
+    "type": "Piston Twin",
+    "mission_types": [
+      "Cross-Country",
+      "Commuter",
+      "Time-Builder"
+    ]
+  },
+  {
+    "name": "206",
+    "parent_name": "Bell Helicopter",
+    "type": "Helicopters",
+    "mission_types": [
+      "Bush",
+      "Cross-Country",
+      "Time-Builder",
+      "Hauler"
+    ]
+  },
+  {
+    "name": "212",
+    "parent_name": "Bell Helicopter",
+    "type": "Helicopters",
+    "mission_types": [
+      "Heavy Hauler",
+      "Cross-Country",
+      "Bush"
+    ]
+  },
+  {
+    "name": "222",
+    "parent_name": "Bell Helicopter",
+    "type": "Helicopters",
+    "mission_types": [
+      "Heavy Hauler",
+      "Bush",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "407",
+    "parent_name": "Bell Helicopter",
+    "type": "Helicopters",
+    "mission_types": [
+      "Cross-Country",
+      "Commuter",
+      "High-Performance"
+    ]
+  },
+  {
+    "name": "47",
+    "parent_name": "Bell Helicopter",
+    "type": "Warbirds",
+    "mission_types": [
+      "Vintage",
+      "Classic",
+      "Aerobatic"
+    ]
+  },
+  {
+    "name": "505",
+    "parent_name": "Bell Helicopter",
+    "type": "Helicopters",
+    "mission_types": [
+      "Commuter",
+      "Cross-Country",
+      "Time-Builder"
+    ]
+  },
+  {
+    "name": "206",
+    "parent_name": "Bell",
+    "type": "Helicopters",
+    "mission_types": [
+      "Bush",
+      "Cross-Country",
+      "Hauler",
+      "Commuter",
+      "Time-Builder"
+    ]
+  },
+  {
+    "name": "212",
+    "parent_name": "Bell",
+    "type": "Helicopters",
+    "mission_types": [
+      "Heavy Hauler",
+      "Bush",
+      "Hauler",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "407",
+    "parent_name": "Bell",
+    "type": "Helicopters",
+    "mission_types": [
+      "Commuter",
+      "Cross-Country",
+      "High-Performance",
+      "Time-Builder"
+    ]
+  },
+  {
+    "name": "43",
+    "parent_name": "Bell",
+    "type": "Helicopters",
+    "mission_types": [
+      "Trainer",
+      "Budget",
+      "Time-Builder",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "47",
+    "parent_name": "Bell",
+    "type": "Helicopters",
+    "mission_types": [
+      "Trainer",
+      "Cross-Country",
+      "Time-Builder",
+      "Budget"
+    ]
+  },
+  {
+    "name": "50",
+    "parent_name": "Bell",
+    "type": "Helicopters",
+    "mission_types": [
+      "Bush",
+      "Cross-Country",
+      "Time-Builder"
+    ]
+  },
+  {
+    "name": "140",
+    "parent_name": "Bellanca",
+    "type": "Piston Single",
+    "mission_types": [
+      "Bush",
+      "Cross-Country",
+      "Vintage"
+    ]
+  },
+  {
+    "name": "180",
+    "parent_name": "Bellanca",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Bush",
+      "Hauler"
+    ]
+  },
+  {
+    "name": "200",
+    "parent_name": "Bellanca",
+    "type": "Piston Single",
+    "mission_types": [
+      "Bush",
+      "Hauler",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "220",
+    "parent_name": "Bellanca",
+    "type": "Piston Single",
+    "mission_types": [
+      "Bush",
+      "Hauler",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "230",
+    "parent_name": "Bellanca",
+    "type": "Piston Single",
+    "mission_types": [
+      "Bush",
+      "Hauler",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "240",
+    "parent_name": "Bellanca",
+    "type": "Piston Single",
+    "mission_types": [
+      "Bush",
+      "Hauler",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "250",
+    "parent_name": "Bellanca",
+    "type": "Piston Single",
+    "mission_types": [
+      "Bush",
+      "Hauler",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "Boeing 707",
+    "parent_name": "",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "Boeing 737",
+    "parent_name": "",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "707",
+    "parent_name": "Boeing",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "727",
+    "parent_name": "Boeing",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "737",
+    "parent_name": "Boeing",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "747",
+    "parent_name": "Boeing",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "757",
+    "parent_name": "Boeing",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "767",
+    "parent_name": "Boeing",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "777",
+    "parent_name": "Boeing",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "787",
+    "parent_name": "Boeing",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "B-17",
+    "parent_name": "Boeing",
+    "type": "Warbirds",
+    "mission_types": [
+      "Vintage"
+    ]
+  },
+  {
+    "name": "B-29",
+    "parent_name": "Boeing",
+    "type": "Warbirds",
+    "mission_types": [
+      "Vintage"
+    ]
+  },
+  {
+    "name": "P-26/P-27",
+    "parent_name": "Boeing",
+    "type": "Warbirds",
+    "mission_types": [
+      "Vintage",
+      "Cross-Country",
+      "Aerobatic"
+    ]
+  },
+  {
+    "name": "P-38",
+    "parent_name": "Boeing",
+    "type": "Warbirds",
+    "mission_types": [
+      "Vintage",
+      "Aerobatic"
+    ]
+  },
+  {
+    "name": "Bombardier CRJ",
+    "parent_name": "",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "BD-727",
+    "parent_name": "Bombardier",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "CRJ",
+    "parent_name": "Bombardier",
+    "type": "",
+    "mission_types": []
   },
   {
     "name": "Chard",
     "parent_name": "Bombardier",
-    "description": "Bombardier Chard Aircraft Family"
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "Commuter",
+    "parent_name": "Bombardier",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "Dash 8",
+    "parent_name": "Bombardier",
+    "type": "Turboprop",
+    "mission_types": [
+      "Commuter",
+      "Hauler",
+      "Cross-Country",
+      "Bush"
+    ]
+  },
+  {
+    "name": "Global Express",
+    "parent_name": "Bombardier",
+    "type": "Jet Aircraft",
+    "mission_types": [
+      "Commuter",
+      "Cross-Country",
+      "High-Performance"
+    ]
+  },
+  {
+    "name": "MD-80",
+    "parent_name": "Bombardier",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "Q400",
+    "parent_name": "Bombardier",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "Beaufighter",
+    "parent_name": "Bristol",
+    "type": "Warbirds",
+    "mission_types": [
+      "Vintage",
+      "High-Performance",
+      "Aerobatic"
+    ]
+  },
+  {
+    "name": "Beaufort",
+    "parent_name": "Bristol",
+    "type": "Warbirds",
+    "mission_types": [
+      "Vintage",
+      "Bush",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "Blenheim",
+    "parent_name": "Bristol",
+    "type": "Warbirds",
+    "mission_types": [
+      "Vintage",
+      "Cross-Country",
+      "Trainer"
+    ]
+  },
+  {
+    "name": "Britannia",
+    "parent_name": "Bristol",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "Freighter",
+    "parent_name": "Bristol",
+    "type": "Warbirds",
+    "mission_types": [
+      "Bush",
+      "Hauler",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "Swordfish",
+    "parent_name": "Bristol",
+    "type": "Warbirds",
+    "mission_types": [
+      "Vintage",
+      "Seaplane"
+    ]
+  },
+  {
+    "name": "Arrow",
+    "parent_name": "CGS Aviation",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "High-Performance"
+    ]
+  },
+  {
+    "name": "Cherokee",
+    "parent_name": "CGS Aviation",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Trainer",
+      "Time-Builder",
+      "Budget"
+    ]
+  },
+  {
+    "name": "Cub",
+    "parent_name": "CGS Aviation",
+    "type": "Piston Single",
+    "mission_types": [
+      "Vintage",
+      "Bush",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "Piper PA-28",
+    "parent_name": "CGS Aviation",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Trainer",
+      "Time-Builder"
+    ]
+  },
+  {
+    "name": "Saratoga",
+    "parent_name": "CGS Aviation",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Commuter",
+      "High-Performance"
+    ]
+  },
+  {
+    "name": "Seneca",
+    "parent_name": "CGS Aviation",
+    "type": "Piston Twin",
+    "mission_types": [
+      "Cross-Country",
+      "Commuter",
+      "Hauler"
+    ]
+  },
+  {
+    "name": "Vintage Aircraft",
+    "parent_name": "CGS Aviation",
+    "type": "Warbirds",
+    "mission_types": [
+      "Vintage",
+      "Classic"
+    ]
+  },
+  {
+    "name": "COMAC C919",
+    "parent_name": "",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "C919",
+    "parent_name": "COMAC",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "Model 3",
+    "parent_name": "COMAC",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "150 Skyhawk",
+    "parent_name": "Cessna",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "162 Skycatcher",
+    "parent_name": "Cessna",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "172 Skyhawk",
+    "parent_name": "Cessna",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "175 Skyhawk",
+    "parent_name": "Cessna",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "176 Skywagon",
+    "parent_name": "Cessna",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "180 Skywagon",
+    "parent_name": "Cessna",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "182",
+    "parent_name": "Cessna",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "182 Skywagon",
+    "parent_name": "Cessna",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "208 Caravan",
+    "parent_name": "Cessna",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "B",
+    "parent_name": "Cessna",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Budget",
+    "parent_name": "Cessna",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Bush",
+    "parent_name": "Cessna",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Century",
+    "parent_name": "Cessna",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Commuter",
+    "parent_name": "Cessna",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Cross-Country",
+    "parent_name": "Cessna",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Experimental",
+    "parent_name": "Cessna",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Grand",
+    "parent_name": "Cessna",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Hauler",
+    "parent_name": "Cessna",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Heavy Hauler",
+    "parent_name": "Cessna",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "LSA",
+    "parent_name": "Cessna",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Light Sport Aircraft",
+    "parent_name": "Cessna",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "N",
+    "parent_name": "Cessna",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Nav III",
+    "parent_name": "Cessna",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Piston Single",
+    "parent_name": "Cessna",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "S",
+    "parent_name": "Cessna",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "SP",
+    "parent_name": "Cessna",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Standard",
+    "parent_name": "Cessna",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Time-Builder",
+    "parent_name": "Cessna",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Trainer",
+    "parent_name": "Cessna",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Turboprop",
+    "parent_name": "Cessna",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Twin",
+    "parent_name": "Cessna",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Utility",
+    "parent_name": "Cessna",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Vintage",
+    "parent_name": "Cessna",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "mission_types",
+    "parent_name": "Cessna",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "model",
+    "parent_name": "Cessna",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "type",
+    "parent_name": "Cessna",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "versions",
+    "parent_name": "Cessna",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "SR20",
+    "parent_name": "Cirrus Aircraft",
+    "type": "Piston Single",
+    "mission_types": [
+      "Trainer",
+      "Cross-Country",
+      "Budget"
+    ]
+  },
+  {
+    "name": "SR22",
+    "parent_name": "Cirrus Aircraft",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "High-Performance",
+      "Aerobatic",
+      "Time-Builder"
+    ]
+  },
+  {
+    "name": "SR22T",
+    "parent_name": "Cirrus Aircraft",
+    "type": "Piston Single",
+    "mission_types": [
+      "High-Performance",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "SR20",
+    "parent_name": "Cirrus",
+    "type": "Piston Single",
+    "mission_types": [
+      "Trainer",
+      "Cross-Country",
+      "Budget"
+    ]
+  },
+  {
+    "name": "SR22",
+    "parent_name": "Cirrus",
+    "type": "Experimental",
+    "mission_types": [
+      "Cross-Country",
+      "Time-Builder"
+    ]
+  },
+  {
+    "name": "SR22T",
+    "parent_name": "Cirrus",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "High-Performance",
+      "Time-Builder"
+    ]
+  },
+  {
+    "name": "CV-10",
+    "parent_name": "Convair",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Trainer"
+    ]
+  },
+  {
+    "name": "CV-2",
+    "parent_name": "Convair",
+    "type": "Piston Single",
+    "mission_types": [
+      "Vintage",
+      "Cross-Country",
+      "Trainer"
+    ]
+  },
+  {
+    "name": "CV-210",
+    "parent_name": "Convair",
+    "type": "Piston Single",
+    "mission_types": [
+      "Bush",
+      "Cross-Country",
+      "Hauler"
+    ]
+  },
+  {
+    "name": "CV-240",
+    "parent_name": "Convair",
+    "type": "Piston Single",
+    "mission_types": [
+      "Commuter",
+      "Cross-Country",
+      "Hauler"
+    ]
+  },
+  {
+    "name": "CV-240-J",
+    "parent_name": "Convair",
+    "type": "Jet Aircraft",
+    "mission_types": [
+      "Commuter",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "CV-340",
+    "parent_name": "Convair",
+    "type": "Piston Single",
+    "mission_types": [
+      "Commuter",
+      "Cross-Country",
+      "Hauler"
+    ]
+  },
+  {
+    "name": "CV-340-J",
+    "parent_name": "Convair",
+    "type": "Jet Aircraft",
+    "mission_types": [
+      "Commuter",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "CV-4",
+    "parent_name": "Convair",
+    "type": "Piston Single",
+    "mission_types": [
+      "Vintage",
+      "Cross-Country",
+      "Trainer"
+    ]
+  },
+  {
+    "name": "CV-440",
+    "parent_name": "Convair",
+    "type": "Piston Single",
+    "mission_types": [
+      "Commuter",
+      "Cross-Country",
+      "Hauler"
+    ]
+  },
+  {
+    "name": "CV-5",
+    "parent_name": "Convair",
+    "type": "Piston Single",
+    "mission_types": [
+      "Vintage",
+      "Cross-Country",
+      "Trainer"
+    ]
+  },
+  {
+    "name": "CV-9",
+    "parent_name": "Convair",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Trainer"
+    ]
+  },
+  {
+    "name": "Cadet",
+    "parent_name": "Culver",
+    "type": "Piston Single",
+    "mission_types": [
+      "Trainer",
+      "Cross-Country",
+      "Budget"
+    ]
+  },
+  {
+    "name": "Skyhawk",
+    "parent_name": "Culver",
+    "type": "Piston Single",
+    "mission_types": [
+      "Trainer",
+      "Cross-Country",
+      "Time-Builder"
+    ]
+  },
+  {
+    "name": "Jenny",
+    "parent_name": "Curtiss",
+    "type": "Warbirds",
+    "mission_types": [
+      "Vintage",
+      "Trainer",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "PT-9/PT-12",
+    "parent_name": "Curtiss",
+    "type": "Piston Single",
+    "mission_types": [
+      "Bush",
+      "Cross-Country",
+      "Time-Builder"
+    ]
+  },
+  {
+    "name": "SA-16/SA-18",
+    "parent_name": "Curtiss",
+    "type": "Piston Single",
+    "mission_types": [
+      "Trainer",
+      "Time-Builder",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "Seagull",
+    "parent_name": "Curtiss",
+    "type": "Floatplanes",
+    "mission_types": [
+      "Seaplane",
+      "Vintage",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "172 Skyhawk",
+    "parent_name": "Daher",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Trainer",
+      "Time-Builder",
+      "Budget"
+    ]
+  },
+  {
+    "name": "182 Skylane",
+    "parent_name": "Daher",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Bush",
+      "Time-Builder",
+      "Heavy Hauler"
+    ]
+  },
+  {
+    "name": "Baron",
+    "parent_name": "Daher",
+    "type": "Piston Twin",
+    "mission_types": [
+      "Cross-Country",
+      "Commuter",
+      "Heavy Hauler"
+    ]
+  },
+  {
+    "name": "Beechcraft Bonanza",
+    "parent_name": "Daher",
+    "type": "Piston Twin",
+    "mission_types": [
+      "Cross-Country",
+      "Commuter",
+      "Weekend Cruiser"
+    ]
+  },
+  {
+    "name": "Cherokee",
+    "parent_name": "Daher",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Trainer",
+      "Time-Builder",
+      "Budget"
+    ]
+  },
+  {
+    "name": "King Air",
+    "parent_name": "Daher",
+    "type": "Turboprop",
+    "mission_types": [
+      "Commuter",
+      "Cross-Country",
+      "Bush",
+      "Hauler"
+    ]
+  },
+  {
+    "name": "Kodiak",
+    "parent_name": "Daher",
+    "type": "Piston Single",
+    "mission_types": [
+      "Bush",
+      "STOL",
+      "Hauler"
+    ]
+  },
+  {
+    "name": "Piper Cub",
+    "parent_name": "Daher",
+    "type": "Piston Single",
+    "mission_types": [
+      "Vintage",
+      "Bush",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "Piper Super Cub",
+    "parent_name": "Daher",
+    "type": "Piston Single",
+    "mission_types": [
+      "Vintage",
+      "Bush",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "Saratoga",
+    "parent_name": "Daher",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Weekend Cruiser"
+    ]
+  },
+  {
+    "name": "Falcon 20",
+    "parent_name": "Dassault Aviation",
+    "type": "Jet Aircraft",
+    "mission_types": [
+      "Cross-Country",
+      "Commuter"
+    ]
+  },
+  {
+    "name": "Falcon 50",
+    "parent_name": "Dassault Aviation",
+    "type": "Jet Aircraft",
+    "mission_types": [
+      "Cross-Country",
+      "Commuter",
+      "High-Performance"
+    ]
+  },
+  {
+    "name": "Mirage 2000",
+    "parent_name": "Dassault Aviation",
+    "type": "Warbirds",
+    "mission_types": [
+      "Vintage",
+      "High-Performance"
+    ]
+  },
+  {
+    "name": "Mirage III",
+    "parent_name": "Dassault Aviation",
+    "type": "Warbirds",
+    "mission_types": [
+      "Vintage",
+      "High-Performance"
+    ]
+  },
+  {
+    "name": "Beaver",
+    "parent_name": "De Havilland",
+    "type": "Piston Single",
+    "mission_types": [
+      "Bush",
+      "Backcountry",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "Comet",
+    "parent_name": "De Havilland",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "Dash 8",
+    "parent_name": "De Havilland",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "Dove",
+    "parent_name": "De Havilland",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Commuter",
+      "Time-Builder"
+    ]
+  },
+  {
+    "name": "Heron",
+    "parent_name": "De Havilland",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Commuter"
+    ]
+  },
+  {
+    "name": "Mosquito",
+    "parent_name": "De Havilland",
+    "type": "Warbirds",
+    "mission_types": [
+      "Vintage",
+      "High-Performance",
+      "Aerobatic"
+    ]
+  },
+  {
+    "name": "Otter",
+    "parent_name": "De Havilland",
+    "type": "Piston Twin",
+    "mission_types": [
+      "Bush",
+      "Hauler",
+      "Amphibious"
+    ]
+  },
+  {
+    "name": "Pip XL",
+    "parent_name": "De Havilland",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Budget",
+      "Trainer"
+    ]
+  },
+  {
+    "name": "Tiger Moth",
+    "parent_name": "De Havilland",
+    "type": "Piston Single",
+    "mission_types": [
+      "Vintage",
+      "Trainer",
+      "Aerobatic"
+    ]
+  },
+  {
+    "name": "Vampire",
+    "parent_name": "De Havilland",
+    "type": "Jet Aircraft",
+    "mission_types": [
+      "Vintage",
+      "High-Performance"
+    ]
+  },
+  {
+    "name": "DA20",
+    "parent_name": "Diamond Aircraft",
+    "type": "Piston Single",
+    "mission_types": [
+      "Trainer",
+      "Cross-Country",
+      "Budget"
+    ]
+  },
+  {
+    "name": "DA40-320",
+    "parent_name": "Diamond Aircraft",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Bush",
+      "High-Performance",
+      "Time-Builder"
+    ]
+  },
+  {
+    "name": "Star",
+    "parent_name": "Diamond Aircraft",
+    "type": "Experimental",
+    "mission_types": [
+      "Cross-Country",
+      "Time-Builder"
+    ]
+  },
+  {
+    "name": "Douglas DC-3",
+    "parent_name": "",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "Douglas DC-8",
+    "parent_name": "",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "DC-3",
+    "parent_name": "Douglas",
+    "type": "Piston Twin",
+    "mission_types": [
+      "Cross-Country",
+      "Vintage",
+      "Bush",
+      "Hauler"
+    ]
+  },
+  {
+    "name": "DC-4",
+    "parent_name": "Douglas",
+    "type": "Piston Twin",
+    "mission_types": [
+      "Cross-Country",
+      "Hauler",
+      "Vintage"
+    ]
+  },
+  {
+    "name": "DC-6",
+    "parent_name": "Douglas",
+    "type": "Piston Twin",
+    "mission_types": [
+      "Cross-Country",
+      "Commuter",
+      "Hauler"
+    ]
+  },
+  {
+    "name": "DC-8",
+    "parent_name": "Douglas",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "DC-9",
+    "parent_name": "Douglas",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "Eclipse Jet",
+    "parent_name": "Eclipse Aviation",
+    "type": "Jet Aircraft",
+    "mission_types": [
+      "High-Performance",
+      "Fast",
+      "Commuter",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "Brasilia",
+    "parent_name": "Embraer",
+    "type": "Turboprop",
+    "mission_types": [
+      "Commuter",
+      "Cross-Country",
+      "Hauler"
+    ]
+  },
+  {
+    "name": "E-Jet",
+    "parent_name": "Embraer",
+    "type": "Jet Aircraft",
+    "mission_types": [
+      "Commuter",
+      "Cross-Country",
+      "Hauler"
+    ]
+  },
+  {
+    "name": "Phenom",
+    "parent_name": "Embraer",
+    "type": "Jet Aircraft",
+    "mission_types": [
+      "Commuter",
+      "Cross-Country",
+      "High-Performance"
+    ]
+  },
+  {
+    "name": "Super Tucano",
+    "parent_name": "Embraer",
+    "type": "Turboprop",
+    "mission_types": [
+      "High-Performance",
+      "Trainer",
+      "Bush"
+    ]
+  },
+  {
+    "name": "200",
+    "parent_name": "Enstrom Helicopters",
+    "type": "Helicopters",
+    "mission_types": [
+      "Trainer",
+      "Time-Builder",
+      "Commuter"
+    ]
+  },
+  {
+    "name": "300",
+    "parent_name": "Enstrom Helicopters",
+    "type": "Helicopters",
+    "mission_types": [
+      "Commuter",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "172",
+    "parent_name": "Enstrom",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Trainer",
+      "Time-Builder",
+      "Budget"
+    ]
+  },
+  {
+    "name": "185",
+    "parent_name": "Enstrom",
+    "type": "Piston Single",
+    "mission_types": [
+      "Bush",
+      "Cross-Country",
+      "Hauler"
+    ]
+  },
+  {
+    "name": "200",
+    "parent_name": "Enstrom",
+    "type": "Piston Single",
+    "mission_types": [
+      "Bush",
+      "Hauler",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "220",
+    "parent_name": "Enstrom",
+    "type": "Piston Single",
+    "mission_types": [
+      "Bush",
+      "Cross-Country",
+      "Hauler"
+    ]
+  },
+  {
+    "name": "Ercoupe",
+    "parent_name": "Ercoupe",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Trainer",
+      "Time-Builder",
+      "Budget"
+    ]
+  },
+  {
+    "name": "Sport",
+    "parent_name": "Evektor",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Trainer",
+      "Time-Builder"
+    ]
+  },
+  {
+    "name": "Model 248",
+    "parent_name": "Fairchild Aircraft",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Trainer",
+      "Time-Builder",
+      "Vintage"
+    ]
+  },
+  {
+    "name": "Model 252",
+    "parent_name": "Fairchild Aircraft",
+    "type": "Piston Single",
+    "mission_types": [
+      "Bush",
+      "Cross-Country",
+      "Hauler"
+    ]
+  },
+  {
+    "name": "Model 27",
+    "parent_name": "Fairchild Aircraft",
+    "type": "Piston Single",
+    "mission_types": [
+      "Trainer",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "PT-19",
+    "parent_name": "Fairchild",
+    "type": "Piston Single",
+    "mission_types": [
+      "Trainer",
+      "Cross-Country",
+      "Vintage"
+    ]
+  },
+  {
+    "name": "Swearingen",
+    "parent_name": "Fairchild",
+    "type": "Piston Twin",
+    "mission_types": [
+      "Bush",
+      "Cross-Country",
+      "Hauler"
+    ]
+  },
+  {
+    "name": "Fokker 100",
+    "parent_name": "",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "Fokker 50",
+    "parent_name": "",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "Fokker 70",
+    "parent_name": "",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "Fokker F28",
+    "parent_name": "",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "100",
+    "parent_name": "Fokker",
+    "type": "",
+    "mission_types": []
   },
   {
     "name": "100L",
     "parent_name": "Fokker",
-    "description": "Fokker 100L Aircraft Family"
+    "type": "",
+    "mission_types": []
   },
   {
-    "name": "C-130",
-    "parent_name": "Lockheed",
-    "description": "Lockheed C-130 Aircraft Family"
+    "name": "50",
+    "parent_name": "Fokker",
+    "type": "Turboprop",
+    "mission_types": [
+      "Trainer",
+      "Cross-Country",
+      "Commuter"
+    ]
   },
   {
-    "name": "Tu-204",
-    "parent_name": "Tupolev",
-    "description": "Tupolev Tu-204 Aircraft Family"
+    "name": "70",
+    "parent_name": "Fokker",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "D.XXI",
+    "parent_name": "Fokker",
+    "type": "Warbirds",
+    "mission_types": [
+      "Vintage",
+      "Cross-Country",
+      "High-Performance"
+    ]
+  },
+  {
+    "name": "F.VII",
+    "parent_name": "Fokker",
+    "type": "Warbirds",
+    "mission_types": [
+      "Vintage",
+      "Cross-Country",
+      "Hauler"
+    ]
+  },
+  {
+    "name": "F27",
+    "parent_name": "Fokker",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "F28",
+    "parent_name": "Fokker",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "FNM",
+    "parent_name": "Fokker",
+    "type": "Turboprop",
+    "mission_types": [
+      "Trainer",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "Messenger",
+    "parent_name": "Globe/Temco Swift",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Trainer",
+      "Budget"
+    ]
+  },
+  {
+    "name": "Temco Swift",
+    "parent_name": "Globe/Temco Swift",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Trainer",
+      "Budget",
+      "Weekend Cruiser"
+    ]
+  },
+  {
+    "name": "FF",
+    "parent_name": "Grumman",
+    "type": "Warbirds",
+    "mission_types": [
+      "Vintage",
+      "Aerobatic"
+    ]
+  },
+  {
+    "name": "Goose",
+    "parent_name": "Grumman",
+    "type": "Floatplanes",
+    "mission_types": [
+      "Bush",
+      "Hauler",
+      "Amphibious",
+      "Seaplane"
+    ]
+  },
+  {
+    "name": "Hellcat",
+    "parent_name": "Grumman",
+    "type": "Warbirds",
+    "mission_types": [
+      "Vintage",
+      "Aerobatic",
+      "High-Performance"
+    ]
+  },
+  {
+    "name": "PT-17",
+    "parent_name": "Grumman",
+    "type": "Piston Single",
+    "mission_types": [
+      "Trainer",
+      "Cross-Country",
+      "Time-Builder"
+    ]
+  },
+  {
+    "name": "Wildcat",
+    "parent_name": "Grumman",
+    "type": "Warbirds",
+    "mission_types": [
+      "Vintage",
+      "Aerobatic",
+      "High-Performance"
+    ]
+  },
+  {
+    "name": "G28",
+    "parent_name": "Gulfstream Aerospace",
+    "type": "Jet Aircraft",
+    "mission_types": [
+      "Commuter",
+      "Cross-Country",
+      "Time-Builder"
+    ]
+  },
+  {
+    "name": "G35",
+    "parent_name": "Gulfstream Aerospace",
+    "type": "Jet Aircraft",
+    "mission_types": [
+      "Commuter",
+      "Cross-Country",
+      "High-Performance"
+    ]
+  },
+  {
+    "name": "G450",
+    "parent_name": "Gulfstream Aerospace",
+    "type": "Jet Aircraft",
+    "mission_types": [
+      "Commuter",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "G550",
+    "parent_name": "Gulfstream Aerospace",
+    "type": "Jet Aircraft",
+    "mission_types": [
+      "Commuter",
+      "Cross-Country",
+      "High-Performance"
+    ]
+  },
+  {
+    "name": "G600",
+    "parent_name": "Gulfstream Aerospace",
+    "type": "Jet Aircraft",
+    "mission_types": [
+      "Commuter",
+      "Cross-Country",
+      "High-Performance"
+    ]
+  },
+  {
+    "name": "G650",
+    "parent_name": "Gulfstream Aerospace",
+    "type": "Jet Aircraft",
+    "mission_types": [
+      "Commuter",
+      "Cross-Country",
+      "High-Performance"
+    ]
+  },
+  {
+    "name": "G700",
+    "parent_name": "Gulfstream Aerospace",
+    "type": "Jet Aircraft",
+    "mission_types": [
+      "Commuter",
+      "Cross-Country",
+      "High-Performance"
+    ]
+  },
+  {
+    "name": "G800",
+    "parent_name": "Gulfstream Aerospace",
+    "type": "Jet Aircraft",
+    "mission_types": [
+      "Commuter",
+      "Cross-Country",
+      "Heavy Hauler"
+    ]
+  },
+  {
+    "name": "G900",
+    "parent_name": "Gulfstream Aerospace",
+    "type": "Jet Aircraft",
+    "mission_types": [
+      "Commuter",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "G150",
+    "parent_name": "Gulfstream",
+    "type": "Jet Aircraft",
+    "mission_types": [
+      "Commuter",
+      "Cross-Country",
+      "Budget"
+    ]
+  },
+  {
+    "name": "G200",
+    "parent_name": "Gulfstream",
+    "type": "Jet Aircraft",
+    "mission_types": [
+      "Commuter",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "G300",
+    "parent_name": "Gulfstream",
+    "type": "Jet Aircraft",
+    "mission_types": [
+      "Cross-Country",
+      "Commuter"
+    ]
+  },
+  {
+    "name": "G450",
+    "parent_name": "Gulfstream",
+    "type": "Jet Aircraft",
+    "mission_types": [
+      "Cross-Country",
+      "Commuter"
+    ]
+  },
+  {
+    "name": "G550",
+    "parent_name": "Gulfstream",
+    "type": "Jet Aircraft",
+    "mission_types": [
+      "Cross-Country",
+      "Commuter",
+      "High-Performance"
+    ]
+  },
+  {
+    "name": "G600",
+    "parent_name": "Gulfstream",
+    "type": "Jet Aircraft",
+    "mission_types": [
+      "Cross-Country",
+      "High-Performance",
+      "Commuter"
+    ]
+  },
+  {
+    "name": "G650",
+    "parent_name": "Gulfstream",
+    "type": "Jet Aircraft",
+    "mission_types": [
+      "High-Performance",
+      "Cross-Country",
+      "Commuter"
+    ]
+  },
+  {
+    "name": "G700",
+    "parent_name": "Gulfstream",
+    "type": "Jet Aircraft",
+    "mission_types": [
+      "High-Performance",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "G800",
+    "parent_name": "Gulfstream",
+    "type": "Jet Aircraft",
+    "mission_types": [
+      "High-Performance",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "G900",
+    "parent_name": "Gulfstream",
+    "type": "Jet Aircraft",
+    "mission_types": [
+      "High-Performance",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "Bonanza",
+    "parent_name": "Hawker Beechcraft",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Time-Builder",
+      "Weekend Cruiser"
+    ]
+  },
+  {
+    "name": "King Air",
+    "parent_name": "Hawker Beechcraft",
+    "type": "Turboprop",
+    "mission_types": [
+      "Commuter",
+      "Cross-Country",
+      "Hauler",
+      "Bush"
+    ]
+  },
+  {
+    "name": "Model 170",
+    "parent_name": "Hawker Beechcraft",
+    "type": "Piston Twin",
+    "mission_types": [
+      "Cross-Country",
+      "Trainer",
+      "Time-Builder"
+    ]
+  },
+  {
+    "name": "Model 18",
+    "parent_name": "Hawker Beechcraft",
+    "type": "Warbirds",
+    "mission_types": [
+      "Vintage",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "Model 180",
+    "parent_name": "Hawker Beechcraft",
+    "type": "Piston Twin",
+    "mission_types": [
+      "Cross-Country",
+      "Trainer",
+      "Time-Builder"
+    ]
+  },
+  {
+    "name": "Model 200",
+    "parent_name": "Hawker Beechcraft",
+    "type": "Piston Twin",
+    "mission_types": [
+      "Cross-Country",
+      "Trainer"
+    ]
+  },
+  {
+    "name": "Model 500",
+    "parent_name": "Hawker Beechcraft",
+    "type": "Jet Aircraft",
+    "mission_types": [
+      "Commuter",
+      "Cross-Country",
+      "High-Performance"
+    ]
+  },
+  {
+    "name": "125",
+    "parent_name": "Hawker Siddeley",
+    "type": "Piston Single",
+    "mission_types": [
+      "Trainer",
+      "Cross-Country",
+      "Time-Builder",
+      "Vintage"
+    ]
+  },
+  {
+    "name": "126",
+    "parent_name": "Hawker Siddeley",
+    "type": "Piston Single",
+    "mission_types": [
+      "Trainer",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "748",
+    "parent_name": "Hawker Siddeley",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Bush",
+      "Hauler",
+      "Time-Builder"
+    ]
+  },
+  {
+    "name": "Aeromaster",
+    "parent_name": "Hiller Aircraft",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Trainer",
+      "Time-Builder",
+      "Budget"
+    ]
+  },
+  {
+    "name": "Aeromaster II",
+    "parent_name": "Hiller Aircraft",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Time-Builder"
+    ]
+  },
+  {
+    "name": "Aeromaster III",
+    "parent_name": "Hiller Aircraft",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Time-Builder"
+    ]
+  },
+  {
+    "name": "Hiller Warbird",
+    "parent_name": "Hiller",
+    "type": "Warbirds",
+    "mission_types": [
+      "Vintage",
+      "Classic",
+      "Aerobatic"
+    ]
+  },
+  {
+    "name": "PA-28",
+    "parent_name": "Hiller",
+    "type": "Piston Single",
+    "mission_types": [
+      "Trainer",
+      "Cross-Country",
+      "Bush",
+      "Time-Builder"
+    ]
+  },
+  {
+    "name": "PA-32",
+    "parent_name": "Hiller",
+    "type": "Piston Single",
+    "mission_types": [
+      "Bush",
+      "Hauler",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "PA-36",
+    "parent_name": "Hiller",
+    "type": "Piston Single",
+    "mission_types": [
+      "Bush",
+      "Hauler"
+    ]
+  },
+  {
+    "name": "HondaJet",
+    "parent_name": "Honda Aircraft",
+    "type": "Jet Aircraft",
+    "mission_types": [
+      "Cross-Country",
+      "Commuter",
+      "High-Performance",
+      "Fast"
+    ]
+  },
+  {
+    "name": "HondaJet",
+    "parent_name": "HondaJet",
+    "type": "Jet Aircraft",
+    "mission_types": [
+      "High-Performance",
+      "Fast",
+      "Cross-Country",
+      "Commuter"
+    ]
+  },
+  {
+    "name": "MD 500",
+    "parent_name": "Hughes Helicopters",
+    "type": "Helicopters",
+    "mission_types": [
+      "Commuter",
+      "Cross-Country",
+      "Hauler"
+    ]
+  },
+  {
+    "name": "MD 530",
+    "parent_name": "Hughes Helicopters",
+    "type": "Helicopters",
+    "mission_types": [
+      "Commuter",
+      "Cross-Country",
+      "Hauler"
+    ]
+  },
+  {
+    "name": "MD 550",
+    "parent_name": "Hughes Helicopters",
+    "type": "Helicopters",
+    "mission_types": [
+      "Commuter",
+      "Cross-Country",
+      "Hauler"
+    ]
+  },
+  {
+    "name": "MD 600",
+    "parent_name": "Hughes Helicopters",
+    "type": "Helicopters",
+    "mission_types": [
+      "Commuter",
+      "Cross-Country",
+      "Heavy Hauler"
+    ]
+  },
+  {
+    "name": "200",
+    "parent_name": "Hughes",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "220",
+    "parent_name": "Hughes",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "35",
+    "parent_name": "Hughes",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "350",
+    "parent_name": "Hughes",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "36",
+    "parent_name": "Hughes",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Aerobatic",
+    "parent_name": "Hughes",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Archer",
+    "parent_name": "Hughes",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Base",
+    "parent_name": "Hughes",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Bonanza",
+    "parent_name": "Hughes",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Budget",
+    "parent_name": "Hughes",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Bush",
+    "parent_name": "Hughes",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Citation",
+    "parent_name": "Hughes",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Commuter",
+    "parent_name": "Hughes",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Cross-Country",
+    "parent_name": "Hughes",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Fast",
+    "parent_name": "Hughes",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Hauler",
+    "parent_name": "Hughes",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "High-Performance",
+    "parent_name": "Hughes",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "III",
+    "parent_name": "Hughes",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Jet Aircraft",
+    "parent_name": "Hughes",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "King Air",
+    "parent_name": "Hughes",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Mentor",
+    "parent_name": "Hughes",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Nav III",
+    "parent_name": "Hughes",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Piston Single",
+    "parent_name": "Hughes",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Piston Twin",
+    "parent_name": "Hughes",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "S",
+    "parent_name": "Hughes",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "SP",
+    "parent_name": "Hughes",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Seneca",
+    "parent_name": "Hughes",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Skyhawk",
+    "parent_name": "Hughes",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Standard",
+    "parent_name": "Hughes",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "T-34",
+    "parent_name": "Hughes",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Texan",
+    "parent_name": "Hughes",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Time-Builder",
+    "parent_name": "Hughes",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Trainer",
+    "parent_name": "Hughes",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Turboprop",
+    "parent_name": "Hughes",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "V",
+    "parent_name": "Hughes",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Vintage",
+    "parent_name": "Hughes",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Warbirds",
+    "parent_name": "Hughes",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Weekend Cruiser",
+    "parent_name": "Hughes",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "mission_types",
+    "parent_name": "Hughes",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "model",
+    "parent_name": "Hughes",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "type",
+    "parent_name": "Hughes",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "versions",
+    "parent_name": "Hughes",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "A5",
+    "parent_name": "Icon Aircraft",
+    "type": "Piston Twin",
+    "mission_types": [
+      "Cross-Country",
+      "High-Performance",
+      "Time-Builder",
+      "Weekend Cruiser"
+    ]
+  },
+  {
+    "name": "A5",
+    "parent_name": "Icon Aviation",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "High-Performance",
+      "Weekend Cruiser",
+      "Time-Builder"
+    ]
+  },
+  {
+    "name": "Ilyushin Il-12",
+    "parent_name": "",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "IL-10",
+    "parent_name": "Ilyushin",
+    "type": "Warbirds",
+    "mission_types": [
+      "Vintage",
+      "Trainer",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "IL-16",
+    "parent_name": "Ilyushin",
+    "type": "Warbirds",
+    "mission_types": [
+      "Aerobatic",
+      "Vintage",
+      "High-Performance"
+    ]
+  },
+  {
+    "name": "IL-72",
+    "parent_name": "Ilyushin",
+    "type": "Jet Aircraft",
+    "mission_types": [
+      "Trainer",
+      "Commuter",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "Il-12",
+    "parent_name": "Ilyushin",
+    "type": "Piston Twin",
+    "mission_types": [
+      "Trainer",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "Il-14",
+    "parent_name": "Ilyushin",
+    "type": "Piston Twin",
+    "mission_types": [
+      "Cross-Country",
+      "Hauler"
+    ]
+  },
+  {
+    "name": "Il-18",
+    "parent_name": "Ilyushin",
+    "type": "Jet Aircraft",
+    "mission_types": [
+      "Trainer",
+      "High-Performance",
+      "Vintage"
+    ]
+  },
+  {
+    "name": "Il-76",
+    "parent_name": "Ilyushin",
+    "type": "Jet Aircraft",
+    "mission_types": [
+      "Heavy Hauler",
+      "Hauler",
+      "Bush"
+    ]
+  },
+  {
+    "name": "Il-86",
+    "parent_name": "Ilyushin",
+    "type": "",
+    "mission_types": []
   },
   {
     "name": "Il-96",
     "parent_name": "Ilyushin",
-    "description": "Ilyushin Il-96 Aircraft Family"
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "J66/J68",
+    "parent_name": "Jabiru",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Time-Builder",
+      "Budget"
+    ]
+  },
+  {
+    "name": "Cub",
+    "parent_name": "Kitfox",
+    "type": "Piston Single",
+    "mission_types": [
+      "Bush",
+      "Backcountry",
+      "Time-Builder",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "Sport",
+    "parent_name": "Kitfox",
+    "type": "Piston Single",
+    "mission_types": [
+      "Bush",
+      "Backcountry",
+      "STOL",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "Utility",
+    "parent_name": "Kitfox",
+    "type": "Piston Single",
+    "mission_types": [
+      "Bush",
+      "Backcountry",
+      "Hauler",
+      "STOL"
+    ]
+  },
+  {
+    "name": "10-30",
+    "parent_name": "Lake Aircraft",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Trainer",
+      "Time-Builder",
+      "Bush",
+      "Amphibious",
+      "Seaplane"
+    ]
+  },
+  {
+    "name": "12-30",
+    "parent_name": "Lake Aircraft",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Trainer",
+      "Time-Builder",
+      "Bush",
+      "Amphibious",
+      "Seaplane"
+    ]
+  },
+  {
+    "name": "18-30",
+    "parent_name": "Lake Aircraft",
+    "type": "Piston Twin",
+    "mission_types": [
+      "Cross-Country",
+      "Commuter",
+      "Heavy Hauler",
+      "Bush"
+    ]
+  },
+  {
+    "name": "18-50",
+    "parent_name": "Lake Aircraft",
+    "type": "Piston Twin",
+    "mission_types": [
+      "Cross-Country",
+      "Commuter",
+      "Heavy Hauler",
+      "Bush"
+    ]
+  },
+  {
+    "name": "Legacy",
+    "parent_name": "Lancair",
+    "type": "Jet Aircraft",
+    "mission_types": [
+      "High-Performance",
+      "Fast",
+      "Cross-Country",
+      "Time-Builder"
+    ]
+  },
+  {
+    "name": "Revolution",
+    "parent_name": "Lancair",
+    "type": "Jet Aircraft",
+    "mission_types": [
+      "High-Performance",
+      "Fast",
+      "Cross-Country",
+      "Time-Builder"
+    ]
+  },
+  {
+    "name": "Super Legacy",
+    "parent_name": "Lancair",
+    "type": "Jet Aircraft",
+    "mission_types": [
+      "High-Performance",
+      "Fast",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "Super Revolution",
+    "parent_name": "Lancair",
+    "type": "Jet Aircraft",
+    "mission_types": [
+      "High-Performance",
+      "Fast",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "Lockheed Constellation",
+    "parent_name": "",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "C-130",
+    "parent_name": "Lockheed",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "Constellation",
+    "parent_name": "Lockheed",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "L-1011",
+    "parent_name": "Lockheed",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "L-1049",
+    "parent_name": "Lockheed",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "Model 104",
+    "parent_name": "Lockheed",
+    "type": "Warbirds",
+    "mission_types": [
+      "Vintage",
+      "Classic",
+      "Aerobatic"
+    ]
+  },
+  {
+    "name": "Model 108",
+    "parent_name": "Lockheed",
+    "type": "Turboprop",
+    "mission_types": [
+      "Hauler",
+      "Bush",
+      "Commuter"
+    ]
+  },
+  {
+    "name": "Model 12",
+    "parent_name": "Lockheed",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Bush"
+    ]
+  },
+  {
+    "name": "Model 13",
+    "parent_name": "Lockheed",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "Model 14",
+    "parent_name": "Lockheed",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Bush"
+    ]
+  },
+  {
+    "name": "Model 18",
+    "parent_name": "Lockheed",
+    "type": "Warbirds",
+    "mission_types": [
+      "Vintage",
+      "Classic",
+      "Aerobatic"
+    ]
+  },
+  {
+    "name": "Model 18",
+    "parent_name": "Luscombe",
+    "type": "Piston Single",
+    "mission_types": [
+      "Trainer",
+      "Time-Builder",
+      "Cross-Country",
+      "Vintage",
+      "Classic"
+    ]
+  },
+  {
+    "name": "Model 8",
+    "parent_name": "Luscombe",
+    "type": "Piston Single",
+    "mission_types": [
+      "Trainer",
+      "Time-Builder",
+      "Cross-Country",
+      "Vintage",
+      "Classic"
+    ]
+  },
+  {
+    "name": "227",
+    "parent_name": "MD Helicopters",
+    "type": "Helicopters",
+    "mission_types": [
+      "High-Performance",
+      "Heavy Hauler"
+    ]
+  },
+  {
+    "name": "450",
+    "parent_name": "MD Helicopters",
+    "type": "Helicopters",
+    "mission_types": [
+      "Commuter",
+      "Cross-Country",
+      "Time-Builder"
+    ]
+  },
+  {
+    "name": "500",
+    "parent_name": "MD Helicopters",
+    "type": "Helicopters",
+    "mission_types": [
+      "Commuter",
+      "Cross-Country",
+      "High-Performance"
+    ]
+  },
+  {
+    "name": "600",
+    "parent_name": "MD Helicopters",
+    "type": "Helicopters",
+    "mission_types": [
+      "Heavy Hauler",
+      "Commuter",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "150",
+    "parent_name": "Magni Gyro",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Time-Builder",
+      "Budget"
+    ]
+  },
+  {
+    "name": "200",
+    "parent_name": "Magni Gyro",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Time-Builder",
+      "Budget"
+    ]
+  },
+  {
+    "name": "300",
+    "parent_name": "Magni Gyro",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Time-Builder"
+    ]
+  },
+  {
+    "name": "M-100",
+    "parent_name": "Maule",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Time-Builder",
+      "Budget"
+    ]
+  },
+  {
+    "name": "M-200",
+    "parent_name": "Maule",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Time-Builder",
+      "Budget"
+    ]
+  },
+  {
+    "name": "M-300",
+    "parent_name": "Maule",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Time-Builder"
+    ]
+  },
+  {
+    "name": "M-400",
+    "parent_name": "Maule",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Time-Builder"
+    ]
+  },
+  {
+    "name": "M-50",
+    "parent_name": "Maule",
+    "type": "Piston Single",
+    "mission_types": [
+      "Trainer",
+      "Cross-Country",
+      "Time-Builder"
+    ]
+  },
+  {
+    "name": "McDonnell Douglas DC-8",
+    "parent_name": "",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "Crusader",
+    "parent_name": "McDonnell Douglas",
+    "type": "Jet Aircraft",
+    "mission_types": [
+      "High-Performance",
+      "Aerobatic"
+    ]
+  },
+  {
+    "name": "DC-10",
+    "parent_name": "McDonnell Douglas",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "DC-3",
+    "parent_name": "McDonnell Douglas",
+    "type": "Piston Twin",
+    "mission_types": [
+      "Vintage",
+      "Cross-Country",
+      "Hauler",
+      "Bush"
+    ]
+  },
+  {
+    "name": "DC-6",
+    "parent_name": "McDonnell Douglas",
+    "type": "Piston Twin",
+    "mission_types": [
+      "Cross-Country",
+      "Hauler",
+      "Commuter"
+    ]
+  },
+  {
+    "name": "DC-8",
+    "parent_name": "McDonnell Douglas",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "DC-9",
+    "parent_name": "McDonnell Douglas",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "MD-11",
+    "parent_name": "McDonnell Douglas",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "MD-80",
+    "parent_name": "McDonnell Douglas",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "Phantom",
+    "parent_name": "McDonnell Douglas",
+    "type": "Jet Aircraft",
+    "mission_types": [
+      "High-Performance",
+      "Aerobatic"
+    ]
+  },
+  {
+    "name": "Mitsubishi SpaceJet",
+    "parent_name": "",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "Ki-43",
+    "parent_name": "Mitsubishi",
+    "type": "Warbirds",
+    "mission_types": [
+      "Vintage",
+      "Aerobatic"
+    ]
+  },
+  {
+    "name": "MD-1",
+    "parent_name": "Mitsubishi",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "MDJ",
+    "parent_name": "Mitsubishi",
+    "type": "Piston Single",
+    "mission_types": [
+      "Trainer",
+      "Cross-Country",
+      "Budget"
+    ]
+  },
+  {
+    "name": "MU-1D",
+    "parent_name": "Mitsubishi",
+    "type": "Piston Single",
+    "mission_types": [
+      "Trainer",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "MU-2",
+    "parent_name": "Mitsubishi",
+    "type": "Piston Single",
+    "mission_types": [
+      "Trainer",
+      "Cross-Country",
+      "Budget"
+    ]
+  },
+  {
+    "name": "SpaceJet",
+    "parent_name": "Mitsubishi",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "Zero",
+    "parent_name": "Mitsubishi",
+    "type": "Warbirds",
+    "mission_types": [
+      "Vintage",
+      "Aerobatic"
+    ]
+  },
+  {
+    "name": "M18",
+    "parent_name": "Mooney Aircraft",
+    "type": "Piston Single",
+    "mission_types": [
+      "Vintage",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "M20",
+    "parent_name": "Mooney Aircraft",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "High-Performance",
+      "Time-Builder",
+      "Weekend Cruiser"
+    ]
+  },
+  {
+    "name": "M22",
+    "parent_name": "Mooney Aircraft",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "High-Performance"
+    ]
+  },
+  {
+    "name": "M3",
+    "parent_name": "Mooney Aircraft",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "High-Performance",
+      "Time-Builder"
+    ]
+  },
+  {
+    "name": "Mosquito",
+    "parent_name": "Mosquito",
+    "type": "Piston Twin",
+    "mission_types": [
+      "Vintage",
+      "Classic",
+      "High-Performance",
+      "Fast"
+    ]
+  },
+  {
+    "name": "Bushmaster",
+    "parent_name": "Murphy",
+    "type": "Experimental",
+    "mission_types": [
+      "Bush",
+      "Backcountry",
+      "STOL"
+    ]
+  },
+  {
+    "name": "Raven",
+    "parent_name": "Murphy",
+    "type": "Experimental",
+    "mission_types": [
+      "Bush",
+      "Backcountry",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "Tiger",
+    "parent_name": "Murphy",
+    "type": "Experimental",
+    "mission_types": [
+      "Cross-Country",
+      "High-Performance"
+    ]
+  },
+  {
+    "name": "Aqua Flyer",
+    "parent_name": "Navion",
+    "type": "Floatplanes",
+    "mission_types": [
+      "Amphibious",
+      "Bush",
+      "Seaplane"
+    ]
+  },
+  {
+    "name": "Cross Country Kit",
+    "parent_name": "Navion",
+    "type": "Piston Twin",
+    "mission_types": [
+      "Cross-Country",
+      "Hauler",
+      "Budget"
+    ]
+  },
+  {
+    "name": "Sport Flyer",
+    "parent_name": "Navion",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Time-Builder"
+    ]
+  },
+  {
+    "name": "Vintage Trainer",
+    "parent_name": "Navion",
+    "type": "Warbirds",
+    "mission_types": [
+      "Vintage",
+      "Cross-Country",
+      "Trainer"
+    ]
+  },
+  {
+    "name": "N2S",
+    "parent_name": "North American Aviation",
+    "type": "Piston Single",
+    "mission_types": [
+      "Trainer",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "PT-19",
+    "parent_name": "North American Aviation",
+    "type": "Piston Single",
+    "mission_types": [
+      "Trainer",
+      "Cross-Country",
+      "Time-Builder"
+    ]
+  },
+  {
+    "name": "Sabre",
+    "parent_name": "North American Aviation",
+    "type": "Warbirds",
+    "mission_types": [
+      "High-Performance",
+      "Aerobatic",
+      "Vintage"
+    ]
+  },
+  {
+    "name": "Texan",
+    "parent_name": "North American Aviation",
+    "type": "Piston Single",
+    "mission_types": [
+      "Trainer",
+      "Cross-Country",
+      "High-Performance"
+    ]
+  },
+  {
+    "name": "Thunderjet",
+    "parent_name": "North American Aviation",
+    "type": "Warbirds",
+    "mission_types": [
+      "High-Performance",
+      "Vintage"
+    ]
+  },
+  {
+    "name": "PC-12",
+    "parent_name": "Pilatus Aircraft",
+    "type": "Turboprop",
+    "mission_types": [
+      "Heavy Hauler",
+      "Commuter",
+      "Cross-Country",
+      "Bush"
+    ]
+  },
+  {
+    "name": "PC-7",
+    "parent_name": "Pilatus Aircraft",
+    "type": "Piston Single",
+    "mission_types": [
+      "Bush",
+      "Cross-Country",
+      "STOL",
+      "Trainer",
+      "Time-Builder"
+    ]
+  },
+  {
+    "name": "PC-9",
+    "parent_name": "Pilatus Aircraft",
+    "type": "Piston Single",
+    "mission_types": [
+      "High-Performance",
+      "Cross-Country",
+      "Fast",
+      "Aerobatic"
+    ]
+  },
+  {
+    "name": "Dragon",
+    "parent_name": "Pilatus",
+    "type": "Jet Aircraft",
+    "mission_types": [
+      "High-Performance",
+      "Aerobatic",
+      "Fast"
+    ]
+  },
+  {
+    "name": "PC-12",
+    "parent_name": "Pilatus",
+    "type": "Turboprop",
+    "mission_types": [
+      "Cross-Country",
+      "Bush",
+      "Hauler",
+      "Commuter"
+    ]
+  },
+  {
+    "name": "PC-21",
+    "parent_name": "Pilatus",
+    "type": "Turboprop",
+    "mission_types": [
+      "Trainer",
+      "Cross-Country",
+      "Vintage"
+    ]
+  },
+  {
+    "name": "PC-7",
+    "parent_name": "Pilatus",
+    "type": "Turboprop",
+    "mission_types": [
+      "Trainer",
+      "Cross-Country",
+      "High-Performance"
+    ]
+  },
+  {
+    "name": "172 Skyhawk",
+    "parent_name": "Piper Aircraft",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Trainer",
+      "Time-Builder",
+      "Budget"
+    ]
+  },
+  {
+    "name": "Archer",
+    "parent_name": "Piper Aircraft",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "High-Performance",
+      "Time-Builder"
+    ]
+  },
+  {
+    "name": "Meridian",
+    "parent_name": "Piper Aircraft",
+    "type": "Turboprop",
+    "mission_types": [
+      "Cross-Country",
+      "Commuter",
+      "High-Performance"
+    ]
+  },
+  {
+    "name": "PA-28 Cherokee",
+    "parent_name": "Piper Aircraft",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Trainer",
+      "Time-Builder",
+      "Budget"
+    ]
+  },
+  {
+    "name": "Piper Cub",
+    "parent_name": "Piper Aircraft",
+    "type": "Piston Single",
+    "mission_types": [
+      "Vintage",
+      "Bush",
+      "Backcountry",
+      "STOL"
+    ]
+  },
+  {
+    "name": "Piper Pawnee",
+    "parent_name": "Piper Aircraft",
+    "type": "Piston Single",
+    "mission_types": [
+      "Vintage",
+      "Classic"
+    ]
+  },
+  {
+    "name": "Saratoga",
+    "parent_name": "Piper Aircraft",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "High-Performance",
+      "Weekend Cruiser"
+    ]
+  },
+  {
+    "name": "Seminole",
+    "parent_name": "Piper Aircraft",
+    "type": "Piston Twin",
+    "mission_types": [
+      "Cross-Country",
+      "Commuter",
+      "Time-Builder"
+    ]
+  },
+  {
+    "name": "Super Cub",
+    "parent_name": "Piper Aircraft",
+    "type": "Piston Single",
+    "mission_types": [
+      "Bush",
+      "Backcountry",
+      "STOL"
+    ]
+  },
+  {
+    "name": "Aerobatic",
+    "parent_name": "Piper",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Amphibious",
+    "parent_name": "Piper",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Archer",
+    "parent_name": "Piper",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Aztec",
+    "parent_name": "Piper",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Base",
+    "parent_name": "Piper",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Budget",
+    "parent_name": "Piper",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Bush",
+    "parent_name": "Piper",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Chieftain",
+    "parent_name": "Piper",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Commuter",
+    "parent_name": "Piper",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Cross-Country",
+    "parent_name": "Piper",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Cub",
+    "parent_name": "Piper",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Hauler",
+    "parent_name": "Piper",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "High-Performance",
+    "parent_name": "Piper",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Light Sport Aircraft",
+    "parent_name": "Piper",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Meridian",
+    "parent_name": "Piper",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "M\u00e9lusine",
+    "parent_name": "Piper",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Nav III",
+    "parent_name": "Piper",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "PA-28 Float",
+    "parent_name": "Piper",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Piston Single",
+    "parent_name": "Piper",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Piston Twin",
+    "parent_name": "Piper",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "S",
+    "parent_name": "Piper",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "SP",
+    "parent_name": "Piper",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Saratoga",
+    "parent_name": "Piper",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Seaplane",
+    "parent_name": "Piper",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Seneca",
+    "parent_name": "Piper",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Skyhawk",
+    "parent_name": "Piper",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Sport",
+    "parent_name": "Piper",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Standard",
+    "parent_name": "Piper",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Time-Builder",
+    "parent_name": "Piper",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Trainer",
+    "parent_name": "Piper",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Turboprop",
+    "parent_name": "Piper",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Vintage",
+    "parent_name": "Piper",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Warbirds",
+    "parent_name": "Piper",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Warhawk",
+    "parent_name": "Piper",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "mission_types",
+    "parent_name": "Piper",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "model",
+    "parent_name": "Piper",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "type",
+    "parent_name": "Piper",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "versions",
+    "parent_name": "Piper",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Alpha",
+    "parent_name": "Pipistrel",
+    "type": "Piston Single",
+    "mission_types": [
+      "Vintage",
+      "Cross-Country",
+      "Time-Builder"
+    ]
+  },
+  {
+    "name": "Pistol",
+    "parent_name": "Pipistrel",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Trainer",
+      "Time-Builder",
+      "Budget"
+    ]
+  },
+  {
+    "name": "Pistol 200",
+    "parent_name": "Pipistrel",
+    "type": "Piston Single",
+    "mission_types": [
+      "High-Performance",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "Pistol 240",
+    "parent_name": "Pipistrel",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Hauler",
+      "High-Performance"
+    ]
+  },
+  {
+    "name": "Archer",
+    "parent_name": "Progressive Aerodyne",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Commuter",
+      "Time-Builder"
+    ]
+  },
+  {
+    "name": "Cherokee",
+    "parent_name": "Progressive Aerodyne",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Trainer",
+      "Time-Builder",
+      "Budget"
+    ]
+  },
+  {
+    "name": "Warrior",
+    "parent_name": "Progressive Aerodyne",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Bush",
+      "Time-Builder"
+    ]
+  },
+  {
+    "name": "172",
+    "parent_name": "RAF 2000",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Trainer",
+      "Time-Builder"
+    ]
+  },
+  {
+    "name": "Bonanza",
+    "parent_name": "RAF 2000",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Weekend Cruiser",
+      "High-Performance"
+    ]
+  },
+  {
+    "name": "Cherokee",
+    "parent_name": "RAF 2000",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Trainer",
+      "Time-Builder"
+    ]
+  },
+  {
+    "name": "Cub",
+    "parent_name": "RAF 2000",
+    "type": "Piston Single",
+    "mission_types": [
+      "Vintage",
+      "Bush",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "Mustang",
+    "parent_name": "RAF 2000",
+    "type": "Warbirds",
+    "mission_types": [
+      "Vintage",
+      "High-Performance",
+      "Aerobatic"
+    ]
+  },
+  {
+    "name": "Piper Super Cub",
+    "parent_name": "RAF 2000",
+    "type": "Piston Single",
+    "mission_types": [
+      "Vintage",
+      "Bush",
+      "STOL"
+    ]
+  },
+  {
+    "name": "Seabee",
+    "parent_name": "RAF 2000",
+    "type": "Floatplanes",
+    "mission_types": [
+      "Amphibious",
+      "Seaplane",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "T-6",
+    "parent_name": "RAF 2000",
+    "type": "Warbirds",
+    "mission_types": [
+      "Trainer",
+      "Vintage",
+      "High-Performance"
+    ]
+  },
+  {
+    "name": "14-2",
+    "parent_name": "Rans",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Trainer",
+      "Budget"
+    ]
+  },
+  {
+    "name": "140/150",
+    "parent_name": "Reims Aviation",
+    "type": "Piston Single",
+    "mission_types": [
+      "Trainer",
+      "Cross-Country",
+      "High-Performance"
+    ]
+  },
+  {
+    "name": "140/150",
+    "parent_name": "Robin Aircraft",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Trainer",
+      "Time-Builder",
+      "Budget"
+    ]
+  },
+  {
+    "name": "160",
+    "parent_name": "Robin Aircraft",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Time-Builder",
+      "Bush"
+    ]
+  },
+  {
+    "name": "180",
+    "parent_name": "Robin Aircraft",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Bush",
+      "Time-Builder"
+    ]
+  },
+  {
+    "name": "MR.200",
+    "parent_name": "Robin",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Trainer",
+      "Time-Builder"
+    ]
+  },
+  {
+    "name": "MR.220",
+    "parent_name": "Robin",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Commuter",
+      "Time-Builder"
+    ]
+  },
+  {
+    "name": "MR.240",
+    "parent_name": "Robin",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Commuter"
+    ]
+  },
+  {
+    "name": "MR.300",
+    "parent_name": "Robin",
+    "type": "Piston Single",
+    "mission_types": [
+      "Bush",
+      "Backcountry",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "R22",
+    "parent_name": "Robinson Helicopter Company",
+    "type": "Helicopters",
+    "mission_types": [
+      "Commuter",
+      "Cross-Country",
+      "Time-Builder"
+    ]
+  },
+  {
+    "name": "R44",
+    "parent_name": "Robinson Helicopter Company",
+    "type": "Helicopters",
+    "mission_types": [
+      "Commuter",
+      "Cross-Country",
+      "High-Performance"
+    ]
+  },
+  {
+    "name": "R22",
+    "parent_name": "Robinson",
+    "type": "Helicopters",
+    "mission_types": [
+      "Cross-Country",
+      "Time-Builder",
+      "Budget"
+    ]
+  },
+  {
+    "name": "R44",
+    "parent_name": "Robinson",
+    "type": "Helicopters",
+    "mission_types": [
+      "Cross-Country",
+      "Commuter",
+      "Time-Builder"
+    ]
+  },
+  {
+    "name": "R66",
+    "parent_name": "Robinson",
+    "type": "Helicopters",
+    "mission_types": [
+      "Heavy Hauler",
+      "Commuter",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "Model 12",
+    "parent_name": "Ryan",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Time-Builder",
+      "Bush"
+    ]
+  },
+  {
+    "name": "Model 14",
+    "parent_name": "Ryan",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Time-Builder"
+    ]
+  },
+  {
+    "name": "Model 17",
+    "parent_name": "Ryan",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Trainer",
+      "Time-Builder",
+      "Aerobatic"
+    ]
+  },
+  {
+    "name": "Model 4",
+    "parent_name": "Ryan",
+    "type": "Piston Single",
+    "mission_types": [
+      "Vintage",
+      "Cross-Country",
+      "Time-Builder"
+    ]
+  },
+  {
+    "name": "Model 6",
+    "parent_name": "Ryan",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Vintage",
+      "Bush"
+    ]
+  },
+  {
+    "name": "Model 9",
+    "parent_name": "Ryan",
+    "type": "Piston Single",
+    "mission_types": [
+      "Trainer",
+      "Cross-Country",
+      "Time-Builder"
+    ]
+  },
+  {
+    "name": "S-25",
+    "parent_name": "Schweizer Helicopter",
+    "type": "Helicopters",
+    "mission_types": [
+      "Cross-Country",
+      "Bush",
+      "Hauler",
+      "Commuter",
+      "Trainer"
+    ]
+  },
+  {
+    "name": "S-35",
+    "parent_name": "Schweizer Helicopter",
+    "type": "Helicopters",
+    "mission_types": [
+      "Cross-Country",
+      "Bush",
+      "Hauler",
+      "Commuter",
+      "Trainer"
+    ]
+  },
+  {
+    "name": "S-51",
+    "parent_name": "Schweizer Helicopter",
+    "type": "Helicopters",
+    "mission_types": [
+      "Cross-Country",
+      "Bush",
+      "Hauler",
+      "Commuter"
+    ]
+  },
+  {
+    "name": "S-26A",
+    "parent_name": "Schweizer",
+    "type": "Piston Single",
+    "mission_types": [
+      "Bush",
+      "Backcountry",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "S-26B",
+    "parent_name": "Schweizer",
+    "type": "Piston Single",
+    "mission_types": [
+      "Bush",
+      "Backcountry",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "S-26T",
+    "parent_name": "Schweizer",
+    "type": "Turboprop",
+    "mission_types": [
+      "Bush",
+      "Backcountry",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "S-28",
+    "parent_name": "Schweizer",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Trainer"
+    ]
+  },
+  {
+    "name": "S-52",
+    "parent_name": "Sikorsky (civilian)",
+    "type": "Warbirds",
+    "mission_types": [
+      "Vintage",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "S-58",
+    "parent_name": "Sikorsky (civilian)",
+    "type": "Helicopters",
+    "mission_types": [
+      "Vintage",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "S-61",
+    "parent_name": "Sikorsky (civilian)",
+    "type": "Helicopters",
+    "mission_types": [
+      "Commuter",
+      "Cross-Country",
+      "Trainer",
+      "Time-Builder"
+    ]
+  },
+  {
+    "name": "S-72",
+    "parent_name": "Sikorsky (civilian)",
+    "type": "Helicopters",
+    "mission_types": [
+      "Commuter",
+      "Cross-Country",
+      "Trainer"
+    ]
+  },
+  {
+    "name": "126",
+    "parent_name": "Sling Aircraft",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Trainer",
+      "Budget"
+    ]
+  },
+  {
+    "name": "140",
+    "parent_name": "Sling Aircraft",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Time-Builder",
+      "Budget"
+    ]
+  },
+  {
+    "name": "160",
+    "parent_name": "Sling Aircraft",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "High-Performance",
+      "Time-Builder"
+    ]
+  },
+  {
+    "name": "180",
+    "parent_name": "Sling Aircraft",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "High-Performance",
+      "Weekend Cruiser"
+    ]
+  },
+  {
+    "name": "200",
+    "parent_name": "Sling Aircraft",
+    "type": "Piston Twin",
+    "mission_types": [
+      "Cross-Country",
+      "Commuter",
+      "High-Performance"
+    ]
+  },
+  {
+    "name": "240",
+    "parent_name": "Sling Aircraft",
+    "type": "Piston Twin",
+    "mission_types": [
+      "Cross-Country",
+      "Commuter",
+      "Heavy Hauler"
+    ]
+  },
+  {
+    "name": "SIG 100",
+    "parent_name": "Socata",
+    "type": "Piston Single",
+    "mission_types": [
+      "Trainer",
+      "Cross-Country",
+      "Budget"
+    ]
+  },
+  {
+    "name": "SIG 120",
+    "parent_name": "Socata",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Time-Builder",
+      "Budget"
+    ]
+  },
+  {
+    "name": "SIG 140",
+    "parent_name": "Socata",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Commuter",
+      "Time-Builder"
+    ]
+  },
+  {
+    "name": "SIG 160",
+    "parent_name": "Socata",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "High-Performance",
+      "Commuter"
+    ]
+  },
+  {
+    "name": "SIG 180",
+    "parent_name": "Socata",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Commuter",
+      "Time-Builder"
+    ]
+  },
+  {
+    "name": "172 Skyhawk",
+    "parent_name": "SportStar",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Trainer",
+      "Time-Builder"
+    ]
+  },
+  {
+    "name": "182 Skylane",
+    "parent_name": "SportStar",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Bush",
+      "Time-Builder"
+    ]
+  },
+  {
+    "name": "Beechcraft Bonanza",
+    "parent_name": "SportStar",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Time-Builder",
+      "Classic"
+    ]
+  },
+  {
+    "name": "Cherokee",
+    "parent_name": "SportStar",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Trainer",
+      "Time-Builder"
+    ]
+  },
+  {
+    "name": "Cub",
+    "parent_name": "SportStar",
+    "type": "Piston Single",
+    "mission_types": [
+      "Vintage",
+      "Bush",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "Piper Arrow",
+    "parent_name": "SportStar",
+    "type": "Piston Single",
+    "mission_types": [
+      "High-Performance",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "Piper Super Cub",
+    "parent_name": "SportStar",
+    "type": "Piston Single",
+    "mission_types": [
+      "Vintage",
+      "Bush",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "Seneca",
+    "parent_name": "SportStar",
+    "type": "Piston Twin",
+    "mission_types": [
+      "Cross-Country",
+      "Commuter",
+      "Hauler"
+    ]
+  },
+  {
+    "name": "Stearman",
+    "parent_name": "Stearman/Boeing",
+    "type": "Warbirds",
+    "mission_types": [
+      "Trainer",
+      "Vintage",
+      "Classic",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "SE.210",
+    "parent_name": "Sud Aviation",
+    "type": "Jet Aircraft",
+    "mission_types": [
+      "Cross-Country",
+      "Trainer",
+      "Time-Builder",
+      "Commuter"
+    ]
+  },
+  {
+    "name": "SE.310",
+    "parent_name": "Sud Aviation",
+    "type": "Jet Aircraft",
+    "mission_types": [
+      "Commuter",
+      "Cross-Country",
+      "Trainer"
+    ]
+  },
+  {
+    "name": "SE.470",
+    "parent_name": "Sud Aviation",
+    "type": "Jet Aircraft",
+    "mission_types": [
+      "Hauler",
+      "Bush",
+      "Commuter"
+    ]
+  },
+  {
+    "name": "Sud Constellation",
+    "parent_name": "Sud Aviation",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "Sud Etendur",
+    "parent_name": "Sud Aviation",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "Alpha",
+    "parent_name": "TL Ultralight",
+    "type": "Experimental",
+    "mission_types": [
+      "Cross-Country",
+      "Time-Builder",
+      "Budget"
+    ]
+  },
+  {
+    "name": "Beta",
+    "parent_name": "TL Ultralight",
+    "type": "Experimental",
+    "mission_types": [
+      "Cross-Country",
+      "Time-Builder",
+      "Budget"
+    ]
+  },
+  {
+    "name": "Delta",
+    "parent_name": "TL Ultralight",
+    "type": "Experimental",
+    "mission_types": [
+      "Cross-Country",
+      "Time-Builder",
+      "Budget"
+    ]
+  },
+  {
+    "name": "Gamma",
+    "parent_name": "TL Ultralight",
+    "type": "Experimental",
+    "mission_types": [
+      "Cross-Country",
+      "Time-Builder",
+      "Budget"
+    ]
+  },
+  {
+    "name": "Amphibious Utility",
+    "parent_name": "Taylorcraft",
+    "type": "Piston Single",
+    "mission_types": [
+      "Amphibious",
+      "Bush",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "High Wing Trainer",
+    "parent_name": "Taylorcraft",
+    "type": "Piston Single",
+    "mission_types": [
+      "Trainer",
+      "Cross-Country",
+      "Time-Builder"
+    ]
+  },
+  {
+    "name": "Trainer",
+    "parent_name": "Taylorcraft",
+    "type": "Piston Single",
+    "mission_types": [
+      "Trainer",
+      "Cross-Country",
+      "Time-Builder"
+    ]
+  },
+  {
+    "name": "Utility Plane",
+    "parent_name": "Taylorcraft",
+    "type": "Piston Single",
+    "mission_types": [
+      "Bush",
+      "Cross-Country",
+      "Hauler"
+    ]
+  },
+  {
+    "name": "Vintage Utility",
+    "parent_name": "Taylorcraft",
+    "type": "Warbirds",
+    "mission_types": [
+      "Vintage",
+      "Cross-Country",
+      "Classic"
+    ]
+  },
+  {
+    "name": "P2002",
+    "parent_name": "Tecnam",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Trainer",
+      "Time-Builder",
+      "Budget"
+    ]
+  },
+  {
+    "name": "P2004",
+    "parent_name": "Tecnam",
+    "type": "Piston Single",
+    "mission_types": [
+      "High-Performance",
+      "Cross-Country",
+      "Aerobatic"
+    ]
+  },
+  {
+    "name": "P2006",
+    "parent_name": "Tecnam",
+    "type": "Piston Single",
+    "mission_types": [
+      "Amphibious",
+      "Seaplane",
+      "Bush",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "P2008",
+    "parent_name": "Tecnam",
+    "type": "Experimental",
+    "mission_types": [
+      "Cross-Country",
+      "Time-Builder",
+      "Budget"
+    ]
+  },
+  {
+    "name": "C-47",
+    "parent_name": "Trans-Canada Air Lines (TCA) / Canadair",
+    "type": "Warbirds",
+    "mission_types": [
+      "Vintage",
+      "Cross-Country",
+      "Time-Builder"
+    ]
+  },
+  {
+    "name": "CL-215",
+    "parent_name": "Trans-Canada Air Lines (TCA) / Canadair",
+    "type": "Turboprop",
+    "mission_types": [
+      "Bush",
+      "Hauler",
+      "Commuter",
+      "STOL"
+    ]
+  },
+  {
+    "name": "CL-425",
+    "parent_name": "Trans-Canada Air Lines (TCA) / Canadair",
+    "type": "Turboprop",
+    "mission_types": [
+      "Bush",
+      "Hauler",
+      "Commuter",
+      "STOL"
+    ]
+  },
+  {
+    "name": "CL-600",
+    "parent_name": "Trans-Canada Air Lines (TCA) / Canadair",
+    "type": "Turboprop",
+    "mission_types": [
+      "Hauler",
+      "Commuter"
+    ]
+  },
+  {
+    "name": "Tupolev Tu-104",
+    "parent_name": "",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "Tu-104",
+    "parent_name": "Tupolev",
+    "type": "Jet Aircraft",
+    "mission_types": [
+      "Vintage",
+      "Commuter"
+    ]
+  },
+  {
+    "name": "Tu-124",
+    "parent_name": "Tupolev",
+    "type": "Jet Aircraft",
+    "mission_types": [
+      "Hauler",
+      "Heavy Hauler"
+    ]
+  },
+  {
+    "name": "Tu-134",
+    "parent_name": "Tupolev",
+    "type": "Jet Aircraft",
+    "mission_types": [
+      "Commuter",
+      "Vintage",
+      "Hauler"
+    ]
+  },
+  {
+    "name": "Tu-154",
+    "parent_name": "Tupolev",
+    "type": "Jet Aircraft",
+    "mission_types": [
+      "Commuter",
+      "Vintage",
+      "Hauler"
+    ]
+  },
+  {
+    "name": "Tu-2",
+    "parent_name": "Tupolev",
+    "type": "Piston Twin",
+    "mission_types": [
+      "Vintage",
+      "Bush"
+    ]
+  },
+  {
+    "name": "Tu-204",
+    "parent_name": "Tupolev",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "Tu-7",
+    "parent_name": "Tupolev",
+    "type": "Piston Twin",
+    "mission_types": [
+      "Vintage",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "72",
+    "parent_name": "Turboprop",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "Bristol Britannia",
+    "parent_name": "Turboprop",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "Douglas DC-6",
+    "parent_name": "Turboprop",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "Fokker F27",
+    "parent_name": "Turboprop",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "Lockheed L-1049",
+    "parent_name": "Turboprop",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "Vickers Viscount",
+    "parent_name": "Turboprop",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "RV-12",
+    "parent_name": "Van's Aircraft",
+    "type": "Piston Single",
+    "mission_types": [
+      "High-Performance",
+      "Aerobatic",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "RV-14",
+    "parent_name": "Van's Aircraft",
+    "type": "Piston Single",
+    "mission_types": [
+      "High-Performance",
+      "Aerobatic",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "RV-18",
+    "parent_name": "Van's Aircraft",
+    "type": "Piston Single",
+    "mission_types": [
+      "High-Performance",
+      "Aerobatic"
+    ]
+  },
+  {
+    "name": "RV-4",
+    "parent_name": "Van's Aircraft",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Time-Builder",
+      "High-Performance"
+    ]
+  },
+  {
+    "name": "RV-6",
+    "parent_name": "Van's Aircraft",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Time-Builder",
+      "High-Performance"
+    ]
+  },
+  {
+    "name": "RV-7",
+    "parent_name": "Van's Aircraft",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Time-Builder",
+      "High-Performance"
+    ]
+  },
+  {
+    "name": "RV-8",
+    "parent_name": "Van's Aircraft",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Time-Builder",
+      "High-Performance"
+    ]
+  },
+  {
+    "name": "Cross-Country",
+    "parent_name": "Vans",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "High-Performance",
+    "parent_name": "Vans",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Nav III",
+    "parent_name": "Vans",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Piston Single",
+    "parent_name": "Vans",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "RV-10",
+    "parent_name": "Vans",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "RV-12",
+    "parent_name": "Vans",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "RV-14",
+    "parent_name": "Vans",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "RV-4",
+    "parent_name": "Vans",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "RV-6",
+    "parent_name": "Vans",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "RV-7",
+    "parent_name": "Vans",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "RV-8",
+    "parent_name": "Vans",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "S",
+    "parent_name": "Vans",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "SP",
+    "parent_name": "Vans",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Standard",
+    "parent_name": "Vans",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Time-Builder",
+    "parent_name": "Vans",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Trainer",
+    "parent_name": "Vans",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "mission_types",
+    "parent_name": "Vans",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "model",
+    "parent_name": "Vans",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "type",
+    "parent_name": "Vans",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "versions",
+    "parent_name": "Vans",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Viscount",
+    "parent_name": "Vickers Viscount",
+    "type": "Turboprop",
+    "mission_types": [
+      "Commuter",
+      "Cross-Country",
+      "Hauler",
+      "Vintage",
+      "Classic"
+    ]
+  },
+  {
+    "name": "Canberra",
+    "parent_name": "Vickers-Armstrongs",
+    "type": "Jet Aircraft",
+    "mission_types": [
+      "Trainer",
+      "High-Performance"
+    ]
+  },
+  {
+    "name": "Electra",
+    "parent_name": "Vickers-Armstrongs",
+    "type": "Piston Twin",
+    "mission_types": [
+      "Commuter",
+      "Cross-Country",
+      "Time-Builder"
+    ]
+  },
+  {
+    "name": "Varsity",
+    "parent_name": "Vickers-Armstrongs",
+    "type": "Warbirds",
+    "mission_types": [
+      "Vintage",
+      "Classic",
+      "Trainer"
+    ]
+  },
+  {
+    "name": "Vickers Viscount",
+    "parent_name": "Vickers-Armstrongs",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "Viscount",
+    "parent_name": "Vickers-Armstrongs",
+    "type": "Turboprop",
+    "mission_types": [
+      "Commuter",
+      "Cross-Country",
+      "Time-Builder",
+      "Vintage"
+    ]
+  },
+  {
+    "name": "Wellington",
+    "parent_name": "Vickers-Armstrongs",
+    "type": "Warbirds",
+    "mission_types": [
+      "Vintage",
+      "Classic"
+    ]
+  },
+  {
+    "name": "Lysander",
+    "parent_name": "Vickers",
+    "type": "Piston Single",
+    "mission_types": [
+      "Bush",
+      "Backcountry",
+      "Trainer",
+      "Classic"
+    ]
+  },
+  {
+    "name": "Viscount",
+    "parent_name": "Vickers",
+    "type": "Turboprop",
+    "mission_types": [
+      "Commuter",
+      "Cross-Country",
+      "Vintage"
+    ]
+  },
+  {
+    "name": "Wellington",
+    "parent_name": "Vickers",
+    "type": "Piston Twin",
+    "mission_types": [
+      "Vintage",
+      "Classic",
+      "Hauler"
+    ]
+  },
+  {
+    "name": "Archer",
+    "parent_name": "Wipaire",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Time-Builder",
+      "Weekend Cruiser"
+    ]
+  },
+  {
+    "name": "Cherokee",
+    "parent_name": "Wipaire",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "High-Performance",
+      "Time-Builder"
+    ]
+  },
+  {
+    "name": "Skyhawk",
+    "parent_name": "Wipaire",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Trainer",
+      "Time-Builder",
+      "Budget"
+    ]
+  },
+  {
+    "name": "Super Skyhawk",
+    "parent_name": "Wipaire",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "High-Performance",
+      "Time-Builder"
+    ]
+  },
+  {
+    "name": "Vintage Aircraft",
+    "parent_name": "Wipaire",
+    "type": "Warbirds",
+    "mission_types": [
+      "Vintage",
+      "Classic",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "Warrior",
+    "parent_name": "Wipaire",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Trainer",
+      "Time-Builder"
+    ]
+  },
+  {
+    "name": "PA-28",
+    "parent_name": "Zenair",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Trainer",
+      "Time-Builder",
+      "Budget"
+    ]
+  },
+  {
+    "name": "Base",
+    "parent_name": "Zenith Aircraft",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Budget",
+    "parent_name": "Zenith Aircraft",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Bush",
+    "parent_name": "Zenith Aircraft",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "CH 100",
+    "parent_name": "Zenith Aircraft",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "CH 120",
+    "parent_name": "Zenith Aircraft",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "CH 140",
+    "parent_name": "Zenith Aircraft",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "CH 150",
+    "parent_name": "Zenith Aircraft",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "CH 160",
+    "parent_name": "Zenith Aircraft",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "CH 200",
+    "parent_name": "Zenith Aircraft",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "CH 220",
+    "parent_name": "Zenith Aircraft",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "CH 300",
+    "parent_name": "Zenith Aircraft",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "CH 360",
+    "parent_name": "Zenith Aircraft",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "CH 700",
+    "parent_name": "Zenith Aircraft",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "CH 900",
+    "parent_name": "Zenith Aircraft",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Cross-Country",
+    "parent_name": "Zenith Aircraft",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Kit",
+    "parent_name": "Zenith Aircraft",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Piston Single",
+    "parent_name": "Zenith Aircraft",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "SP",
+    "parent_name": "Zenith Aircraft",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Standard",
+    "parent_name": "Zenith Aircraft",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Time-Builder",
+    "parent_name": "Zenith Aircraft",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Trainer",
+    "parent_name": "Zenith Aircraft",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "Utility",
+    "parent_name": "Zenith Aircraft",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "mission_types",
+    "parent_name": "Zenith Aircraft",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "model",
+    "parent_name": "Zenith Aircraft",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "type",
+    "parent_name": "Zenith Aircraft",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "versions",
+    "parent_name": "Zenith Aircraft",
+    "type": "Piston Single",
+    "mission_types": []
+  },
+  {
+    "name": "ST-10",
+    "parent_name": "Zenith",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Time-Builder"
+    ]
+  },
+  {
+    "name": "ST-2",
+    "parent_name": "Zenith",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Trainer",
+      "Time-Builder",
+      "Budget"
+    ]
+  },
+  {
+    "name": "ST-3",
+    "parent_name": "Zenith",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Trainer",
+      "Time-Builder"
+    ]
+  },
+  {
+    "name": "ST-5",
+    "parent_name": "Zenith",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Time-Builder",
+      "Budget"
+    ]
+  },
+  {
+    "name": "ST-6",
+    "parent_name": "Zenith",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Time-Builder",
+      "Budget"
+    ]
+  },
+  {
+    "name": "ST-7",
+    "parent_name": "Zenith",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Time-Builder"
+    ]
+  },
+  {
+    "name": "ST-8",
+    "parent_name": "Zenith",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Time-Builder"
+    ]
+  },
+  {
+    "name": "PA-28",
+    "parent_name": "Zlin Aircraft",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Trainer",
+      "Time-Builder",
+      "Bush",
+      "Backcountry"
+    ]
+  },
+  {
+    "name": "PA-28-27",
+    "parent_name": "Zlin Aircraft",
+    "type": "Piston Single",
+    "mission_types": [
+      "High-Performance",
+      "Aerobatic",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "PA-28-36",
+    "parent_name": "Zlin Aircraft",
+    "type": "Piston Single",
+    "mission_types": [
+      "Bush",
+      "Backcountry",
+      "Hauler"
+    ]
+  },
+  {
+    "name": "PA-32",
+    "parent_name": "Zlin Aircraft",
+    "type": "Piston Twin",
+    "mission_types": [
+      "Cross-Country",
+      "Bush",
+      "Hauler",
+      "Commuter"
+    ]
+  },
+  {
+    "name": "PA-34",
+    "parent_name": "Zlin Aircraft",
+    "type": "Piston Twin",
+    "mission_types": [
+      "High-Performance",
+      "Cross-Country",
+      "Fast",
+      "Commuter"
+    ]
+  },
+  {
+    "name": "PA-23",
+    "parent_name": "Zlin",
+    "type": "Piston Single",
+    "mission_types": [
+      "Vintage",
+      "Classic",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "PA-28",
+    "parent_name": "Zlin",
+    "type": "Piston Single",
+    "mission_types": [
+      "Cross-Country",
+      "Trainer",
+      "Time-Builder",
+      "Bush"
+    ]
+  },
+  {
+    "name": "PA-28-180",
+    "parent_name": "Zlin",
+    "type": "Piston Single",
+    "mission_types": [
+      "High-Performance",
+      "Aerobatic",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "PA-31",
+    "parent_name": "Zlin",
+    "type": "Piston Twin",
+    "mission_types": [
+      "Cross-Country",
+      "Commuter",
+      "Heavy Hauler"
+    ]
+  },
+  {
+    "name": "PA-32",
+    "parent_name": "Zlin",
+    "type": "Piston Twin",
+    "mission_types": [
+      "Bush",
+      "Hauler",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "Beaver",
+    "parent_name": "de Havilland Canada",
+    "type": "Piston Single",
+    "mission_types": [
+      "Bush",
+      "Backcountry",
+      "Hauler",
+      "Amphibious"
+    ]
+  },
+  {
+    "name": "Caribou",
+    "parent_name": "de Havilland Canada",
+    "type": "Turboprop",
+    "mission_types": [
+      "Bush",
+      "Hauler"
+    ]
+  },
+  {
+    "name": "Chipmunk",
+    "parent_name": "de Havilland Canada",
+    "type": "Piston Single",
+    "mission_types": [
+      "Trainer",
+      "Vintage",
+      "Time-Builder"
+    ]
+  },
+  {
+    "name": "Husky",
+    "parent_name": "de Havilland Canada",
+    "type": "Piston Single",
+    "mission_types": [
+      "Bush",
+      "Backcountry",
+      "Trainer",
+      "Cross-Country"
+    ]
+  },
+  {
+    "name": "Otter",
+    "parent_name": "de Havilland Canada",
+    "type": "Piston Twin",
+    "mission_types": [
+      "Bush",
+      "Backcountry",
+      "Hauler",
+      "Amphibious"
+    ]
+  },
+  {
+    "name": "Twin Otter",
+    "parent_name": "de Havilland Canada",
+    "type": "Turboprop",
+    "mission_types": [
+      "Bush",
+      "Backcountry",
+      "Commuter",
+      "Hauler"
+    ]
   }
 ]

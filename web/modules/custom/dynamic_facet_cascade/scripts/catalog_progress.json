@@ -1,0 +1,1012 @@
+{
+  "brands_done": [],
+  "brands_skipped": [],
+  "models_done": {
+    "Alfa Romeo": {
+      "brand_tid": 28355,
+      "count": 16,
+      "models_created": 15
+    },
+    "Abarth": {
+      "brand_tid": 28404,
+      "count": 9,
+      "models_created": 8
+    },
+    "Acura": {
+      "brand_tid": 26881,
+      "count": 11,
+      "models_created": 7
+    },
+    "Aero": {
+      "brand_tid": 28405,
+      "count": 0
+    },
+    "Alpine": {
+      "brand_tid": 28406,
+      "count": 5,
+      "models_created": 4
+    },
+    "Ambassador": {
+      "brand_tid": 28407,
+      "count": 4,
+      "models_created": 4
+    },
+    "AMC": {
+      "brand_tid": 28354,
+      "count": 31,
+      "models_created": 31
+    },
+    "Apollo": {
+      "brand_tid": 28408,
+      "count": 0
+    },
+    "Aptera": {
+      "brand_tid": 28409,
+      "count": 0
+    },
+    "Ariel": {
+      "brand_tid": 28356,
+      "count": 5,
+      "models_created": 5
+    },
+    "ARO": {
+      "brand_tid": 28403,
+      "count": 7,
+      "models_created": 7
+    },
+    "Aston Martin": {
+      "brand_tid": 28410,
+      "count": 12,
+      "models_created": 10
+    },
+    "Audi": {
+      "brand_tid": 25619,
+      "count": 15,
+      "models_created": 9
+    },
+    "Austin": {
+      "brand_tid": 28411,
+      "count": 11,
+      "models_created": 11
+    },
+    "Austin-Healey": {
+      "brand_tid": 28412,
+      "count": 6,
+      "models_created": 6
+    },
+    "Autobianchi": {
+      "brand_tid": 28413,
+      "count": 7,
+      "models_created": 7
+    },
+    "Avanti": {
+      "brand_tid": 28414,
+      "count": 4,
+      "models_created": 4
+    },
+    "BAC": {
+      "brand_tid": 28415,
+      "count": 3,
+      "models_created": 3
+    },
+    "BAIC": {
+      "brand_tid": 28416,
+      "count": 10,
+      "models_created": 10
+    },
+    "Bentley": {
+      "brand_tid": 28358,
+      "count": 12,
+      "models_created": 12
+    },
+    "Bizzarrini": {
+      "brand_tid": 28417,
+      "count": 5,
+      "models_created": 5
+    },
+    "BMW": {
+      "brand_tid": 25615,
+      "count": 127,
+      "models_created": 32
+    },
+    "Bond": {
+      "brand_tid": 28418,
+      "count": 7,
+      "models_created": 7
+    },
+    "Bristol": {
+      "brand_tid": 28419,
+      "count": 6,
+      "models_created": 6
+    },
+    "Bugatti": {
+      "brand_tid": 28359,
+      "count": 8,
+      "models_created": 8
+    },
+    "Buick": {
+      "brand_tid": 25637,
+      "count": 16,
+      "models_created": 14
+    },
+    "BYD": {
+      "brand_tid": 28357,
+      "count": 11,
+      "models_created": 11
+    },
+    "Cadillac": {
+      "brand_tid": 28360,
+      "count": 11,
+      "models_created": 11
+    },
+    "Canoo": {
+      "brand_tid": 28420,
+      "count": 0
+    },
+    "Caparo": {
+      "brand_tid": 28421,
+      "count": 6,
+      "models_created": 6
+    },
+    "Caterham": {
+      "brand_tid": 28361,
+      "count": 7,
+      "models_created": 7
+    },
+    "Changan": {
+      "brand_tid": 28422,
+      "count": 10,
+      "models_created": 10
+    },
+    "Checker": {
+      "brand_tid": 28423,
+      "count": 4,
+      "models_created": 4
+    },
+    "Chery": {
+      "brand_tid": 28362,
+      "count": 13,
+      "models_created": 13
+    },
+    "Chevrolet": {
+      "brand_tid": 25608,
+      "count": 14,
+      "models_created": 5
+    },
+    "Chrysler": {
+      "brand_tid": 25616,
+      "count": 169,
+      "models_created": 38
+    },
+    "Citro\u00ebn": {
+      "brand_tid": 28363,
+      "count": 17,
+      "models_created": 17
+    },
+    "Cupra": {
+      "brand_tid": 28424,
+      "count": 10,
+      "models_created": 10
+    },
+    "Czinger": {
+      "brand_tid": 28425,
+      "count": 0
+    },
+    "Dacia": {
+      "brand_tid": 28364,
+      "count": 9,
+      "models_created": 9
+    },
+    "Daewoo": {
+      "brand_tid": 28428,
+      "count": 11,
+      "models_created": 11
+    },
+    "DAF": {
+      "brand_tid": 28426,
+      "count": 8,
+      "models_created": 8
+    },
+    "Daihatsu": {
+      "brand_tid": 28429,
+      "count": 9,
+      "models_created": 9
+    },
+    "Dallara": {
+      "brand_tid": 28430,
+      "count": 5,
+      "models_created": 5
+    },
+    "Datsun": {
+      "brand_tid": 26864,
+      "count": 20,
+      "models_created": 20
+    },
+    "De Tomaso": {
+      "brand_tid": 28431,
+      "count": 5,
+      "models_created": 5
+    },
+    "DeLorean": {
+      "brand_tid": 28432,
+      "count": 1,
+      "models_created": 1
+    },
+    "DeSoto": {
+      "brand_tid": 28365,
+      "count": 4,
+      "models_created": 4
+    },
+    "Divergent": {
+      "brand_tid": 28433,
+      "count": 0
+    },
+    "Dodge": {
+      "brand_tid": 25613,
+      "count": 9,
+      "models_created": 4
+    },
+    "Dongfeng": {
+      "brand_tid": 28434,
+      "count": 14,
+      "models_created": 14
+    },
+    "Donkervoort": {
+      "brand_tid": 28435,
+      "count": 4,
+      "models_created": 4
+    },
+    "DS": {
+      "brand_tid": 28427,
+      "count": 9,
+      "models_created": 9
+    },
+    "Edsel": {
+      "brand_tid": 28436,
+      "count": 1,
+      "models_created": 1
+    },
+    "Elemental": {
+      "brand_tid": 28437,
+      "count": 0
+    },
+    "Excalibur": {
+      "brand_tid": 28438,
+      "count": 4,
+      "models_created": 4
+    },
+    "Falcon": {
+      "brand_tid": 28439,
+      "count": 11,
+      "models_created": 10
+    },
+    "Ferrari": {
+      "brand_tid": 26893,
+      "count": 22,
+      "models_created": 20
+    },
+    "Fiat": {
+      "brand_tid": 28366,
+      "count": 15,
+      "models_created": 15
+    },
+    "Fisker": {
+      "brand_tid": 28440,
+      "count": 2,
+      "models_created": 2
+    },
+    "Force Motors": {
+      "brand_tid": 28441,
+      "count": 4,
+      "models_created": 4
+    },
+    "Ford": {
+      "brand_tid": 25609,
+      "count": 20,
+      "models_created": 6
+    },
+    "GAC": {
+      "brand_tid": 28442,
+      "count": 10,
+      "models_created": 10
+    },
+    "GAZ": {
+      "brand_tid": 28443,
+      "count": 13,
+      "models_created": 13
+    },
+    "Geely": {
+      "brand_tid": 28367,
+      "count": 13,
+      "models_created": 13
+    },
+    "General Motors": {
+      "brand_tid": 25614,
+      "count": 23,
+      "models_created": 18
+    },
+    "Genesis": {
+      "brand_tid": 28444,
+      "count": 8,
+      "models_created": 8
+    },
+    "Ginetta": {
+      "brand_tid": 28368,
+      "count": 10,
+      "models_created": 10
+    },
+    "Glickenhaus": {
+      "brand_tid": 28445,
+      "count": 3,
+      "models_created": 3
+    },
+    "GMC": {
+      "brand_tid": 25632,
+      "count": 7,
+      "models_created": 4
+    },
+    "Gordon Murray": {
+      "brand_tid": 28446,
+      "count": 6,
+      "models_created": 6
+    },
+    "Great Wall Motors": {
+      "brand_tid": 28369,
+      "count": 12,
+      "models_created": 12
+    },
+    "Haval": {
+      "brand_tid": 28447,
+      "count": 9,
+      "models_created": 9
+    },
+    "Hennessey": {
+      "brand_tid": 28448,
+      "count": 1,
+      "models_created": 1
+    },
+    "Hillman": {
+      "brand_tid": 28449,
+      "count": 8,
+      "models_created": 8
+    },
+    "Hindustan Motors": {
+      "brand_tid": 28450,
+      "count": 1,
+      "models_created": 1
+    },
+    "Hispano-Suiza": {
+      "brand_tid": 28451,
+      "count": 4,
+      "models_created": 4
+    },
+    "Holden": {
+      "brand_tid": 28371,
+      "count": 22,
+      "models_created": 17
+    },
+    "Honda": {
+      "brand_tid": 25624,
+      "count": 18,
+      "models_created": 11
+    },
+    "Hongqi": {
+      "brand_tid": 28452,
+      "count": 10,
+      "models_created": 10
+    },
+    "HSV": {
+      "brand_tid": 28370,
+      "count": 7,
+      "models_created": 7
+    },
+    "Hudson": {
+      "brand_tid": 28453,
+      "count": 2,
+      "models_created": 2
+    },
+    "Hyundai": {
+      "brand_tid": 25625,
+      "count": 19,
+      "models_created": 14
+    },
+    "Innocenti": {
+      "brand_tid": 28454,
+      "count": 7,
+      "models_created": 7
+    },
+    "Iran Khodro": {
+      "brand_tid": 28455,
+      "count": 13,
+      "models_created": 13
+    },
+    "Iso": {
+      "brand_tid": 28456,
+      "count": 7,
+      "models_created": 7
+    },
+    "Isuzu": {
+      "brand_tid": 28457,
+      "count": 11,
+      "models_created": 11
+    },
+    "Italdesign": {
+      "brand_tid": 28458,
+      "count": 12,
+      "models_created": 12
+    },
+    "JAC": {
+      "brand_tid": 28459,
+      "count": 9,
+      "models_created": 9
+    },
+    "Jaguar": {
+      "brand_tid": 28372,
+      "count": 16,
+      "models_created": 15
+    },
+    "Jeep": {
+      "brand_tid": 25629,
+      "count": 12,
+      "models_created": 9
+    },
+    "Jensen": {
+      "brand_tid": 28460,
+      "count": 8,
+      "models_created": 8
+    },
+    "Kaiser": {
+      "brand_tid": 28373,
+      "count": 3,
+      "models_created": 3
+    },
+    "Karma": {
+      "brand_tid": 28462,
+      "count": 2,
+      "models_created": 2
+    },
+    "Kia": {
+      "brand_tid": 25626,
+      "count": 19,
+      "models_created": 19
+    },
+    "Koenigsegg": {
+      "brand_tid": 28374,
+      "count": 7,
+      "models_created": 7
+    },
+    "KTM (X-Bow)": {
+      "brand_tid": 28461,
+      "count": 4,
+      "models_created": 4
+    },
+    "Lada": {
+      "brand_tid": 28463,
+      "count": 14,
+      "models_created": 14
+    },
+    "Lamborghini": {
+      "brand_tid": 26892,
+      "count": 11,
+      "models_created": 8
+    },
+    "Lancia": {
+      "brand_tid": 28375,
+      "count": 12,
+      "models_created": 12
+    },
+    "Land Rover": {
+      "brand_tid": 28376,
+      "count": 12,
+      "models_created": 10
+    },
+    "Laraki": {
+      "brand_tid": 28464,
+      "count": 0
+    },
+    "Lexus": {
+      "brand_tid": 25630,
+      "count": 13,
+      "models_created": 12
+    },
+    "Li Auto": {
+      "brand_tid": 28377,
+      "count": 3,
+      "models_created": 3
+    },
+    "Lordstown": {
+      "brand_tid": 28465,
+      "count": 0
+    },
+    "Lotus": {
+      "brand_tid": 28378,
+      "count": 12,
+      "models_created": 12
+    },
+    "Lucid": {
+      "brand_tid": 26896,
+      "count": 3,
+      "models_created": 2
+    },
+    "Lynk & Co": {
+      "brand_tid": 28466,
+      "count": 9,
+      "models_created": 9
+    },
+    "Mahindra": {
+      "brand_tid": 28379,
+      "count": 9,
+      "models_created": 9
+    },
+    "Marcos": {
+      "brand_tid": 28468,
+      "count": 5,
+      "models_created": 4
+    },
+    "Maruti Suzuki": {
+      "brand_tid": 28380,
+      "count": 13,
+      "models_created": 13
+    },
+    "Maserati": {
+      "brand_tid": 28381,
+      "count": 15,
+      "models_created": 15
+    },
+    "Matech": {
+      "brand_tid": 28469,
+      "count": 0
+    },
+    "Mazda": {
+      "brand_tid": 25623,
+      "count": 18,
+      "models_created": 18
+    },
+    "Mazzanti": {
+      "brand_tid": 28470,
+      "count": 0
+    },
+    "McLaren": {
+      "brand_tid": 26894,
+      "count": 14,
+      "models_created": 12
+    },
+    "Mercedes-Benz": {
+      "brand_tid": 25612,
+      "count": 95,
+      "models_created": 49
+    },
+    "Mercury": {
+      "brand_tid": 25618,
+      "count": 10,
+      "models_created": 8
+    },
+    "MG": {
+      "brand_tid": 28467,
+      "count": 10,
+      "models_created": 9
+    },
+    "Minerva": {
+      "brand_tid": 28471,
+      "count": 0
+    },
+    "Mitsubishi": {
+      "brand_tid": 25628,
+      "count": 17,
+      "models_created": 15
+    },
+    "Morgan": {
+      "brand_tid": 28382,
+      "count": 8,
+      "models_created": 7
+    },
+    "Morris": {
+      "brand_tid": 28472,
+      "count": 6,
+      "models_created": 6
+    },
+    "Mosler": {
+      "brand_tid": 28473,
+      "count": 0
+    },
+    "Nash": {
+      "brand_tid": 28384,
+      "count": 3,
+      "models_created": 3
+    },
+    "NIO": {
+      "brand_tid": 28383,
+      "count": 6,
+      "models_created": 6
+    },
+    "Nissan": {
+      "brand_tid": 25622,
+      "count": 16,
+      "models_created": 10
+    },
+    "Noble": {
+      "brand_tid": 28385,
+      "count": 5,
+      "models_created": 5
+    },
+    "Oldsmobile": {
+      "brand_tid": 25636,
+      "count": 12,
+      "models_created": 12
+    },
+    "Opel": {
+      "brand_tid": 28386,
+      "count": 17,
+      "models_created": 17
+    },
+    "Ora": {
+      "brand_tid": 28475,
+      "count": 2,
+      "models_created": 2
+    },
+    "Osca": {
+      "brand_tid": 28476,
+      "count": 4,
+      "models_created": 4
+    },
+    "OSI": {
+      "brand_tid": 28474,
+      "count": 0
+    },
+    "Packard": {
+      "brand_tid": 28477,
+      "count": 6,
+      "models_created": 6
+    },
+    "Pagani": {
+      "brand_tid": 28387,
+      "count": 6,
+      "models_created": 6
+    },
+    "Panhard": {
+      "brand_tid": 28478,
+      "count": 7,
+      "models_created": 7
+    },
+    "Panoz": {
+      "brand_tid": 28479,
+      "count": 4,
+      "models_created": 4
+    },
+    "Panther": {
+      "brand_tid": 28480,
+      "count": 4,
+      "models_created": 4
+    },
+    "Pegaso": {
+      "brand_tid": 28481,
+      "count": 11,
+      "models_created": 11
+    },
+    "Pennzoil": {
+      "brand_tid": 28482,
+      "count": 0
+    },
+    "Perodua": {
+      "brand_tid": 28483,
+      "count": 6,
+      "models_created": 6
+    },
+    "Peugeot": {
+      "brand_tid": 28388,
+      "count": 21,
+      "models_created": 21
+    },
+    "Plymouth": {
+      "brand_tid": 25610,
+      "count": 13,
+      "models_created": 10
+    },
+    "Polestar": {
+      "brand_tid": 26897,
+      "count": 10,
+      "models_created": 8
+    },
+    "Pontiac": {
+      "brand_tid": 25621,
+      "count": 242,
+      "models_created": 7
+    },
+    "Porsche": {
+      "brand_tid": 26891,
+      "count": 16,
+      "models_created": 13
+    },
+    "Prince (Japan)": {
+      "brand_tid": 28484,
+      "count": 9,
+      "models_created": 9
+    },
+    "Proton": {
+      "brand_tid": 28485,
+      "count": 9,
+      "models_created": 9
+    },
+    "Radical": {
+      "brand_tid": 28486,
+      "count": 3,
+      "models_created": 3
+    },
+    "Rambler": {
+      "brand_tid": 28487,
+      "count": 10,
+      "models_created": 10
+    },
+    "Reliant": {
+      "brand_tid": 28488,
+      "count": 7,
+      "models_created": 7
+    },
+    "Renault": {
+      "brand_tid": 28389,
+      "count": 14,
+      "models_created": 14
+    },
+    "Rimac": {
+      "brand_tid": 28390,
+      "count": 1,
+      "models_created": 1
+    },
+    "Rivian": {
+      "brand_tid": 26895,
+      "count": 4,
+      "models_created": 2
+    },
+    "Roewe": {
+      "brand_tid": 28489,
+      "count": 7,
+      "models_created": 7
+    },
+    "Rolls-Royce": {
+      "brand_tid": 28391,
+      "count": 20,
+      "models_created": 20
+    },
+    "Rover": {
+      "brand_tid": 28490,
+      "count": 15,
+      "models_created": 15
+    },
+    "Saab": {
+      "brand_tid": 28394,
+      "count": 17,
+      "models_created": 17
+    },
+    "SAIC": {
+      "brand_tid": 28392,
+      "count": 15,
+      "models_created": 15
+    },
+    "SAIPA": {
+      "brand_tid": 28491,
+      "count": 7,
+      "models_created": 7
+    },
+    "Saleen": {
+      "brand_tid": 28494,
+      "count": 5,
+      "models_created": 5
+    },
+    "Scion": {
+      "brand_tid": 28495,
+      "count": 4,
+      "models_created": 4
+    },
+    "SEAT": {
+      "brand_tid": 28393,
+      "count": 18,
+      "models_created": 16
+    },
+    "Shelby": {
+      "brand_tid": 28496,
+      "count": 18,
+      "models_created": 18
+    },
+    "Simca": {
+      "brand_tid": 28497,
+      "count": 12,
+      "models_created": 12
+    },
+    "Skoda": {
+      "brand_tid": 28395,
+      "count": 15,
+      "models_created": 15
+    },
+    "Spyker": {
+      "brand_tid": 28498,
+      "count": 4,
+      "models_created": 4
+    },
+    "SsangYong": {
+      "brand_tid": 28499,
+      "count": 8,
+      "models_created": 8
+    },
+    "SSC": {
+      "brand_tid": 28492,
+      "count": 4,
+      "models_created": 4
+    },
+    "SSC North America": {
+      "brand_tid": 28493,
+      "count": 2,
+      "models_created": 2
+    },
+    "Studebaker": {
+      "brand_tid": 28396,
+      "count": 6,
+      "models_created": 6
+    },
+    "Subaru": {
+      "brand_tid": 25627,
+      "count": 11,
+      "models_created": 6
+    },
+    "Sunbeam": {
+      "brand_tid": 28500,
+      "count": 6,
+      "models_created": 5
+    },
+    "Suzuki": {
+      "brand_tid": 28397,
+      "count": 16,
+      "models_created": 16
+    },
+    "Talbot": {
+      "brand_tid": 28501,
+      "count": 8,
+      "models_created": 8
+    },
+    "Tank": {
+      "brand_tid": 28502,
+      "count": 5,
+      "models_created": 5
+    },
+    "Tata Motors": {
+      "brand_tid": 28399,
+      "count": 11,
+      "models_created": 11
+    },
+    "Tatra": {
+      "brand_tid": 28503,
+      "count": 7,
+      "models_created": 7
+    },
+    "Tatuus": {
+      "brand_tid": 28504,
+      "count": 0
+    },
+    "Tesla": {
+      "brand_tid": 25631,
+      "count": 8,
+      "models_created": 2
+    },
+    "Tomos": {
+      "brand_tid": 28505,
+      "count": 0
+    },
+    "Touring Superleggera": {
+      "brand_tid": 28506,
+      "count": 9,
+      "models_created": 9
+    },
+    "Toyota": {
+      "brand_tid": 25617,
+      "count": 19,
+      "models_created": 8
+    },
+    "Triumph": {
+      "brand_tid": 28507,
+      "count": 13,
+      "models_created": 13
+    },
+    "Tucker": {
+      "brand_tid": 28508,
+      "count": 1,
+      "models_created": 1
+    },
+    "TVR": {
+      "brand_tid": 28398,
+      "count": 8,
+      "models_created": 8
+    },
+    "UAZ": {
+      "brand_tid": 28509,
+      "count": 8,
+      "models_created": 8
+    },
+    "Ultima": {
+      "brand_tid": 28510,
+      "count": 0
+    },
+    "Vauxhall": {
+      "brand_tid": 28400,
+      "count": 16,
+      "models_created": 16
+    },
+    "Vector": {
+      "brand_tid": 28511,
+      "count": 4,
+      "models_created": 4
+    },
+    "Volga": {
+      "brand_tid": 28512,
+      "count": 9,
+      "models_created": 9
+    },
+    "Volkswagen": {
+      "brand_tid": 25611,
+      "count": 15,
+      "models_created": 8
+    },
+    "Volkswagen Commercial Vehicles": {
+      "brand_tid": 28401,
+      "count": 8,
+      "models_created": 7
+    },
+    "Volvo": {
+      "brand_tid": 25620,
+      "count": 25,
+      "models_created": 18
+    },
+    "W Motors": {
+      "brand_tid": 28513,
+      "count": 1,
+      "models_created": 1
+    },
+    "Westfield": {
+      "brand_tid": 28514,
+      "count": 4,
+      "models_created": 4
+    },
+    "Willys": {
+      "brand_tid": 28515,
+      "count": 7,
+      "models_created": 7
+    },
+    "Workhorse": {
+      "brand_tid": 28516,
+      "count": 0
+    },
+    "Wuling": {
+      "brand_tid": 28517,
+      "count": 9,
+      "models_created": 9
+    },
+    "Xpeng": {
+      "brand_tid": 28402,
+      "count": 4,
+      "models_created": 4
+    },
+    "Yugo": {
+      "brand_tid": 28518,
+      "count": 6,
+      "models_created": 6
+    },
+    "Zastava": {
+      "brand_tid": 28520,
+      "count": 7,
+      "models_created": 7
+    },
+    "Zeekr": {
+      "brand_tid": 28521,
+      "count": 6,
+      "models_created": 6
+    },
+    "Zenvo": {
+      "brand_tid": 28522,
+      "count": 3,
+      "models_created": 3
+    },
+    "ZIL": {
+      "brand_tid": 28519,
+      "count": 10,
+      "models_created": 10
+    }
+  }
+}

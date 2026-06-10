@@ -4,13 +4,50 @@ namespace Drupal\dynamic_facet_cascade\Form;
 
 use Drupal\Core\Ajax\AjaxResponse;
 use Drupal\Core\Ajax\ReplaceCommand;
+use Drupal\Core\Entity\EntityFieldManagerInterface;
 use Drupal\Core\Entity\EntityForm;
 use Drupal\Core\Form\FormStateInterface;
+use Symfony\Component\DependencyInjection\ContainerInterface;
 
 /**
- * Form handler for the Dynamic Facet Cascade Preset add/edit forms.
+ * Admin add/edit form for DynamicFacetCascadePreset config entities.
+ *
+ * All mutable state (levels list, tabs list, counts) lives in form state rather
+ * than as form element default values, so AJAX partial rebuilds — triggered by
+ * Add/Remove Level, Add/Remove Tab, and Change View Path — preserve user input
+ * for the parts of the form that are not being replaced.
+ *
+ * AJAX rebuild flow:
+ *   1. User clicks "Add Level" or changes the view path.
+ *   2. Drupal calls the AJAX callback, which returns the relevant container.
+ *   3. Before the container is re-rendered, buildForm() syncs any already-
+ *      submitted input from $user_input into $form_state to preserve it.
+ *   4. The returned container is injected into the page via ReplaceCommand.
+ *
+ * The dominant_lock_enabled checkbox is intentionally transient — it controls
+ * the #states visibility of the term picker and hidden flag, but is NOT saved
+ * to config. Only dominant_locked_term and dominant_hidden are persisted.
  */
 class DynamicFacetCascadePresetForm extends EntityForm {
+
+  /**
+   * The entity field manager.
+   *
+   * Used to derive the taxonomy vocabulary behind a Facets entity's field so
+   * the dominant term picker can list that vocabulary's terms.
+   *
+   * @var \Drupal\Core\Entity\EntityFieldManagerInterface
+   */
+  protected EntityFieldManagerInterface $entityFieldManager;
+
+  /**
+   * {@inheritdoc}
+   */
+  public static function create(ContainerInterface $container) {
+    $instance = parent::create($container);
+    $instance->entityFieldManager = $container->get('entity_field.manager');
+    return $instance;
+  }
 
   /**
    * {@inheritdoc}
@@ -22,8 +59,9 @@ class DynamicFacetCascadePresetForm extends EntityForm {
     // Determine the selected view path (user input or saved config).
     $selected_view_path = $form_state->getValue('search_view_path') ?: $preset->get('search_view_path');
 
-    // Facets configured for the selected view — these are the only valid options
-    // for both cascade levels and tab dominants. No field machine names needed.
+    // Facets configured for the selected view — these are the only valid
+    // options for both cascade levels and tab dominants. No field machine
+    // names needed.
     $facet_options = $this->getFacetsForView($selected_view_path);
 
     // -------------------------------------------------------------------------
@@ -93,7 +131,6 @@ class DynamicFacetCascadePresetForm extends EntityForm {
     // -------------------------------------------------------------------------
     // Cascade Levels
     // -------------------------------------------------------------------------
-
     // Sync levels from user input into FormState between AJAX rebuilds.
     $user_input = $form_state->getUserInput();
     if (isset($user_input['levels_container']['levels']) && is_array($user_input['levels_container']['levels'])) {
@@ -197,7 +234,6 @@ class DynamicFacetCascadePresetForm extends EntityForm {
     // -------------------------------------------------------------------------
     // Tabs
     // -------------------------------------------------------------------------
-
     // Sync tabs from user input between AJAX rebuilds.
     if (isset($user_input['tabs_container']['tabs']) && is_array($user_input['tabs_container']['tabs'])) {
       $current_tabs = $form_state->get('tabs') ?: [];
@@ -242,7 +278,7 @@ class DynamicFacetCascadePresetForm extends EntityForm {
         $config_tabs = [[
           'label'               => 'By Year',
           'dominant_facet_id'   => '',
-          'dominant_locked_term'=> '',
+          'dominant_locked_term' => '',
           'dominant_hidden'     => FALSE,
           'dropdowns'           => $default_drops,
         ]];
@@ -261,7 +297,7 @@ class DynamicFacetCascadePresetForm extends EntityForm {
       $tab = $tabs[$i] ?? [
         'label'               => '',
         'dominant_facet_id'   => '',
-        'dominant_locked_term'=> '',
+        'dominant_locked_term' => '',
         'dominant_hidden'     => FALSE,
         'dropdowns'           => [],
       ];
@@ -284,7 +320,7 @@ class DynamicFacetCascadePresetForm extends EntityForm {
       $form['tabs_container']['tabs'][$i]['dominant_facet_id'] = [
         '#type'          => 'radios',
         '#title'         => $this->t('Dominant Dimension'),
-        '#description'   => $this->t('The independent filter that defines this tab\'s theme (e.g. Year, Era). Select a configured Facet for the chosen view.'),
+        '#description'   => $this->t("The independent filter that defines this tab's theme (e.g. Year, Era). Select a configured Facet for the chosen view."),
         '#options'       => $dominant_radio_options,
         '#default_value' => $tab['dominant_facet_id'] ?? $tab['dominant_field'] ?? '',
         '#ajax'          => [
@@ -390,7 +426,11 @@ class DynamicFacetCascadePresetForm extends EntityForm {
   // ---------------------------------------------------------------------------
 
   /**
-   * Replaces both containers when the Search View Path changes.
+   * Replaces both the levels and tabs containers when the view path changes.
+   *
+   * Both containers depend on the selected view: levels use facets from that
+   * view, and tabs also reference the same facet options for their dominant
+   * dimension radios. A single view-path change must refresh both.
    */
   public function viewPathAjaxCallback(array &$form, FormStateInterface $form_state) {
     $response = new AjaxResponse();
@@ -399,18 +439,27 @@ class DynamicFacetCascadePresetForm extends EntityForm {
     return $response;
   }
 
+  /**
+   * AJAX callback returning the rebuilt tabs settings container.
+   */
   public function tabsAjaxCallback(array &$form, FormStateInterface $form_state) {
     return $form['tabs_container'];
   }
 
+  /**
+   * AJAX callback returning the rebuilt levels settings container.
+   */
   public function levelsAjaxCallback(array &$form, FormStateInterface $form_state) {
     return $form['levels_container'];
   }
 
   // ---------------------------------------------------------------------------
-  // Add / Remove submit handlers
+  // Add / Remove submit handlers.
   // ---------------------------------------------------------------------------
 
+  /**
+   * Submit handler: appends a new empty cascade level and rebuilds the form.
+   */
   public function addLevelSubmit(array &$form, FormStateInterface $form_state) {
     $levels = $form_state->get('levels') ?: [];
     $levels[] = ['facet_id' => '', 'label' => ''];
@@ -419,6 +468,9 @@ class DynamicFacetCascadePresetForm extends EntityForm {
     $form_state->setRebuild(TRUE);
   }
 
+  /**
+   * Submit handler: removes the triggering cascade level and rebuilds.
+   */
   public function removeLevelSubmit(array &$form, FormStateInterface $form_state) {
     $triggering = $form_state->getTriggeringElement();
     if ($triggering && preg_match('/^remove_level_(\d+)$/', $triggering['#name'] ?? '', $m)) {
@@ -431,6 +483,9 @@ class DynamicFacetCascadePresetForm extends EntityForm {
     $form_state->setRebuild(TRUE);
   }
 
+  /**
+   * Submit handler: appends a new tab with default dropdowns and rebuilds.
+   */
   public function addTabSubmit(array &$form, FormStateInterface $form_state) {
     $tabs = $form_state->get('tabs') ?: [];
     $num_levels = $form_state->get('num_levels') ?: 2;
@@ -439,12 +494,21 @@ class DynamicFacetCascadePresetForm extends EntityForm {
       $default_drops['level_' . ($l + 1)] = ['enabled' => 1, 'weight' => $l];
     }
     $default_drops['dominant'] = ['enabled' => 1, 'weight' => $num_levels];
-    $tabs[] = ['label' => '', 'dominant_facet_id' => '', 'dominant_locked_term' => '', 'dominant_hidden' => FALSE, 'dropdowns' => $default_drops];
+    $tabs[] = [
+      'label' => '',
+      'dominant_facet_id' => '',
+      'dominant_locked_term' => '',
+      'dominant_hidden' => FALSE,
+      'dropdowns' => $default_drops,
+    ];
     $form_state->set('tabs', $tabs);
     $form_state->set('num_tabs', count($tabs));
     $form_state->setRebuild(TRUE);
   }
 
+  /**
+   * Submit handler: removes the triggering tab and rebuilds the form.
+   */
   public function removeTabSubmit(array &$form, FormStateInterface $form_state) {
     $triggering = $form_state->getTriggeringElement();
     if ($triggering && preg_match('/^remove_tab_(\d+)$/', $triggering['#name'] ?? '', $m)) {
@@ -462,38 +526,53 @@ class DynamicFacetCascadePresetForm extends EntityForm {
   // ---------------------------------------------------------------------------
 
   /**
+   * Saves the preset config entity with the submitted form values.
+   *
+   * Only the minimal necessary data is persisted to config:
+   *  - Cascade levels: facet_id + label (vocabulary, reference_field, etc.
+   *    are derived at runtime from the Facets entity — never stored).
+   *  - Tabs: label, dominant_facet_id, dominant_locked_term, dominant_hidden,
+   *    and the per-dropdown enabled + weight values.
+   *
+   * dominant_lock_enabled is intentionally NOT saved — it is a transient UI
+   * helper that controls #states visibility but carries no config meaning.
+   * The actual data (dominant_locked_term, dominant_hidden) is cleared when
+   * dominant_lock_enabled is unchecked to avoid stale config.
+   *
    * {@inheritdoc}
    */
   public function save(array $form, FormStateInterface $form_state) {
     $preset = $this->entity;
 
-    // Cascade levels — store only facet_id + label.
+    // Store only facet_id + label per level. All runtime details are derived
+    // from the Facets entity at request time, so storing them here would
+    // create stale config whenever the Facets entity is updated.
     $cascade_levels = [];
     foreach ($form_state->getValue(['levels_container', 'levels']) ?: [] as $level_val) {
       $cascade_levels[] = [
         'facet_id' => $level_val['facet_id'],
-        'label' => $level_val['label'],
+        'label'    => $level_val['label'],
       ];
     }
     $preset->set('cascade_levels', $cascade_levels);
 
-    // Tabs — store only label + dominant_facet_id + dropdowns weights.
+    // Build tabs array, normalising all values to their expected types.
     $tabs_data = [];
     foreach ($form_state->getValue(['tabs_container', 'tabs']) ?: [] as $tab_val) {
       $dropdowns = [];
       foreach ($tab_val['dropdowns'] ?? [] as $key => $val) {
         $dropdowns[$key] = [
           'enabled' => !empty($val['enabled']) ? 1 : 0,
-          'weight' => (int) ($val['weight'] ?? 0),
+          'weight'  => (int) ($val['weight'] ?? 0),
         ];
       }
-      // dominant_lock_enabled is transient (drives #states); only persist the
-      // term and hidden flag, clearing them when the checkbox is unchecked.
+      // dominant_lock_enabled is transient (drives #states visibility).
+      // Only persist the term and hidden flag; clear them when unchecked.
       $lock_enabled = !empty($tab_val['dominant_lock_enabled']);
       $tabs_data[] = [
         'label'               => $tab_val['label'],
         'dominant_facet_id'   => $tab_val['dominant_facet_id'] ?? '',
-        'dominant_locked_term'=> $lock_enabled ? ($tab_val['dominant_locked_term'] ?? '') : '',
+        'dominant_locked_term' => $lock_enabled ? ($tab_val['dominant_locked_term'] ?? '') : '',
         'dominant_hidden'     => $lock_enabled && !empty($tab_val['dominant_hidden']),
         'dropdowns'           => $dropdowns,
       ];
@@ -515,11 +594,15 @@ class DynamicFacetCascadePresetForm extends EntityForm {
   // ---------------------------------------------------------------------------
 
   /**
-   * Returns a select-options array of Search API-backed view page displays.
+   * Returns a [path => label] options array of Search API-backed view pages.
+   *
+   * Only views whose base_table starts with "search_api_index_" are included,
+   * because only those can produce the facet data the module depends on.
+   * Within those views, only Page displays are listed (they have a path).
    */
   protected function getSearchApiViewOptions(): array {
     $options = ['' => $this->t('— Select a Search API view —')];
-    $views = \Drupal::entityTypeManager()->getStorage('view')->loadMultiple();
+    $views = $this->entityTypeManager->getStorage('view')->loadMultiple();
     foreach ($views as $view) {
       if (!str_starts_with((string) $view->get('base_table'), 'search_api_index_')) {
         continue;
@@ -536,18 +619,24 @@ class DynamicFacetCascadePresetForm extends EntityForm {
   }
 
   /**
-   * Returns select options for Facets entities configured for the given view path.
+   * Returns [facet_id => label] options for Facets entities on the given view.
    *
-   * Keys are the Facets entity machine IDs; values show the label and URL alias.
-   * This is the single source of truth — no field machine names needed.
+   * Matches Facets entities by their facet_source_id, which encodes the view
+   * and display: "search_api:views_page__{view_id}__{display_id}".
+   *
+   * This is the single source of truth for both cascade level selects and
+   * tab dominant dimension radios — no field machine names or vocabularies
+   * are referenced here; those are derived at runtime from the Facets entity.
+   *
+   * Returns [] when no view path is selected or when Facets is not enabled.
    */
   protected function getFacetsForView(?string $view_path): array {
-    if (empty($view_path) || !\Drupal::entityTypeManager()->hasDefinition('facets_facet')) {
+    if (empty($view_path) || !$this->entityTypeManager->hasDefinition('facets_facet')) {
       return [];
     }
 
     // Resolve view_id + display_id from path.
-    $views = \Drupal::entityTypeManager()->getStorage('view')->loadMultiple();
+    $views = $this->entityTypeManager->getStorage('view')->loadMultiple();
     $view_id = NULL;
     $display_id = NULL;
     foreach ($views as $view) {
@@ -569,7 +658,7 @@ class DynamicFacetCascadePresetForm extends EntityForm {
 
     $source_id = 'search_api:views_page__' . $view_id . '__' . $display_id;
     $options = [];
-    $facets = \Drupal::entityTypeManager()->getStorage('facets_facet')->loadMultiple();
+    $facets = $this->entityTypeManager->getStorage('facets_facet')->loadMultiple();
     foreach ($facets as $facet) {
       if ($facet->getFacetSourceId() === $source_id) {
         $alias = $facet->getUrlAlias() ?: $facet->id();
@@ -580,30 +669,36 @@ class DynamicFacetCascadePresetForm extends EntityForm {
   }
 
   /**
-   * Returns term options for a given Facets entity ID.
+   * Returns a sorted [tid => label] map of a Facets entity's vocabulary.
    *
-   * Derives the vocabulary from the facet's field identifier, loads all terms,
-   * and returns a [tid => label] map sorted alphabetically.
+   * Used to populate the dominant term picker on each tab when "Limit to a
+   * specific term" is checked. Derives the vocabulary from the Facets entity's
+   * field identifier using the same vocabFromFieldName() logic as the frontend
+   * form, so admin and frontend are always in sync.
+   *
+   * Returns [] when the facet_id is empty, the Facets entity doesn't exist, or
+   * the field is not a taxonomy entity reference.
    */
   protected function getTermsForFacet(string $facet_id): array {
-    if (empty($facet_id) || !\Drupal::entityTypeManager()->hasDefinition('facets_facet')) {
+    if (empty($facet_id) || !$this->entityTypeManager->hasDefinition('facets_facet')) {
       return [];
     }
-    $facet = \Drupal::entityTypeManager()->getStorage('facets_facet')->load($facet_id);
+    $facet = $this->entityTypeManager->getStorage('facets_facet')->load($facet_id);
     if (!$facet) {
       return [];
     }
-    // Resolve vocabulary via entity_field.manager (same approach as the frontend form).
+    // Resolve vocabulary via entity_field.manager (same approach as the
+    // frontend form).
     $field_name = $facet->getFieldIdentifier();
     $vocabulary = NULL;
-    $field_map = \Drupal::service('entity_field.manager')->getFieldMap();
+    $field_map = $this->entityFieldManager->getFieldMap();
     foreach ($field_map as $entity_type => $fields) {
       if (!isset($fields[$field_name])) {
         continue;
       }
       foreach (array_keys($fields[$field_name]['bundles']) as $bundle) {
         try {
-          $definitions = \Drupal::service('entity_field.manager')->getFieldDefinitions($entity_type, $bundle);
+          $definitions = $this->entityFieldManager->getFieldDefinitions($entity_type, $bundle);
         }
         catch (\Exception $e) {
           continue;
@@ -630,7 +725,7 @@ class DynamicFacetCascadePresetForm extends EntityForm {
       return [];
     }
     $options = [];
-    foreach (\Drupal::entityTypeManager()->getStorage('taxonomy_term')->loadTree($vocabulary, 0) as $term) {
+    foreach ($this->entityTypeManager->getStorage('taxonomy_term')->loadTree($vocabulary, 0) as $term) {
       $options[$term->tid] = $term->name;
     }
     asort($options);

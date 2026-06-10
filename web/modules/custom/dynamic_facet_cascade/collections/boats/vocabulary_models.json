@@ -1,322 +1,4025 @@
 [
   {
+    "name": "Coastal Cruiser",
+    "parent_name": "AB Inflatables",
+    "type": "Powerboats",
+    "mission_types": [
+      "Coastal Cruising",
+      "Day Cruising",
+      "Overnighting"
+    ]
+  },
+  {
+    "name": "Fishing Platform",
+    "parent_name": "AB Inflatables",
+    "type": "Center Console",
+    "mission_types": [
+      "Fishing",
+      "Inshore Fishing",
+      "Bass Fishing"
+    ]
+  },
+  {
+    "name": "Sport Utility",
+    "parent_name": "AB Inflatables",
+    "type": "Powerboats",
+    "mission_types": [
+      "Utility",
+      "Water Sports",
+      "Party Boat"
+    ]
+  },
+  {
     "name": "Sundancer",
-    "parent_name": "Sea Ray",
-    "description": "Sea Ray Sundancer Ship Class / Line"
+    "parent_name": "AB Inflatables",
+    "type": "Powerboats",
+    "mission_types": [
+      "Day Cruising",
+      "Family Fun",
+      "Utility"
+    ]
   },
   {
-    "name": "Outrage",
-    "parent_name": "Boston Whaler",
-    "description": "Boston Whaler Outrage Ship Class / Line"
-  },
-  {
-    "name": "Oceanis",
-    "parent_name": "Beneteau",
-    "description": "Beneteau Oceanis Ship Class / Line"
-  },
-  {
-    "name": "Sun Odyssey",
-    "parent_name": "Jeanneau",
-    "description": "Jeanneau Sun Odyssey Ship Class / Line"
-  },
-  {
-    "name": "Sport Cruiser",
-    "parent_name": "Chris-Craft",
-    "description": "Chris-Craft Sport Cruiser Ship Class / Line"
-  },
-  {
-    "name": "Sport Cruiser",
-    "parent_name": "Chaparral",
-    "description": "Chaparral Sport Cruiser Ship Class / Line"
-  },
-  {
-    "name": "Sport Fisherman",
-    "parent_name": "Grady-White",
-    "description": "Grady-White Sport Fisherman Ship Class / Line"
-  },
-  {
-    "name": "Sport Yacht",
-    "parent_name": "Sunseeker",
-    "description": "Sunseeker Sport Yacht Ship Class / Line"
-  },
-  {
-    "name": "Sport Yacht",
-    "parent_name": "Viking",
-    "description": "Viking Sport Yacht Ship Class / Line"
-  },
-  {
-    "name": "Sport Cruiser",
-    "parent_name": "Cobalt",
-    "description": "Cobalt Sport Cruiser Ship Class / Line"
-  },
-  {
-    "name": "Sport Cruiser",
-    "parent_name": "Regal",
-    "description": "Regal Sport Cruiser Ship Class / Line"
-  },
-  {
-    "name": "Sport Boat",
-    "parent_name": "Formula",
-    "description": "Formula Sport Boat Ship Class / Line"
-  },
-  {
-    "name": "Sport Boat",
-    "parent_name": "Boston Whaler",
-    "description": "Boston Whaler Sport Boat Ship Class / Line"
-  },
-  {
-    "name": "Sport Yacht",
-    "parent_name": "Azimut",
-    "description": "Azimut Sport Yacht Ship Class / Line"
-  },
-  {
-    "name": "Sea Regal",
-    "parent_name": "Grady-White",
-    "description": "Grady-White Sea Regal Ship Class / Line"
-  },
-  {
-    "name": "Sport Yacht",
-    "parent_name": "Regal",
-    "description": "Regal Sport Yacht Ship Class / Line"
-  },
-  {
-    "name": "Sport Cruiser",
-    "parent_name": "Pursuit",
-    "description": "Pursuit Sport Cruiser Ship Class / Line"
-  },
-  {
-    "name": "Explorer",
-    "parent_name": "Azimut",
-    "description": "Azimut Explorer Ship Class / Line"
-  },
-  {
-    "name": "Sport Cruiser",
-    "parent_name": "Viking",
-    "description": "Viking Sport Cruiser Ship Class / Line"
-  },
-  {
-    "name": "Sport Yacht",
-    "parent_name": "Pursuit",
-    "description": "Pursuit Sport Yacht Ship Class / Line"
-  },
-  {
-    "name": "Sport Boat",
-    "parent_name": "Regal",
-    "description": "Regal Sport Boat Ship Class / Line"
-  },
-  {
-    "name": "Sport Boat",
-    "parent_name": "Chris-Craft",
-    "description": "Chris-Craft Sport Boat Ship Class / Line"
-  },
-  {
-    "name": "Sport Boat",
-    "parent_name": "Cobalt",
-    "description": "Cobalt Sport Boat Ship Class / Line"
-  },
-  {
-    "name": "Sport",
-    "parent_name": "Sunseeker",
-    "description": "Sunseeker Sport Ship Class / Line"
-  },
-  {
-    "name": "Atlantis",
-    "parent_name": "Azimut",
-    "description": "Azimut Atlantis Ship Class / Line"
-  },
-  {
-    "name": "Sport",
-    "parent_name": "Viking",
-    "description": "Viking Sport Ship Class / Line"
-  },
-  {
-    "name": "Captain",
-    "parent_name": "Grady-White",
-    "description": "Grady-White Captain Ship Class / Line"
-  },
-  {
-    "name": "Sport",
-    "parent_name": "Pursuit",
-    "description": "Pursuit Sport Ship Class / Line"
-  },
-  {
-    "name": "Sport",
-    "parent_name": "Regal",
-    "description": "Regal Sport Ship Class / Line"
-  },
-  {
-    "name": "Sport",
-    "parent_name": "Chaparral",
-    "description": "Chaparral Sport Ship Class / Line"
-  },
-  {
-    "name": "Sport",
-    "parent_name": "Formula",
-    "description": "Formula Sport Ship Class / Line"
-  },
-  {
-    "name": "Sport",
-    "parent_name": "Cobalt",
-    "description": "Cobalt Sport Ship Class / Line"
-  },
-  {
-    "name": "Sport",
-    "parent_name": "Chris-Craft",
-    "description": "Chris-Craft Sport Ship Class / Line"
-  },
-  {
-    "name": "Signature",
-    "parent_name": "Azimut",
-    "description": "Azimut Signature Ship Class / Line"
-  },
-  {
-    "name": "Sportboat",
-    "parent_name": "Sunseeker",
-    "description": "Sunseeker Sportboat Ship Class / Line"
-  },
-  {
-    "name": "Sportliner",
-    "parent_name": "Viking",
-    "description": "Viking Sportliner Ship Class / Line"
+    "name": "Tender Utility",
+    "parent_name": "AB Inflatables",
+    "type": "Powerboats",
+    "mission_types": [
+      "Utility",
+      "Crabbing",
+      "Shrimping"
+    ]
   },
   {
     "name": "Center Console",
-    "parent_name": "Grady-White",
-    "description": "Grady-White Center Console Ship Class / Line"
+    "parent_name": "Alumacraft",
+    "type": "Center Console",
+    "mission_types": [
+      "Fishing",
+      "Offshore Fishing",
+      "Utility"
+    ]
   },
   {
-    "name": "Sport Yacht",
-    "parent_name": "Formula",
-    "description": "Formula Sport Yacht Ship Class / Line"
+    "name": "Explorer",
+    "parent_name": "Alumacraft",
+    "type": "Powerboats",
+    "mission_types": [
+      "Day Cruising",
+      "Family Fun",
+      "Utility"
+    ]
   },
   {
-    "name": "Sport Yacht",
-    "parent_name": "Cobalt",
-    "description": "Cobalt Sport Yacht Ship Class / Line"
+    "name": "Lagoon",
+    "parent_name": "Alumacraft",
+    "type": "Powerboats",
+    "mission_types": [
+      "Fishing",
+      "Day Cruising",
+      "Utility"
+    ]
   },
   {
-    "name": "SportCraft",
-    "parent_name": "Grady-White",
-    "description": "Grady-White SportCraft Ship Class / Line"
+    "name": "Pontoons",
+    "parent_name": "Alumacraft",
+    "type": "Pontoons",
+    "mission_types": [
+      "Fishing",
+      "Family Fun",
+      "Party Boat"
+    ]
   },
   {
-    "name": "Sportboat",
-    "parent_name": "Regal",
-    "description": "Regal Sportboat Ship Class / Line"
+    "name": "Profound",
+    "parent_name": "Alumacraft",
+    "type": "Powerboats",
+    "mission_types": [
+      "Fishing",
+      "Inshore Fishing",
+      "Bass Fishing",
+      "Utility"
+    ]
   },
   {
-    "name": "Sport Yacht",
-    "parent_name": "Chris-Craft",
-    "description": "Chris-Craft Sport Yacht Ship Class / Line"
+    "name": "Sportcraft",
+    "parent_name": "Alumacraft",
+    "type": "Powerboats",
+    "mission_types": [
+      "Fishing",
+      "Day Cruising",
+      "Water Sports",
+      "Family Fun"
+    ]
   },
   {
-    "name": "Sportboat",
-    "parent_name": "Formula",
-    "description": "Formula Sportboat Ship Class / Line"
+    "name": "Sunset",
+    "parent_name": "Alumacraft",
+    "type": "Powerboats",
+    "mission_types": [
+      "Fishing",
+      "Day Cruising",
+      "Family Fun",
+      "Utility"
+    ]
   },
   {
-    "name": "Sportstone",
-    "parent_name": "Sunseeker",
-    "description": "Sunseeker Sportstone Ship Class / Line"
+    "name": "Capri",
+    "parent_name": "Apreamare",
+    "type": "Powerboats",
+    "mission_types": [
+      "Day Cruising",
+      "Family Fun",
+      "Coastal Cruising"
+    ]
+  },
+  {
+    "name": "Sundancer",
+    "parent_name": "Apreamare",
+    "type": "Powerboats",
+    "mission_types": [
+      "Cruising",
+      "Day Cruising",
+      "Overnighting",
+      "Coastal Cruising"
+    ]
   },
   {
     "name": "Aston Martin",
     "parent_name": "Azimut",
-    "description": "Azimut Aston Martin Ship Class / Line"
+    "type": "",
+    "mission_types": []
   },
   {
-    "name": "Outrage",
-    "parent_name": "Pursuit",
-    "description": "Pursuit Outrage Ship Class / Line"
-  },
-  {
-    "name": "Sport Fisherman",
-    "parent_name": "Chris-Craft",
-    "description": "Chris-Craft Sport Fisherman Ship Class / Line"
-  },
-  {
-    "name": "Sport Grand",
-    "parent_name": "Sunseeker",
-    "description": "Sunseeker Sport Grand Ship Class / Line"
-  },
-  {
-    "name": "Emerald",
-    "parent_name": "Viking",
-    "description": "Viking Emerald Ship Class / Line"
-  },
-  {
-    "name": "Sundancer",
-    "parent_name": "Regal",
-    "description": "Regal Sundancer Ship Class / Line"
-  },
-  {
-    "name": "Sport Center Console",
-    "parent_name": "Formula",
-    "description": "Formula Sport Center Console Ship Class / Line"
-  },
-  {
-    "name": "Sport Center Console",
-    "parent_name": "Cobalt",
-    "description": "Cobalt Sport Center Console Ship Class / Line"
-  },
-  {
-    "name": "Sport Cruiser",
+    "name": "Atlantis",
     "parent_name": "Azimut",
-    "description": "Azimut Sport Cruiser Ship Class / Line"
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "Explorer",
+    "parent_name": "Azimut",
+    "type": "",
+    "mission_types": []
   },
   {
     "name": "Flybridge",
     "parent_name": "Azimut",
-    "description": "Azimut Flybridge Ship Class / Line"
+    "type": "Powerboats",
+    "mission_types": [
+      "Day Cruising",
+      "Family Fun",
+      "Water Sports"
+    ]
   },
   {
-    "name": "Hunter",
-    "parent_name": "Grady-White",
-    "description": "Grady-White Hunter Ship Class / Line"
+    "name": "Grande",
+    "parent_name": "Azimut",
+    "type": "Yachts",
+    "mission_types": [
+      "Cruising",
+      "Overnighting",
+      "Bluewater Sailing",
+      "Coastal Cruising"
+    ]
   },
   {
-    "name": "Sportboat",
-    "parent_name": "Chaparral",
-    "description": "Chaparral Sportboat Ship Class / Line"
-  },
-  {
-    "name": "Sportboat",
-    "parent_name": "Cobalt",
-    "description": "Cobalt Sportboat Ship Class / Line"
-  },
-  {
-    "name": "First Nutagua",
-    "parent_name": "Beneteau",
-    "description": "Beneteau First Nutagua Ship Class / Line"
-  },
-  {
-    "name": "Sport Boat",
-    "parent_name": "Chaparral",
-    "description": "Chaparral Sport Boat Ship Class / Line"
-  },
-  {
-    "name": "Sportliner",
-    "parent_name": "Viking Yachts",
-    "description": "Viking Yachts Sportliner Ship Class / Line"
-  },
-  {
-    "name": "Sportboat",
-    "parent_name": "Regal Marine",
-    "description": "Regal Marine Sportboat Ship Class / Line"
-  },
-  {
-    "name": "Sportboat",
-    "parent_name": "Chris-Craft",
-    "description": "Chris-Craft Sportboat Ship Class / Line"
-  },
-  {
-    "name": "Mastercraft",
-    "parent_name": "Grady-White",
-    "description": "Grady-White Mastercraft Ship Class / Line"
+    "name": "Luxury Cruiser",
+    "parent_name": "Azimut",
+    "type": "Yachts",
+    "mission_types": [
+      "Cruising",
+      "Overnighting",
+      "Coastal Cruising"
+    ]
   },
   {
     "name": "Palazzo",
     "parent_name": "Azimut",
-    "description": "Azimut Palazzo Ship Class / Line"
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "Signature",
+    "parent_name": "Azimut",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "Sport Cruiser",
+    "parent_name": "Azimut",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "Sport Yacht",
+    "parent_name": "Azimut",
+    "type": "Powerboats",
+    "mission_types": [
+      "Cruising",
+      "Day Cruising",
+      "Water Sports",
+      "Party Boat",
+      "Family Fun"
+    ]
+  },
+  {
+    "name": "Sundancer",
+    "parent_name": "Azimut",
+    "type": "Powerboats",
+    "mission_types": [
+      "Cruising",
+      "Day Cruising",
+      "Overnighting",
+      "Coastal Cruising"
+    ]
+  },
+  {
+    "name": "Bassmaster CC",
+    "parent_name": "Bassmaster",
+    "type": "Center Console",
+    "mission_types": [
+      "Fishing",
+      "Bass Fishing",
+      "Inshore Fishing",
+      "Offshore Fishing"
+    ]
+  },
+  {
+    "name": "Bassmaster Offshore",
+    "parent_name": "Bassmaster",
+    "type": "Powerboats",
+    "mission_types": [
+      "Offshore Fishing",
+      "High Performance",
+      "Day Cruising"
+    ]
+  },
+  {
+    "name": "Bassmaster Pontoon",
+    "parent_name": "Bassmaster",
+    "type": "Pontoons",
+    "mission_types": [
+      "Fishing",
+      "Family Fun",
+      "Party Boat",
+      "Day Cruising"
+    ]
+  },
+  {
+    "name": "Bassmaster Skiff",
+    "parent_name": "Bassmaster",
+    "type": "Bowriders",
+    "mission_types": [
+      "Fishing",
+      "Inshore Fishing",
+      "Utility"
+    ]
+  },
+  {
+    "name": "Bassmaster Trailered",
+    "parent_name": "Bassmaster",
+    "type": "Trailers",
+    "mission_types": [
+      "Utility"
+    ]
+  },
+  {
+    "name": "Bassmaster Utility",
+    "parent_name": "Bassmaster",
+    "type": "Cuddy Cabins",
+    "mission_types": [
+      "Utility",
+      "Fishing",
+      "Day Cruising"
+    ]
+  },
+  {
+    "name": "Bavaria",
+    "parent_name": "Bavaria",
+    "type": "Yachts",
+    "mission_types": [
+      "Cruising",
+      "Overnighting",
+      "Coastal Cruising"
+    ]
+  },
+  {
+    "name": "Bavaria Cruiser",
+    "parent_name": "Bavaria",
+    "type": "Powerboats",
+    "mission_types": [
+      "Cruising",
+      "Day Cruising",
+      "Overnighting",
+      "Coastal Cruising"
+    ]
+  },
+  {
+    "name": "Bavaria Sport",
+    "parent_name": "Bavaria",
+    "type": "Powerboats",
+    "mission_types": [
+      "Day Cruising",
+      "Family Fun",
+      "Water Sports",
+      "Party Boat"
+    ]
+  },
+  {
+    "name": "Bavaria Sport Cruiser",
+    "parent_name": "Bavaria",
+    "type": "Powerboats",
+    "mission_types": [
+      "Cruising",
+      "Day Cruising",
+      "Overnighting"
+    ]
+  },
+  {
+    "name": "Bavaria Sport Utility",
+    "parent_name": "Bavaria",
+    "type": "Center Console",
+    "mission_types": [
+      "Utility",
+      "Fishing",
+      "Inshore Fishing"
+    ]
+  },
+  {
+    "name": "Bayliner Sport",
+    "parent_name": "Bayliner",
+    "type": "Powerboats",
+    "mission_types": [
+      "Water Sports",
+      "Wakeboarding",
+      "Tubing",
+      "Party Boat"
+    ]
+  },
+  {
+    "name": "Harbinger",
+    "parent_name": "Bayliner",
+    "type": "Powerboats",
+    "mission_types": [
+      "Fishing",
+      "Day Cruising",
+      "Utility"
+    ]
+  },
+  {
+    "name": "Meridian",
+    "parent_name": "Bayliner",
+    "type": "Powerboats",
+    "mission_types": [
+      "Cruising",
+      "Day Cruising",
+      "Family Fun"
+    ]
+  },
+  {
+    "name": "Revolution",
+    "parent_name": "Bayliner",
+    "type": "Powerboats",
+    "mission_types": [
+      "Day Cruising",
+      "Family Fun",
+      "Utility"
+    ]
+  },
+  {
+    "name": "Sportcraft",
+    "parent_name": "Bayliner",
+    "type": "Powerboats",
+    "mission_types": [
+      "Day Cruising",
+      "Family Fun",
+      "Utility"
+    ]
+  },
+  {
+    "name": "Sundancer",
+    "parent_name": "Bayliner",
+    "type": "Powerboats",
+    "mission_types": [
+      "Cruising",
+      "Day Cruising",
+      "Overnighting",
+      "Family Fun"
+    ]
+  },
+  {
+    "name": "Annapolis",
+    "parent_name": "Beneteau",
+    "type": "Sailboats",
+    "mission_types": [
+      "Dinghy Sailing",
+      "Day Cruising"
+    ]
+  },
+  {
+    "name": "First Nutagua",
+    "parent_name": "Beneteau",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "Oceanis",
+    "parent_name": "Beneteau",
+    "type": "Sailboats",
+    "mission_types": [
+      "Coastal Cruising",
+      "Overnighting",
+      "Family Fun"
+    ]
+  },
+  {
+    "name": "Sport Cruiser",
+    "parent_name": "Beneteau",
+    "type": "Powerboats",
+    "mission_types": [
+      "Day Cruising",
+      "Water Sports"
+    ]
+  },
+  {
+    "name": "Sundancer",
+    "parent_name": "Beneteau",
+    "type": "Powerboats",
+    "mission_types": [
+      "Cruising",
+      "Day Cruising",
+      "Overnighting"
+    ]
+  },
+  {
+    "name": "Swan",
+    "parent_name": "Beneteau",
+    "type": "Sailboats",
+    "mission_types": [
+      "Bluewater Sailing",
+      "Coastal Cruising",
+      "Overnighting"
+    ]
+  },
+  {
+    "name": "Trans Dream",
+    "parent_name": "Beneteau",
+    "type": "Powerboats",
+    "mission_types": [
+      "Day Cruising",
+      "Family Fun"
+    ]
+  },
+  {
+    "name": "Bassmaster",
+    "parent_name": "Bennington",
+    "type": "Pontoons",
+    "mission_types": [
+      "Bass Fishing",
+      "Inshore Fishing",
+      "Fishing"
+    ]
+  },
+  {
+    "name": "Deep V",
+    "parent_name": "Bennington",
+    "type": "Powerboats",
+    "mission_types": [
+      "Coastal Cruising",
+      "Day Cruising",
+      "Speedboat"
+    ]
+  },
+  {
+    "name": "Sport",
+    "parent_name": "Bennington",
+    "type": "Pontoons",
+    "mission_types": [
+      "Day Cruising",
+      "Water Sports",
+      "Family Fun"
+    ]
+  },
+  {
+    "name": "Sundancer",
+    "parent_name": "Bennington",
+    "type": "Pontoons",
+    "mission_types": [
+      "Cruising",
+      "Day Cruising",
+      "Family Fun",
+      "Party Boat"
+    ]
+  },
+  {
+    "name": "Utility",
+    "parent_name": "Bennington",
+    "type": "Pontoons",
+    "mission_types": [
+      "Utility",
+      "Day Cruising"
+    ]
+  },
+  {
+    "name": "Accumulator",
+    "parent_name": "Boston Whaler",
+    "type": "Powerboats",
+    "mission_types": [
+      "Fishing",
+      "Inshore Fishing",
+      "Utility"
+    ]
+  },
+  {
+    "name": "Center Console",
+    "parent_name": "Boston Whaler",
+    "type": "Center Console",
+    "mission_types": [
+      "Fishing",
+      "Inshore Fishing",
+      "Utility"
+    ]
+  },
+  {
+    "name": "Discovery",
+    "parent_name": "Boston Whaler",
+    "type": "Powerboats",
+    "mission_types": [
+      "Cruising",
+      "Day Cruising",
+      "Overnighting",
+      "Family Fun"
+    ]
+  },
+  {
+    "name": "Lagoon",
+    "parent_name": "Boston Whaler",
+    "type": "Powerboats",
+    "mission_types": [
+      "Coastal Cruising",
+      "Day Cruising",
+      "Utility"
+    ]
+  },
+  {
+    "name": "Outrage",
+    "parent_name": "Boston Whaler",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "Seawall",
+    "parent_name": "Boston Whaler",
+    "type": "Powerboats",
+    "mission_types": [
+      "Fishing",
+      "Utility",
+      "Day Cruising"
+    ]
+  },
+  {
+    "name": "Sport",
+    "parent_name": "Boston Whaler",
+    "type": "Powerboats",
+    "mission_types": [
+      "Day Cruising",
+      "Water Sports",
+      "Family Fun"
+    ]
+  },
+  {
+    "name": "Sport Boat",
+    "parent_name": "Boston Whaler",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "Sport Fisherman",
+    "parent_name": "Boston Whaler",
+    "type": "Powerboats",
+    "mission_types": [
+      "Fishing",
+      "Inshore Fishing",
+      "Day Cruising"
+    ]
+  },
+  {
+    "name": "Sundancer",
+    "parent_name": "Boston Whaler",
+    "type": "Powerboats",
+    "mission_types": [
+      "Cruising",
+      "Day Cruising",
+      "Overnighting",
+      "Family Fun"
+    ]
+  },
+  {
+    "name": "Sundancer Sport",
+    "parent_name": "Boston Whaler",
+    "type": "Powerboats",
+    "mission_types": [
+      "Water Sports",
+      "Day Cruising",
+      "Family Fun"
+    ]
+  },
+  {
+    "name": "Sundancer",
+    "parent_name": "Capelli",
+    "type": "Powerboats",
+    "mission_types": [
+      "Fishing",
+      "Offshore Fishing",
+      "Day Cruising",
+      "Overnighting",
+      "Family Fun"
+    ]
+  },
+  {
+    "name": "Sundancer XL",
+    "parent_name": "Capelli",
+    "type": "Powerboats",
+    "mission_types": [
+      "Offshore Fishing",
+      "Day Cruising",
+      "Family Fun"
+    ]
+  },
+  {
+    "name": "Deep Sea Runner",
+    "parent_name": "Caribe",
+    "type": "Bowriders",
+    "mission_types": [
+      "Offshore Fishing",
+      "Utility",
+      "Day Cruising"
+    ]
+  },
+  {
+    "name": "Fishing Master",
+    "parent_name": "Caribe",
+    "type": "Center Console",
+    "mission_types": [
+      "Fishing",
+      "Inshore Fishing",
+      "Bass Fishing"
+    ]
+  },
+  {
+    "name": "Sport Cruiser",
+    "parent_name": "Caribe",
+    "type": "Powerboats",
+    "mission_types": [
+      "Day Cruising",
+      "Family Fun",
+      "Cruising"
+    ]
+  },
+  {
+    "name": "Sundancer",
+    "parent_name": "Caribe",
+    "type": "Sailboats",
+    "mission_types": [
+      "Coastal Cruising",
+      "Overnighting",
+      "Bluewater Sailing"
+    ]
+  },
+  {
+    "name": "Utility Runner",
+    "parent_name": "Caribe",
+    "type": "Outboards",
+    "mission_types": [
+      "Utility",
+      "Shrimping",
+      "Crabbing"
+    ]
+  },
+  {
+    "name": "Catalina",
+    "parent_name": "Catalina",
+    "type": "Sailboats",
+    "mission_types": [
+      "Day Cruising",
+      "Overnighting",
+      "Coastal Cruising",
+      "Family Fun"
+    ]
+  },
+  {
+    "name": "Dreamer",
+    "parent_name": "Catalina",
+    "type": "Sailboats",
+    "mission_types": [
+      "Day Cruising",
+      "Family Fun",
+      "Coastal Cruising"
+    ]
+  },
+  {
+    "name": "Monterey",
+    "parent_name": "Catalina",
+    "type": "Sailboats",
+    "mission_types": [
+      "Cruising",
+      "Coastal Cruising",
+      "Overnighting"
+    ]
+  },
+  {
+    "name": "Sport",
+    "parent_name": "Catalina",
+    "type": "Sailboats",
+    "mission_types": [
+      "Dinghy Sailing",
+      "Day Cruising",
+      "Family Fun"
+    ]
+  },
+  {
+    "name": "Sundancer",
+    "parent_name": "Catalina",
+    "type": "Sailboats",
+    "mission_types": [
+      "Cruising",
+      "Coastal Cruising",
+      "Overnighting",
+      "Bluewater Sailing"
+    ]
+  },
+  {
+    "name": "Harbinger",
+    "parent_name": "Chaparral",
+    "type": "Center Console",
+    "mission_types": [
+      "Fishing",
+      "Inshore Fishing",
+      "Utility",
+      "Day Cruising"
+    ]
+  },
+  {
+    "name": "Luna",
+    "parent_name": "Chaparral",
+    "type": "Cuddy Cabins",
+    "mission_types": [
+      "Day Cruising",
+      "Fishing",
+      "Family Fun"
+    ]
+  },
+  {
+    "name": "Meridian",
+    "parent_name": "Chaparral",
+    "type": "Bowriders",
+    "mission_types": [
+      "Water Sports",
+      "Wakeboarding",
+      "Wakesurfing",
+      "Party Boat",
+      "Day Cruising"
+    ]
+  },
+  {
+    "name": "Sport",
+    "parent_name": "Chaparral",
+    "type": "Powerboats",
+    "mission_types": [
+      "Speedboat",
+      "Water Sports",
+      "Day Cruising"
+    ]
+  },
+  {
+    "name": "Sport Boat",
+    "parent_name": "Chaparral",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "Sport Cruiser",
+    "parent_name": "Chaparral",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "Sportboat",
+    "parent_name": "Chaparral",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "Sundancer",
+    "parent_name": "Chaparral",
+    "type": "Powerboats",
+    "mission_types": [
+      "Cruising",
+      "Day Cruising",
+      "Overnighting",
+      "Family Fun"
+    ]
+  },
+  {
+    "name": "Cavalier",
+    "parent_name": "Chris-Craft",
+    "type": "Powerboats",
+    "mission_types": [
+      "Day Cruising",
+      "Utility",
+      "Family Fun"
+    ]
+  },
+  {
+    "name": "Express",
+    "parent_name": "Chris-Craft",
+    "type": "Powerboats",
+    "mission_types": [
+      "High Performance",
+      "Speedboat",
+      "Water Sports"
+    ]
+  },
+  {
+    "name": "Sport",
+    "parent_name": "Chris-Craft",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "Sport Boat",
+    "parent_name": "Chris-Craft",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "Sport Cruiser",
+    "parent_name": "Chris-Craft",
+    "type": "Powerboats",
+    "mission_types": [
+      "Day Cruising",
+      "Family Fun",
+      "Water Sports"
+    ]
+  },
+  {
+    "name": "Sport Fisherman",
+    "parent_name": "Chris-Craft",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "Sport Yacht",
+    "parent_name": "Chris-Craft",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "Sportboat",
+    "parent_name": "Chris-Craft",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "Sundancer",
+    "parent_name": "Chris-Craft",
+    "type": "Powerboats",
+    "mission_types": [
+      "Cruising",
+      "Day Cruising",
+      "Overnighting",
+      "Coastal Cruising"
+    ]
+  },
+  {
+    "name": "Triton",
+    "parent_name": "Chris-Craft",
+    "type": "Center Console",
+    "mission_types": [
+      "Fishing",
+      "Inshore Fishing",
+      "Utility"
+    ]
+  },
+  {
+    "name": "Skyliner",
+    "parent_name": "Cobalt",
+    "type": "Powerboats",
+    "mission_types": [
+      "Day Cruising",
+      "Water Sports",
+      "Cruising"
+    ]
+  },
+  {
+    "name": "Sport",
+    "parent_name": "Cobalt",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "Sport Boat",
+    "parent_name": "Cobalt",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "Sport Center Console",
+    "parent_name": "Cobalt",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "Sport Cruiser",
+    "parent_name": "Cobalt",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "Sport Yacht",
+    "parent_name": "Cobalt",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "Sportboat",
+    "parent_name": "Cobalt",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "Sportliner",
+    "parent_name": "Cobalt",
+    "type": "Powerboats",
+    "mission_types": [
+      "Water Sports",
+      "Day Cruising",
+      "Speedboat"
+    ]
+  },
+  {
+    "name": "Sundancer",
+    "parent_name": "Cobalt",
+    "type": "Bowriders",
+    "mission_types": [
+      "Cruising",
+      "Day Cruising",
+      "Overnighting",
+      "Family Fun"
+    ]
+  },
+  {
+    "name": "Sundancer Sport",
+    "parent_name": "Cobalt",
+    "type": "Bowriders",
+    "mission_types": [
+      "Water Sports",
+      "Day Cruising",
+      "Family Fun"
+    ]
+  },
+  {
+    "name": "Sportfish",
+    "parent_name": "Contender",
+    "type": "Center Console",
+    "mission_types": [
+      "Fishing",
+      "Offshore Fishing",
+      "Inshore Fishing",
+      "Bass Fishing"
+    ]
+  },
+  {
+    "name": "Sundancer",
+    "parent_name": "Contender",
+    "type": "Powerboats",
+    "mission_types": [
+      "Cruising",
+      "Day Cruising",
+      "Overnighting",
+      "Family Fun"
+    ]
+  },
+  {
+    "name": "Baymaster",
+    "parent_name": "Crestliner",
+    "type": "Center Console",
+    "mission_types": [
+      "Fishing",
+      "Inshore Fishing",
+      "Bass Fishing"
+    ]
+  },
+  {
+    "name": "Explorer",
+    "parent_name": "Crestliner",
+    "type": "Cuddy Cabins",
+    "mission_types": [
+      "Day Cruising",
+      "Family Fun",
+      "Crabbing"
+    ]
+  },
+  {
+    "name": "Performance",
+    "parent_name": "Crestliner",
+    "type": "Powerboats",
+    "mission_types": [
+      "Speedboat",
+      "Water Sports",
+      "High Performance"
+    ]
+  },
+  {
+    "name": "Sport",
+    "parent_name": "Crestliner",
+    "type": "Center Console",
+    "mission_types": [
+      "Fishing",
+      "Utility",
+      "Day Cruising"
+    ]
+  },
+  {
+    "name": "Sundancer",
+    "parent_name": "Crestliner",
+    "type": "Powerboats",
+    "mission_types": [
+      "Cruising",
+      "Day Cruising",
+      "Overnighting"
+    ]
+  },
+  {
+    "name": "Utility",
+    "parent_name": "Crestliner",
+    "type": "Outboards",
+    "mission_types": [
+      "Utility",
+      "Shrimping",
+      "Crabbing"
+    ]
+  },
+  {
+    "name": "350",
+    "parent_name": "Dufour",
+    "type": "Sailboats",
+    "mission_types": [
+      "Cruising",
+      "Coastal Cruising",
+      "Overnighting",
+      "Bluewater Sailing"
+    ]
+  },
+  {
+    "name": "400",
+    "parent_name": "Dufour",
+    "type": "Sailboats",
+    "mission_types": [
+      "Cruising",
+      "Coastal Cruising",
+      "Overnighting",
+      "Bluewater Sailing"
+    ]
+  },
+  {
+    "name": "500",
+    "parent_name": "Dufour",
+    "type": "Sailboats",
+    "mission_types": [
+      "Cruising",
+      "Coastal Cruising",
+      "Overnighting",
+      "Bluewater Sailing"
+    ]
+  },
+  {
+    "name": "Alpha",
+    "parent_name": "Ferretti",
+    "type": "Center Console",
+    "mission_types": [
+      "Fishing",
+      "Inshore Fishing",
+      "Utility"
+    ]
+  },
+  {
+    "name": "Ferretti Custom",
+    "parent_name": "Ferretti",
+    "type": "Outboards",
+    "mission_types": [
+      "Cruising",
+      "Day Cruising",
+      "High Performance"
+    ]
+  },
+  {
+    "name": "Persfeo",
+    "parent_name": "Ferretti",
+    "type": "Powerboats",
+    "mission_types": [
+      "Coastal Cruising",
+      "Cruising",
+      "Family Fun"
+    ]
+  },
+  {
+    "name": "Sport",
+    "parent_name": "Ferretti",
+    "type": "Bowriders",
+    "mission_types": [
+      "Water Sports",
+      "Wakeboarding",
+      "Wakesurfing",
+      "Party Boat"
+    ]
+  },
+  {
+    "name": "Sundancer",
+    "parent_name": "Ferretti",
+    "type": "Powerboats",
+    "mission_types": [
+      "Cruising",
+      "Day Cruising",
+      "Overnighting"
+    ]
+  },
+  {
+    "name": "Yacht",
+    "parent_name": "Ferretti",
+    "type": "Yachts",
+    "mission_types": [
+      "Cruising",
+      "Coastal Cruising",
+      "Overnighting"
+    ]
+  },
+  {
+    "name": "Bowrider",
+    "parent_name": "Fiart",
+    "type": "Powerboats",
+    "mission_types": [
+      "Water Sports",
+      "Wakeboarding",
+      "Tubing",
+      "Party Boat"
+    ]
+  },
+  {
+    "name": "Coastal Runner",
+    "parent_name": "Fiart",
+    "type": "Outboards",
+    "mission_types": [
+      "Speedboat",
+      "Day Cruising",
+      "Family Fun"
+    ]
+  },
+  {
+    "name": "Explorer Yacht",
+    "parent_name": "Fiart",
+    "type": "Yachts",
+    "mission_types": [
+      "Cruising",
+      "Overnighting",
+      "Bluewater Sailing",
+      "Coastal Cruising"
+    ]
+  },
+  {
+    "name": "Fishing Platform",
+    "parent_name": "Fiart",
+    "type": "Center Console",
+    "mission_types": [
+      "Fishing",
+      "Offshore Fishing",
+      "Inshore Fishing",
+      "Utility"
+    ]
+  },
+  {
+    "name": "Sport Cruiser",
+    "parent_name": "Fiart",
+    "type": "Powerboats",
+    "mission_types": [
+      "Day Cruising",
+      "Family Fun",
+      "Water Sports"
+    ]
+  },
+  {
+    "name": "Sundancer",
+    "parent_name": "Fiart",
+    "type": "Powerboats",
+    "mission_types": [
+      "Cruising",
+      "Day Cruising",
+      "Overnighting",
+      "Coastal Cruising"
+    ]
+  },
+  {
+    "name": "Express",
+    "parent_name": "Formula",
+    "type": "Powerboats",
+    "mission_types": [
+      "Day Cruising",
+      "Family Fun",
+      "Speedboat"
+    ]
+  },
+  {
+    "name": "Performance",
+    "parent_name": "Formula",
+    "type": "Powerboats",
+    "mission_types": [
+      "Wakeboarding",
+      "Wakesurfing",
+      "Tubing",
+      "Water Sports",
+      "High Performance",
+      "Speedboat"
+    ]
+  },
+  {
+    "name": "Sport",
+    "parent_name": "Formula",
+    "type": "Powerboats",
+    "mission_types": [
+      "Water Sports",
+      "Day Cruising",
+      "Party Boat",
+      "Speedboat"
+    ]
+  },
+  {
+    "name": "Sport Boat",
+    "parent_name": "Formula",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "Sport Center Console",
+    "parent_name": "Formula",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "Sport Yacht",
+    "parent_name": "Formula",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "Sportboat",
+    "parent_name": "Formula",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "Sundancer",
+    "parent_name": "Formula",
+    "type": "Powerboats",
+    "mission_types": [
+      "Cruising",
+      "Day Cruising",
+      "Overnighting",
+      "Family Fun"
+    ]
+  },
+  {
+    "name": "Express",
+    "parent_name": "Fountain",
+    "type": "Powerboats",
+    "mission_types": [
+      "Day Cruising",
+      "Speedboat",
+      "Water Sports",
+      "Family Fun"
+    ]
+  },
+  {
+    "name": "Sport",
+    "parent_name": "Fountain",
+    "type": "Powerboats",
+    "mission_types": [
+      "Speedboat",
+      "Water Sports",
+      "Wakeboarding",
+      "Wakesurfing",
+      "High Performance"
+    ]
+  },
+  {
+    "name": "Sundancer",
+    "parent_name": "Fountain",
+    "type": "Powerboats",
+    "mission_types": [
+      "Cruising",
+      "Day Cruising",
+      "Overnighting",
+      "Family Fun",
+      "High Performance"
+    ]
+  },
+  {
+    "name": "America",
+    "parent_name": "Fountaine Pajot",
+    "type": "Sailboats",
+    "mission_types": [
+      "Cruising",
+      "Bluewater Sailing",
+      "Overnighting"
+    ]
+  },
+  {
+    "name": "Mangusta",
+    "parent_name": "Fountaine Pajot",
+    "type": "Sailboats",
+    "mission_types": [
+      "Cruising",
+      "Bluewater Sailing",
+      "Overnighting"
+    ]
+  },
+  {
+    "name": "Nymph",
+    "parent_name": "Fountaine Pajot",
+    "type": "Sailboats",
+    "mission_types": [
+      "Cruising",
+      "Coastal Cruising",
+      "Overnighting"
+    ]
+  },
+  {
+    "name": "Sundancer",
+    "parent_name": "Fountaine Pajot",
+    "type": "Sailboats",
+    "mission_types": [
+      "Cruising",
+      "Day Cruising",
+      "Overnighting"
+    ]
+  },
+  {
+    "name": "Angler",
+    "parent_name": "Four Winns",
+    "type": "Center Console",
+    "mission_types": [
+      "Fishing",
+      "Inshore Fishing",
+      "Bass Fishing",
+      "Utility"
+    ]
+  },
+  {
+    "name": "Runabout",
+    "parent_name": "Four Winns",
+    "type": "Powerboats",
+    "mission_types": [
+      "Day Cruising",
+      "Family Fun",
+      "Party Boat"
+    ]
+  },
+  {
+    "name": "Sport",
+    "parent_name": "Four Winns",
+    "type": "Powerboats",
+    "mission_types": [
+      "Day Cruising",
+      "Family Fun",
+      "Water Sports",
+      "Speedboat"
+    ]
+  },
+  {
+    "name": "Sundancer",
+    "parent_name": "Four Winns",
+    "type": "Powerboats",
+    "mission_types": [
+      "Cruising",
+      "Day Cruising",
+      "Overnighting",
+      "Coastal Cruising"
+    ]
+  },
+  {
+    "name": "Triton",
+    "parent_name": "Four Winns",
+    "type": "Bowriders",
+    "mission_types": [
+      "Wakeboarding",
+      "Wakesurfing",
+      "Tubing",
+      "Water Sports"
+    ]
+  },
+  {
+    "name": "Galaxy",
+    "parent_name": "Glastron",
+    "type": "Powerboats",
+    "mission_types": [
+      "Day Cruising",
+      "Utility"
+    ]
+  },
+  {
+    "name": "Sport Cruiser",
+    "parent_name": "Glastron",
+    "type": "Cuddy Cabins",
+    "mission_types": [
+      "Day Cruising",
+      "Water Sports",
+      "Family Fun"
+    ]
+  },
+  {
+    "name": "Sundancer",
+    "parent_name": "Glastron",
+    "type": "Powerboats",
+    "mission_types": [
+      "Cruising",
+      "Day Cruising",
+      "Overnighting",
+      "Family Fun"
+    ]
+  },
+  {
+    "name": "Baymaster",
+    "parent_name": "Glen-Lough",
+    "type": "Cuddy Cabins",
+    "mission_types": [
+      "Fishing",
+      "Day Cruising",
+      "Family Fun",
+      "Utility"
+    ]
+  },
+  {
+    "name": "Coastal Cruiser",
+    "parent_name": "Glen-Lough",
+    "type": "Powerboats",
+    "mission_types": [
+      "Cruising",
+      "Overnighting",
+      "Coastal Cruising"
+    ]
+  },
+  {
+    "name": "Sport Utility",
+    "parent_name": "Glen-Lough",
+    "type": "Outboards",
+    "mission_types": [
+      "Utility",
+      "Crabbing",
+      "Shrimping"
+    ]
+  },
+  {
+    "name": "Sportfish",
+    "parent_name": "Glen-Lough",
+    "type": "Center Console",
+    "mission_types": [
+      "Fishing",
+      "Inshore Fishing",
+      "Bass Fishing",
+      "Utility"
+    ]
+  },
+  {
+    "name": "Sundancer",
+    "parent_name": "Glen-Lough",
+    "type": "Powerboats",
+    "mission_types": [
+      "Cruising",
+      "Day Cruising",
+      "Overnighting",
+      "Coastal Cruising"
+    ]
+  },
+  {
+    "name": "Runabout",
+    "parent_name": "Glen-Lurigan",
+    "type": "Outboards",
+    "mission_types": [
+      "Utility",
+      "Day Cruising",
+      "Family Fun"
+    ]
+  },
+  {
+    "name": "Sport Cruiser",
+    "parent_name": "Glen-Lurigan",
+    "type": "Cuddy Cabins",
+    "mission_types": [
+      "Day Cruising",
+      "Overnighting",
+      "Coastal Cruising"
+    ]
+  },
+  {
+    "name": "Sportfish",
+    "parent_name": "Glen-Lurigan",
+    "type": "Center Console",
+    "mission_types": [
+      "Fishing",
+      "Offshore Fishing",
+      "Inshore Fishing",
+      "Bass Fishing",
+      "Utility"
+    ]
+  },
+  {
+    "name": "Sundancer",
+    "parent_name": "Glen-Lurigan",
+    "type": "Powerboats",
+    "mission_types": [
+      "Cruising",
+      "Day Cruising",
+      "Overnighting",
+      "Family Fun"
+    ]
+  },
+  {
+    "name": "Sundancer",
+    "parent_name": "Godfrey",
+    "type": "Powerboats",
+    "mission_types": [
+      "Cruising",
+      "Day Cruising",
+      "Overnighting",
+      "Family Fun"
+    ]
+  },
+  {
+    "name": "Captain",
+    "parent_name": "Grady-White",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "Center Console",
+    "parent_name": "Grady-White",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "Hunter",
+    "parent_name": "Grady-White",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "Hurricane",
+    "parent_name": "Grady-White",
+    "type": "Powerboats",
+    "mission_types": [
+      "Day Cruising",
+      "Family Fun",
+      "Utility"
+    ]
+  },
+  {
+    "name": "Mastercraft",
+    "parent_name": "Grady-White",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "Regal",
+    "parent_name": "Grady-White",
+    "type": "Powerboats",
+    "mission_types": [
+      "Cruising",
+      "Day Cruising",
+      "Overnighting"
+    ]
+  },
+  {
+    "name": "Sea Regal",
+    "parent_name": "Grady-White",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "Sport Fisherman",
+    "parent_name": "Grady-White",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "SportCraft",
+    "parent_name": "Grady-White",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "Sportfish",
+    "parent_name": "Grady-White",
+    "type": "Powerboats",
+    "mission_types": [
+      "Fishing",
+      "Offshore Fishing",
+      "Inshore Fishing",
+      "Bass Fishing",
+      "Day Cruising"
+    ]
+  },
+  {
+    "name": "Sundancer",
+    "parent_name": "Grady-White",
+    "type": "Powerboats",
+    "mission_types": [
+      "Cruising",
+      "Day Cruising",
+      "Overnighting",
+      "Family Fun",
+      "Coastal Cruising"
+    ]
+  },
+  {
+    "name": "Coastal Cruiser",
+    "parent_name": "Grand Banks",
+    "type": "Bowriders",
+    "mission_types": [
+      "Day Cruising",
+      "Party Boat",
+      "Family Fun"
+    ]
+  },
+  {
+    "name": "Deep Sea Runner",
+    "parent_name": "Grand Banks",
+    "type": "Outboards",
+    "mission_types": [
+      "Offshore Fishing",
+      "Utility"
+    ]
+  },
+  {
+    "name": "Explorer",
+    "parent_name": "Grand Banks",
+    "type": "Sailboats",
+    "mission_types": [
+      "Coastal Cruising",
+      "Bluewater Sailing"
+    ]
+  },
+  {
+    "name": "Fisherman",
+    "parent_name": "Grand Banks",
+    "type": "Pontoons",
+    "mission_types": [
+      "Family Fun",
+      "Utility",
+      "Crabbing"
+    ]
+  },
+  {
+    "name": "Sportfish",
+    "parent_name": "Grand Banks",
+    "type": "Center Console",
+    "mission_types": [
+      "Fishing",
+      "Inshore Fishing",
+      "Bass Fishing"
+    ]
+  },
+  {
+    "name": "Sundancer",
+    "parent_name": "Grand Banks",
+    "type": "Powerboats",
+    "mission_types": [
+      "Cruising",
+      "Day Cruising",
+      "Overnighting"
+    ]
+  },
+  {
+    "name": "WaveRunner",
+    "parent_name": "Grand Banks",
+    "type": "Personal Watercraft",
+    "mission_types": [
+      "Water Sports",
+      "Wakeboarding",
+      "Wakesurfing"
+    ]
+  },
+  {
+    "name": "Dinghy",
+    "parent_name": "Hallberg-Rassy",
+    "type": "Sailboats",
+    "mission_types": [
+      "Dinghy Sailing",
+      "Day Cruising",
+      "Family Fun"
+    ]
+  },
+  {
+    "name": "Rassy",
+    "parent_name": "Hallberg-Rassy",
+    "type": "Sailboats",
+    "mission_types": [
+      "Cruising",
+      "Coastal Cruising",
+      "Overnighting",
+      "Bluewater Sailing"
+    ]
+  },
+  {
+    "name": "Rassy Sport",
+    "parent_name": "Hallberg-Rassy",
+    "type": "Sailboats",
+    "mission_types": [
+      "Day Cruising",
+      "Family Fun",
+      "Coastal Cruising"
+    ]
+  },
+  {
+    "name": "Sundancer",
+    "parent_name": "Hallberg-Rassy",
+    "type": "Sailboats",
+    "mission_types": [
+      "Cruising",
+      "Coastal Cruising",
+      "Overnighting",
+      "Bluewater Sailing"
+    ]
+  },
+  {
+    "name": "Clipper",
+    "parent_name": "Hanse",
+    "type": "Sailboats",
+    "mission_types": [
+      "Bluewater Sailing",
+      "Coastal Cruising",
+      "Dinghy Sailing"
+    ]
+  },
+  {
+    "name": "Explorer",
+    "parent_name": "Hanse",
+    "type": "Bowriders",
+    "mission_types": [
+      "Family Fun",
+      "Water Sports",
+      "Day Cruising",
+      "Party Boat"
+    ]
+  },
+  {
+    "name": "Fishing Pontoon",
+    "parent_name": "Hanse",
+    "type": "Pontoons",
+    "mission_types": [
+      "Fishing",
+      "Bass Fishing",
+      "Shrimping",
+      "Crabbing"
+    ]
+  },
+  {
+    "name": "Outboard Utility",
+    "parent_name": "Hanse",
+    "type": "Outboards",
+    "mission_types": [
+      "Utility",
+      "Day Cruising"
+    ]
+  },
+  {
+    "name": "Sportfish",
+    "parent_name": "Hanse",
+    "type": "Center Console",
+    "mission_types": [
+      "Fishing",
+      "Offshore Fishing",
+      "Inshore Fishing",
+      "Utility"
+    ]
+  },
+  {
+    "name": "Sundancer",
+    "parent_name": "Hanse",
+    "type": "Powerboats",
+    "mission_types": [
+      "Cruising",
+      "Day Cruising",
+      "Overnighting",
+      "Coastal Cruising"
+    ]
+  },
+  {
+    "name": "Baymaster",
+    "parent_name": "Harris",
+    "type": "Center Console",
+    "mission_types": [
+      "Fishing",
+      "Inshore Fishing",
+      "Crabbing"
+    ]
+  },
+  {
+    "name": "Coastal Cruiser",
+    "parent_name": "Harris",
+    "type": "Bowriders",
+    "mission_types": [
+      "Coastal Cruising",
+      "Overnighting",
+      "Family Fun"
+    ]
+  },
+  {
+    "name": "Sportmaster",
+    "parent_name": "Harris",
+    "type": "Powerboats",
+    "mission_types": [
+      "Water Sports",
+      "Wakeboarding",
+      "Day Cruising"
+    ]
+  },
+  {
+    "name": "Sundancer",
+    "parent_name": "Harris",
+    "type": "Center Console",
+    "mission_types": [
+      "Fishing",
+      "Day Cruising",
+      "Family Fun"
+    ]
+  },
+  {
+    "name": "Sport Cruiser",
+    "parent_name": "Hunter",
+    "type": "Sailboats",
+    "mission_types": [
+      "Coastal Cruising",
+      "Family Fun",
+      "Day Cruising"
+    ]
+  },
+  {
+    "name": "Sundancer",
+    "parent_name": "Hunter",
+    "type": "Sailboats",
+    "mission_types": [
+      "Coastal Cruising",
+      "Bluewater Sailing",
+      "Overnighting",
+      "Day Cruising"
+    ]
+  },
+  {
+    "name": "Sportfish",
+    "parent_name": "Island Packet",
+    "type": "Powerboats",
+    "mission_types": [
+      "Fishing",
+      "Offshore Fishing",
+      "Day Cruising",
+      "Coastal Cruising"
+    ]
+  },
+  {
+    "name": "Sundancer",
+    "parent_name": "Island Packet",
+    "type": "Powerboats",
+    "mission_types": [
+      "Cruising",
+      "Day Cruising",
+      "Overnighting",
+      "Coastal Cruising"
+    ]
+  },
+  {
+    "name": "Cap III",
+    "parent_name": "Jeanneau",
+    "type": "Powerboats",
+    "mission_types": [
+      "Cruising",
+      "Day Cruising",
+      "Overnighting",
+      "Family Fun"
+    ]
+  },
+  {
+    "name": "Cap III Sport",
+    "parent_name": "Jeanneau",
+    "type": "Powerboats",
+    "mission_types": [
+      "Day Cruising",
+      "Water Sports",
+      "Family Fun"
+    ]
+  },
+  {
+    "name": "Sun Odyssey",
+    "parent_name": "Jeanneau",
+    "type": "Sailboats",
+    "mission_types": [
+      "Bluewater Sailing",
+      "Coastal Cruising",
+      "Overnighting",
+      "Family Fun"
+    ]
+  },
+  {
+    "name": "Sun Odyssey 3",
+    "parent_name": "Jeanneau",
+    "type": "Powerboats",
+    "mission_types": [
+      "Day Cruising",
+      "Water Sports",
+      "Family Fun"
+    ]
+  },
+  {
+    "name": "Sun Sport",
+    "parent_name": "Jeanneau",
+    "type": "Powerboats",
+    "mission_types": [
+      "Day Cruising",
+      "Water Sports",
+      "Family Fun"
+    ]
+  },
+  {
+    "name": "Jet Ski",
+    "parent_name": "Kawasaki Jet Ski",
+    "type": "Personal Watercraft",
+    "mission_types": [
+      "Water Sports",
+      "Wakeboarding",
+      "Wakesurfing",
+      "Tubing",
+      "High Performance",
+      "Speedboat",
+      "Family Fun"
+    ]
+  },
+  {
+    "name": "Jet Ski Turbo",
+    "parent_name": "Kawasaki Jet Ski",
+    "type": "Personal Watercraft",
+    "mission_types": [
+      "High Performance",
+      "Speedboat",
+      "Water Sports"
+    ]
+  },
+  {
+    "name": "Sundancer",
+    "parent_name": "Kawasaki Jet Ski",
+    "type": "Powerboats",
+    "mission_types": [
+      "Cruising",
+      "Day Cruising",
+      "Overnighting",
+      "Family Fun",
+      "Water Sports"
+    ]
+  },
+  {
+    "name": "Coastal Explorer",
+    "parent_name": "Lanai",
+    "type": "Bowriders",
+    "mission_types": [
+      "Coastal Cruising",
+      "Day Cruising",
+      "Water Sports"
+    ]
+  },
+  {
+    "name": "Grand Cruiser",
+    "parent_name": "Lanai",
+    "type": "Yachts",
+    "mission_types": [
+      "Coastal Cruising",
+      "Overnighting",
+      "Bluewater Sailing"
+    ]
+  },
+  {
+    "name": "Islander",
+    "parent_name": "Lanai",
+    "type": "Powerboats",
+    "mission_types": [
+      "Day Cruising",
+      "Inshore Fishing",
+      "Family Fun"
+    ]
+  },
+  {
+    "name": "Sportster",
+    "parent_name": "Lanai",
+    "type": "Center Console",
+    "mission_types": [
+      "Fishing",
+      "Inshore Fishing",
+      "Utility"
+    ]
+  },
+  {
+    "name": "Sundancer",
+    "parent_name": "Lanai",
+    "type": "Powerboats",
+    "mission_types": [
+      "Cruising",
+      "Day Cruising",
+      "Overnighting",
+      "Family Fun"
+    ]
+  },
+  {
+    "name": "Daycruiser",
+    "parent_name": "Larson",
+    "type": "Cuddy Cabins",
+    "mission_types": [
+      "Day Cruising",
+      "Family Fun",
+      "Water Sports",
+      "Party Boat"
+    ]
+  },
+  {
+    "name": "Explorer",
+    "parent_name": "Larson",
+    "type": "Yachts",
+    "mission_types": [
+      "Cruising",
+      "Coastal Cruising",
+      "Overnighting"
+    ]
+  },
+  {
+    "name": "Outboard Sport",
+    "parent_name": "Larson",
+    "type": "Bowriders",
+    "mission_types": [
+      "Water Sports",
+      "Wakeboarding",
+      "Wakesurfing",
+      "Tubing"
+    ]
+  },
+  {
+    "name": "Sportfish",
+    "parent_name": "Larson",
+    "type": "Center Console",
+    "mission_types": [
+      "Fishing",
+      "Offshore Fishing",
+      "Inshore Fishing",
+      "Bass Fishing",
+      "Utility"
+    ]
+  },
+  {
+    "name": "Sundancer",
+    "parent_name": "Larson",
+    "type": "Powerboats",
+    "mission_types": [
+      "Cruising",
+      "Day Cruising",
+      "Overnighting",
+      "Family Fun"
+    ]
+  },
+  {
+    "name": "Baymaster",
+    "parent_name": "Legend",
+    "type": "Center Console",
+    "mission_types": [
+      "Fishing",
+      "Inshore Fishing",
+      "Bass Fishing",
+      "Utility"
+    ]
+  },
+  {
+    "name": "Deep V",
+    "parent_name": "Legend",
+    "type": "Outboards",
+    "mission_types": [
+      "Speedboat",
+      "High Performance",
+      "Utility"
+    ]
+  },
+  {
+    "name": "Sport Cruiser",
+    "parent_name": "Legend",
+    "type": "Bowriders",
+    "mission_types": [
+      "Water Sports",
+      "Wakeboarding",
+      "Wakesurfing",
+      "Day Cruising"
+    ]
+  },
+  {
+    "name": "Sundancer",
+    "parent_name": "Legend",
+    "type": "Powerboats",
+    "mission_types": [
+      "Cruising",
+      "Day Cruising",
+      "Overnighting",
+      "Family Fun"
+    ]
+  },
+  {
+    "name": "Walkaround",
+    "parent_name": "Legend",
+    "type": "Powerboats",
+    "mission_types": [
+      "Day Cruising",
+      "Family Fun",
+      "Coastal Cruising"
+    ]
+  },
+  {
+    "name": "Sundancer",
+    "parent_name": "Lund",
+    "type": "Powerboats",
+    "mission_types": [
+      "Cruising",
+      "Day Cruising",
+      "Overnighting",
+      "Family Fun",
+      "Coastal Cruising"
+    ]
+  },
+  {
+    "name": "Sundancer Fishing",
+    "parent_name": "Lund",
+    "type": "Center Console",
+    "mission_types": [
+      "Fishing",
+      "Inshore Fishing",
+      "Bass Fishing",
+      "Utility"
+    ]
+  },
+  {
+    "name": "Sundancer Sport",
+    "parent_name": "Lund",
+    "type": "Bowriders",
+    "mission_types": [
+      "Water Sports",
+      "Wakeboarding",
+      "Wakesurfing",
+      "Tubing",
+      "Party Boat"
+    ]
+  },
+  {
+    "name": "Sport",
+    "parent_name": "Mainship",
+    "type": "Powerboats",
+    "mission_types": [
+      "Water Sports",
+      "Day Cruising",
+      "Speedboat"
+    ]
+  },
+  {
+    "name": "Sundancer",
+    "parent_name": "Mainship",
+    "type": "Powerboats",
+    "mission_types": [
+      "Cruising",
+      "Day Cruising",
+      "Overnighting",
+      "Family Fun"
+    ]
+  },
+  {
+    "name": "Sundancer Sport",
+    "parent_name": "Mainship",
+    "type": "Powerboats",
+    "mission_types": [
+      "Water Sports",
+      "Day Cruising",
+      "Speedboat"
+    ]
+  },
+  {
+    "name": "21",
+    "parent_name": "Mako",
+    "type": "Center Console",
+    "mission_types": [
+      "Fishing",
+      "Inshore Fishing",
+      "Bass Fishing",
+      "Utility"
+    ]
+  },
+  {
+    "name": "25",
+    "parent_name": "Mako",
+    "type": "Center Console",
+    "mission_types": [
+      "Fishing",
+      "Offshore Fishing",
+      "Day Cruising",
+      "Utility"
+    ]
+  },
+  {
+    "name": "30",
+    "parent_name": "Mako",
+    "type": "Center Console",
+    "mission_types": [
+      "Offshore Fishing",
+      "Overnighting",
+      "Utility",
+      "Coastal Cruising"
+    ]
+  },
+  {
+    "name": "35",
+    "parent_name": "Mako",
+    "type": "Center Console",
+    "mission_types": [
+      "Offshore Fishing",
+      "Cruising",
+      "Overnighting",
+      "Utility"
+    ]
+  },
+  {
+    "name": "40",
+    "parent_name": "Mako",
+    "type": "Center Console",
+    "mission_types": [
+      "Offshore Fishing",
+      "Overnighting",
+      "Utility",
+      "Coastal Cruising"
+    ]
+  },
+  {
+    "name": "Lagoon",
+    "parent_name": "Manitou",
+    "type": "Powerboats",
+    "mission_types": [
+      "Day Cruising",
+      "Family Fun",
+      "Cruising"
+    ]
+  },
+  {
+    "name": "Sport",
+    "parent_name": "Manitou",
+    "type": "Powerboats",
+    "mission_types": [
+      "Day Cruising",
+      "Water Sports",
+      "Party Boat",
+      "Fishing"
+    ]
+  },
+  {
+    "name": "Sundancer",
+    "parent_name": "Manitou",
+    "type": "Powerboats",
+    "mission_types": [
+      "Cruising",
+      "Day Cruising",
+      "Overnighting",
+      "Family Fun",
+      "Water Sports"
+    ]
+  },
+  {
+    "name": "Trailblazer",
+    "parent_name": "Manitou",
+    "type": "Powerboats",
+    "mission_types": [
+      "Day Cruising",
+      "Water Sports",
+      "Party Boat"
+    ]
+  },
+  {
+    "name": "Bay Boat",
+    "parent_name": "Mercury Marine",
+    "type": "Center Console",
+    "mission_types": [
+      "Fishing",
+      "Inshore Fishing",
+      "Bass Fishing",
+      "Crabbing",
+      "Utility"
+    ]
+  },
+  {
+    "name": "Bowrider",
+    "parent_name": "Mercury Marine",
+    "type": "Bowriders",
+    "mission_types": [
+      "Water Sports",
+      "Wakeboarding",
+      "Wakesurfing",
+      "Tubing",
+      "Party Boat"
+    ]
+  },
+  {
+    "name": "Personal Watercraft",
+    "parent_name": "Mercury Marine",
+    "type": "Personal Watercraft",
+    "mission_types": [
+      "Water Sports",
+      "Wakeboarding",
+      "Wakesurfing",
+      "Tubing"
+    ]
+  },
+  {
+    "name": "Pontoon",
+    "parent_name": "Mercury Marine",
+    "type": "Pontoons",
+    "mission_types": [
+      "Party Boat",
+      "Family Fun",
+      "Day Cruising",
+      "Utility"
+    ]
+  },
+  {
+    "name": "Skiff",
+    "parent_name": "Mercury Marine",
+    "type": "Powerboats",
+    "mission_types": [
+      "Fishing",
+      "Utility",
+      "Shrimping"
+    ]
+  },
+  {
+    "name": "Sport Whall",
+    "parent_name": "Mercury Marine",
+    "type": "Center Console",
+    "mission_types": [
+      "Day Cruising",
+      "Water Sports",
+      "Family Fun",
+      "Utility"
+    ]
+  },
+  {
+    "name": "Sundancer",
+    "parent_name": "Mercury Marine",
+    "type": "Powerboats",
+    "mission_types": [
+      "Cruising",
+      "Day Cruising",
+      "Overnighting",
+      "Family Fun"
+    ]
+  },
+  {
+    "name": "Angler",
+    "parent_name": "MirroCraft",
+    "type": "Center Console",
+    "mission_types": [
+      "Fishing",
+      "Offshore Fishing",
+      "Shrimping",
+      "Crabbing"
+    ]
+  },
+  {
+    "name": "Coastal Explorer",
+    "parent_name": "MirroCraft",
+    "type": "Cuddy Cabins",
+    "mission_types": [
+      "Coastal Cruising",
+      "Family Fun",
+      "Day Cruising"
+    ]
+  },
+  {
+    "name": "Lagoon",
+    "parent_name": "MirroCraft",
+    "type": "Sailboats",
+    "mission_types": [
+      "Bluewater Sailing",
+      "Coastal Cruising"
+    ]
+  },
+  {
+    "name": "Mariner",
+    "parent_name": "MirroCraft",
+    "type": "Center Console",
+    "mission_types": [
+      "Fishing",
+      "Inshore Fishing",
+      "Utility"
+    ]
+  },
+  {
+    "name": "SportMaster",
+    "parent_name": "MirroCraft",
+    "type": "Bowriders",
+    "mission_types": [
+      "Wakeboarding",
+      "Wakesurfing",
+      "Water Sports",
+      "High Performance"
+    ]
+  },
+  {
+    "name": "Sundancer",
+    "parent_name": "MirroCraft",
+    "type": "Powerboats",
+    "mission_types": [
+      "Cruising",
+      "Day Cruising",
+      "Overnighting"
+    ]
+  },
+  {
+    "name": "Triton",
+    "parent_name": "MirroCraft",
+    "type": "Pontoons",
+    "mission_types": [
+      "Fishing",
+      "Family Fun",
+      "Party Boat"
+    ]
+  },
+  {
+    "name": "Center Console",
+    "parent_name": "Monterey",
+    "type": "Center Console",
+    "mission_types": [
+      "Fishing",
+      "Inshore Fishing",
+      "Bass Fishing",
+      "Utility"
+    ]
+  },
+  {
+    "name": "Cuddy Cabin",
+    "parent_name": "Monterey",
+    "type": "Cuddy Cabins",
+    "mission_types": [
+      "Day Cruising",
+      "Family Fun",
+      "Crabbing",
+      "Shrimping"
+    ]
+  },
+  {
+    "name": "Sport",
+    "parent_name": "Monterey",
+    "type": "Bowriders",
+    "mission_types": [
+      "Water Sports",
+      "Wakeboarding",
+      "Wakesurfing",
+      "Tubing",
+      "Day Cruising"
+    ]
+  },
+  {
+    "name": "Sundancer",
+    "parent_name": "Monterey",
+    "type": "Powerboats",
+    "mission_types": [
+      "Cruising",
+      "Day Cruising",
+      "Overnighting",
+      "Family Fun"
+    ]
+  },
+  {
+    "name": "Sundancer",
+    "parent_name": "Nordhavn",
+    "type": "Yachts",
+    "mission_types": [
+      "Cruising",
+      "Day Cruising",
+      "Overnighting",
+      "Coastal Cruising"
+    ]
+  },
+  {
+    "name": "Odyssey",
+    "parent_name": "Perception",
+    "type": "Sailboats",
+    "mission_types": [
+      "Cruising",
+      "Overnighting",
+      "Coastal Cruising"
+    ]
+  },
+  {
+    "name": "Perception 320",
+    "parent_name": "Perception",
+    "type": "Powerboats",
+    "mission_types": [
+      "Cruising",
+      "Day Cruising",
+      "Overnighting"
+    ]
+  },
+  {
+    "name": "Sport Cruiser",
+    "parent_name": "Perception",
+    "type": "Sailboats",
+    "mission_types": [
+      "Day Cruising",
+      "Coastal Cruising",
+      "Family Fun"
+    ]
+  },
+  {
+    "name": "Sundancer",
+    "parent_name": "Perception",
+    "type": "Sailboats",
+    "mission_types": [
+      "Cruising",
+      "Coastal Cruising",
+      "Overnighting",
+      "Bluewater Sailing"
+    ]
+  },
+  {
+    "name": "Express Cruiser",
+    "parent_name": "Pershing",
+    "type": "Powerboats",
+    "mission_types": [
+      "Day Cruising",
+      "Overnighting",
+      "Family Fun"
+    ]
+  },
+  {
+    "name": "Sport",
+    "parent_name": "Pershing",
+    "type": "Powerboats",
+    "mission_types": [
+      "Water Sports",
+      "Wakeboarding",
+      "Wakesurfing",
+      "High Performance",
+      "Speedboat"
+    ]
+  },
+  {
+    "name": "Sport Yacht",
+    "parent_name": "Pershing",
+    "type": "Yachts",
+    "mission_types": [
+      "Cruising",
+      "Day Cruising",
+      "Overnighting",
+      "Party Boat",
+      "Coastal Cruising"
+    ]
+  },
+  {
+    "name": "Sundancer",
+    "parent_name": "Pershing",
+    "type": "Powerboats",
+    "mission_types": [
+      "Cruising",
+      "Day Cruising",
+      "Overnighting",
+      "Coastal Cruising"
+    ]
+  },
+  {
+    "name": "Fishing",
+    "parent_name": "Phoenix",
+    "type": "Center Console",
+    "mission_types": [
+      "Fishing",
+      "Inshore Fishing",
+      "Bass Fishing",
+      "Utility"
+    ]
+  },
+  {
+    "name": "Runabout",
+    "parent_name": "Phoenix",
+    "type": "Powerboats",
+    "mission_types": [
+      "Day Cruising",
+      "Inshore Fishing",
+      "Utility"
+    ]
+  },
+  {
+    "name": "Sport",
+    "parent_name": "Phoenix",
+    "type": "Bowriders",
+    "mission_types": [
+      "Water Sports",
+      "Wakeboarding",
+      "Wakesurfing",
+      "Tubing",
+      "Party Boat"
+    ]
+  },
+  {
+    "name": "Sundancer",
+    "parent_name": "Phoenix",
+    "type": "Powerboats",
+    "mission_types": [
+      "Cruising",
+      "Day Cruising",
+      "Overnighting",
+      "Family Fun"
+    ]
+  },
+  {
+    "name": "Princess",
+    "parent_name": "Princess Yachts",
+    "type": "Yachts",
+    "mission_types": [
+      "Cruising",
+      "Overnighting",
+      "Coastal Cruising"
+    ]
+  },
+  {
+    "name": "Sport",
+    "parent_name": "Princess Yachts",
+    "type": "Powerboats",
+    "mission_types": [
+      "Day Cruising",
+      "Water Sports",
+      "Party Boat",
+      "Coastal Cruising"
+    ]
+  },
+  {
+    "name": "Sundancer",
+    "parent_name": "Princess Yachts",
+    "type": "Powerboats",
+    "mission_types": [
+      "Cruising",
+      "Day Cruising",
+      "Overnighting",
+      "Coastal Cruising"
+    ]
+  },
+  {
+    "name": "Express",
+    "parent_name": "Princess",
+    "type": "Bowriders",
+    "mission_types": [
+      "Water Sports",
+      "Wakeboarding",
+      "Wakesurfing",
+      "Tubing"
+    ]
+  },
+  {
+    "name": "Princess Sail",
+    "parent_name": "Princess",
+    "type": "Sailboats",
+    "mission_types": [
+      "Coastal Cruising",
+      "Bluewater Sailing",
+      "Dinghy Sailing"
+    ]
+  },
+  {
+    "name": "Regal",
+    "parent_name": "Princess",
+    "type": "Powerboats",
+    "mission_types": [
+      "Cruising",
+      "Day Cruising",
+      "Coastal Cruising"
+    ]
+  },
+  {
+    "name": "Sport Cruiser",
+    "parent_name": "Princess",
+    "type": "Powerboats",
+    "mission_types": [
+      "Water Sports",
+      "Day Cruising",
+      "Speedboat"
+    ]
+  },
+  {
+    "name": "Sundancer",
+    "parent_name": "Princess",
+    "type": "Powerboats",
+    "mission_types": [
+      "Cruising",
+      "Day Cruising",
+      "Overnighting",
+      "Family Fun"
+    ]
+  },
+  {
+    "name": "Outrage",
+    "parent_name": "Pursuit",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "Sport",
+    "parent_name": "Pursuit",
+    "type": "Bowriders",
+    "mission_types": [
+      "Water Sports",
+      "Wakeboarding",
+      "Wakesurfing",
+      "Day Cruising",
+      "Speedboat"
+    ]
+  },
+  {
+    "name": "Sport Cruiser",
+    "parent_name": "Pursuit",
+    "type": "Cuddy Cabins",
+    "mission_types": [
+      "Day Cruising",
+      "Overnighting",
+      "Family Fun",
+      "Coastal Cruising"
+    ]
+  },
+  {
+    "name": "Sport Utility",
+    "parent_name": "Pursuit",
+    "type": "Center Console",
+    "mission_types": [
+      "Fishing",
+      "Inshore Fishing",
+      "Bass Fishing",
+      "Utility"
+    ]
+  },
+  {
+    "name": "Sport Yacht",
+    "parent_name": "Pursuit",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "Sundancer",
+    "parent_name": "Pursuit",
+    "type": "Powerboats",
+    "mission_types": [
+      "Cruising",
+      "Day Cruising",
+      "Overnighting",
+      "Coastal Cruising",
+      "Family Fun"
+    ]
+  },
+  {
+    "name": "Quicksilver Pontoon",
+    "parent_name": "Quicksilver",
+    "type": "Pontoons",
+    "mission_types": [
+      "Party Boat",
+      "Family Fun",
+      "Day Cruising"
+    ]
+  },
+  {
+    "name": "Silver Arrow",
+    "parent_name": "Quicksilver",
+    "type": "Center Console",
+    "mission_types": [
+      "Fishing",
+      "Inshore Fishing",
+      "Utility"
+    ]
+  },
+  {
+    "name": "Silver Explorer",
+    "parent_name": "Quicksilver",
+    "type": "Cuddy Cabins",
+    "mission_types": [
+      "Coastal Cruising",
+      "Overnighting",
+      "Day Cruising"
+    ]
+  },
+  {
+    "name": "Silver Sport",
+    "parent_name": "Quicksilver",
+    "type": "Powerboats",
+    "mission_types": [
+      "Water Sports",
+      "Wakeboarding",
+      "Tubing",
+      "Party Boat"
+    ]
+  },
+  {
+    "name": "Sundancer",
+    "parent_name": "Quicksilver",
+    "type": "Powerboats",
+    "mission_types": [
+      "Cruising",
+      "Day Cruising",
+      "Overnighting",
+      "Family Fun"
+    ]
+  },
+  {
+    "name": "Flats",
+    "parent_name": "Ranger",
+    "type": "Center Console",
+    "mission_types": [
+      "Fishing",
+      "Inshore Fishing",
+      "Bass Fishing",
+      "Shrimping",
+      "Crabbing"
+    ]
+  },
+  {
+    "name": "Sport",
+    "parent_name": "Ranger",
+    "type": "Powerboats",
+    "mission_types": [
+      "Day Cruising",
+      "Water Sports",
+      "Family Fun"
+    ]
+  },
+  {
+    "name": "Sundancer",
+    "parent_name": "Ranger",
+    "type": "Powerboats",
+    "mission_types": [
+      "Cruising",
+      "Day Cruising",
+      "Overnighting",
+      "Family Fun",
+      "Coastal Cruising"
+    ]
+  },
+  {
+    "name": "Sundancer Sport XL",
+    "parent_name": "Ranger",
+    "type": "Powerboats",
+    "mission_types": [
+      "Water Sports",
+      "Day Cruising",
+      "Utility"
+    ]
+  },
+  {
+    "name": "Sundancer XL",
+    "parent_name": "Ranger",
+    "type": "Powerboats",
+    "mission_types": [
+      "Utility",
+      "Day Cruising",
+      "Offshore Fishing",
+      "Family Fun"
+    ]
+  },
+  {
+    "name": "Sport",
+    "parent_name": "Regal Marine",
+    "type": "Powerboats",
+    "mission_types": [
+      "Day Cruising",
+      "Water Sports",
+      "Party Boat"
+    ]
+  },
+  {
+    "name": "Sport Coupe",
+    "parent_name": "Regal Marine",
+    "type": "Powerboats",
+    "mission_types": [
+      "Day Cruising",
+      "Family Fun",
+      "Water Sports",
+      "Party Boat"
+    ]
+  },
+  {
+    "name": "Sportboat",
+    "parent_name": "Regal Marine",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "Sundancer",
+    "parent_name": "Regal Marine",
+    "type": "Powerboats",
+    "mission_types": [
+      "Cruising",
+      "Day Cruising",
+      "Overnighting",
+      "Coastal Cruising"
+    ]
+  },
+  {
+    "name": "Yacht",
+    "parent_name": "Regal Marine",
+    "type": "Powerboats",
+    "mission_types": [
+      "Cruising",
+      "Overnighting",
+      "Coastal Cruising"
+    ]
+  },
+  {
+    "name": "Express",
+    "parent_name": "Regal Yacht",
+    "type": "Powerboats",
+    "mission_types": [
+      "Day Cruising",
+      "Overnighting",
+      "Coastal Cruising"
+    ]
+  },
+  {
+    "name": "Sport",
+    "parent_name": "Regal Yacht",
+    "type": "Powerboats",
+    "mission_types": [
+      "Water Sports",
+      "Speedboat",
+      "Day Cruising"
+    ]
+  },
+  {
+    "name": "Sport Coupe",
+    "parent_name": "Regal Yacht",
+    "type": "Powerboats",
+    "mission_types": [
+      "Day Cruising",
+      "Water Sports",
+      "Family Fun"
+    ]
+  },
+  {
+    "name": "Sundancer",
+    "parent_name": "Regal Yacht",
+    "type": "Powerboats",
+    "mission_types": [
+      "Cruising",
+      "Day Cruising",
+      "Overnighting"
+    ]
+  },
+  {
+    "name": "Sport",
+    "parent_name": "Regal",
+    "type": "Powerboats",
+    "mission_types": [
+      "Water Sports",
+      "Day Cruising"
+    ]
+  },
+  {
+    "name": "Sport Boat",
+    "parent_name": "Regal",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "Sport Coupe",
+    "parent_name": "Regal",
+    "type": "Powerboats",
+    "mission_types": [
+      "Day Cruising",
+      "Water Sports",
+      "Speedboat"
+    ]
+  },
+  {
+    "name": "Sport Cruiser",
+    "parent_name": "Regal",
+    "type": "Powerboats",
+    "mission_types": [
+      "Cruising",
+      "Overnighting",
+      "Family Fun"
+    ]
+  },
+  {
+    "name": "Sport Fishing",
+    "parent_name": "Regal",
+    "type": "Center Console",
+    "mission_types": [
+      "Fishing",
+      "Inshore Fishing",
+      "Utility"
+    ]
+  },
+  {
+    "name": "Sport Yacht",
+    "parent_name": "Regal",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "Sportboat",
+    "parent_name": "Regal",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "Sundancer",
+    "parent_name": "Regal",
+    "type": "Powerboats",
+    "mission_types": [
+      "Cruising",
+      "Day Cruising",
+      "Overnighting",
+      "Family Fun"
+    ]
+  },
+  {
+    "name": "Coastal Runner",
+    "parent_name": "Riviera",
+    "type": "Bowriders",
+    "mission_types": [
+      "Water Sports",
+      "Wakeboarding",
+      "Tubing"
+    ]
+  },
+  {
+    "name": "Explorer",
+    "parent_name": "Riviera",
+    "type": "Center Console",
+    "mission_types": [
+      "Fishing",
+      "Inshore Fishing",
+      "Utility"
+    ]
+  },
+  {
+    "name": "Sport Cruiser",
+    "parent_name": "Riviera",
+    "type": "Cuddy Cabins",
+    "mission_types": [
+      "Day Cruising",
+      "Family Fun",
+      "Water Sports"
+    ]
+  },
+  {
+    "name": "Sport Yacht",
+    "parent_name": "Riviera",
+    "type": "Yachts",
+    "mission_types": [
+      "Cruising",
+      "Coastal Cruising",
+      "Overnighting"
+    ]
+  },
+  {
+    "name": "Sundancer",
+    "parent_name": "Riviera",
+    "type": "Powerboats",
+    "mission_types": [
+      "Cruising",
+      "Day Cruising",
+      "Overnighting"
+    ]
+  },
+  {
+    "name": "Sundancer",
+    "parent_name": "Robalo",
+    "type": "Powerboats",
+    "mission_types": [
+      "Cruising",
+      "Day Cruising",
+      "Overnighting",
+      "Family Fun"
+    ]
+  },
+  {
+    "name": "Sundancer Sport",
+    "parent_name": "Robalo",
+    "type": "Powerboats",
+    "mission_types": [
+      "Day Cruising",
+      "Water Sports",
+      "Family Fun"
+    ]
+  },
+  {
+    "name": "Sundancer XL",
+    "parent_name": "Robalo",
+    "type": "Powerboats",
+    "mission_types": [
+      "Cruising",
+      "Overnighting",
+      "Family Fun"
+    ]
+  },
+  {
+    "name": "Capri",
+    "parent_name": "Sanlorenzo",
+    "type": "Powerboats",
+    "mission_types": [
+      "Day Cruising",
+      "Family Fun",
+      "Water Sports"
+    ]
+  },
+  {
+    "name": "Coastal Yacht",
+    "parent_name": "Sanlorenzo",
+    "type": "Yachts",
+    "mission_types": [
+      "Coastal Cruising",
+      "Cruising",
+      "Overnighting"
+    ]
+  },
+  {
+    "name": "Explorer",
+    "parent_name": "Sanlorenzo",
+    "type": "Powerboats",
+    "mission_types": [
+      "Cruising",
+      "Day Cruising",
+      "Family Fun"
+    ]
+  },
+  {
+    "name": "Fishing Boat",
+    "parent_name": "Sanlorenzo",
+    "type": "Center Console",
+    "mission_types": [
+      "Fishing",
+      "Inshore Fishing",
+      "Bass Fishing",
+      "Shrimping"
+    ]
+  },
+  {
+    "name": "Sport Cruiser",
+    "parent_name": "Sanlorenzo",
+    "type": "Powerboats",
+    "mission_types": [
+      "Water Sports",
+      "Wakeboarding",
+      "Wakesurfing"
+    ]
+  },
+  {
+    "name": "Stella",
+    "parent_name": "Sanlorenzo",
+    "type": "Powerboats",
+    "mission_types": [
+      "Cruising",
+      "Day Cruising",
+      "Family Fun"
+    ]
+  },
+  {
+    "name": "Sundancer",
+    "parent_name": "Sanlorenzo",
+    "type": "Powerboats",
+    "mission_types": [
+      "Cruising",
+      "Day Cruising",
+      "Overnighting",
+      "Coastal Cruising"
+    ]
+  },
+  {
+    "name": "Sundancer",
+    "parent_name": "Sea Ray",
+    "type": "Center Console",
+    "mission_types": [
+      "Fishing",
+      "Inshore Fishing",
+      "Bass Fishing",
+      "Utility"
+    ]
+  },
+  {
+    "name": "Coastal Cruiser",
+    "parent_name": "Sea Week",
+    "type": "Yachts",
+    "mission_types": [
+      "Coastal Cruising",
+      "Cruising",
+      "Overnighting"
+    ]
+  },
+  {
+    "name": "Deep Sea Runner",
+    "parent_name": "Sea Week",
+    "type": "Trawlers",
+    "mission_types": [
+      "Offshore Fishing",
+      "Bluewater Sailing",
+      "Utility"
+    ]
+  },
+  {
+    "name": "Family Fun XL",
+    "parent_name": "Sea Week",
+    "type": "Pontoons",
+    "mission_types": [
+      "Family Fun",
+      "Party Boat",
+      "Day Cruising"
+    ]
+  },
+  {
+    "name": "Fishing Fortress",
+    "parent_name": "Sea Week",
+    "type": "Center Console",
+    "mission_types": [
+      "Fishing",
+      "Inshore Fishing",
+      "Bass Fishing",
+      "Utility"
+    ]
+  },
+  {
+    "name": "Speed Demon",
+    "parent_name": "Sea Week",
+    "type": "Powerboats",
+    "mission_types": [
+      "High Performance",
+      "Speedboat",
+      "Water Sports"
+    ]
+  },
+  {
+    "name": "SportMaster",
+    "parent_name": "Sea Week",
+    "type": "Bowriders",
+    "mission_types": [
+      "Water Sports",
+      "Wakeboarding",
+      "Wakesurfing",
+      "Tubing"
+    ]
+  },
+  {
+    "name": "Sundancer",
+    "parent_name": "Sea Week",
+    "type": "Powerboats",
+    "mission_types": [
+      "Cruising",
+      "Day Cruising",
+      "Overnighting"
+    ]
+  },
+  {
+    "name": "GTI",
+    "parent_name": "Sea-Doo",
+    "type": "Personal Watercraft",
+    "mission_types": [
+      "Family Fun",
+      "Water Sports",
+      "Day Cruising"
+    ]
+  },
+  {
+    "name": "GTX",
+    "parent_name": "Sea-Doo",
+    "type": "Personal Watercraft",
+    "mission_types": [
+      "High Performance",
+      "Water Sports",
+      "Speedboat"
+    ]
+  },
+  {
+    "name": "RXTX",
+    "parent_name": "Sea-Doo",
+    "type": "Personal Watercraft",
+    "mission_types": [
+      "Water Sports",
+      "Speedboat",
+      "High Performance"
+    ]
+  },
+  {
+    "name": "Sundancer",
+    "parent_name": "Sea-Doo",
+    "type": "Powerboats",
+    "mission_types": [
+      "Cruising",
+      "Day Cruising",
+      "Overnighting",
+      "Family Fun"
+    ]
+  },
+  {
+    "name": "Coastal Explorer",
+    "parent_name": "Selene",
+    "type": "Yachts",
+    "mission_types": [
+      "Coastal Cruising",
+      "Overnighting",
+      "Bluewater Sailing"
+    ]
+  },
+  {
+    "name": "Fisherman",
+    "parent_name": "Selene",
+    "type": "Center Console",
+    "mission_types": [
+      "Fishing",
+      "Inshore Fishing",
+      "Utility"
+    ]
+  },
+  {
+    "name": "Sport Cruiser",
+    "parent_name": "Selene",
+    "type": "Cuddy Cabins",
+    "mission_types": [
+      "Day Cruising",
+      "Water Sports",
+      "Coastal Cruising"
+    ]
+  },
+  {
+    "name": "Sundancer",
+    "parent_name": "Selene",
+    "type": "Powerboats",
+    "mission_types": [
+      "Cruising",
+      "Day Cruising",
+      "Overnighting",
+      "Family Fun"
+    ]
+  },
+  {
+    "name": "Coastal Explorer",
+    "parent_name": "Shenley",
+    "type": "Bowriders",
+    "mission_types": [
+      "Party Boat",
+      "Day Cruising",
+      "Water Sports"
+    ]
+  },
+  {
+    "name": "Deepwater Hunter",
+    "parent_name": "Shenley",
+    "type": "Trawlers",
+    "mission_types": [
+      "Offshore Fishing",
+      "Utility"
+    ]
+  },
+  {
+    "name": "SeaHawk",
+    "parent_name": "Shenley",
+    "type": "Sailboats",
+    "mission_types": [
+      "Coastal Cruising",
+      "Dinghy Sailing",
+      "Bluewater Sailing"
+    ]
+  },
+  {
+    "name": "SportMaster",
+    "parent_name": "Shenley",
+    "type": "Center Console",
+    "mission_types": [
+      "Fishing",
+      "Inshore Fishing",
+      "Bass Fishing",
+      "Utility"
+    ]
+  },
+  {
+    "name": "Sundancer",
+    "parent_name": "Shenley",
+    "type": "Powerboats",
+    "mission_types": [
+      "Cruising",
+      "Day Cruising",
+      "Overnighting",
+      "Family Fun"
+    ]
+  },
+  {
+    "name": "Triton",
+    "parent_name": "Shenley",
+    "type": "Pontoons",
+    "mission_types": [
+      "Fishing",
+      "Family Fun",
+      "Party Boat"
+    ]
+  },
+  {
+    "name": "WaveRunner",
+    "parent_name": "Shenley",
+    "type": "Personal Watercraft",
+    "mission_types": [
+      "Water Sports",
+      "Wakeboarding",
+      "Wakesurfing",
+      "Tubing"
+    ]
+  },
+  {
+    "name": "Sundancer",
+    "parent_name": "Skeeter",
+    "type": "Center Console",
+    "mission_types": [
+      "Fishing",
+      "Bass Fishing",
+      "Inshore Fishing",
+      "Day Cruising",
+      "Family Fun"
+    ]
+  },
+  {
+    "name": "Sundancer Sport",
+    "parent_name": "Skeeter",
+    "type": "Center Console",
+    "mission_types": [
+      "Fishing",
+      "Inshore Fishing",
+      "Day Cruising"
+    ]
+  },
+  {
+    "name": "Sundancer XL",
+    "parent_name": "Skeeter",
+    "type": "Center Console",
+    "mission_types": [
+      "Fishing",
+      "Bass Fishing",
+      "Inshore Fishing",
+      "Day Cruising",
+      "Family Fun"
+    ]
+  },
+  {
+    "name": "Apex",
+    "parent_name": "Smoker Craft",
+    "type": "Bowriders",
+    "mission_types": [
+      "Wakeboarding",
+      "Wakesurfing",
+      "Water Sports"
+    ]
+  },
+  {
+    "name": "Coastal Cruiser",
+    "parent_name": "Smoker Craft",
+    "type": "Yachts",
+    "mission_types": [
+      "Cruising",
+      "Coastal Cruising",
+      "Overnighting"
+    ]
+  },
+  {
+    "name": "DeepSea",
+    "parent_name": "Smoker Craft",
+    "type": "Trawlers",
+    "mission_types": [
+      "Offshore Fishing",
+      "Utility"
+    ]
+  },
+  {
+    "name": "Mariner",
+    "parent_name": "Smoker Craft",
+    "type": "Sailboats",
+    "mission_types": [
+      "Coastal Cruising",
+      "Bluewater Sailing",
+      "Dinghy Sailing"
+    ]
+  },
+  {
+    "name": "RiverRunner",
+    "parent_name": "Smoker Craft",
+    "type": "Pontoons",
+    "mission_types": [
+      "Family Fun",
+      "Fishing",
+      "Party Boat"
+    ]
+  },
+  {
+    "name": "SportMaster",
+    "parent_name": "Smoker Craft",
+    "type": "Center Console",
+    "mission_types": [
+      "Fishing",
+      "Utility",
+      "Inshore Fishing"
+    ]
+  },
+  {
+    "name": "Sundancer",
+    "parent_name": "Smoker Craft",
+    "type": "Powerboats",
+    "mission_types": [
+      "Cruising",
+      "Day Cruising",
+      "Overnighting"
+    ]
+  },
+  {
+    "name": "Triton",
+    "parent_name": "Smoker Craft",
+    "type": "Cuddy Cabins",
+    "mission_types": [
+      "Overnighting",
+      "Day Cruising",
+      "Coastal Cruising"
+    ]
+  },
+  {
+    "name": "Cruiser",
+    "parent_name": "Sunseeker",
+    "type": "Powerboats",
+    "mission_types": [
+      "Day Cruising",
+      "Family Fun",
+      "Speedboat"
+    ]
+  },
+  {
+    "name": "Express",
+    "parent_name": "Sunseeker",
+    "type": "Powerboats",
+    "mission_types": [
+      "Day Cruising",
+      "Speedboat",
+      "Water Sports",
+      "Party Boat"
+    ]
+  },
+  {
+    "name": "Grand Yacht",
+    "parent_name": "Sunseeker",
+    "type": "Yachts",
+    "mission_types": [
+      "Cruising",
+      "Overnighting",
+      "Coastal Cruising",
+      "Family Fun",
+      "Bluewater Sailing"
+    ]
+  },
+  {
+    "name": "Sport",
+    "parent_name": "Sunseeker",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "Sport Grand",
+    "parent_name": "Sunseeker",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "Sport Yacht",
+    "parent_name": "Sunseeker",
+    "type": "Powerboats",
+    "mission_types": [
+      "Cruising",
+      "Day Cruising",
+      "Overnighting",
+      "Water Sports",
+      "Party Boat"
+    ]
+  },
+  {
+    "name": "Sportboat",
+    "parent_name": "Sunseeker",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "Sportstone",
+    "parent_name": "Sunseeker",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "Ranger",
+    "parent_name": "Sylvan",
+    "type": "Center Console",
+    "mission_types": [
+      "Fishing",
+      "Inshore Fishing",
+      "Bass Fishing"
+    ]
+  },
+  {
+    "name": "Sportmaster",
+    "parent_name": "Sylvan",
+    "type": "Center Console",
+    "mission_types": [
+      "Fishing",
+      "Day Cruising",
+      "Utility"
+    ]
+  },
+  {
+    "name": "Sundancer",
+    "parent_name": "Sylvan",
+    "type": "Powerboats",
+    "mission_types": [
+      "Cruising",
+      "Day Cruising",
+      "Overnighting"
+    ]
+  },
+  {
+    "name": "Tracker",
+    "parent_name": "Sylvan",
+    "type": "Pontoons",
+    "mission_types": [
+      "Family Fun",
+      "Fishing",
+      "Party Boat"
+    ]
+  },
+  {
+    "name": "Voyager",
+    "parent_name": "Sylvan",
+    "type": "Sailboats",
+    "mission_types": [
+      "Coastal Cruising",
+      "Overnighting",
+      "Bluewater Sailing"
+    ]
+  },
+  {
+    "name": "Bassmaster",
+    "parent_name": "Tracker",
+    "type": "Center Console",
+    "mission_types": [
+      "Fishing",
+      "Bass Fishing",
+      "Inshore Fishing",
+      "Utility"
+    ]
+  },
+  {
+    "name": "Flats",
+    "parent_name": "Tracker",
+    "type": "Center Console",
+    "mission_types": [
+      "Fishing",
+      "Inshore Fishing",
+      "Utility",
+      "Shrimping"
+    ]
+  },
+  {
+    "name": "Sport",
+    "parent_name": "Tracker",
+    "type": "Powerboats",
+    "mission_types": [
+      "Water Sports",
+      "Day Cruising",
+      "Family Fun",
+      "Utility"
+    ]
+  },
+  {
+    "name": "Sundancer",
+    "parent_name": "Tracker",
+    "type": "Powerboats",
+    "mission_types": [
+      "Cruising",
+      "Day Cruising",
+      "Overnighting",
+      "Family Fun",
+      "Coastal Cruising"
+    ]
+  },
+  {
+    "name": "Express",
+    "parent_name": "Triton",
+    "type": "Bowriders",
+    "mission_types": [
+      "Water Sports",
+      "Wakeboarding",
+      "Tubing",
+      "Party Boat"
+    ]
+  },
+  {
+    "name": "Flats",
+    "parent_name": "Triton",
+    "type": "Center Console",
+    "mission_types": [
+      "Fishing",
+      "Inshore Fishing",
+      "Bass Fishing",
+      "Utility"
+    ]
+  },
+  {
+    "name": "Sport",
+    "parent_name": "Triton",
+    "type": "Powerboats",
+    "mission_types": [
+      "High Performance",
+      "Speedboat",
+      "Water Sports",
+      "Wakeboarding"
+    ]
+  },
+  {
+    "name": "Sundancer",
+    "parent_name": "Triton",
+    "type": "Powerboats",
+    "mission_types": [
+      "Cruising",
+      "Day Cruising",
+      "Overnighting",
+      "Family Fun"
+    ]
+  },
+  {
+    "name": "Sport Yacht",
+    "parent_name": "Viking Yachts",
+    "type": "Powerboats",
+    "mission_types": [
+      "Cruising",
+      "Day Cruising",
+      "Overnighting",
+      "Water Sports",
+      "Party Boat"
+    ]
+  },
+  {
+    "name": "Sportliner",
+    "parent_name": "Viking Yachts",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "Sundancer",
+    "parent_name": "Viking Yachts",
+    "type": "Powerboats",
+    "mission_types": [
+      "Cruising",
+      "Day Cruising",
+      "Overnighting",
+      "Coastal Cruising",
+      "Family Fun"
+    ]
+  },
+  {
+    "name": "Emerald",
+    "parent_name": "Viking",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "Sport",
+    "parent_name": "Viking",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "Sport Cruiser",
+    "parent_name": "Viking",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "Sport Yacht",
+    "parent_name": "Viking",
+    "type": "Yachts",
+    "mission_types": [
+      "Cruising",
+      "Day Cruising",
+      "Water Sports",
+      "Overnighting"
+    ]
+  },
+  {
+    "name": "Sportliner",
+    "parent_name": "Viking",
+    "type": "",
+    "mission_types": []
+  },
+  {
+    "name": "Sundancer",
+    "parent_name": "Viking",
+    "type": "Powerboats",
+    "mission_types": [
+      "Cruising",
+      "Day Cruising",
+      "Overnighting",
+      "Coastal Cruising"
+    ]
+  },
+  {
+    "name": "Sundancer",
+    "parent_name": "Wilderness Systems",
+    "type": "Powerboats",
+    "mission_types": [
+      "Cruising",
+      "Day Cruising",
+      "Overnighting",
+      "Family Fun",
+      "Coastal Cruising"
+    ]
+  },
+  {
+    "name": "Sundancer Sport",
+    "parent_name": "Wilderness Systems",
+    "type": "Powerboats",
+    "mission_types": [
+      "Day Cruising",
+      "Water Sports",
+      "Family Fun",
+      "Wakeboarding"
+    ]
+  },
+  {
+    "name": "Center Console",
+    "parent_name": "Yamaha WaveRunner",
+    "type": "Center Console",
+    "mission_types": [
+      "Fishing",
+      "Inshore Fishing",
+      "Bass Fishing",
+      "Utility"
+    ]
+  },
+  {
+    "name": "Sport Boat",
+    "parent_name": "Yamaha WaveRunner",
+    "type": "Powerboats",
+    "mission_types": [
+      "Water Sports",
+      "Wakeboarding",
+      "Wakesurfing",
+      "Party Boat"
+    ]
+  },
+  {
+    "name": "Sundancer",
+    "parent_name": "Yamaha WaveRunner",
+    "type": "Powerboats",
+    "mission_types": [
+      "Cruising",
+      "Day Cruising",
+      "Overnighting",
+      "Family Fun"
+    ]
+  },
+  {
+    "name": "WaveRunner",
+    "parent_name": "Yamaha WaveRunner",
+    "type": "Personal Watercraft",
+    "mission_types": [
+      "Water Sports",
+      "High Performance",
+      "Day Cruising",
+      "Family Fun"
+    ]
+  },
+  {
+    "name": "Bay Boat",
+    "parent_name": "Yamaha",
+    "type": "Center Console",
+    "mission_types": [
+      "Fishing",
+      "Inshore Fishing",
+      "Utility"
+    ]
+  },
+  {
+    "name": "Dual Sport",
+    "parent_name": "Yamaha",
+    "type": "Center Console",
+    "mission_types": [
+      "Fishing",
+      "Inshore Fishing",
+      "Bass Fishing",
+      "Utility"
+    ]
+  },
+  {
+    "name": "Pontoon",
+    "parent_name": "Yamaha",
+    "type": "Pontoons",
+    "mission_types": [
+      "Family Fun",
+      "Party Boat",
+      "Day Cruising"
+    ]
+  },
+  {
+    "name": "Sundancer",
+    "parent_name": "Yamaha",
+    "type": "Powerboats",
+    "mission_types": [
+      "Cruising",
+      "Day Cruising",
+      "Overnighting",
+      "Family Fun"
+    ]
+  },
+  {
+    "name": "V-Series",
+    "parent_name": "Yamaha",
+    "type": "Powerboats",
+    "mission_types": [
+      "High Performance",
+      "Water Sports"
+    ]
+  },
+  {
+    "name": "WaveRunner",
+    "parent_name": "Yamaha",
+    "type": "Personal Watercraft",
+    "mission_types": [
+      "Water Sports",
+      "High Performance",
+      "Family Fun"
+    ]
+  },
+  {
+    "name": "Defender",
+    "parent_name": "Zodiac",
+    "type": "Powerboats",
+    "mission_types": [
+      "Utility",
+      "Fishing",
+      "Day Cruising"
+    ]
+  },
+  {
+    "name": "Explorer",
+    "parent_name": "Zodiac",
+    "type": "Powerboats",
+    "mission_types": [
+      "Cruising",
+      "Day Cruising",
+      "Family Fun"
+    ]
+  },
+  {
+    "name": "Hurricane",
+    "parent_name": "Zodiac",
+    "type": "Powerboats",
+    "mission_types": [
+      "Day Cruising",
+      "Water Sports",
+      "Utility",
+      "Offshore Fishing"
+    ]
+  },
+  {
+    "name": "Ranger",
+    "parent_name": "Zodiac",
+    "type": "Center Console",
+    "mission_types": [
+      "Inshore Fishing",
+      "Day Cruising",
+      "Family Fun"
+    ]
+  },
+  {
+    "name": "Skiff",
+    "parent_name": "Zodiac",
+    "type": "Powerboats",
+    "mission_types": [
+      "Fishing",
+      "Crabbing",
+      "Shrimping",
+      "Day Cruising"
+    ]
+  },
+  {
+    "name": "Triton",
+    "parent_name": "Zodiac",
+    "type": "Outboards",
+    "mission_types": [
+      "Utility",
+      "Day Cruising"
+    ]
   }
 ]

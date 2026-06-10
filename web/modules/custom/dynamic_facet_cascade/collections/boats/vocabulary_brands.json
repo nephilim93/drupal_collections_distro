@@ -1,82 +1,446 @@
 [
   {
-    "name": "Sea Ray",
-    "parent_name": "",
-    "description": "Sea Ray Commercial Maritime Builder / Operator"
+    "name": "AB Inflatables",
+    "description": "AB Inflatables Watercraft"
   },
   {
-    "name": "Boston Whaler",
-    "parent_name": "",
-    "description": "Boston Whaler Commercial Maritime Builder / Operator"
+    "name": "Absolute",
+    "description": "Absolute Watercraft"
   },
   {
-    "name": "Beneteau",
-    "parent_name": "",
-    "description": "Beneteau Commercial Maritime Builder / Operator"
+    "name": "Almar",
+    "description": "Almar Watercraft"
   },
   {
-    "name": "Jeanneau",
-    "parent_name": "",
-    "description": "Jeanneau Commercial Maritime Builder / Operator"
+    "name": "Alumacraft",
+    "description": "Alumacraft Watercraft"
   },
   {
-    "name": "Chris-Craft",
-    "parent_name": "",
-    "description": "Chris-Craft Commercial Maritime Builder / Operator"
+    "name": "American President Lines",
+    "description": "American President Lines Watercraft"
   },
   {
-    "name": "Chaparral",
-    "parent_name": "",
-    "description": "Chaparral Commercial Maritime Builder / Operator"
+    "name": "Apreamare",
+    "description": "Apreamare Watercraft"
   },
   {
-    "name": "Grady-White",
-    "parent_name": "",
-    "description": "Grady-White Commercial Maritime Builder / Operator"
-  },
-  {
-    "name": "Sunseeker",
-    "parent_name": "",
-    "description": "Sunseeker Commercial Maritime Builder / Operator"
-  },
-  {
-    "name": "Viking",
-    "parent_name": "",
-    "description": "Viking Commercial Maritime Builder / Operator"
-  },
-  {
-    "name": "Cobalt",
-    "parent_name": "",
-    "description": "Cobalt Commercial Maritime Builder / Operator"
-  },
-  {
-    "name": "Regal",
-    "parent_name": "",
-    "description": "Regal Commercial Maritime Builder / Operator"
-  },
-  {
-    "name": "Formula",
-    "parent_name": "",
-    "description": "Formula Commercial Maritime Builder / Operator"
+    "name": "Avon",
+    "description": "Avon Watercraft"
   },
   {
     "name": "Azimut",
-    "parent_name": "",
-    "description": "Azimut Commercial Maritime Builder / Operator"
+    "description": "Azimut Watercraft"
+  },
+  {
+    "name": "Azzam",
+    "description": "Azzam Watercraft"
+  },
+  {
+    "name": "Bassmaster",
+    "description": "Bassmaster Watercraft"
+  },
+  {
+    "name": "Bavaria",
+    "description": "Bavaria Watercraft"
+  },
+  {
+    "name": "Bayliner",
+    "description": "Bayliner Watercraft"
+  },
+  {
+    "name": "Beneteau",
+    "description": "Beneteau Watercraft"
+  },
+  {
+    "name": "Bennington",
+    "description": "Bennington Watercraft"
+  },
+  {
+    "name": "Boston Whaler",
+    "description": "Boston Whaler Watercraft"
+  },
+  {
+    "name": "CMA CGM",
+    "description": "CMA CGM Watercraft"
+  },
+  {
+    "name": "COSCO Shipping",
+    "description": "COSCO Shipping Watercraft"
+  },
+  {
+    "name": "CSCL",
+    "description": "CSCL Watercraft"
+  },
+  {
+    "name": "Cape Horn",
+    "description": "Cape Horn Watercraft"
+  },
+  {
+    "name": "Capelli",
+    "description": "Capelli Watercraft"
+  },
+  {
+    "name": "Caribe",
+    "description": "Caribe Watercraft"
+  },
+  {
+    "name": "Carnival Corporation & plc",
+    "description": "Carnival Corporation & plc Watercraft"
+  },
+  {
+    "name": "Catalina",
+    "description": "Catalina Watercraft"
+  },
+  {
+    "name": "Center State",
+    "description": "Center State Watercraft"
+  },
+  {
+    "name": "Chaparral",
+    "description": "Chaparral Watercraft"
+  },
+  {
+    "name": "Chris-Craft",
+    "description": "Chris-Craft Watercraft"
+  },
+  {
+    "name": "Cobalt",
+    "description": "Cobalt Watercraft"
+  },
+  {
+    "name": "Contender",
+    "description": "Contender Watercraft"
+  },
+  {
+    "name": "Costa Cruises",
+    "description": "Costa Cruises Watercraft"
+  },
+  {
+    "name": "Crestliner",
+    "description": "Crestliner Watercraft"
+  },
+  {
+    "name": "Cunard Line",
+    "description": "Cunard Line Watercraft"
+  },
+  {
+    "name": "DeFever",
+    "description": "DeFever Watercraft"
+  },
+  {
+    "name": "Dufour",
+    "description": "Dufour Watercraft"
+  },
+  {
+    "name": "Fairline",
+    "description": "Fairline Watercraft"
+  },
+  {
+    "name": "Falcon",
+    "description": "Falcon Watercraft"
+  },
+  {
+    "name": "Feadship",
+    "description": "Feadship Watercraft"
+  },
+  {
+    "name": "Ferretti",
+    "description": "Ferretti Watercraft"
+  },
+  {
+    "name": "Fiart",
+    "description": "Fiart Watercraft"
+  },
+  {
+    "name": "Formula",
+    "description": "Formula Watercraft"
+  },
+  {
+    "name": "Fountain",
+    "description": "Fountain Watercraft"
+  },
+  {
+    "name": "Fountaine Pajot",
+    "description": "Fountaine Pajot Watercraft"
+  },
+  {
+    "name": "Four Winns",
+    "description": "Four Winns Watercraft"
+  },
+  {
+    "name": "Glastron",
+    "description": "Glastron Watercraft"
+  },
+  {
+    "name": "Glen-Lough",
+    "description": "Glen-Lough Watercraft"
+  },
+  {
+    "name": "Glen-Lurigan",
+    "description": "Glen-Lurigan Watercraft"
+  },
+  {
+    "name": "Godfrey",
+    "description": "Godfrey Watercraft"
+  },
+  {
+    "name": "Grady-White",
+    "description": "Grady-White Watercraft"
+  },
+  {
+    "name": "Grand Banks",
+    "description": "Grand Banks Watercraft"
+  },
+  {
+    "name": "Hallberg-Rassy",
+    "description": "Hallberg-Rassy Watercraft"
+  },
+  {
+    "name": "Hanse",
+    "description": "Hanse Watercraft"
+  },
+  {
+    "name": "Hapag-Lloyd",
+    "description": "Hapag-Lloyd Watercraft"
+  },
+  {
+    "name": "Harris",
+    "description": "Harris Watercraft"
+  },
+  {
+    "name": "Honda Aquatrax",
+    "description": "Honda Aquatrax Watercraft"
+  },
+  {
+    "name": "Hunter",
+    "description": "Hunter Watercraft"
+  },
+  {
+    "name": "Island Packet",
+    "description": "Island Packet Watercraft"
+  },
+  {
+    "name": "Jeanneau",
+    "description": "Jeanneau Watercraft"
+  },
+  {
+    "name": "Kawasaki Jet Ski",
+    "description": "Kawasaki Jet Ski Watercraft"
+  },
+  {
+    "name": "Lanai",
+    "description": "Lanai Watercraft"
+  },
+  {
+    "name": "Larson",
+    "description": "Larson Watercraft"
+  },
+  {
+    "name": "Legend",
+    "description": "Legend Watercraft"
+  },
+  {
+    "name": "Lund",
+    "description": "Lund Watercraft"
+  },
+  {
+    "name": "MSC",
+    "description": "MSC Watercraft"
+  },
+  {
+    "name": "MSC Cruising",
+    "description": "MSC Cruising Watercraft"
+  },
+  {
+    "name": "Maersk Line",
+    "description": "Maersk Line Watercraft"
+  },
+  {
+    "name": "Mainship",
+    "description": "Mainship Watercraft"
+  },
+  {
+    "name": "Mako",
+    "description": "Mako Watercraft"
+  },
+  {
+    "name": "Manitou",
+    "description": "Manitou Watercraft"
+  },
+  {
+    "name": "Mercury Marine",
+    "description": "Mercury Marine Watercraft"
+  },
+  {
+    "name": "MirroCraft",
+    "description": "MirroCraft Watercraft"
+  },
+  {
+    "name": "Monterey",
+    "description": "Monterey Watercraft"
+  },
+  {
+    "name": "Nitro",
+    "description": "Nitro Watercraft"
+  },
+  {
+    "name": "Nordhavn",
+    "description": "Nordhavn Watercraft"
+  },
+  {
+    "name": "Old Town",
+    "description": "Old Town Watercraft"
+  },
+  {
+    "name": "P&O Cruises",
+    "description": "P&O Cruises Watercraft"
+  },
+  {
+    "name": "Perception",
+    "description": "Perception Watercraft"
+  },
+  {
+    "name": "Pershing",
+    "description": "Pershing Watercraft"
+  },
+  {
+    "name": "Phoenix",
+    "description": "Phoenix Watercraft"
+  },
+  {
+    "name": "Princess",
+    "description": "Princess Watercraft"
+  },
+  {
+    "name": "Princess Yachts",
+    "description": "Princess Yachts Watercraft"
   },
   {
     "name": "Pursuit",
-    "parent_name": "",
-    "description": "Pursuit Commercial Maritime Builder / Operator"
+    "description": "Pursuit Watercraft"
   },
   {
-    "name": "Viking Yachts",
-    "parent_name": "",
-    "description": "Viking Yachts Commercial Maritime Builder / Operator"
+    "name": "Quicksilver",
+    "description": "Quicksilver Watercraft"
+  },
+  {
+    "name": "Ranger",
+    "description": "Ranger Watercraft"
+  },
+  {
+    "name": "Regal",
+    "description": "Regal Watercraft"
   },
   {
     "name": "Regal Marine",
-    "parent_name": "",
-    "description": "Regal Marine Commercial Maritime Builder / Operator"
+    "description": "Regal Marine Watercraft"
+  },
+  {
+    "name": "Regal Yacht",
+    "description": "Regal Yacht Watercraft"
+  },
+  {
+    "name": "Riviera",
+    "description": "Riviera Watercraft"
+  },
+  {
+    "name": "Robalo",
+    "description": "Robalo Watercraft"
+  },
+  {
+    "name": "Royal Caribbean International",
+    "description": "Royal Caribbean International Watercraft"
+  },
+  {
+    "name": "Sanlorenzo",
+    "description": "Sanlorenzo Watercraft"
+  },
+  {
+    "name": "Sea Ray",
+    "description": "Sea Ray Watercraft"
+  },
+  {
+    "name": "Sea Week",
+    "description": "Sea Week Watercraft"
+  },
+  {
+    "name": "Sea-Doo",
+    "description": "Sea-Doo Watercraft"
+  },
+  {
+    "name": "Seaspan Corporation",
+    "description": "Seaspan Corporation Watercraft"
+  },
+  {
+    "name": "Selene",
+    "description": "Selene Watercraft"
+  },
+  {
+    "name": "Shenley",
+    "description": "Shenley Watercraft"
+  },
+  {
+    "name": "Skeeter",
+    "description": "Skeeter Watercraft"
+  },
+  {
+    "name": "Smoker Craft",
+    "description": "Smoker Craft Watercraft"
+  },
+  {
+    "name": "Stratos",
+    "description": "Stratos Watercraft"
+  },
+  {
+    "name": "Sun Tracker",
+    "description": "Sun Tracker Watercraft"
+  },
+  {
+    "name": "Sunseeker",
+    "description": "Sunseeker Watercraft"
+  },
+  {
+    "name": "Sweetwater",
+    "description": "Sweetwater Watercraft"
+  },
+  {
+    "name": "Sylvan",
+    "description": "Sylvan Watercraft"
+  },
+  {
+    "name": "Tracker",
+    "description": "Tracker Watercraft"
+  },
+  {
+    "name": "Triton",
+    "description": "Triton Watercraft"
+  },
+  {
+    "name": "Viking",
+    "description": "Viking Watercraft"
+  },
+  {
+    "name": "Viking Yachts",
+    "description": "Viking Yachts Watercraft"
+  },
+  {
+    "name": "Wilderness Systems",
+    "description": "Wilderness Systems Watercraft"
+  },
+  {
+    "name": "Yamaha",
+    "description": "Yamaha Watercraft"
+  },
+  {
+    "name": "Yamaha WaveRunner",
+    "description": "Yamaha WaveRunner Watercraft"
+  },
+  {
+    "name": "Yang Ming Marine Transport Corporation",
+    "description": "Yang Ming Marine Transport Corporation Watercraft"
+  },
+  {
+    "name": "Zodiac",
+    "description": "Zodiac Watercraft"
   }
 ]
