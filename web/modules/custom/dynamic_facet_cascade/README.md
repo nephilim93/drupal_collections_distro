@@ -1,6 +1,8 @@
 # Dynamic Facet Cascade — Pre-Filter Block
 
-A Drupal module that places a configurable block of cascading AJAX dropdowns in front of a Search API / Facets view. Users make sequential selections (e.g. Make → Model → Version) and are redirected to the view pre-filtered with the chosen facet values appended to the URL.
+A Drupal module that places a configurable block of cascading AJAX dropdowns in front of a search results page built with **Views on top of a Search API index**. Users make sequential selections (e.g. Make → Model → Version) and are redirected to that Views page pre-filtered with the chosen facet values appended to the URL.
+
+The module is heavily tied to **Views**: the redirect target must be a Views *page display* whose base table is a Search API index, and the facets it pre-fills must use that display as their facet source (`search_api:views_page__{view}__{display}`). The preset admin form only offers views that satisfy this, and the optional content-based cascade mode queries the same index the view is built on.
 
 ---
 
@@ -95,10 +97,10 @@ This means renaming a field or vocabulary only requires updating the Facets enti
 
 ## Requirements
 
-- Drupal 9, 10, or 11
+- Drupal 10 or 11
 - [Search API](https://www.drupal.org/project/search_api) with a configured index
-- [Facets](https://www.drupal.org/project/facets) with configured facet entities for the target view
-- A Search API-backed View with a Page display (for the redirect target)
+- **Views** (Drupal core): the search results page **must** be a Views page display whose base table is a Search API index — the preset form only lists such views
+- [Facets](https://www.drupal.org/project/facets) with facet entities attached to that Views display (facet source `search_api:views_page__…`)
 - Taxonomy vocabularies with entity reference fields linking parent → child levels
 
 ---

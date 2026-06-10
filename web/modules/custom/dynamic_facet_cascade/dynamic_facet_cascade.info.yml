@@ -4,5 +4,6 @@ description: 'Provides a customizable block with AJAX dependent dropdowns to pre
 package: Search
 core_version_requirement: ^10 || ^11
 dependencies:
+  - drupal:views
   - search_api:search_api
   - facets:facets

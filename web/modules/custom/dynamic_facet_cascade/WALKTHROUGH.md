@@ -10,9 +10,11 @@ Read it next to the code — file paths are given for everything.
 
 ## 1. What the module does (in one minute)
 
-A site has a Search API view (e.g. `/car-search`) with **Facets** configured
-on it (Brand, Model, Version, Year…). Facets normally appear *on* the search
-page as checkbox/link widgets.
+A site has a search results page built as a **Views page display on top of
+a Search API index** (e.g. `/car-search`) with **Facets** configured on it
+(Brand, Model, Version, Year…). Facets normally appear *on* the search page
+as checkbox/link widgets. This Views ↔ Search API pairing is the module's
+foundation: everything a preset points at is resolved from that view.
 
 This module provides a **block you can place anywhere** (typically the front
 page) that shows a chain of dependent dropdowns:
@@ -27,8 +29,9 @@ page) that shows a chain of dependent dropdowns:
   format: `/car-search?f[0]=brand:25619&f[1]=model:27024`.
 
 So the block is a *pre-filter*: it never runs the search itself, it just
-builds a facet URL and sends the user there. The Search API view and the
-Facets module do the actual searching/filtering.
+builds a facet URL and sends the user there. The Views page (backed by the
+Search API index) and the Facets module do the actual searching/filtering —
+without such a view the module has nothing to redirect to.
 
 One extra concept: **tabs**. A preset can define several tabs ("By Year",
 "By Type"), each with its own *dominant* dropdown (the tab's theme — Year,
