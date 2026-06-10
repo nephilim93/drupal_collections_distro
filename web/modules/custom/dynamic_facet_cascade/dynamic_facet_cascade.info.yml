@@ -1,8 +1,8 @@
-name: 'Dynamic Facet Cascading Pre Filter'
+name: 'Dynamic Facet Cascade'
 type: module
 description: 'Provides a customizable block with AJAX dependent dropdowns to pre-filter Search API facets.'
 package: Search
-core_version_requirement: ^9 || ^10 || ^11
+core_version_requirement: ^10 || ^11
 dependencies:
   - search_api:search_api
   - facets:facets
