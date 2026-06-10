@@ -1,0 +1,16 @@
+{
+    "name": "drupal/dynamic_facet_cascade",
+    "description": "Provides a customizable block with AJAX dependent dropdowns to pre-filter Search API facets.",
+    "type": "drupal-module",
+    "license": "GPL-2.0-or-later",
+    "homepage": "https://www.drupal.org/project/dynamic_facet_cascade",
+    "support": {
+        "issues": "https://www.drupal.org/project/issues/dynamic_facet_cascade",
+        "source": "https://git.drupalcode.org/project/dynamic_facet_cascade"
+    },
+    "require": {
+        "drupal/core": "^10 || ^11",
+        "drupal/search_api": "^1.30",
+        "drupal/facets": "^2.0 || ^3.0"
+    }
+}

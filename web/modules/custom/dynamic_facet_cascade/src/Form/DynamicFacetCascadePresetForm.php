@@ -275,13 +275,15 @@ class DynamicFacetCascadePresetForm extends EntityForm {
           $default_drops['level_' . ($l + 1)] = ['enabled' => 1, 'weight' => $l];
         }
         $default_drops['dominant'] = ['enabled' => 1, 'weight' => $num_levels];
-        $config_tabs = [[
-          'label'               => 'By Year',
-          'dominant_facet_id'   => '',
-          'dominant_locked_term' => '',
-          'dominant_hidden'     => FALSE,
-          'dropdowns'           => $default_drops,
-        ]];
+        $config_tabs = [
+          [
+            'label' => 'By Year',
+            'dominant_facet_id' => '',
+            'dominant_locked_term' => '',
+            'dominant_hidden' => FALSE,
+            'dropdowns' => $default_drops,
+          ],
+        ];
       }
       $form_state->set('num_tabs', $num_tabs);
       $form_state->set('tabs', $config_tabs);
@@ -575,6 +577,7 @@ class DynamicFacetCascadePresetForm extends EntityForm {
     $this->messenger()->addMessage($msg);
 
     $form_state->setRedirectUrl($preset->toUrl('collection'));
+    return $status;
   }
 
   /**
